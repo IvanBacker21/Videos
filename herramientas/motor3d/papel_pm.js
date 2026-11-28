@@ -2298,5 +2298,44 @@ export function kitPM(P, THREE, group) {
     g.agua = k => { gota.visible = k > .01; gota.scale.setScalar(Math.max(.001, k) * Math.max(.35, Math.max(1, nA) / N)); };
     g.cara = e => { bF.visible = e === 'feliz'; bA.visible = e === 'abierta'; bP.visible = e === 'preocupa'; };
     g.capas(N); g.agua(0); g.cara(o.expr ?? 'feliz'); return g; }
-  return { granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // ---- 28-nov 18:00 (estornudo con el sol) ----
+  // PM.estornudo(p, o): ESTORNUDO de un chibi. g.update(t, ts): antes de ts (≈ .7 s) se prepara "a… a…" (cabeza sube, ojos se
+  //   entrecierran, boca abierta, brazos se levantan); en ts sale el "¡achú!": la cabeza se va para abajo con los ojos cerrados, nube
+  //   de aire blanca, gotitas azules disparadas en abanico y rayitas de impacto que se abren y desaparecen (≈ .9 s). Llama a g.update
+  //   DESPUÉS de A.parpadea (controla los ojos mientras dura). g.fase(t, ts) regresa 0 (normal), 1 (preparando) o 2 (estornudando).
+  //   o: {color (gotitas 0x8fd3ff), nube (0xffffff), n (10 gotitas)}. Sirve para alergias, pimienta, polvo, gripa, sol.
+  function estornudo(p, o = {}) { const g = group([0, 1.5, .4], p), n = o.n ?? 10, h = p.head, y0 = h.position.y;
+    const nube = pz(F.nube(.3), o.nube ?? 0xffffff, [0, -.24, .03], g, { tinta: .012, papel: .05 });
+    const gs = Array.from({ length: n }, (_, i) => { const d = pz(F.circ(.035 + (i % 3) * .012), o.color ?? 0x8fd3ff, [0, 0, .02], g, { tinta: .008, papel: false });
+      d.a = -Math.PI * .5 + (i / (n - 1) - .5) * Math.PI * 1.25; d.v = .9 + (i * 7 % 5) * .14; return d; });
+    const rs = Array.from({ length: 6 }, (_, i) => { const r = group([0, 0, .01], g); r.rotation.z = Math.PI * (.12 + i * .152);
+      pz(F.rect(.2, .035, .01), 0xffffff, [.55, 0, 0], r, { tinta: .008, papel: false }); return r; });
+    g.traverse(m => { if (m.isMesh) m.castShadow = false; });
+    g.fase = (t, ts) => t < ts - .7 ? 0 : t < ts ? 1 : t < ts + .9 ? 2 : 0;
+    g.update = (t, ts) => { const pre = Math.min(1, Math.max(0, (t - ts + .7) / .7)), u = (t - ts) / .9, on = u >= 0 && u < 1;
+      const kp = u < 0 ? pre * pre : 0, kb = on ? Math.sin(Math.min(1, u * 3) * Math.PI * .5) * (1 - Math.max(0, u - .55) / .45) : 0;
+      h.position.y = y0 + .06 * kp - .1 * kb;
+      if (pre > 0 && u < 1) { (h.ojos ?? []).forEach(e => e.scale.y = u >= 0 ? .1 : 1 - .75 * kp); p.boca(u >= 0 && u < .5 ? 'apretada' : 'abierta'); }
+      if (p.brazos) p.brazos.forEach((b, i) => { const s = i ? 1 : -1; b.rotation.z = b.r0 + s * (.6 * kp + .25 * kb); });
+      nube.visible = on; nube.scale.setScalar(Math.max(.001, on ? (.4 + .8 * Math.sqrt(u)) * (1 - Math.max(0, u - .6) / .4) : .001));
+      gs.forEach(d => { d.visible = on && u < .85; const r = .25 + u * 1.1 * d.v; d.position.set(Math.cos(d.a) * r * 1.2, Math.sin(d.a) * r * .7 + .1, .02);
+        d.scale.setScalar(Math.max(.001, 1 - u)); });
+      rs.forEach((r, i) => { r.visible = on && u < .5; r.scale.setScalar(Math.max(.001, .5 + u * 1.6)); }); };
+    g.update(-9, 0); return g; }
+  // PM.nervio(pts, o, padre): NERVIO de cartulina = cable/tubo grueso que sigue los puntos pts [[x, y], …] con un bulbito en la punta.
+  //   g.pulso(t, k, vel = .8): bolitas brillantes que viajan del primer punto al último (señal; vel < 0 = al revés); g.brilla(k 0..1): el cable se enciende
+  //   (cubierta clara encima). g.punto(u) = posición local del cable (u 0..1). o: {color (0xffc83d), luz (0xfff3b0), ancho (.07), n (3 bolitas)}
+  function nervio(pts, o = {}, parent = null) { const g = group([0, 0, o.z ?? 0], parent), col = o.color ?? 0xffc83d, an = o.ancho ?? .07, n = o.n ?? 3;
+    const cur = new THREE.CatmullRomCurve3(pts.map(([a, b]) => new THREE.Vector3(a, b, 0)));
+    g.punto = u => cur.getPointAt(Math.min(1, Math.max(0, u)));
+    pz(tubo(pts, an, an), col, [0, 0, 0], g, { tinta: .012, papel: .03 });
+    const lz = pz(tubo(pts, an * .55, an * .55), o.luz ?? 0xfff3b0, [0, 0, .02], g, { tinta: false, papel: false }); lz.visible = false;
+    const fin = pts[pts.length - 1]; pz(F.circ(an * 1.3), col, [fin[0], fin[1], .01], g, { tinta: .012, papel: false });
+    const bs = Array.from({ length: n }, (_, i) => { const b = pz(F.circ(an * 1.05), 0xffffff, [0, 0, .04], g, { tinta: .008, papel: false }); b.f = i / n; b.visible = false; return b; });
+    g.brilla = k => { lz.visible = k > .02; };
+    g.pulso = (t, k, vel = .8) => bs.forEach(b => { b.visible = k > .02; if (!b.visible) return; const u = ((t * vel + b.f) % 1 + 1) % 1, q = cur.getPointAt(u);
+      b.position.set(q.x, q.y, .04); b.scale.setScalar(Math.max(.001, k * Math.min(1, u * 6, (1 - u) * 6))); });
+    g.traverse(m => { if (m.isMesh) m.castShadow = false; });
+    return g; }
+  return { estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }

@@ -1,0 +1,17 @@
+{
+ "id": "2026-11-28-1800-estornudo-sol",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {"tipo": "gancho", "titulo": "", "frases": ["¿Sales al sol y te dan ganas de estornudar?"]},
+  {"tipo": "cuantos", "titulo": "", "frases": ["No eres raro: le pasa hasta a una de cada cuatro personas, y se hereda."]},
+  {"tipo": "nervios", "titulo": "", "frases": ["Se cree que el nervio que lleva la luz del ojo pasa pegadito al de la nariz."]},
+  {"tipo": "cruce", "titulo": "", "frases": ["Con un golpe de luz, el cerebro cruza las señales y cree que te pica la nariz… ¡achú!"]},
+  {"tipo": "remate", "titulo": "", "frases": ["¿Y tú: estornudas cuando sales al sol, sí o no?"]},
+  {"tipo": "cierre", "titulo": "", "frases": ["¿Tienes algún dato curioso del que te gustaría que habláramos?", "Déjalo en los comentarios y síguenos para más datos."]}
+ ],
+ "resaltar": []
+}
