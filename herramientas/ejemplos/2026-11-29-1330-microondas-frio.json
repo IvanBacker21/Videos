@@ -1,0 +1,54 @@
+{
+ "id": "2026-11-29-1330-microondas-frio",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué el microondas deja la comida hirviendo por fuera y helada en medio?"
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "",
+   "frases": [
+    "Mito: no calienta desde adentro; las ondas solo entran unos dos centímetros."
+   ]
+  },
+  {
+   "tipo": "centro",
+   "titulo": "",
+   "frases": [
+    "El centro se calienta después, poquito a poco, con el calor de las orillas."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Truco: acomódalo como dona y menéale a la mitad."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú le meneas a la mitad o lo dejas hasta que pite?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

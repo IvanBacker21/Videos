@@ -1,0 +1,75 @@
+{
+ "id": "2026-11-29-2130-deja-vu",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Sientes que ya viviste EXACTAMENTE este momento?"
+   ]
+  },
+  {
+   "tipo": "nombre",
+   "titulo": "",
+   "frases": [
+    "Es el déjà vu, y le pasa a unas dos de cada tres personas."
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "",
+   "frases": [
+    "Mito: no es un recuerdo de otra vida ni un aviso del futuro."
+   ]
+  },
+  {
+   "tipo": "lugar",
+   "titulo": "",
+   "frases": [
+    "Entras a un lugar acomodado como otro que ya olvidaste: tu cerebro lo reconoce, pero no halla el recuerdo."
+   ]
+  },
+  {
+   "tipo": "sorpresa",
+   "titulo": "",
+   "frases": [
+    "Lo más loco: en un experimento, la gente juraba saber qué venía… y no le atinó."
+   ]
+  },
+  {
+   "tipo": "revision",
+   "titulo": "",
+   "frases": [
+    "Otra idea: es tu memoria revisándose sola y avisando que algo no cuadra."
+   ]
+  },
+  {
+   "tipo": "cansado",
+   "titulo": "",
+   "frases": [
+    "Y pasa más de joven, o cuando andas cansado o estresado."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Y a ti el déjà vu te da miedito o te da risa?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

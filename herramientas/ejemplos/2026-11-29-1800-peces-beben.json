@@ -1,0 +1,54 @@
+{
+ "id": "2026-11-29-1800-peces-beben",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "Los peces en el río… ¿de verdad beben y beben?"
+   ]
+  },
+  {
+   "tipo": "rio",
+   "titulo": "",
+   "frases": [
+    "¡Casi nada! El agua dulce se les mete solita por la piel y las branquias."
+   ]
+  },
+  {
+   "tipo": "pipi",
+   "titulo": "",
+   "frases": [
+    "Les entra tanta que hacen pipí a cada rato."
+   ]
+  },
+  {
+   "tipo": "mar",
+   "titulo": "",
+   "frases": [
+    "¿Ves? Te dije: los que sí beben y beben son los de mar; el agua salada los reseca."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Y ahora: sigues cantando 'beben y beben' o lo corriges?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

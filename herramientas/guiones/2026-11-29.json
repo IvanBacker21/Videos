@@ -1,0 +1,86 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "microondas-frio",
+  "estado": "listo",
+  "tema": "¿Por qué el microondas deja la comida hirviendo por fuera y helada en medio? (mito: no calienta de adentro hacia afuera; las microondas solo penetran unos dos centímetros —más o menos uno a tres— y el centro se calienta después por conducción desde las orillas; además dentro del horno se forman ondas estacionarias con puntos calientes y fríos, por eso gira el plato; truco: acomodar la comida en forma de dona/anillo con hueco al centro y menear a la mitad del tiempo). Fuentes: COMSOL (Why does a microwave heat food unevenly?), Today I Found Out (Microwaves don't cook from the inside out), xkcd what-if 131",
+  "fuentes": [
+   "https://www.comsol.com/blogs/why-does-a-microwave-heat-food-unevenly/",
+   "https://www.todayifoundout.com/index.php/2010/10/microwaves-dont-cook-from-the-inside-out/",
+   "https://what-if.xkcd.com/131/"
+  ],
+  "tendencia": "Temporada de recalentados de fin de año (tamales, pozole, sobras del recalentado); algo que todos han vivido",
+  "formato": "¿por qué SIEMPRE…? + mito + truco útil",
+  "categoria": "casa / tecnología",
+  "disparadores": [
+   "eres tú",
+   "truco útil",
+   "¿ves? te dije"
+  ],
+  "guion": "herramientas/ejemplos/2026-11-29-1330-microondas-frio.json",
+  "visual": "Escenario cocina del kit. Escena 1: plato de comida humeante saliendo del microondas; el protagonista chibi pica el centro con el tenedor y le sale un cubito de hielo (cara de 'ay no'). Escena 2: corte transversal del plato tipo pastel: ondas onduladas entrando solo por la orilla, rótulo 'solo ~2 cm' y una gran X sobre la flecha 'de adentro hacia afuera'. Escena 3: el calor (flechitas naranjas) avanza lento de las orillas al centro azul, que pasa a naranja. Escena 4: la comida se reacomoda sola en forma de dona con un pop y una cuchara le da una meneada con remolino. Remate: letreros A 'Le meneo a la mitad' / B 'Espero el pip'. Pieza nueva reutilizable: PM.microondas (con puerta que abre, plato que gira y luz interior).",
+  "titulo_yt": "¿Por qué el microondas deja el centro FRÍO? 🍲 #shorts",
+  "descripcion_yt": "¿Tú le meneas a la mitad o lo dejas hasta que pite? 👇\nMito: el microondas NO calienta de adentro hacia afuera. Las ondas solo entran unos dos centímetros; el centro se calienta después, con el calor de las orillas. Truco: acomoda la comida como dona y menéale a la mitad.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #cocina #microondas #trucos #shorts",
+  "titulo_tt": "El microondas te deja el centro helado 🧊",
+  "texto_tt": "Por fuera hirviendo y en medio helado… ya sabes por qué 🍲 Comenta: ¿le meneas a la mitad o lo dejas hasta que pite? #datoscuriosos #ciencia #cocina #microondas #trucos",
+  "prueba": "normal",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "peces-beben",
+  "estado": "listo",
+  "serie": "Navidad Cósmica",
+  "episodio": 2,
+  "tema": "Navidad Cósmica ep. 2: Los peces en el río… ¿de verdad beben? (los peces de agua dulce casi no beben: por ósmosis el agua se les mete sola por branquias y piel, y la sacan con mucha orina muy diluida; los de mar pierden agua hacia el mar salado, así que beben agua de mar todo el tiempo y sacan la sal por las branquias). Fuentes: McGill Office for Science and Society (Do fish drink?), Live Science (Do fish get thirsty?), WSU Ask Dr. Universe",
+  "fuentes": [
+   "https://www.mcgill.ca/oss/article/you-asked/do-fish-drink",
+   "https://www.livescience.com/animals/fish/do-fish-get-thirsty",
+   "https://askdruniverse.wsu.edu/2023/07/06/fish-sharks-drink-water/"
+  ],
+  "tendencia": "Temporada navideña; serie Navidad Cósmica (episodio 2, pedido de Iván)",
+  "formato": "mito de villancico + dato de biología",
+  "categoria": "Navidad / animales",
+  "disparadores": [
+   "¿ves? te dije",
+   "sorpresa",
+   "lo mexicano"
+  ],
+  "guion": "herramientas/ejemplos/2026-11-29-1800-peces-beben.json",
+  "visual": "SERIE NAVIDAD CÓSMICA: en la primera escena rótulo dorado rotulo('Navidad Cósmica', 'episodio 2', …), nieve ligera con PM.copos() y luces cálidas. Escena 1: río de cartulina con pececitos chibi con gorrito navideño y notas musicales flotando; uno sostiene un vasito. Escena 2: el pez de río deja el vaso con cara de 'no, gracias'; gotitas azules entran solas por sus branquias y su piel (flechitas hacia adentro). Escena 3: el pez suelta chorritos de burbujas por detrás a cada rato (pipí, sin nada grosero), contador de gotitas. Escena 4: cambio a mar azul oscuro con un pez de mar con popote tomando sin parar; granitos de sal blancos salen por sus branquias; rótulo '¿Ves? Te dije'. Remate: letreros A 'Sigo cantando' / B 'Ya lo corrijo'. Pieza nueva reutilizable: PM.pez (con variante río/mar y gorrito) y PM.rio.",
+  "titulo_yt": "¿De verdad los peces en el río BEBEN? 🎄 #shorts",
+  "descripcion_yt": "¿Y ahora: sigues cantando 'beben y beben' o lo corriges? 👇\n🎄 Serie Navidad Cósmica · episodio 2\nLos peces de río casi no beben: el agua dulce se les mete sola por la piel y las branquias, y la sacan haciendo pipí a cada rato. Los que sí beben y beben son los de mar, porque el agua salada los reseca.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #navidad #villancicos #peces #ciencia #shorts",
+  "titulo_tt": "Los peces en el río… ¿de verdad beben? 🎄",
+  "texto_tt": "Navidad Cósmica ep. 2: el villancico tenía truco 🐟 Comenta: ¿sigues cantando 'beben y beben' o lo corriges? #datoscuriosos #navidad #villancicos #peces #ciencia",
+  "prueba": "normal",
+  "pedido": true
+ },
+ {
+  "hora": "21:30",
+  "slug": "deja-vu",
+  "estado": "listo",
+  "tema": "¿Por qué sientes que ya viviste EXACTAMENTE este momento? (déjà vu, 'ya visto': le pasa a cerca de dos de cada tres personas; mito: no es recuerdo de otra vida ni premonición; Anne Cleary (Colorado State) lo provocó en laboratorio con escenas cuya distribución se parecía a otra vista y olvidada: el cerebro reconoce la familiaridad pero no recupera el recuerdo; Cleary 2018: los participantes sentían que podían predecir lo siguiente, pero no acertaron más que al azar; Akira O'Connor (St Andrews, 2016): las zonas frontales del cerebro estarían revisando la memoria y señalando un error, posible señal de memoria sana; es más frecuente en jóvenes y con cansancio o estrés). Fuentes: Scientific American, Colorado State University, Live Science, Frontiers for Young Minds",
+  "fuentes": [
+   "https://www.scientificamerican.com/article/deja-vu-found-originate-similar-scenes/",
+   "https://newsmediarelations.colostate.edu/2018/03/01/deja-vu-and-feelings-of-prediction-theyre-just-feelings/",
+   "https://www.livescience.com/health/psychology/what-is-the-science-behind-deja-vu",
+   "https://kids.frontiersin.org/articles/10.3389/frym.2015.00001"
+  ],
+  "tendencia": "Algo que todos han vivido; mito de 'otra vida' y 'premonición' muy viral en TikTok",
+  "formato": "¿te ha pasado…? + mito + sorpresa del experimento",
+  "categoria": "mente / cerebro",
+  "disparadores": [
+   "eres tú",
+   "sorpresa",
+   "¿ves? te dije"
+  ],
+  "guion": "herramientas/ejemplos/2026-11-29-2130-deja-vu.json",
+  "visual": "Escenario sala/pasillo de casa del kit con un efecto de 'eco' (silueta transparente repetida del protagonista). Escena 1 (0–4 s): el protagonista entra a un cuarto y se congela; aparece su copia fantasma haciendo exactamente lo mismo un instante antes. Escena 2 (4–9 s): rótulo 'déjà vu = ya visto' y una fila de tres monitos donde dos se iluminan. Escena 3 (9–13 s): burbujas de 'otra vida' (castillo) y 'futuro' (bola de cristal) que se revientan con un pop y una X. Escena 4 (13–19 s): pantalla dividida: el cuarto de hoy y, en gris borroso, otro cuarto con el mismo acomodo (sillón, lámpara, ventana en el mismo lugar); flechas unen los muebles; el cerebro chibi busca en un archivero y saca un cajón vacío. Escena 5 (19–24 s, SORPRESA): laboratorio con pantalla; el protagonista grita '¡ya sé qué sigue!' y aparece un tache gigante. Escena 6 (24–30 s): el cerebro chibi con lupa revisa expedientes y prende una lucecita verde 'memoria OK'. Escena 7 (30–34 s): un joven con ojeras y café, barra de 'cansancio' subiendo. Remate: letreros A 'Me da miedito' / B 'Me da risa'. Pieza nueva reutilizable: PM.cerebro con archivero y PM.fantasma (copia transparente del personaje con retraso).",
+  "titulo_yt": "¿Por qué sientes que YA viviste esto? 🔁 #shorts",
+  "descripcion_yt": "¿Y a ti el déjà vu te da miedito o te da risa? 👇\nLe pasa a unas dos de cada tres personas. No es otra vida ni un aviso del futuro: una explicación es que entras a un lugar acomodado como otro que ya olvidaste. En un experimento la gente juraba saber qué venía después… y no le atinó. Otra idea: es tu memoria revisándose sola y avisando que algo no cuadra.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #cerebro #dejavu #psicologia #shorts",
+  "titulo_tt": "¿Ya viviste este momento? 🔁",
+  "texto_tt": "El déjà vu NO es otra vida ni un aviso del futuro 🧠 Comenta: ¿a ti te da miedito o te da risa? #datoscuriosos #ciencia #cerebro #dejavu #psicologia",
+  "prueba": "largo-40s",
+  "pedido": false
+ }
+]
