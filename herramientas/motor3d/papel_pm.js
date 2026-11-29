@@ -2426,5 +2426,76 @@ export function kitPM(P, THREE, group) {
       rem.rotation.z = -t * 3; rem.scale.set(k, .45 * k, 1); };
     g.vapor = (t, k = 1) => vap.forEach((v, i) => { const u = ((t * .7 + i * .33) % 1 + 1) % 1; v.position.y = .1 + u * .3; v.scale.setScalar(Math.max(.001, k * Math.sin(u * Math.PI))); });
     g.dona(0); g.menea(0, 0); g.vapor(0, 0); return g; }
-  return { comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // ---- 29-nov 18:00 (Navidad Cósmica ep. 2: ¿los peces en el río beben?) ----
+  // PM.pez(pos, o): pececito chibi de cartulina DE PERFIL (mira a +x; para mirar a -x: g.scale.x = -es). Cuerpo ovalado con escamitas y panza
+  //   clara, cola de abanico, aleta de arriba (g.dorsal) y aleta de lado (g.aleta, la "manita"), ojo grande con brillo y ceja (A.parpadea y
+  //   A.preocupa sirven: g.head), chapita y branquia (g.branquia = [x, y] local del pez: para que entren/salgan gotitas, sal, etc.).
+  //   g.boca('feliz'|'abierta'|'no'|'o'|'sorbe') · g.nada(t, k): menea cola y aletas y flota · g.mano = grupo en la punta de la aleta (para
+  //   sostener un vasito). o: {escala (.6), color, aletas, panza, gorrito (false: gorro navideño), tipo 'rio'|'mar', boca}
+  function pez(pos, o = {}) { const g = group(pos), es = o.escala ?? .6; g.scale.set(es, es, es * .3); g.es = es;
+    const mar = o.tipo === 'mar', col = o.color ?? (mar ? 0x5b6cff : 0xffa24a), al = o.aletas ?? (mar ? 0xffd640 : 0xff6b5b), pa = o.panza ?? mez(col, 0xffffff, .5);
+    const h = g.head = group([0, 0, 0], g); h.r0 = 0;
+    const cola = g.cola = group([-.4, 0, -.02], h);
+    pz(blob([[.04, .06], [-.16, .22], [-.34, .3], [-.27, 0], [-.34, -.3], [-.16, -.22], [.04, -.06]]), al, [0, 0, 0], cola, { tinta: .014, papel: .05 });
+    for (const a of [-1, 0, 1]) linea([[-.06, a * .03], [-.25, a * .19]], .014, osc(al, .8), cola, .016);
+    const dor = g.dorsal = group([-.05, .22, -.03], h); pz(blob([[-.22, 0], [-.14, .12], [.02, .17], [.16, .07], [.18, -.02]]), al, [0, 0, 0], dor, { tinta: .012, papel: .04 });
+    pz(blob([[-.44, 0], [-.3, .22], [0, .29], [.3, .22], [.46, .02], [.3, -.2], [0, -.27], [-.3, -.2]]), col, [0, 0, 0], h, { tinta: .016, papel: .06 });
+    det(blob([[-.34, -.07], [0, -.11], [.3, -.09], [.38, -.03], [.24, -.17], [0, -.25], [-.26, -.18]]), pa, [0, 0, .014], h);
+    for (const [x, y] of [[-.24, .08], [-.12, .15], [-.12, .01], [-.24, -.06], [-.01, .09]]) det(F.arco(.05, .014, -1.2, 1.2), osc(col, .82), [x, y, .016], h);   // escamitas
+    linea([[.11, .17], [.07, .06], [.07, -.06], [.11, -.16]], .02, osc(col, .68), h, .018);                                                       // branquia
+    g.branquia = [.08, 0];
+    ojoM(h, [.25, .04, .02], .075, .095, mar ? 0x2b2f4a : 0x3a2a1a, .6);
+    const ce = det(F.rect(.11, .026, .014), osc(col, .55), [.25, .16, .03], h); ce.sx = -1; h.cejas = [ce];
+    det(F.elipse(.045, .028), 0xff8fa3, [.31, -.09, .02], h);                                                                                   // chapita
+    const ale = g.aleta = group([.0, -.08, .05], h); ale.r0 = .45; ale.rotation.z = .45;
+    pz(blob([[.02, .02], [-.03, -.1], [-.17, -.17], [-.14, -.03]]), al, [0, 0, 0], ale, { tinta: .012, papel: false });
+    g.mano = group([-.12, -.15, .02], ale);
+    const B = (shape, x, y) => { const m = det(shape, 0x5a1e2a, [x, y, .03], h); m.visible = false; return m; };
+    const bocas = { feliz: B(F.arco(.045, .018, Math.PI * 1.1, Math.PI * 1.9), .39, -.01), abierta: B(F.elipse(.035, .045), .41, -.05), o: B(F.circ(.026), .42, -.04),
+      no: B(F.arco(.045, .018, Math.PI * .15, Math.PI * .85), .39, -.09), sorbe: B(F.elipse(.02, .014), .44, -.03) };
+    g.boca = k => Object.entries(bocas).forEach(([n, m]) => m.visible = n === k); g.boca(o.boca ?? 'feliz');
+    if (o.gorrito) { const gr = g.gorrito = group([.1, .24, .04], h); gr.rotation.z = -.3;
+      pz(blob([[-.13, 0], [.13, 0], [.02, .2], [-.12, .3], [-.2, .26]]), 0xe0393e, [0, .02, 0], gr, { tinta: .012, papel: .04 });
+      pz(F.rect(.3, .07, .02), 0xffffff, [0, .02, .012], gr, { tinta: .01, papel: false }); pz(F.circ(.05), 0xffffff, [-.2, .26, .012], gr, { tinta: .01, papel: false }); }
+    g.nada = (t, k = 1) => { cola.rotation.z = Math.sin(t * 9) * .28 * k; dor.rotation.z = Math.sin(t * 9 + 1) * .06 * k; ale.rotation.z = ale.r0 + Math.sin(t * 7) * .22 * k;
+      h.position.y = Math.sin(t * 2.2) * .03 * k; h.rotation.z = Math.sin(t * 2.2 + .5) * .04 * k; };
+    g.traverse(m => { if (m.isMesh) m.castShadow = false; });   // bajo el agua no tira sombra en el fondo
+    return g; }
+  // PM.rio(o): escenario de RÍO de cartulina visto en CORTE (como acuario): orilla de enfrente nevada con pinitos con foquitos navideños,
+  //   agua azul con rayitas de luz y olitas en la superficie (o.nivel = y de la superficie, 2.2), fondo de piedritas y algas que se mecen y
+  //   burbujitas que suben. o.mar:true → mar (azul oscuro, arena, corales y estrellita de mar, sin orilla). o.fondo: y del fondo (-.35).
+  //   o.orilla: {x0, x1, y} bordo de tierra nevada AL FRENTE (z -.6) donde se para un chibi. Regresa { update(t) }.
+  function rio(o = {}) { const mar = !!o.mar, N = o.nivel ?? 2.2, AG = o.color ?? (mar ? 0x2463b8 : 0x5cb8ec), CI = o.cielo ?? (mar ? 0x9fd3f5 : 0xbfe3f5), FY = o.fondo ?? -.35;
+    let sm = 5; const rnd = () => (sm = (sm * 16807) % 2147483647) / 2147483647;
+    pz(F.rect(30, 30, 0), CI, [0, 8, -4], null, { tinta: false, papel: false });
+    const focos = [];
+    if (!mar) { pz(blob([[-6, -1], [-6, .25], [-2, .45], [0, .3], [2.4, .5], [6, .3], [6, -1]]), 0xf4f8ff, [0, N, -3.2], null, { tinta: .02, papel: .08 });
+      for (const [x, s] of [[-2.2, 1], [-1.15, .75], [1.25, .9], [2.3, 1.1], [.05, .62]]) { const p = group([x, N + .32, -3.1]); p.scale.setScalar(s);
+        pz(F.rect(.1, .25, .02), 0x8a5a3a, [0, .1, 0], p, { tinta: .01, papel: .04 });
+        for (const [y, w] of [[.2, .36], [.45, .28], [.67, .2]]) { pz(F.poly([[-w, 0], [w, 0], [0, .34]]), 0x2e8b57, [0, y, .01], p, { tinta: .012, papel: .05 }); det(F.poly([[-w * .45, .2], [w * .45, .2], [0, .34]]), 0xffffff, [0, y, .03], p); }
+        [[-.2, .26], [.16, .42], [-.1, .55], [.08, .76]].forEach(([fx, fy], i) => { const f = det(F.circ(.045), [0xffd640, 0xff5b5b, 0x7bd3ff, 0x9bff7a][(i + focos.length) % 4], [fx, fy, .05], p); f.f = rnd() * 6; focos.push(f); }); }
+    } else for (const [x, y] of [[-2.3, 3.6], [2, 4.1]]) pz(F.nube(1.2), 0xffffff, [x, y, -3.4], null, { tinta: .02, papel: .08 });
+    for (let i = 0; i < 6; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(30, i ? 1.0 : 8), new THREE.MeshBasicMaterial({ color: osc(AG, .86 - i * .035) }));   // agua sin luz (las placas grandes se lavaban a blanco)
+      m.position.set(0, i ? N - .5 - i * 1.0 + .5 : N - 4, -2.4 + i * .002); group([0, 0, 0]).add(m); }
+    const rs = []; for (let i = 0; i < 12; i++) { const r = det(F.rect(.35 + (i % 3) * .15, .035, .01), mez(AG, 0xffffff, .3), [0, 0, -2.37]); r.f = rnd(); r.yy = N - .35 - (i % 5) * .48; rs.push(r); }
+    const cr = group([0, N, -2.35]), sep = .34; for (let i = 0; i < 34; i++) { const x = -5.8 + i * sep; pz(F.circ(.16), AG, [x, -.06, 0], cr, { tinta: false, papel: .04 }); det(F.elipse(.08, .028), 0xeaf6ff, [x - .03, .065, .02], cr, .2); }
+    const FO = mar ? 0xe9cf9c : 0x9a8a74; const lecho = pz(blob([[-6, -3], [-6, 0], [-3, .08], [-1, -.02], [1.5, .1], [6, 0], [6, -3]]), FO, [0, FY, -2.2], null, { tinta: .02, papel: false }); lecho.traverse(m => { if (m.isMesh) m.receiveShadow = false; });   // sin manchas de sombra en el fondo
+    for (let i = 0; i < 16; i++) { const x = -2.6 + i * .36 + rnd() * .1; pz(F.elipse(.07 + rnd() * .06, .05 + rnd() * .03), mar ? [0xf7e2b8, 0xd9b98a][i % 2] : [0x8f96a3, 0xb8a084, 0x6f7a86][i % 3], [x, FY + .03, -2.1], null, { tinta: .01, papel: .03 }); }
+    const algas = []; for (const [x, h, c] of (mar ? [[-1.25, .9, 0x2fa36b], [1.3, 1.1, 0x3fb877], [-2.2, 1.2, 0x2fa36b]] : [[-1.3, 1.0, 0x3d9a4a], [1.25, 1.2, 0x4fae5a], [.55, .7, 0x3d9a4a], [-2.2, 1.3, 0x4fae5a]])) {
+      const a = group([x, FY, -2.15]); a.f = rnd() * 6; algas.push(a); let y = 0;
+      for (let k = 0; k < 4; k++) { const hh = h / 4; pz(F.elipse(.07, hh * .62), c, [(k % 2 ? .04 : -.04), y + hh * .5, 0], a, { tinta: .01, papel: .03, rot: k % 2 ? -.2 : .2 }); y += hh * .85; } }
+    if (mar) { for (const [x, c] of [[-.7, 0xff7a9a], [.85, 0xff9a5b], [2.0, 0xc77dff]]) { const co = group([x, FY + .02, -2.12]);
+        for (const [a, L] of [[0, .55], [-.5, .4], [.5, .42], [-.9, .25], [.9, .28]]) pz(capsula(L, .07, .06), c, [0, 0, 0], co, { tinta: .01, papel: .03, rot: a }); algas.push(co); co.f = rnd() * 6; }
+      pz(F.estrella(5, .14, .06), 0xff6b5b, [-1.9, FY + .08, -2.0], null, { tinta: .01, papel: .03 }); }
+    const bu = []; for (let i = 0; i < 9; i++) { const b = det(F.arco(.035 + (i % 3) * .015, .012, 0, Math.PI * 2), 0xeaf6ff, [0, 0, -2.0]); b.f = rnd(); b.x = -2.4 + rnd() * 4.8; bu.push(b); }
+    let ori = null; if (o.orilla) { const { x0 = -6, x1 = 6, y = .02 } = o.orilla;
+      ori = pz(blob([[x0, -3], [x0, y], [x1 - .15, y], [x1, y - .25], [x1 + .05, -3]]), 0x8a6a4a, [0, 0, -.6], null, { tinta: .02, papel: .06 });
+      pz(blob([[x0, y - .06], [x0, y + .06], [x1 - .14, y + .06], [x1 + .02, y - .14], [x1 - .1, y - .18], [x1 - .4, y - .08]]), 0xf7fbff, [0, 0, -.58], null, { tinta: .012, papel: false });
+      for (let x = x0 + .3; x < x1 - .3; x += .55) det(F.rect(.18, .03, .01), 0xa88a68, [x, y - .5 - (Math.round(x * 3) % 2) * .4, -.58]); }
+    return { update(t) { rs.forEach(r => { r.position.set(((r.f * 6 + t * .12) % 6) - 3, r.yy, -2.37); });
+      cr.position.x = (t * .22) % sep; cr.position.y = N + Math.sin(t * 2.4) * .02;
+      algas.forEach(a => a.rotation.z = Math.sin(t * 1.6 + a.f) * .12);
+      bu.forEach(b => { const u = (t * .25 + b.f) % 1; b.position.set(b.x + Math.sin(t * 2 + b.f * 9) * .06, lerp(FY + .1, N - .1, u), -2.0); b.visible = u < .97; });
+      focos.forEach(f => f.scale.setScalar(Math.sin(t * 3 + f.f) > -.3 ? 1 : .55)); } }; }
+  return { pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }

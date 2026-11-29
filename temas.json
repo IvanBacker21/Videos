@@ -1361,5 +1361,25 @@
   "titulo": "¿Por qué el microondas deja el centro FRÍO? 🍲 #shorts",
   "prueba": "normal",
   "publicacion": "Buffer: TikTok 2026-11-29 13:30; YouTube 2026-11-29 13:35 (corrido 5 min por el límite de 24 h)"
+ },
+ {
+  "fecha": "2026-11-29",
+  "hora": "18:00",
+  "tema": "Navidad Cósmica ep. 2: Los peces en el río… ¿de verdad beben? (los peces de agua dulce casi no beben: por ósmosis el agua se les mete sola por branquias y piel, y la sacan con mucha orina muy diluida; los de mar pierden agua hacia el mar salado, así que beben agua de mar todo el tiempo y sacan la sal por las branquias). Fuentes: McGill Office for Science and Society (Do fish drink?), Live Science (Do fish get thirsty?), WSU Ask Dr. Universe",
+  "formato": "mito de villancico + dato de biología",
+  "categoria": "Navidad / animales",
+  "tendencia": "Temporada navideña; serie Navidad Cósmica (episodio 2, pedido de Iván)",
+  "disparadores": [
+   "¿ves? te dije",
+   "sorpresa",
+   "lo mexicano"
+  ],
+  "duracion": 25.4,
+  "mejora": "papel_pm.js: PM.pez (pececito chibi de perfil, río o mar, gorrito navideño, boca/nada/aleta/branquia) y PM.rio (río en corte tipo acuario con orilla nevada, pinitos con foquitos, algas y burbujas; variante mar con arena y corales)",
+  "archivo": "shorts/2026-11-29-1800-peces-beben.mp4",
+  "titulo": "¿De verdad los peces en el río BEBEN? 🎄 #shorts",
+  "serie": "Navidad Cósmica",
+  "episodio": 2,
+  "prueba": "normal"
  }
 ]
