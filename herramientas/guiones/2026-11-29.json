@@ -2,7 +2,7 @@
  {
   "hora": "13:30",
   "slug": "microondas-frio",
-  "estado": "listo",
+  "estado": "producido",
   "tema": "¿Por qué el microondas deja la comida hirviendo por fuera y helada en medio? (mito: no calienta de adentro hacia afuera; las microondas solo penetran unos dos centímetros —más o menos uno a tres— y el centro se calienta después por conducción desde las orillas; además dentro del horno se forman ondas estacionarias con puntos calientes y fríos, por eso gira el plato; truco: acomodar la comida en forma de dona/anillo con hueco al centro y menear a la mitad del tiempo). Fuentes: COMSOL (Why does a microwave heat food unevenly?), Today I Found Out (Microwaves don't cook from the inside out), xkcd what-if 131",
   "fuentes": [
    "https://www.comsol.com/blogs/why-does-a-microwave-heat-food-unevenly/",

@@ -2381,5 +2381,50 @@ export function kitPM(P, THREE, group) {
     pz(F.arco(r * 1.55, r * .32, Math.PI, Math.PI * 2), an, [0, 0, .06], ar, { tinta: .012, papel: .04 });
     det(F.arco(r * 1.55, r * .06, Math.PI * 1.05, Math.PI * 1.95), osc(an, .8), [0, 0, .075], ar);
     g.anillo = ar; return g; }
-  return { cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // ---- comida del microondas (29-nov-2026 13:30, short del centro frío) ----
+  // PM.comidaCorte(pos, o, padre): CORTE de un montoncito de comida en su plato (media elipse con N capas, de la orilla al centro; base en y = 0).
+  //   Empieza toda azul (fría) con copito al centro. g.calor(k0, k): k0 0..1 calienta la capa de afuera (lo que alcanzan las microondas);
+  //   k 0..1 el calor avanza capa por capa hacia el centro (el copito se encoge). g.ondas(t, k): 4 rayitas amarillas onduladas que entran
+  //   desde afuera y se apagan al llegar a la capa de afuera. g.flechas(t, k): flechitas naranjas dentro que van de la orilla al centro
+  //   (conducción). g.R, g.RY = radios; g.capa(i) = grupo de la capa i. Sirve para microondas, horno, asar carne, tamal, papa al horno.
+  //   o: {r (.9), n (5), fria, caliente, plato, pw (ancho del plato en radios, 2.5)}
+  function comidaCorte(pos, o = {}, parent = null) { const g = group(pos, parent), R = g.R = o.r ?? .9, RY = g.RY = R * .62, N = o.n ?? 5, y0 = .08;
+    const FR = new THREE.Color(o.fria ?? 0x7cc6ff), CA = new THREE.Color(o.caliente ?? 0xff7a3d);
+    const PW = o.pw ?? 2.5; pz(F.rect(R * PW, .09, .04), o.plato ?? 0xffffff, [0, .045, -.02], g, { tinta: .014, papel: .05 });
+    det(F.rect(R * (PW - .2), .02, .01), 0xd9dde8, [0, .02, .01], g);
+    const semi = (rx, ry) => { const p = []; for (let i = 0; i <= 36; i++) { const a = i / 36 * Math.PI; p.push([Math.cos(a) * rx, Math.sin(a) * ry]); } return F.poly(p); };
+    const capas = Array.from({ length: N }, (_, i) => { const s = 1 - i * (.82 / N); const c = i ? det(semi(R * s, RY * s), 0x7cc6ff, [0, y0, .012 * i], g) : pz(semi(R, RY), 0x7cc6ff, [0, y0, 0], g, { tinta: .016, papel: .06 });
+      const ms = []; c.traverse(m => { if (m.isMesh && !ms.length) { m.material = m.material.clone(); ms.push(m); } }); c.m = ms[0]; return c; });
+    g.capa = i => capas[i];
+    for (let i = 0; i < 7; i++) { const a = .3 + i * .4; det(F.circ(.035 + (i % 3) * .012), 0xffffff, [Math.cos(a) * R * .55 * (i % 2 ? .7 : 1), y0 + Math.sin(a) * RY * .5, .012 * N + .004], g); }   // grumitos
+    const copo = pz(F.estrella(6, .16, .06), 0xffffff, [0, y0 + RY * .22, .012 * N + .01], g, { tinta: .01, papel: false });
+    g.calor = (k0 = 0, k = 0) => { capas.forEach((c, i) => { const h = i === 0 ? k0 : cl01((k * (N - 1)) - (i - 1)); c.m.material.color.copy(FR).lerp(CA, h); });
+      copo.scale.setScalar(Math.max(.001, 1 - cl01(k * 1.15))); };
+    // rayitas onduladas (microondas), apuntan a +x local
+    const ray = col => { const r = group([0, 0, .1], g); const pts = []; for (let i = 0; i <= 10; i++) pts.push([-.5 + i * .05, Math.sin(i / 10 * Math.PI * 4) * .045]);
+      linea(pts, .035, col, r, 0); pz(F.poly([[0, -.08], [.13, 0], [0, .08]]), col, [.02, 0, 0], r, { tinta: .008, papel: false }); return r; };
+    const angs = [.12, .62, 2.52, 3.02], rays = angs.map(a => { const r = ray(0xffd640); r.a = a; r.rotation.z = a + Math.PI; return r; });
+    g.ondas = (t, k = 1) => rays.forEach((r, i) => { const u = ((t * .9 + i * .27) % 1 + 1) % 1, d = lerp(1.75, 1.02, u);
+      r.position.set(Math.cos(r.a) * R * d, y0 + Math.sin(r.a) * RY * d, .1); r.scale.setScalar(Math.max(.001, k * Math.min(1, Math.sin(u * Math.PI) * 1.6))); });
+    const fl = [.35, .9, 1.5, 2.1, 2.7].map(a => { const f = group([0, 0, .012 * N + .02], g); pz(F.poly([[-.11, -.035], [.03, -.035], [.03, -.075], [.12, 0], [.03, .075], [.03, .035], [-.11, .035]]), 0xff5b2e, [0, 0, 0], f, { tinta: .008, papel: false }); f.a = a; f.rotation.z = a + Math.PI; return f; });
+    g.flechas = (t, k = 1) => fl.forEach((f, i) => { const u = ((t * .6 + i * .2) % 1 + 1) % 1, d = lerp(.88, .3, u);
+      f.position.x = Math.cos(f.a) * R * d; f.position.y = y0 + Math.sin(f.a) * RY * d; f.scale.setScalar(Math.max(.001, k * Math.sin(u * Math.PI))); });
+    g.calor(0, 0); g.ondas(0, 0); g.flechas(0, 0); return g; }
+  // PM.platoComida(pos, o, padre): plato hondo visto desde arriba (elipse) con comida encima; g.dona(k 0..1): la comida se acomoda en ANILLO
+  //   (le sale un hueco al centro y se abre un poco); g.menea(t, k): cuchara que da vueltas por el anillo con remolino; g.vapor(t, k): rayitas de
+  //   vapor. g.comida = grupo de la comida. o: {w (1.2), color (comida), plato}
+  function platoComida(pos, o = {}, parent = null) { const g = group(pos, parent), W = o.w ?? 1.2, col = o.color ?? 0xe8823a, PL = o.plato ?? 0xffffff;
+    pz(F.elipse(W / 2, W * .25), PL, [0, 0, 0], g, { tinta: .016, papel: .06 }); det(F.elipse(W * .4, W * .19), osc(PL, .9), [0, .01, .01], g);
+    const cm = g.comida = group([0, .02, .02], g); pz(F.elipse(W * .33, W * .15), col, [0, 0, 0], cm, { tinta: .012, papel: .05 });
+    for (let i = 0; i < 9; i++) { const a = i * .7, r = (i % 3 + 1) / 3.4; det(F.circ(.028 + (i % 2) * .015), [0xffd9a0, 0x7fb24a, 0xc94f2a][i % 3], [Math.cos(a) * W * .3 * r, Math.sin(a) * W * .13 * r, .012], cm); }
+    const hueco = group([0, .02, .045], g); det(F.elipse(W * .16, W * .075), osc(PL, .9), [0, 0, 0], hueco); linea([[-W * .16, 0], [-W * .11, -W * .055], [0, -W * .075], [W * .11, -W * .055], [W * .16, 0]], .012, osc(col, .7), hueco, .002);
+    const rem = group([0, .02, .05], g); [0, 1].forEach(i => det(F.arco(W * (.17 + i * .07), .016, 0, Math.PI * 1.2), osc(col, .72), [0, 0, i * .002], rem)); rem.scale.y = .45;
+    const cu = group([0, 0, .08], g); pz(F.elipse(.06, .045), 0xc9cfdb, [0, 0, 0], cu, { tinta: .01, papel: false }); pz(F.rect(.035, .5, .02), 0xc9cfdb, [.0, .27, 0], cu, { tinta: .01, papel: false }); cu.rotation.z = -.35;
+    const vap = [0, 1, 2].map(i => { const v = group([(i - 1) * W * .18, .1, .06], g); linea([[0, 0], [.03, .07], [-.03, .14], [.02, .21]], .022, 0xffffff, v, 0); return v; });
+    g.dona = k => { hueco.scale.setScalar(Math.max(.001, cl01(k) * (1 + .25 * Math.sin(cl01(k) * Math.PI)))); cm.scale.set(1 + .08 * k, 1 + .08 * k, 1); };
+    g.menea = (t, k = 1) => { const a = t * 4.2; cu.visible = rem.visible = k > .02; cu.position.set(Math.cos(a) * W * .22, .02 + Math.sin(a) * W * .1 + .02, .08); cu.scale.setScalar(Math.max(.001, k));
+      rem.rotation.z = -t * 3; rem.scale.set(k, .45 * k, 1); };
+    g.vapor = (t, k = 1) => vap.forEach((v, i) => { const u = ((t * .7 + i * .33) % 1 + 1) % 1; v.position.y = .1 + u * .3; v.scale.setScalar(Math.max(.001, k * Math.sin(u * Math.PI))); });
+    g.dona(0); g.menea(0, 0); g.vapor(0, 0); return g; }
+  return { comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }
