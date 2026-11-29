@@ -1322,5 +1322,23 @@
   "archivo": "shorts/2026-11-28-1800-estornudo-sol.mp4",
   "titulo": "¿Por qué el SOL te hace estornudar? 🌞 #shorts",
   "prueba": "normal"
+ },
+ {
+  "fecha": "2026-11-28",
+  "hora": "21:30",
+  "tema": "¿Por qué las estrellas parpadean y los planetas no? (centelleo: la luz de la estrella llega como un solo puntito y, al cruzar nuestra atmósfera, las capas de aire frío y caliente que se revuelven la desvían de un lado a otro; desde el espacio no parpadean; los planetas están más cerca y se ven como discos diminutos —muchos puntos— cuyos temblores se compensan, por eso su luz es fija; truco: luz que no parpadea = planeta; a finales de noviembre de 2026 Saturno se ve al anochecer). Fuentes: EarthSky (Why don't planets twinkle as stars do?), Britannica (Why Do Stars Twinkle?), Old Farmer's Almanac (Why Do Stars Twinkle and Why Planets Don't), When the Curves Line Up (Saturno al anochecer, nov-2026)",
+  "formato": "¿por qué…? + mecanismo + sorpresa (astronautas) + truco útil para la noche",
+  "categoria": "espacio / cielo",
+  "tendencia": "Noches despejadas y frías de fin de noviembre en México; sábado en la noche (la gente sale y voltea al cielo); Saturno visible al anochecer",
+  "disparadores": [
+   "truco útil (distinguir un planeta esta noche)",
+   "sorpresa (en el espacio no parpadean)",
+   "lo mexicano (¿en tu ciudad se ven estrellas?)"
+  ],
+  "duracion": 47.8,
+  "mejora": "papel_pm.js: PM.cascoAstronauta (casco y mochila de astronauta sobre un chibi), PM.capasAire (aire frío/caliente revuelto que dobla rayos de luz), PM.saturno (Saturno con anillo)",
+  "archivo": "shorts/2026-11-28-2130-estrellas-parpadean.mp4",
+  "titulo": "¿Por qué las estrellas PARPADEAN? ✨ #shorts",
+  "prueba": "largo-40s"
  }
 ]

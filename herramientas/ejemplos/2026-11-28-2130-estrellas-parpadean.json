@@ -1,0 +1,75 @@
+{
+ "id": "2026-11-28-2130-estrellas-parpadean",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué las estrellas parpadean… y los planetas no?"
+   ]
+  },
+  {
+   "tipo": "viaje",
+   "titulo": "",
+   "frases": [
+    "La estrella no parpadea: su luz viaja años, tranquilita, y al final choca con nuestro aire."
+   ]
+  },
+  {
+   "tipo": "aire",
+   "titulo": "",
+   "frases": [
+    "Allá arriba el aire se revuelve, con capas frías y calientes que doblan la luz para un lado y para otro."
+   ]
+  },
+  {
+   "tipo": "puntito",
+   "titulo": "",
+   "frases": [
+    "La estrella está tan lejos que su luz llega como un solo puntito, y cualquier empujón la hace temblar."
+   ]
+  },
+  {
+   "tipo": "astronauta",
+   "titulo": "",
+   "frases": [
+    "Por eso los astronautas, arriba del aire, ven las estrellas quietas, sin parpadear."
+   ]
+  },
+  {
+   "tipo": "planeta",
+   "titulo": "",
+   "frases": [
+    "Los planetas están más cerca: se ven como bolitas de muchos puntos, y si uno tiembla, los demás lo tapan."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Truco: si ves una luz que no parpadea, es un planeta. Estas noches, al oscurecer, es Saturno."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Y en tu ciudad sí se ven estrellas, o ya ni una?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

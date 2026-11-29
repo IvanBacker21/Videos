@@ -2337,5 +2337,49 @@ export function kitPM(P, THREE, group) {
       b.position.set(q.x, q.y, .04); b.scale.setScalar(Math.max(.001, k * Math.min(1, u * 6, (1 - u) * 6))); });
     g.traverse(m => { if (m.isMesh) m.castShadow = false; });
     return g; }
-  return { estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // PM.cascoAstronauta(p, o) (28-nov 21:30): casco de astronauta sobre un chibi: burbuja de vidrio azul claro detrás de la cabeza,
+  //   aro blanco con tinta, dos brillos al frente, cuello gris y mochila de oxígeno con foquito. g.foco(t) hace parpadear el foquito.
+  //   o: {color (aro, 0xf4f6fb), vidrio (0xbfe6ff)}. Para que aparezca: g.scale.setScalar(k).
+  function cascoAstronauta(p, o = {}) { const h = p.head, col = o.color ?? 0xf4f6fb, vid = o.vidrio ?? 0xbfe6ff;
+    const g = group([0, 0, 0], h), R = .74;
+    pz(F.circ(R), vid, [0, .06, -.45], g, { tinta: false, papel: false });                                     // vidrio (detrás de la cara)
+    det(F.arco(R * .82, .05, Math.PI * .6, Math.PI * .95), 0xffffff, [0, .06, .075], g);                       // brillo largo arriba a la izquierda
+    det(F.circ(.05), 0xffffff, [-.5, .38, .078], g);
+    pz(F.arco(R, .1, 0, Math.PI * 2), col, [0, .06, .07], g, { tinta: .014, papel: .04 });                       // aro
+    const cu = group([0, 0, 0], p); pz(F.rect(.62, .14, .06), 0xc9ced9, [0, 1.13, .09], cu, { tinta: .012, papel: false });   // cuello
+    const mo = pz(F.rect(.74, .66, .08), col, [0, .82, -.06], cu, { tinta: .014, papel: .05 });                // mochila (asoma a los lados)
+    for (const sx of [-1, 1]) det(F.rect(.06, .5, .03), 0xc9ced9, [sx * .33, 0, .015], mo);
+    const fo = det(F.circ(.035), 0xff5b5b, [0, -.1, .1], cu);
+    g.foco = t => { fo.visible = Math.sin(t * 5) > -.3; };
+    g.partes = [g, cu]; g.aparece = k => g.partes.forEach(q => q.scale.setScalar(Math.max(.001, k)));
+    return g; }
+  // PM.capasAire(pos, o) (28-nov 21:30): capas de AIRE revuelto de cartulina (franjas onduladas que se alternan frías/azules y calientes/naranjas)
+  //   para turbulencia, aire caliente que sube o espejismos. g.update(t, k): las franjas se mecen y ondulan (k 0..1 = cuánto se revuelven).
+  //   g.desvio(y, t, k): corrimiento horizontal que sufre un rayo de luz al cruzar a la altura y (para doblar rayos de puntitos).
+  //   o: {n (5), w (ancho 4), alto (1.8), frio (0x8fd3ff), calor (0xffb37a), z}
+  function capasAire(pos, o = {}) { const g = group(pos), n = o.n ?? 5, W = o.w ?? 4, H = o.alto ?? 1.8, dh = H / n;
+    const fr = o.frio ?? 0x8fd3ff, ca = o.calor ?? 0xffb37a;
+    const fs = Array.from({ length: n }, (_, i) => { const y = -H / 2 + dh * (i + .5), pts = [], N = 36, a = dh * .38;
+      for (let j = 0; j <= N; j++) { const x = -W / 2 + W * j / N; pts.push([x, a + Math.sin(j * .7 + i) * dh * .1]); }
+      for (let j = N; j >= 0; j--) { const x = -W / 2 + W * j / N; pts.push([x, -a + Math.sin(j * .7 + i + 1.3) * dh * .1]); }
+      const q = group([0, y, i * .004], g); const c = i % 2 ? ca : fr;
+      pz(F.poly(pts), c, [0, 0, 0], q, { tinta: .01, papel: false });
+      for (let k = 0; k < 4; k++) det(F.arco(.12, .02, .3, 2.8), mez(c, 0xffffff, .55), [-W / 2 + W * (k + .5) / 4 + (i % 2) * .3, 0, .014], q, Math.PI);   // remolinitos
+      q.f = i * 1.7; q.y0 = y; return q; });
+    g.traverse(m => { if (m.isMesh) m.castShadow = false; });
+    g.update = (t, k = 1) => fs.forEach(q => { q.position.x = Math.sin(t * 1.6 + q.f) * .12 * k; q.position.y = q.y0 + Math.sin(t * 2.3 + q.f) * dh * .08 * k; q.scale.y = 1 + .08 * k * Math.sin(t * 3 + q.f); });
+    g.desvio = (y, t, k = 1) => { const yl = y - g.position.y; if (yl < -H / 2 || yl > H / 2) return 0; const i = Math.min(n - 1, Math.floor((yl + H / 2) / dh));
+      return k * (.09 * Math.sin(t * 4.1 + i * 1.9) + .05 * Math.sin(t * 7.3 + i)); };
+    g.fs = fs; return g; }
+  // PM.saturno(pos, r, o) (28-nov 21:30): Saturno de cartulina (bolita color arena con franjas y ANILLO inclinado: mitad de atrás detrás
+  //   de la bolita, mitad de enfrente encima). o: {cara:false, expr, color (0xf2c77a), anillo (0xe0b25a)}. g.cara(e) y g.head como PM.astro.
+  function saturno(pos, r = .4, o = {}) { const col = o.color ?? 0xf2c77a, an = o.anillo ?? 0xe0b25a;
+    const g = astro(pos, r, col, { cara: o.cara ?? false, expr: o.expr, papel: .05 });
+    for (const [y, k] of [[.35, .8], [-.05, .98], [-.42, .78]]) det(F.rect(r * 2 * k, r * .1, r * .05), osc(col, .88), [0, r * y, .012], g.cuerpo);
+    const ar = group([0, 0, 0], g); ar.rotation.z = .3; ar.scale.y = .32;
+    pz(F.arco(r * 1.55, r * .32, 0, Math.PI), an, [0, 0, -.06], ar, { tinta: .012, papel: .04 });
+    pz(F.arco(r * 1.55, r * .32, Math.PI, Math.PI * 2), an, [0, 0, .06], ar, { tinta: .012, papel: .04 });
+    det(F.arco(r * 1.55, r * .06, Math.PI * 1.05, Math.PI * 1.95), osc(an, .8), [0, 0, .075], ar);
+    g.anillo = ar; return g; }
+  return { cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }

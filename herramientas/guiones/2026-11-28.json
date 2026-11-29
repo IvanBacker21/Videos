@@ -54,5 +54,33 @@
   "descripcion_yt": "¿Y tú: estornudas cuando sales al sol, sí o no? 👇\nSe llama reflejo fótico del estornudo: le pasa hasta a una de cada cuatro personas y se hereda. Se cree que el nervio que lleva la luz del ojo pasa pegadito al de la nariz, y con un golpe de luz el cerebro cruza las señales… ¡achú!\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #estornudo #cuerpohumano #sol #shorts",
   "titulo_tt": "¿Por qué el SOL te hace estornudar? 🌞",
   "texto_tt": "Sales al sol y… ¡achú! 🤧 No eres raro: le pasa hasta a una de cada cuatro personas, y se hereda. Comenta: ¿estornudas cuando sales al sol, sí o no? #datoscuriosos #ciencia #estornudo #cuerpohumano #sol"
+ },
+ {
+  "hora": "21:30",
+  "slug": "estrellas-parpadean",
+  "tema": "¿Por qué las estrellas parpadean y los planetas no? (centelleo: la luz de la estrella llega como un solo puntito y, al cruzar nuestra atmósfera, las capas de aire frío y caliente que se revuelven la desvían de un lado a otro; desde el espacio no parpadean; los planetas están más cerca y se ven como discos diminutos —muchos puntos— cuyos temblores se compensan, por eso su luz es fija; truco: luz que no parpadea = planeta; a finales de noviembre de 2026 Saturno se ve al anochecer)",
+  "fuentes": [
+   "https://earthsky.org/astronomy-essentials/why-dont-planets-twinkle-as-stars-do/",
+   "https://britannica.com/science/Why-Do-Stars-Twinkle",
+   "https://www.almanac.com/why-do-stars-twinkle-and-why-planets-dont",
+   "https://whenthecurveslineup.com/2026/11/14/2026-november-23-four-bright-planets-before-sunrise-beaver-moon-and-saturn-after-sunset/"
+  ],
+  "tendencia": "Noches despejadas y frías de fin de noviembre en México; sábado en la noche (la gente sale y voltea al cielo); Saturno visible al anochecer",
+  "formato": "¿por qué…? + mecanismo + sorpresa (astronautas) + truco útil para la noche",
+  "categoria": "espacio / cielo",
+  "disparadores": [
+   "truco útil (distinguir un planeta esta noche)",
+   "sorpresa (en el espacio no parpadean)",
+   "lo mexicano (¿en tu ciudad se ven estrellas?)"
+  ],
+  "visual": "Calle de noche: estrella que parpadea vs Saturno quieto; la luz de una estrella con carita viaja en puntitos y choca con el aire de la Tierra; capas de aire frías/calientes que doblan el rayo; la estrella se aleja hasta ser un puntito y un empujón de aire la hace temblar; chibi astronauta flotando con estrellas quietas; 1 punto que tiembla vs Saturno de muchos puntos; truco señalando a Saturno; remate ¡SÍ, MUCHAS! / ¡NI UNA!",
+  "prueba": "largo-40s",
+  "estado": "producido",
+  "guion": "herramientas/ejemplos/2026-11-28-2130-estrellas-parpadean.json",
+  "fecha": "2026-11-28",
+  "titulo_yt": "¿Por qué las estrellas PARPADEAN? ✨ #shorts",
+  "descripcion_yt": "¿Y en tu ciudad sí se ven estrellas, o ya ni una? 👇\nLas estrellas no parpadean: su luz llega como un solo puntito y el aire revuelto de la Tierra la mueve de un lado a otro. Los planetas están más cerca y se ven como bolitas de muchos puntos, por eso su luz no tiembla. Truco: si una luz no parpadea, es un planeta (estas noches, al oscurecer, es Saturno).\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #estrellas #espacio #astronomia #saturno #shorts",
+  "titulo_tt": "¿Por qué las estrellas PARPADEAN? ✨",
+  "texto_tt": "Las estrellas no parpadean… ¡es nuestro aire! ✨ Y el truco para saber si es un planeta. Comenta: ¿en tu ciudad sí se ven estrellas, o ya ni una? #datoscuriosos #ciencia #estrellas #espacio #astronomia #saturno"
  }
 ]
