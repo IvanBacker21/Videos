@@ -2497,5 +2497,34 @@ export function kitPM(P, THREE, group) {
       algas.forEach(a => a.rotation.z = Math.sin(t * 1.6 + a.f) * .12);
       bu.forEach(b => { const u = (t * .25 + b.f) % 1; b.position.set(b.x + Math.sin(t * 2 + b.f * 9) * .06, lerp(FY + .1, N - .1, u), -2.0); b.visible = u < .97; });
       focos.forEach(f => f.scale.setScalar(Math.sin(t * 3 + f.f) > -.3 ? 1 : .55)); } }; }
-  return { pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // ================= DÉJÀ VU (29-nov 21:30) =================
+  // PM.fantasma(obj, op, tinte): vuelve TRANSLÚCIDO un personaje u objeto ya armado (copia "eco"/recuerdo/fantasma).
+  //   Clona los materiales (no afecta a otros), mezcla el color hacia `tinte` (0.5) y regresa obj.opacidad(k) para animarlo (0..1 × op).
+  function fantasma(obj, op = .4, tinte = 0xdff1ff) { const ms = [];
+    obj.traverse(m => { if (!m.isMesh || !m.material) return; m.material = m.material.clone(); m.material.transparent = true; m.material.depthWrite = false;
+      if (m.material.color && !m.material.map) m.material.color.lerp(new THREE.Color(tinte), .5); m.castShadow = false; ms.push(m.material); });
+    obj.opacidad = k => { ms.forEach(mt => mt.opacity = op * Math.max(0, Math.min(1, k))); obj.visible = k > .01; }; obj.opacidad(1); return obj; }
+  // PM.archivero(pos, o): archivero de cartulina de n cajones (vista de lado, cajones salen hacia +x).
+  //   g.abre(i, k 0..1) saca el cajón i (0 = arriba); o.vacios = [índices] sin carpetas (cajón vacío con telarañita); g.cajones[i].carpetas.
+  //   o: {n, w, h, color}. Alto total ≈ h, base en y = 0.
+  function archivero(pos, o = {}, parent = null) { const g = group(pos, parent), n = o.n ?? 3, w = o.w ?? .9, h = o.h ?? 1.5, col = o.color ?? 0x7fa6b8, ch = h / n;
+    g.cajones = [];
+    for (let i = 0; i < n; i++) { const y = h - ch * (i + .5), c = group([0, y, .02 + i * .004], g); c.x0 = 0;
+      const vacio = (o.vacios ?? []).includes(i);
+      // cuerpo del cajón (interior oscuro) + carpetas asomando
+      pz(F.rect(w * .92, ch * .72, .03), osc(col, .55), [0, 0, -.03], c, { tinta: .012, papel: .03 }); det(F.rect(w * .84, ch * .5, .01), 0x3d3a5a, [0, .02, .0], c);
+      c.carpetas = group([0, ch * .3, -.045], c);
+      if (!vacio) [0xffc83d, 0xff6b5b, 0x2ec4a6, 0xffffff, 0x7b5cff].forEach((cc, k) => pz(F.rect(w * .13, ch * .5, .01), cc, [-w * .34 + k * w * .17, (k % 2) * .03, -k * .002], c.carpetas, { tinta: .01, papel: .03, rot: (k - 2) * .05 }));
+      else { for (const [rr, z] of [[.3, .01], [.19, .012], [.09, .014]]) det(F.arco(ch * rr, .014, Math.PI * .5, Math.PI), 0xffffff, [w * .4, ch * .25, z], c); for (const a of [.55, .75, .95]) det(F.rect(.012, ch * .32, .01), 0xffffff, [w * .4 - Math.sin(a * Math.PI) * ch * .15, ch * .25 - Math.cos(a * Math.PI) * -ch * .15, .015], c, a * Math.PI); }
+      // frente del cajón con jaladera
+      c.frente = pz(F.rect(.1, ch * .9, .04), osc(col, 1.08), [w / 2 + .03, 0, .03], c, { tinta: .014, papel: .04 });
+      det(F.rect(.05, ch * .22, .02), 0xd9dde8, [w / 2 + .1, 0, .05], c);
+      c.vacio = vacio; g.cajones.push(c); }
+    // carcasa (tapa los cajones cerrados) 
+    g.caja = pz(F.rect(w, h, .06), col, [0, h / 2, .06], g, { tinta: .018, papel: .06 });
+    for (let i = 1; i < n; i++) det(F.rect(w * .94, .025, .01), osc(col, .78), [0, h - ch * i, .095], g);
+    det(F.rect(w * .1, h * .9, .01), osc(col, .88), [w * .4, h / 2, .093], g);
+    g.abre = (i, k) => { const c = g.cajones[i]; if (!c) return; const e = Math.max(0, Math.min(1, k)); c.position.x = e * w * .7; c.position.z = .02 + i * .004 + (e > .02 ? .1 : 0); };
+    return g; }
+  return { fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }
