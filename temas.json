@@ -1420,5 +1420,24 @@
   "titulo": "¿Por qué el aliento a AJO no se quita? 🧄 #shorts",
   "prueba": "normal",
   "publicacion": "Buffer: TikTok 2026-11-30 13:30; YouTube 2026-11-30 13:40 (corrido 10 min por el límite de 24 h)"
+ },
+ {
+  "fecha": "2026-11-30",
+  "hora": "18:00",
+  "tema": "¿Por qué, aunque haga frío, terminas sacando un pie de la cobija? (para dormirte la temperatura interna del cuerpo necesita bajar un poco; manos y pies tienen conexiones especiales entre arterias y venas (anastomosis arteriovenosas) que se abren para soltar calor; el pie afuera funciona como radiador; sorpresa: con pies fríos, calcetines ayudan: pies calientes dilatan esos vasos y se concilia el sueño más rápido —Kräuchi et al., Nature 1999 'Warm feet promote the rapid onset of sleep'). Fuentes: Science ABC, Amerisleep, Nature 1999",
+  "formato": "¿por qué SIEMPRE…? + explicación + sorpresa/truco (calcetines)",
+  "categoria": "cuerpo / sueño",
+  "tendencia": "Frentes fríos de fin de noviembre: noches heladas y cobijas pesadas; algo que todos han hecho",
+  "disparadores": [
+   "eres tú",
+   "sorpresa",
+   "truco útil"
+  ],
+  "duracion": 29.9,
+  "mejora": "papel_pm.js: PM.pie (pie descalzo de lado: frío azul, tiembla, calcetín navideño que se pone, vasitos que se ensanchan y abren compuertas, asoma de la cobija)",
+  "archivo": "shorts/2026-11-30-1800-pie-cobija.mp4",
+  "titulo": "¿Por qué SIEMPRE sacas un pie de la cobija? 🦶 #shorts",
+  "prueba": "normal",
+  "publicacion": "pendiente"
  }
 ]

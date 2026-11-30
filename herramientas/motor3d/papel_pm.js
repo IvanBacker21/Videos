@@ -2580,5 +2580,38 @@ export function kitPM(P, THREE, group) {
     det(F.rect(w * .1, h * .9, .01), osc(col, .88), [w * .4, h / 2, .093], g);
     g.abre = (i, k) => { const c = g.cajones[i]; if (!c) return; const e = Math.max(0, Math.min(1, k)); c.position.x = e * w * .7; c.position.z = .02 + i * .004 + (e > .02 ? .1 : 0); };
     return g; }
-  return { cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // ---- 30-nov 18:00 (pie fuera de la cobija) ----
+  // PM.pie(pos, o, padre): PIE descalzo de cartulina visto de lado (dedos hacia +x, talón en x≈0, suela en y=0, tobillo sube hasta y≈.55).
+  //   g.frio(k): la piel se pone azul (pie helado); g.tiembla(t, k); g.calcetin(k): calcetín navideño (rojo, rayas blancas, punta verde)
+  //   que baja y se pone (k 0→1); g.vasos(t, k): tres vasitos rojos por dentro (rayos X) que se ENSANCHAN y abren sus compuertas (k 0→1)
+  //   y laten; g.asoma(k): el pie sale deslizándose hacia +x (pon el grupo detrás de una cobija). o: {piel, s, calcetin: color}
+  //   Para pies fríos/calientes, sueño, circulación, calcetines, termorregulación.
+  function pie(pos, o = {}, parent = null) { const g = group(pos, parent), piel = o.piel ?? 0xe8b48c, AZ = 0x9cc4ff, cc = o.calcetin ?? 0xe8423c;
+    g.scale.setScalar(o.s ?? 1); g.in = group([0, 0, 0], g);
+    const forma = [[-.14, .58], [-.15, .16], [-.11, .02], [.02, -.02], [.3, -.02], [.47, .03], [.5, .11], [.44, .19], [.3, .2], [.13, .26], [.07, .36], [.07, .58]];
+    const pp = pz(blob(forma), piel, [0, 0, 0], g.in, { tinta: .016, papel: .05 }); const mp = pp.children[0]; mp.material = mp.material.clone();
+    const dedo = pz(F.elipse(.075, .07), piel, [.455, .12, .012], g.in, { tinta: .012, papel: false }); const md = dedo.children[0]; md.material = md.material.clone();
+    det(F.elipse(.035, .028), 0xfff0e8, [.49, .14, .02], g.in);                                                    // uñita
+    det(tubo([[.04, .05], [.18, .09], [.3, .06]], .012, .008), osc(piel, .8), [0, 0, .012], g.in);              // arco
+    det(F.arco(.05, .035, Math.PI * .1, Math.PI * .9), osc(piel, .78), [-.02, .3, .012], g.in);                 // tobillito
+    g.frio = k => { const c = mez(piel, AZ, Math.max(0, Math.min(1, k))); mp.material.color.setHex(c); md.material.color.setHex(c); };
+    g.tiembla = (t, k) => { g.in.position.x = Math.sin(t * 41) * .018 * k; g.in.rotation.z = Math.sin(t * 33) * .03 * k; };
+    // calcetín navideño
+    g.cal = group([0, 0, .035], g.in); const fc = forma.map(([x, y]) => [x * 1.06 - .005, y * 1.06 - .01]);
+    pz(blob(fc), cc, [0, 0, 0], g.cal, { tinta: .016, papel: .05 });
+    det(blob([[.36, -.03], [.51, .02], [.54, .12], [.47, .21], [.36, .22]]), 0x2ec4a6, [0, 0, .012], g.cal);   // punta verde
+    det(blob([[-.17, -.03], [.02, -.03], [.02, .14], [-.16, .14]]), 0x2ec4a6, [0, 0, .012], g.cal);            // talón verde
+    for (const y of [.3, .42]) det(F.rect(.23, .045, 0), 0xffffff, [-.04, y, .014], g.cal);                    // rayas
+    pz(F.rect(.27, .1, .02), 0xffffff, [-.04, .6, .016], g.cal, { tinta: .012, papel: false });                // resorte
+    det(F.estrella(5, .05, .022), 0xffd640, [.2, .1, .016], g.cal);
+    g.calcetin = k => { k = Math.max(0, Math.min(1, k)); g.cal.visible = k > .01; g.cal.position.y = (1 - k) * .55; g.cal.scale.set(1, Math.max(.001, .5 + .5 * k), 1); };
+    // vasitos con compuertas (rayos X)
+    g.vs = [[.05, .06], [.12, .12], [.19, .02]].map(([y, x0], i) => { const v = group([x0, y, .12], g.in);
+      v.tb = pz(F.rect(.3, .04, .012), 0xff3b5c, [.12, 0, 0], v, { tinta: .008, papel: false });
+      v.pt = [-1, 1].map(sy => { const d = group([.12, sy * .02, .01], v); det(F.rect(.022, .035, 0), 0xffd640, [0, sy * .018, .014], d); d.sy = sy; return d; }); v.f = i * 1.3; return v; });
+    g.vasos = (t, k) => { k = Math.max(0, Math.min(1, k)); g.vs.forEach(v => { v.visible = k > .01; const lat = 1 + .12 * Math.sin(t * 6 + v.f) * k;
+      v.tb.scale.y = Math.max(.001, (.5 + .9 * k) * lat); v.pt.forEach(d => { d.rotation.z = -d.sy * 1.3 * k; d.position.y = d.sy * (.01 + .018 * k); }); }); };
+    g.asoma = k => { g.in.position.x = -.6 * (1 - Math.max(0, Math.min(1, k))); };
+    g.frio(0); g.calcetin(0); g.vasos(0, 0); return g; }
+  return { pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }
