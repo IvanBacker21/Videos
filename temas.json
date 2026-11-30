@@ -1401,5 +1401,23 @@
   "titulo": "¿Por qué sientes que YA viviste esto? 🔁 #shorts",
   "prueba": "largo-40s",
   "publicacion": "Buffer: TikTok 2026-11-29 21:30; YouTube 2026-11-29 21:35 (corrido 5 min por el límite de 24 h)"
+ },
+ {
+  "fecha": "2026-11-30",
+  "hora": "13:30",
+  "tema": "¿Por qué el aliento a ajo te dura horas aunque te laves los dientes? (el ajo tiene compuestos de azufre; uno, el sulfuro de alil metilo, el cuerpo no lo descompone en la digestión: pasa a la sangre y se exhala por los pulmones —y el sudor— durante horas, por eso cepillarse o el chicle casi no lo quitan; truco: manzana cruda (Ohio State, 2016) o leche (estudio 2010) reducen los compuestos). Fuentes: Popular Science (Why is it so hard to get rid of garlic breath?), NPR (Science of stink), PubMed 27649517, PubMed 20722910",
+  "formato": "¿por qué SIEMPRE…? + mito (el cepillo no basta) + truco útil",
+  "categoria": "comida / cuerpo",
+  "tendencia": "Temporada de posadas y cenas de diciembre; ajo en salsas, pozole y adobos: algo que todos han vivido",
+  "disparadores": [
+   "eres tú",
+   "truco útil",
+   "lo mexicano"
+  ],
+  "duracion": 27.1,
+  "mejora": "papel_pm.js: PM.cuerpoCorte (corte de frente de un cuerpo chibi con camino panza → sangre → pulmones → boca, bolitas que viajan, jugos gástricos y pulmones que respiran)",
+  "archivo": "shorts/2026-11-30-1330-ajo-aliento.mp4",
+  "titulo": "¿Por qué el aliento a AJO no se quita? 🧄 #shorts",
+  "prueba": "normal"
  }
 ]
