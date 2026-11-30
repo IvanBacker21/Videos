@@ -1,0 +1,85 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "ajo-aliento",
+  "estado": "listo",
+  "tema": "¿Por qué el aliento a ajo te dura horas aunque te laves los dientes? (el ajo tiene compuestos de azufre; uno, el sulfuro de alil metilo, el cuerpo no lo descompone en la digestión: pasa a la sangre y se exhala por los pulmones —y el sudor— durante horas, por eso cepillarse o el chicle casi no lo quitan; truco: manzana cruda (Ohio State, 2016) o leche (estudio 2010) reducen los compuestos). Fuentes: Popular Science (Why is it so hard to get rid of garlic breath?), NPR (Science of stink), PubMed 27649517, PubMed 20722910",
+  "fuentes": [
+   "https://www.popsci.com/why-is-it-so-hard-to-get-rid-garlic-breath/",
+   "https://www.npr.org/sections/thesalt/2014/06/21/323999613/science-of-stink-blame-sulfur-compounds-fo",
+   "https://pubmed.ncbi.nlm.nih.gov/27649517/",
+   "https://pubmed.ncbi.nlm.nih.gov/20722910/"
+  ],
+  "tendencia": "Temporada de posadas y cenas de diciembre; ajo en salsas, pozole y adobos: algo que todos han vivido",
+  "formato": "¿por qué SIEMPRE…? + mito (el cepillo no basta) + truco útil",
+  "categoria": "comida / cuerpo",
+  "disparadores": [
+   "eres tú",
+   "truco útil",
+   "lo mexicano"
+  ],
+  "guion": "herramientas/ejemplos/2026-11-30-1330-ajo-aliento.json",
+  "visual": "Escenario cocina del kit. Escena 1: el protagonista se lava los dientes con espuma y al soplar sale una nubecita verde con forma de diente de ajo; su cuate se tapa la nariz. Escena 2: un diente de ajo chibi entra a la panza (vista en corte) y unas bolitas amarillas de 'azufre' esquivan a los jugos que intentan romperlas. Escena 3: las bolitas viajan por un tubo rojo (sangre) hasta dos pulmones-globo que las sueltan con cada respiración; rótulo 'desde adentro'. Escena 4: el cepillo y un chicle rebotan sin efecto (tache), luego entran una manzana y un vaso de leche que 'barren' la nube verde con brillitos. Escena 5: protagonista con dos letreros de papel 'SIN MIEDO 🧄' y 'ANTES DE UNA CITA, NO' con pop cada uno. Pieza nueva reutilizable: corte de cuerpo panza→sangre→pulmones (sirve para futuros temas de digestión/respiración).",
+  "titulo_yt": "¿Por qué el aliento a AJO no se quita? 🧄 #shorts",
+  "descripcion_yt": "¿Tú comes ajo sin miedo o lo evitas antes de una cita?\nEl olor del ajo no se queda en tu boca: una sustancia de azufre pasa a tu sangre y sale por tus pulmones. Por eso lavarte los dientes casi no ayuda; una manzana cruda o un vaso de leche, sí.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#ajo #datoscuriosos #ciencia #comida #shorts",
+  "titulo_tt": "¿Por qué el aliento a ajo NO se quita? 🧄",
+  "texto_tt": "Hueles a ajo desde adentro 😱 y el truco para quitarlo. Comenta: ¿tú comes ajo sin miedo o lo evitas antes de una cita? #ajo #datoscuriosos #ciencia #comida #aprendeentiktok",
+  "pedido": false,
+  "prueba": "normal"
+ },
+ {
+  "hora": "18:00",
+  "slug": "pie-cobija",
+  "estado": "listo",
+  "tema": "¿Por qué, aunque haga frío, terminas sacando un pie de la cobija? (para dormirte la temperatura interna del cuerpo necesita bajar un poco; manos y pies tienen conexiones especiales entre arterias y venas (anastomosis arteriovenosas) que se abren para soltar calor; el pie afuera funciona como radiador; sorpresa: con pies fríos, calcetines ayudan: pies calientes dilatan esos vasos y se concilia el sueño más rápido —Kräuchi et al., Nature 1999 'Warm feet promote the rapid onset of sleep'). Fuentes: Science ABC, Amerisleep, Nature 1999",
+  "fuentes": [
+   "https://www.scienceabc.com/humans/why-sleeping-with-feet-outside-the-covers-helps-you-sleep-better",
+   "https://amerisleep.com/blog/sticking-one-foot-out-of-the-blanket/",
+   "https://www.nature.com/articles/43366"
+  ],
+  "tendencia": "Frentes fríos de fin de noviembre: noches heladas y cobijas pesadas; algo que todos han hecho",
+  "formato": "¿por qué SIEMPRE…? + explicación + sorpresa/truco (calcetines)",
+  "categoria": "cuerpo / sueño",
+  "disparadores": [
+   "eres tú",
+   "sorpresa",
+   "truco útil"
+  ],
+  "guion": "herramientas/ejemplos/2026-11-30-1800-pie-cobija.json",
+  "visual": "Escenario recámara de noche del kit con ventana y vaho de frío. Escena 1: el protagonista tapado hasta la nariz con cobija gruesa; poco a poco un pie se asoma solo por debajo (ojos del protagonista siguen al pie). Escena 2: termómetro chibi dentro del cuerpo que baja un poquito y aparece una luna con 'zzz'. Escena 3: zoom al pie con vasitos rojos que se abren como compuertas y salen ondas de calor; icono de radiador junto al pie. Escena 4 (sorpresa): pies azules temblando → se ponen calcetines navideños, se vuelven rosados, se abren las compuertas y el protagonista cae dormido con un 'pum'. Escena 5: protagonista con dos letreros 'UN PIE AFUERA 🦶' y 'CALCETINES 🧦' con pop. Pieza nueva reutilizable: cama con cobija animable (asomar extremidades).",
+  "titulo_yt": "¿Por qué SIEMPRE sacas un pie de la cobija? 🦶 #shorts",
+  "descripcion_yt": "¿Tú duermes con un pie afuera o con calcetines?\nPara dormirte, tu cuerpo necesita bajar un poquito su temperatura, y los pies tienen vasitos especiales que sueltan calor como un radiador. Sorpresa: si tienes los pies helados, los calcetines te ayudan a dormir más rápido.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#sueño #datoscuriosos #ciencia #frío #shorts",
+  "titulo_tt": "¿Por qué sacas un pie de la cobija? 🦶",
+  "texto_tt": "Tu pie es un radiador 🔥 y los calcetines te ayudan a dormir. Comenta: ¿tú duermes con un pie afuera o con calcetines? #sueño #datoscuriosos #ciencia #frío #aprendeentiktok",
+  "pedido": false,
+  "prueba": "normal"
+ },
+ {
+  "hora": "21:30",
+  "slug": "mar-salado",
+  "estado": "listo",
+  "tema": "Si los ríos son de agua dulce, ¿por qué el mar es salado? (la lluvia es ligeramente ácida y desgasta las rocas, liberando sales minerales; los ríos las llevan al mar en concentraciones muy bajas; en el mar el agua se evapora y la sal se queda, acumulándose durante millones de años (salinidad ~3.5 %); también aportan sales las fuentes hidrotermales y volcanes del fondo marino; sorpresa: si se sacara la sal y se esparciera sobre los continentes formaría una capa de más de 500 pies (~150 m), como un edificio de cuarenta pisos (USGS/NOAA); el agua salada es más densa y por eso se flota más fácil que en agua dulce). Fuentes: USGS Water Science School (Why is the ocean salty?), NOAA Ocean Service (Why is the ocean salty?), WHOI (What makes the ocean salty), Britannica",
+  "fuentes": [
+   "https://www.usgs.gov/water-science-school/science/why-ocean-salty",
+   "https://oceanservice.noaa.gov/facts/whysalty.html",
+   "https://whoi.edu/know-your-ocean/did-you-know/what-makes-the-ocean-salty",
+   "https://www.britannica.com/story/why-is-the-ocean-salty"
+  ],
+  "tendencia": "Vacaciones de diciembre a la playa se planean ya; pregunta clásica de niño que todos se han hecho",
+  "formato": "pregunta clásica + explicación en cadena + sorpresa a la mitad (capa de sal) + truco/dato extra (flotar)",
+  "categoria": "Tierra / océano",
+  "disparadores": [
+   "sorpresa",
+   "¿ves? te dije",
+   "eres tú"
+  ],
+  "guion": "herramientas/ejemplos/2026-11-30-2130-mar-salado.json",
+  "visual": "Escenario playa/costa del kit (con montaña y río al fondo); acción nueva cada 4–6 s. Escena 1 (0–4 s): el protagonista prueba agua del río (sonríe) y luego del mar (cara de asco, lengua afuera). Escena 2 (4–9 s): nube de lluvia sobre una montaña; las gotas 'muerden' la roca y salen cristalitos blancos de sal. Escena 3 (9–13 s): los cristalitos bajan nadando por el río hasta el mar, muy separados (lupa: casi nada). Escena 4 (13–19 s): sol con lentes calienta el mar, sube vapor en espiral y los cristales se quedan amontonándose; contador de años que gira rápido. Escena 5 (19–25 s, SORPRESA): una pala gigante saca la sal del mar y la riega sobre un mapa de continentes; la capa crece junto a un edificio que se va armando piso por piso hasta igualarlo. Escena 6 (25–29 s): corte del fondo marino con un volcancito echando burbujas y cristales. Escena 7 (29–34 s): el protagonista flota relajado en el mar y luego en una alberca se hunde un poco; flechas de empuje más grandes en el mar. Escena 8 (34–40 s): protagonista mojado con letreros 'FLOTO 🏖️' y 'ME HUNDO 🪨' con pop. Pieza nueva reutilizable: ciclo lluvia→río→mar con cristales (sirve para clima/agua).",
+  "titulo_yt": "¿Por qué el mar es SALADO y los ríos no? 🌊 #shorts",
+  "descripcion_yt": "¿Tú en el mar flotas o te hundes como piedra?\nLa lluvia desgasta las rocas y los ríos llevan esas sales al mar; el sol evapora el agua y la sal se queda… durante millones de años. Si regáramos toda esa sal sobre los continentes, haría una capa más alta que un edificio de cuarenta pisos.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#mar #datoscuriosos #ciencia #playa #shorts",
+  "titulo_tt": "¿Por qué el mar es salado y los ríos no? 🌊",
+  "texto_tt": "La sal del mar viene de las rocas 🤯 y alcanzaría para cubrir los continentes. Comenta: ¿tú en el mar flotas o te hundes como piedra? #mar #datoscuriosos #ciencia #playa #aprendeentiktok",
+  "pedido": false,
+  "prueba": "largo-40s"
+ }
+]

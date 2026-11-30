@@ -1,0 +1,75 @@
+{
+ "id": "2026-11-30-2130-mar-salado",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "Si los ríos son de agua dulce, ¿por qué el mar es salado?"
+   ]
+  },
+  {
+   "tipo": "lluvia",
+   "titulo": "",
+   "frases": [
+    "La lluvia va desgastando las rocas y les arranca poquitas sales."
+   ]
+  },
+  {
+   "tipo": "rios",
+   "titulo": "",
+   "frases": [
+    "Los ríos las llevan al mar, tan diluidas que ni las notas."
+   ]
+  },
+  {
+   "tipo": "evaporacion",
+   "titulo": "",
+   "frases": [
+    "Pero en el mar el sol evapora el agua y la sal se queda… así por millones de años."
+   ]
+  },
+  {
+   "tipo": "sorpresa",
+   "titulo": "",
+   "frases": [
+    "Si sacaras toda esa sal y la regaras sobre los continentes, haría una capa más alta que un edificio de cuarenta pisos."
+   ]
+  },
+  {
+   "tipo": "volcanes",
+   "titulo": "",
+   "frases": [
+    "Y también llega sal de volcanes en el fondo del mar."
+   ]
+  },
+  {
+   "tipo": "flotar",
+   "titulo": "",
+   "frases": [
+    "Por eso en el mar flotas más fácil que en la alberca: el agua salada te empuja más."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú en el mar flotas o te hundes como piedra?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

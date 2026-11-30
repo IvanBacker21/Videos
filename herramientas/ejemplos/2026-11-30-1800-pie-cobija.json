@@ -1,0 +1,54 @@
+{
+ "id": "2026-11-30-1800-pie-cobija",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué, aunque haga frío, terminas sacando un pie de la cobija?"
+   ]
+  },
+  {
+   "tipo": "temperatura",
+   "titulo": "",
+   "frases": [
+    "Para dormirte, tu cuerpo necesita bajar un poquito su temperatura."
+   ]
+  },
+  {
+   "tipo": "radiador",
+   "titulo": "",
+   "frases": [
+    "Y los pies tienen vasitos especiales que se abren para soltar calor, como un radiador."
+   ]
+  },
+  {
+   "tipo": "calcetines",
+   "titulo": "",
+   "frases": [
+    "Sorpresa: si tienes los pies helados, ponte calcetines; pies calientitos abren esos vasitos y te duermes más rápido."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú duermes con un pie afuera o con calcetines?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

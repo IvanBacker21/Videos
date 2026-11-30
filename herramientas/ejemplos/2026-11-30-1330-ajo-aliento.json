@@ -1,0 +1,54 @@
+{
+ "id": "2026-11-30-1330-ajo-aliento",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué el aliento a ajo te dura horas aunque te laves los dientes?"
+   ]
+  },
+  {
+   "tipo": "azufre",
+   "titulo": "",
+   "frases": [
+    "El ajo tiene una sustancia de azufre que tu panza no logra deshacer."
+   ]
+  },
+  {
+   "tipo": "pulmones",
+   "titulo": "",
+   "frases": [
+    "Pasa a tu sangre y sale por tus pulmones: ¡hueles a ajo desde adentro!"
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Truco: una manzana cruda o un vaso de leche lo apagan mejor que el chicle."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú comes ajo sin miedo o lo evitas antes de una cita?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
