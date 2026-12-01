@@ -1458,5 +1458,23 @@
   "titulo": "¿Por qué el mar es SALADO y los ríos no? 🌊 #shorts",
   "prueba": "largo-40s",
   "publicacion": "Buffer: TikTok 2026-11-30 21:30; YouTube 2026-11-30 21:40 (corrido 10 min por el límite de 24 h)"
+ },
+ {
+  "fecha": "2026-12-01",
+  "hora": "13:30",
+  "tema": "¿Por qué la tortilla doradita sabe MÁS rica? (no está quemada: es la reacción de Maillard; arriba de unos ciento cuarenta grados los azúcares y los aminoácidos/proteínas de la comida reaccionan y forman cientos de compuestos de sabor y aroma —el olor a pan tostado, carne asada, tortilla en el comal—; es distinta de quemar y de caramelizar (solo azúcar); truco: secar la carne antes y no amontonar el sartén, porque el agua mantiene la superficie cerca de cien grados y la cuece al vapor en vez de dorarla). Fuentes: Modernist Cuisine (The Maillard Reaction), Jessica Gavin (Maillard Reaction), Kitchen Stories, Tasting Table",
+  "formato": "¿por qué siempre…? + mito (no está quemada) + truco útil",
+  "categoria": "comida / química",
+  "tendencia": "Algo que todos han vivido (tortilla en el comal, carne asada, pan tostado); temporada de comidas de diciembre",
+  "disparadores": [
+   "lo mexicano",
+   "truco útil",
+   "eres tú"
+  ],
+  "duracion": 27.3,
+  "mejora": "papel_pm.js: PM.sartenCarne (sartén con bistecs: lleno/con espacio, se dora o se cuece gris al vapor, gotitas, chispas, mango en cualquier ángulo)",
+  "archivo": "shorts/2026-12-01-1330-dorado-sabroso.mp4",
+  "titulo": "¿Por qué la tortilla doradita sabe MÁS rica? 🌮 #shorts",
+  "prueba": "normal"
  }
 ]

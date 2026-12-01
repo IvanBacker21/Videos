@@ -122,6 +122,8 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 
 - 30-nov 21:30 (mar salado, largo): `PM.costa(o)` escenario del ciclo lluvia → río → mar (montaña con carita, nube que llueve `g.lluvia`, río serpenteante, mar con olitas, sol con lentes `g.solOn`); cristales de sal que viajan por la ruta `g.sal(t,p,n)`, se acumulan en el mar `g.acumula(t,k)` y rizos de vapor `g.vaporMar(t,k)`. Sirve para lluvia, erosión, ríos, evaporación y clima.
 
+- 1-dic 13:30 (tortilla doradita / Maillard): `PM.sartenCarne(pos, o)` sartén vista desde arriba con bistecs (el primero con carita), `lleno` (amontonado) o con espacio, `mango` en cualquier ángulo (sale de la orilla); `g.dora(k)` dorado + marcas, `g.gris(k)` cocido al vapor, `g.moja(k)` gotitas, `g.vapor(t,k)`, `g.chispas(t,k)`, `g.carita(e)`
+
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).
 0bd. (PAPEL PM) `PM.empana(obj, k)`: vidrio/lentes/espejo que se empañan con gotitas (usa `PM.vapor`) para shorts de frío y baño.
