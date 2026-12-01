@@ -124,6 +124,8 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 
 - 1-dic 13:30 (tortilla doradita / Maillard): `PM.sartenCarne(pos, o)` sartén vista desde arriba con bistecs (el primero con carita), `lleno` (amontonado) o con espacio, `mango` en cualquier ángulo (sale de la orilla); `g.dora(k)` dorado + marcas, `g.gris(k)` cocido al vapor, `g.moja(k)` gotitas, `g.vapor(t,k)`, `g.chispas(t,k)`, `g.carita(e)`
 
+- 1-dic 18:00 (estrella de Belén, Navidad Cósmica ep. 3): `PM.cometa(pos, r, {L, color, coma, colaCol})` cometa con núcleo, coma azulada y cola de 3 capas (`g.brilla(t)` ondula la cola, `g.cola` para alargarla); `PM.jupiter(pos, r)` Júpiter con franjas y Gran Mancha Roja (como PM.saturno); `PM.establo(pos, {s, madera, techo})` nacimiento de cartulina (establo con techo de dos aguas, paja y pesebre con luz cálida `g.brillo(t)`).
+
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).
 0bd. (PAPEL PM) `PM.empana(obj, k)`: vidrio/lentes/espejo que se empañan con gotitas (usa `PM.vapor`) para shorts de frío y baño.

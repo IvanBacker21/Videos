@@ -1477,5 +1477,24 @@
   "titulo": "¿Por qué la tortilla doradita sabe MÁS rica? 🌮 #shorts",
   "prueba": "normal",
   "publicacion": "Buffer: TikTok 2026-12-01 13:30; YouTube 2026-12-01 13:45 (corrido 15 min por el límite de 24 h)"
+ },
+ {
+  "fecha": "2026-12-01",
+  "hora": "18:00",
+  "serie": "Navidad Cósmica",
+  "episodio": 3,
+  "tema": "Navidad Cósmica ep. 3: ¿Qué fue la estrella de Belén? (explicaciones que proponen astrónomos, sin afirmar cuál fue ni opinar sobre la fe: conjunción triple de Júpiter y Saturno en el año 7 a. C., que propuso Kepler; un cometa registrado por astrónomos chinos hacia el 5 a. C.; una nova o supernova, estrella que explota y brilla de repente; la ciencia no ha podido confirmar ninguna). Fuentes: National Geographic en Español (Estrella de Belén: las 5 teorías), Maldita Ciencia, Xataka",
+  "formato": "misterio + tres hipótesis de astrónomos",
+  "categoria": "Navidad / espacio",
+  "tendencia": "Temporada navideña (1 de diciembre, la gente arma el nacimiento); serie Navidad Cósmica (episodio 3, pedido de Iván)",
+  "disparadores": [
+   "sorpresa",
+   "lo mexicano"
+  ],
+  "duracion": 26.4,
+  "mejora": "papel_pm.js: PM.cometa (cometa con coma y cola de 3 capas), PM.jupiter (franjas y Gran Mancha Roja), PM.establo (nacimiento de cartulina con pesebre y luz cálida)",
+  "archivo": "shorts/2026-12-01-1800-estrella-belen.mp4",
+  "titulo": "¿Qué fue REALMENTE la estrella de Belén? 🌟 #shorts",
+  "prueba": "normal"
  }
 ]
