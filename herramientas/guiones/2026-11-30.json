@@ -57,7 +57,7 @@
  {
   "hora": "21:30",
   "slug": "mar-salado",
-  "estado": "listo",
+  "estado": "producido",
   "tema": "Si los ríos son de agua dulce, ¿por qué el mar es salado? (la lluvia es ligeramente ácida y desgasta las rocas, liberando sales minerales; los ríos las llevan al mar en concentraciones muy bajas; en el mar el agua se evapora y la sal se queda, acumulándose durante millones de años (salinidad ~3.5 %); también aportan sales las fuentes hidrotermales y volcanes del fondo marino; sorpresa: si se sacara la sal y se esparciera sobre los continentes formaría una capa de más de 500 pies (~150 m), como un edificio de cuarenta pisos (USGS/NOAA); el agua salada es más densa y por eso se flota más fácil que en agua dulce). Fuentes: USGS Water Science School (Why is the ocean salty?), NOAA Ocean Service (Why is the ocean salty?), WHOI (What makes the ocean salty), Britannica",
   "fuentes": [
    "https://www.usgs.gov/water-science-school/science/why-ocean-salty",

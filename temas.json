@@ -1439,5 +1439,23 @@
   "titulo": "¿Por qué SIEMPRE sacas un pie de la cobija? 🦶 #shorts",
   "prueba": "normal",
   "publicacion": "Buffer: TikTok 2026-11-30 18:00; YouTube SIN CUPO en Buffer (código 3): MP4 + textos enviados a Iván para subirlo a mano a las 18:00"
+ },
+ {
+  "fecha": "2026-11-30",
+  "hora": "21:30",
+  "tema": "Si los ríos son de agua dulce, ¿por qué el mar es salado? (la lluvia es ligeramente ácida y desgasta las rocas, liberando sales minerales; los ríos las llevan al mar en concentraciones muy bajas; en el mar el agua se evapora y la sal se queda, acumulándose durante millones de años (salinidad ~3.5 %); también aportan sales las fuentes hidrotermales y volcanes del fondo marino; sorpresa: si se sacara la sal y se esparciera sobre los continentes formaría una capa de más de 500 pies (~150 m), como un edificio de cuarenta pisos (USGS/NOAA); el agua salada es más densa y por eso se flota más fácil que en agua dulce). Fuentes: USGS Water Science School (Why is the ocean salty?), NOAA Ocean Service (Why is the ocean salty?), WHOI (What makes the ocean salty), Britannica",
+  "formato": "pregunta clásica + explicación en cadena + sorpresa a la mitad (capa de sal) + truco/dato extra (flotar)",
+  "categoria": "Tierra / océano",
+  "tendencia": "Vacaciones de diciembre a la playa se planean ya; pregunta clásica de niño que todos se han hecho",
+  "disparadores": [
+   "sorpresa",
+   "¿ves? te dije",
+   "eres tú"
+  ],
+  "duracion": 43.1,
+  "mejora": "papel_pm.js: PM.costa (ciclo lluvia → río → mar: montaña con carita, nube que llueve, río, mar, sol con lentes, cristales de sal que viajan, se acumulan y vapor)",
+  "archivo": "shorts/2026-11-30-2130-mar-salado.mp4",
+  "titulo": "¿Por qué el mar es SALADO y los ríos no? 🌊 #shorts",
+  "prueba": "largo-40s"
  }
 ]

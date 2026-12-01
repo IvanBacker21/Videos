@@ -2613,5 +2613,90 @@ export function kitPM(P, THREE, group) {
       v.tb.scale.y = Math.max(.001, (.5 + .9 * k) * lat); v.pt.forEach(d => { d.rotation.z = -d.sy * 1.3 * k; d.position.y = d.sy * (.01 + .018 * k); }); }); };
     g.asoma = k => { g.in.position.x = -.6 * (1 - Math.max(0, Math.min(1, k))); };
     g.frio(0); g.calcetin(0); g.vasos(0, 0); return g; }
-  return { pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // ================= MAR SALADO (30-nov 21:30) =================
+  // PM.costa(o) (30-nov 21:30): escenario del CICLO LLUVIA → RÍO → MAR de cartulina (como PM.diorama, cabe en ±1.43): cielo, MONTAÑA de roca
+  //   con carita (izquierda, cima en x ≈ -1.1, y ≈ 1.72), NUBE que llueve sobre ella, RÍO que baja serpenteando hasta el MAR (derecha,
+  //   desde x = o.marX hasta la orilla, superficie en y = o.marY) y SOL con lentes oscuros. Regresa g con:
+  //   g.update(t) olitas y río; g.lluvia(t, k) gotas de la nube que pegan en la roca; g.ruta(u) → [x, y] (u 0 = roca, .15–.85 río, 1 = mar);
+  //   g.sal(t, p, n, u0, u1, esc) n cristalitos blancos de sal que viajan por la ruta separados (p 0..1 avance; p = 0 → brincan en u0; al llegar
+  //   a u = 1 se reparten dentro del mar); g.acumula(t, k) cristales que se juntan dentro del mar (k 0..1 = cuántos, hasta 34);
+  //   g.vaporMar(t, k) rizos de vapor que suben del mar; g.solOn(t, k) el sol aparece con pop y gira sus rayos; g.montana.cara(e)
+  //   'feliz'|'abierta'|'apretada' (g.montana.head sirve para A.parpadea / A.preocupa); g.nube.cara(e) 'feliz'|'sopla'.
+  //   o: {marX (.35), marY (.62), sol (true), nube (true), cielo}. Sirve para lluvia, erosión, ríos, sal, evaporación, clima, agua.
+  function costa(o = {}) { const g = group([0, 0, 0]), MX = o.marX ?? .35, MY = o.marY ?? .62, AG = 0x2f86d8, RI = 0x6fc6f7;
+    const c01 = k => Math.max(0, Math.min(1, k));
+    let sm = 7; const rnd = () => (sm = (sm * 16807) % 2147483647) / 2147483647;
+    pz(F.rect(30, 30, 0), o.cielo ?? 0xbfe3f5, [0, 8, -4], g, { tinta: false, papel: false }).traverse(m => { if (m.isMesh) m.receiveShadow = false; });   // sin sombras de sol/nube en el cielo
+    for (const [x, y, s] of [[2.7, 3.5, .9], [-3.0, 3.9, .8]]) pz(F.nube(s * 1.4), 0xffffff, [x, y, -3.6], g, { tinta: .02, papel: .08 });
+    // montaña de roca con carita
+    const mo = g.montana = group([-1.0, 0, -2.5], g);
+    const SUP = [[-1.5, -.6], [-1.4, .18], [-.9, .95], [-.45, 1.5], [-.1, 1.72], [.2, 1.6], [.55, 1.15], [.95, .6], [1.4, .08], [1.6, -.6]];
+    pz(blob(SUP), 0x9a8b7a, [0, 0, 0], mo, { tinta: .02, papel: .08 });
+    det(blob([[-.05, 1.7], [.2, 1.6], [.55, 1.15], [.95, .6], [1.4, .08], [1.0, .05], [.55, .6], [.2, 1.1]]), 0x877967, [0, 0, .014], mo);
+    det(blob([[-.32, 1.55], [-.1, 1.72], [.12, 1.64], [.05, 1.5], [-.1, 1.56], [-.22, 1.46]]), 0xf4f8ff, [0, 0, .016], mo);   // nievecita
+    for (const [x, y, r] of [[-.85, .5, .08], [.6, .35, .07], [-1.15, .15, .06], [.25, .75, .05]]) det(F.elipse(r * 1.4, r), 0xb5a794, [x, y, .016], mo);
+    const h = mo.head = group([-.1, .95, .03], mo); h.r0 = 0;
+    h.ojos = [-1, 1].map(sx => { const e = group([sx * .14, .05, .01], h); det(F.elipse(.045, .075), INK, [0, 0, 0], e); det(F.elipse(.017, .026), 0xffffff, [.012, .03, .003], e); return e; });
+    h.cejas = [-1, 1].map(sx => { const c = group([sx * .14, .16, .012], h); det(F.rect(.09, .024, .01), 0x5a4c3e, [0, 0, 0], c); c.sx = sx; return c; });
+    for (const sx of [-1, 1]) det(F.elipse(.06, .032), 0xd98f86, [sx * .25, -.07, .008], h);
+    const bM = { feliz: det(F.arco(.065, .02, Math.PI * 1.15, Math.PI * 1.85), 0x7a1f30, [0, -.04, .01], h), abierta: det(F.elipse(.05, .055), 0x7a1f30, [0, -.1, .01], h),
+      apretada: det(F.rect(.13, .035, .01), 0x7a1f30, [0, -.1, .01], h) };
+    mo.cara = (e = 'feliz') => { for (const k in bM) bM[k].visible = k === e; }; mo.cara('feliz');
+    const ySup = x => { const P = SUP.slice(1, -1).map(([a, b]) => [a - 1.0, b]); for (let i = 0; i < P.length - 1; i++) if (x >= P[i][0] && x <= P[i + 1][0]) return lerp(P[i][1], P[i + 1][1], (x - P[i][0]) / (P[i + 1][0] - P[i][0])); return 0; };
+    // ruta roca → río → mar
+    const R = [[-.78, 1.47], [-.62, 1.2], [-.72, .94], [-.47, .7], [-.2, .5], [.05, .36], [MX + .05, .3], [MX + .4, .36]];
+    const L = [0]; for (let i = 1; i < R.length; i++) L.push(L[i - 1] + Math.hypot(R[i][0] - R[i - 1][0], R[i][1] - R[i - 1][1]));
+    g.ruta = u => { const d = c01(u) * L[L.length - 1]; let i = 1; while (i < L.length - 1 && L[i] < d) i++; const k = (d - L[i - 1]) / (L[i] - L[i - 1] || 1);
+      return [lerp(R[i - 1][0], R[i][0], k), lerp(R[i - 1][1], R[i][1], k)]; };
+    // río (tubo azul con rayitas de corriente)
+    const rioP = R.slice(1, 7).map(([x, y]) => [x, y]); rioP[rioP.length - 1] = [MX + .2, .3];
+    linea(rioP, .17, 0xf4f8ff, g, -2.33); linea(rioP, .12, RI, g, -2.3);
+    const rr = []; for (let i = 0; i < 5; i++) { const r = det(F.rect(.07, .02, .01), 0xdff4ff, [0, 0, -2.27], g); r.f = i / 5; rr.push(r); }
+    // mar
+    const mar = group([0, 0, -2.2], g);
+    pz(F.rect(6, 3, 0), AG, [MX + 3, MY - 1.5, 0], mar, { tinta: .02, papel: .05 });
+    for (const [y, k] of [[MY - .2, .3], [MY - .42, .2]]) for (let x = MX + .25; x < 3; x += .55) det(F.rect(.26, .03, .012), mez(AG, 0xffffff, k), [x + (y * 7 % .3), y, .016], mar);
+    const cr = group([0, MY, .02], mar), sep = .26; for (let i = 0; i < 16; i++) { const x = MX + .05 + i * sep; pz(F.circ(.12), AG, [x, -.04, 0], cr, { tinta: false, papel: .04 }); det(F.elipse(.06, .022), 0xeaf6ff, [x - .02, .05, .02], cr, .2); }
+    pz(blob([[MX - .2, -1], [MX - .2, .12], [MX + .05, .2], [MX + .2, .1], [MX + .35, -1]]), 0xe9c48f, [0, 0, -2.15], g, { tinta: .014, papel: .05 });   // puntita de arena donde entra el río
+    // suelo (como diorama): arena + pasto del lado de la montaña
+    pz(F.rect(30, 6, 0), 0xe9c48f, [0, -2.95, -1.7], g, { tinta: false, papel: false });
+    pz(blob([[-6, -.4], [-6, .1], [-1.2, .14], [-.4, .1], [-.05, .04], [.1, -.4]]), 0x8fd47a, [0, 0, -1.69], g, { tinta: .014, papel: .04 });
+    for (let i = -14; i < 14; i++) det(F.rect(.18, .03, .01), 0xfff3dc, [i * .4, -.35, -1.68], g);
+    // nube que llueve
+    const nu = g.nube = group([-1.15, 2.42, -2.0], g); nu.visible = o.nube !== false;
+    pz(F.nube(.95), 0xf3f6fb, [0, 0, 0], nu, { tinta: .016, papel: .06 }); det(F.elipse(.42, .1), 0xdfe6f0, [.02, -.1, .014], nu);
+    const ojN = [-1, 1].map(sx => det(F.arco(.04, .016, 0, Math.PI), INK, [sx * .12, .06, .02], nu));
+    const bN = { feliz: det(F.arco(.045, .016, Math.PI * 1.15, Math.PI * 1.85), 0x7a1f30, [0, -.01, .02], nu), sopla: det(F.circ(.03), 0x7a1f30, [0, -.03, .02], nu) };
+    nu.cara = (e = 'feliz') => { for (const k in bN) bN[k].visible = k === e; }; nu.cara('feliz'); nu.ojos = ojN;
+    const gotas = []; for (let i = 0; i < 12; i++) { const d = det(F.gota(.075), 0x5cb8ec, [0, 0, -1.98], g); d.x = -1.5 + (i % 6) * .14 + rnd() * .06; d.f = rnd(); d.visible = false; gotas.push(d); }
+    const salpica = gotas.map(() => { const s = det(F.arco(.05, .014, 0, Math.PI), 0x8fd3ff, [0, 0, -1.97], g); s.visible = false; return s; });
+    g.lluvia = (t, k = 1) => gotas.forEach((d, i) => { const u = (t * 1.5 + d.f) % 1, y0 = 2.25, y1 = ySup(d.x) + .04, y = lerp(y0, y1, u);
+      d.visible = k > .02; d.scale.setScalar(Math.max(.001, k)); d.position.set(d.x, y, -1.98);
+      const s = salpica[i]; s.visible = k > .02 && u > .82; s.position.set(d.x, y1 - .02, -1.97); s.scale.setScalar(Math.max(.001, (u - .82) / .18 * 1.4 * k)); });
+    // sol con lentes oscuros
+    const so = g.sol = astro([.95, 2.2, -2.0], .3, 0xffd23d, { rayos: true }); g.add(so);
+    for (const sx of [-1, 1]) det(F.elipse(.085, .062), 0x1f1b2e, [sx * .1, .03, .03], so.head);
+    linea([[-.03, .05], [.03, .05]], .018, 0x1f1b2e, so.head, .03); det(F.elipse(.025, .012), 0xffffff, [-.13, .06, .035], so.head, .4);
+    so.visible = o.sol !== false; [so, nu].forEach(q => q.traverse(m => { if (m.isMesh) m.castShadow = false; }));
+    g.solOn = (t, k = 1) => { so.visible = k > .01; so.scale.setScalar(Math.max(.001, k)); so.rayos.rotation.z = t * .6; so.rayos.scale.setScalar(1 + Math.sin(t * 5) * .06 * k); };
+    // cristalitos de sal
+    const cristal = () => { const c = pz(F.poly([[0, .055], [.042, 0], [0, -.055], [-.042, 0]]), 0xffffff, [0, 0, 0], g, { tinta: .01, papel: false }); det(F.elipse(.012, .02), 0xdff1ff, [-.01, .015, .012], c); c.visible = false; return c; };
+    const viaje = Array.from({ length: 10 }, (_, i) => { const c = cristal(); c.f = i * 1.7; c.mx = MX + .25 + rnd() * 1.05; c.my = .12 + rnd() * (MY - .28); return c; });
+    g.sal = (t, p = 0, n = 6, u0 = 0, u1 = 1, esc = 1) => viaje.forEach((c, i) => { if (i >= n || p <= 0) { c.visible = false; return; } c.visible = true;
+      const pi = c01(p * 1.8 - i / Math.max(1, n - 1) * .8), u = lerp(u0, u1, pi);
+      if (u >= .999) { c.position.set(c.mx + Math.sin(t * 1.3 + c.f) * .04, c.my + Math.sin(t * 1.7 + c.f) * .03, -2.1); c.rotation.z = Math.sin(t + c.f) * .3; c.scale.setScalar(1); return; }
+      const [x, y] = g.ruta(u), sal = pi <= 0 ? Math.abs(Math.sin(t * 7 + c.f)) * .06 : Math.sin(t * 9 + c.f) * .015;
+      c.position.set(x + (pi <= 0 ? (i - n / 2) * .05 : 0), y + .03 + sal, -2.1); c.rotation.z = t * 3 + c.f; c.scale.setScalar(Math.max(.001, esc)); });
+    const monton = Array.from({ length: 34 }, () => { const c = cristal(); c.f = rnd() * 6; c.mx = MX + .2 + rnd() * 1.15; c.my = .1 + rnd() * (MY - .26); return c; });
+    g.acumula = (t, k = 0) => monton.forEach((c, i) => { const s = c01(k * 34 - i); c.visible = s > .01; c.scale.setScalar(Math.max(.001, s > .99 ? 1 : Math.sin(s * Math.PI * .75) * 1.25));
+      c.position.set(c.mx + Math.sin(t * 1.2 + c.f) * .03, c.my + Math.sin(t * 1.5 + c.f) * .025, -2.1); c.rotation.z = Math.sin(t * .8 + c.f) * .4; });
+    // rizos de vapor que suben del mar
+    const rizos = Array.from({ length: 6 }, (_, i) => { const r = group([0, 0, -2.05], g); linea([[0, 0], [.05, .07], [0, .14], [-.05, .21], [0, .28]], .028, 0xffffff, r, 0); r.f = i / 6; r.x = MX + .25 + (i % 3) * .38 + (i > 2 ? .18 : 0); r.visible = false; return r; });
+    g.vaporMar = (t, k = 0) => rizos.forEach(r => { const u = (t * .45 + r.f) % 1; r.visible = k > .02; r.position.set(r.x + Math.sin(u * 8 + r.f * 6) * .06, MY + .02 + u * 1.15, -2.05);
+      r.scale.setScalar(Math.max(.001, k * Math.sin(Math.min(1, u * 1.2) * Math.PI) * 1.1)); r.rotation.z = Math.sin(u * 6) * .3; });
+    g.update = t => { cr.position.x = (t * .2) % sep; cr.position.y = MY + Math.sin(t * 2.4) * .02;
+      rr.forEach(r => { const [x, y] = g.ruta(.15 + ((t * .25 + r.f) % 1) * .7); r.position.set(x, y + .01, -2.27); });
+      nu.position.x = -1.15 + Math.sin(t * .9) * .04; };
+    g.marX = MX; g.marY = MY; g.solOn(0, o.sol === false ? 0 : 1); g.lluvia(0, 0); g.vaporMar(0, 0); g.update(0); return g; }
+  return { costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }

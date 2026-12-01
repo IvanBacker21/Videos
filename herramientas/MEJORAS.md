@@ -120,6 +120,8 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 - 30-nov 13:30 (aliento a ajo): `PM.cuerpoCorte(pos, {n, color, piel})`: corte de frente de un cuerpo chibi (cabeza con carita + torso) con el camino panza → tubos de sangre → pulmones → tráquea → boca; `g.bolitas` viajan por la ruta, `g.jugos` dan vueltas en la panza y salen botados, `g.respira`, `g.esofago(u)` para meter comida. Para digestión, respirar, olores, alcohol o medicinas.
 - 30-nov 18:00 (pie fuera de la cobija): `PM.pie(pos, {piel, s, calcetin}, padre)`: pie descalzo de lado; `g.frio(k)` azul de frío, `g.tiembla`, `g.calcetin(k)` calcetín navideño que se pone, `g.vasos(t, k)` vasitos rojos que se ensanchan y abren compuertas (rayos X), `g.asoma(k)` sale de debajo de la cobija. Para sueño, pies fríos, circulación y calcetines.
 
+- 30-nov 21:30 (mar salado, largo): `PM.costa(o)` escenario del ciclo lluvia → río → mar (montaña con carita, nube que llueve `g.lluvia`, río serpenteante, mar con olitas, sol con lentes `g.solOn`); cristales de sal que viajan por la ruta `g.sal(t,p,n)`, se acumulan en el mar `g.acumula(t,k)` y rizos de vapor `g.vaporMar(t,k)`. Sirve para lluvia, erosión, ríos, evaporación y clima.
+
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).
 0bd. (PAPEL PM) `PM.empana(obj, k)`: vidrio/lentes/espejo que se empañan con gotitas (usa `PM.vapor`) para shorts de frío y baño.
