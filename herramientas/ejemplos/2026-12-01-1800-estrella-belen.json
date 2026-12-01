@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-01-1800-estrella-belen",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Qué fue en realidad la estrella de Belén?"
+   ]
+  },
+  {
+   "tipo": "planetas",
+   "titulo": "",
+   "frases": [
+    "Una idea: Júpiter y Saturno se juntaron tres veces en el cielo hace unos dos mil años."
+   ]
+  },
+  {
+   "tipo": "cometa",
+   "titulo": "",
+   "frases": [
+    "Otra: un cometa brillante que astrónomos chinos anotaron por esos años."
+   ]
+  },
+  {
+   "tipo": "explosion",
+   "titulo": "",
+   "frases": [
+    "O una estrella que explotó. La ciencia aún no sabe cuál fue."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿En tu nacimiento la estrella va con cola o sin cola?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

@@ -1,0 +1,87 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "dorado-sabroso",
+  "estado": "listo",
+  "tema": "¿Por qué la tortilla doradita sabe MÁS rica? (no está quemada: es la reacción de Maillard; arriba de unos ciento cuarenta grados los azúcares y los aminoácidos/proteínas de la comida reaccionan y forman cientos de compuestos de sabor y aroma —el olor a pan tostado, carne asada, tortilla en el comal—; es distinta de quemar y de caramelizar (solo azúcar); truco: secar la carne antes y no amontonar el sartén, porque el agua mantiene la superficie cerca de cien grados y la cuece al vapor en vez de dorarla). Fuentes: Modernist Cuisine (The Maillard Reaction), Jessica Gavin (Maillard Reaction), Kitchen Stories, Tasting Table",
+  "fuentes": [
+   "https://modernistcuisine.com/mc/the-maillard-reaction/",
+   "https://www.jessicagavin.com/maillard-reaction/",
+   "https://www.kitchenstories.com/en/stories/the-chemical-reaction-that-makes-all-food-taste-better",
+   "https://www.tastingtable.com/1791074/how-to-dry-beef-before-searing-browning/"
+  ],
+  "tendencia": "Algo que todos han vivido (tortilla en el comal, carne asada, pan tostado); temporada de comidas de diciembre",
+  "formato": "¿por qué siempre…? + mito (no está quemada) + truco útil",
+  "categoria": "comida / química",
+  "disparadores": [
+   "lo mexicano",
+   "truco útil",
+   "eres tú"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-01-1330-dorado-sabroso.json",
+  "visual": "Escenario cocina del kit con comal sobre la estufa. Escena 1: el protagonista voltea una tortilla en el comal; aparecen manchitas doradas y un aroma en ondas; rótulo '¿MÁS rica?'. Escena 2: letrero '¿quemada?' con tache; zoom a la tortilla donde bolitas de azúcar (amarillas) y de proteína (moradas) se juntan con chispitas al subir un termómetro. Escena 3: de cada choque brotan iconitos de sabor/olor (pan tostado, carne asada, palomita) que se multiplican; rótulo 'reacción de Maillard'. Escena 4: carne mojada en sartén lleno echando vapor (cara triste, se ve gris) vs. carne seca con espacio que se dora (cara feliz); servilleta secándola. Remate: letreros A 'Doradita' / B 'Suavecita'. Pieza nueva reutilizable: PM.comal con tortilla que se dora por grados.",
+  "titulo_yt": "¿Por qué la tortilla doradita sabe MÁS rica? 🌮 #shorts",
+  "descripcion_yt": "¿Tú cómo quieres la tortilla: doradita o suavecita? 👇\nNo está quemada: es la reacción de Maillard. Con el calor, los azúcares y las proteínas de la comida reaccionan y crean cientos de sabores y olores nuevos. Truco: seca la carne y no llenes el sartén, o se cuece en vez de dorarse.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #cocina #tortillas #comidamexicana #shorts",
+  "titulo_tt": "Por esto lo doradito sabe MÁS rico 🌮",
+  "texto_tt": "No está quemada: es pura química 🔥 Comenta: ¿tortilla doradita o suavecita? #datoscuriosos #ciencia #cocina #tortillas #comidamexicana",
+  "prueba": "normal",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "estrella-belen",
+  "estado": "listo",
+  "serie": "Navidad Cósmica",
+  "episodio": 3,
+  "tema": "Navidad Cósmica ep. 3: ¿Qué fue la estrella de Belén? (explicaciones que proponen astrónomos, sin afirmar cuál fue ni opinar sobre la fe: conjunción triple de Júpiter y Saturno en el año 7 a. C., que propuso Kepler; un cometa registrado por astrónomos chinos hacia el 5 a. C.; una nova o supernova, estrella que explota y brilla de repente; la ciencia no ha podido confirmar ninguna). Fuentes: National Geographic en Español (Estrella de Belén: las 5 teorías), Maldita Ciencia, Xataka",
+  "fuentes": [
+   "https://www.nationalgeographicla.com/ciencia/2024/12/estrella-de-belen-las-5-teorias-que-podrian-explicar-el-fenomeno-que-guio-a-los-reyes-magos",
+   "https://maldita.es/malditaciencia/20250101/que-sabemos-de-la-existencia-de-la-estrella-de-belen-como-fenomeno-astronomico-2/",
+   "https://www.xataka.com/magnet/que-fue-realmente-estrella-belen-teorias-astronomicas-uno-grandes-mitos-navidad/amp"
+  ],
+  "tendencia": "Temporada navideña (1 de diciembre, la gente arma el nacimiento); serie Navidad Cósmica (episodio 3, pedido de Iván)",
+  "formato": "misterio + tres hipótesis de astrónomos",
+  "categoria": "Navidad / espacio",
+  "disparadores": [
+   "sorpresa",
+   "lo mexicano"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-01-1800-estrella-belen.json",
+  "visual": "SERIE NAVIDAD CÓSMICA: en la primera escena rótulo dorado rotulo('Navidad Cósmica', 'episodio 3', …), nieve ligera con PM.copos() y luces cálidas. Escena 1: cielo nocturno 3D sobre un nacimiento de cartulina; arriba una estrella dorada con signo de interrogación. Escena 2: dos planetas (Júpiter con franjas, Saturno con anillos) se acercan, se alejan y se vuelven a acercar —tres veces, contador 1-2-3— hasta verse como un solo punto brillante. Escena 3: cruza un cometa con cola larga; abajo un astrónomo chibi con gorrito chino antiguo anota en un pergamino. Escena 4: una estrellita se infla y hace un destello fuerte (nova) y luego se apaga; al final las tres opciones flotan con signos de interrogación. Remate: protagonista frente a su nacimiento con letreros A 'Con cola' / B 'Sin cola'. Tono respetuoso, nada de opinar sobre la fe. Pieza nueva reutilizable: PM.cometa y PM.planeta (Júpiter/Saturno) para el cielo 3D.",
+  "titulo_yt": "¿Qué fue REALMENTE la estrella de Belén? 🌟 #shorts",
+  "descripcion_yt": "¿En tu nacimiento la estrella va con cola o sin cola? 👇\n🎄 Serie Navidad Cósmica · episodio 3\nLos astrónomos proponen varias ideas: Júpiter y Saturno juntándose tres veces en el cielo, un cometa que anotaron astrónomos chinos o una estrella que explotó. La ciencia aún no sabe cuál fue.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #navidad #estrelladebelen #astronomia #ciencia #shorts",
+  "titulo_tt": "¿Qué fue la estrella de Belén? 🌟",
+  "texto_tt": "Navidad Cósmica ep. 3: lo que proponen los astrónomos ✨ Comenta: ¿en tu nacimiento la estrella va con cola o sin cola? #datoscuriosos #navidad #estrelladebelen #astronomia #ciencia",
+  "prueba": "normal",
+  "pedido": true
+ },
+ {
+  "hora": "21:30",
+  "slug": "estrellitas-ojos",
+  "estado": "listo",
+  "tema": "¿Por qué ves lucecitas de colores cuando te tallas los ojos? (fosfenos: luz que se ve sin que entre luz; la presión al tallar o apretar el ojo estimula las células de la retina, que mandan señal por el nervio óptico, y el cerebro la interpreta como luz; sorpresa: desde Apolo 11 los astronautas reportan destellos con los ojos cerrados, causados por rayos cósmicos —partículas de alta energía— que atraviesan el ojo; advertencia: tallarse fuerte y seguido puede lastimar la córnea). Fuentes: Cleveland Clinic (Phosphenes), Ohio State Wexner Medical Center, Duke Eye Center / Mental Floss, NASA (Seeing cosmic rays in space), Universe Today",
+  "fuentes": [
+   "https://my.clevelandclinic.org/health/symptoms/24888-phosphenes",
+   "https://wexnermedical.osu.edu/blog/why-do-you-see-colors-when-rubbing-your-eyes",
+   "https://dukeeyecenter.duke.edu/news/whats-really-happening-when-we-see-stars-after-rubbing-our-eyes",
+   "https://www.nasa.gov/wp-content/uploads/2021/11/seeingcosmicraysinspace.pdf",
+   "https://www.universetoday.com/94714/seeing-cosmic-rays-in-space/"
+  ],
+  "tendencia": "Algo que todos han vivido (tallarse los ojos al despertar, más en mañanas frías y secas) + giro cósmico de astronautas",
+  "formato": "¿por qué siempre…? + explicación + sorpresa espacial + advertencia útil",
+  "categoria": "cuerpo / ojos / espacio",
+  "disparadores": [
+   "eres tú",
+   "sorpresa",
+   "truco útil"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-01-2130-estrellitas-ojos.json",
+  "visual": "Escenario recámara del kit, de mañana. Escena 1 (0–5 s): el protagonista recién despierto se talla los ojos y la pantalla se llena de manchas y espirales de colores; rótulo '¿lucecitas?'. Escena 2 (5–10 s): rótulo 'fosfenos'; ojos cerrados con un foco apagado tachado ('cero luz'). Escena 3 (10–16 s): corte del ojo de cartulina: un dedo presiona y la retina del fondo se ondula como cobija. Escena 4 (16–21 s): células de la retina chibi se prenden y mandan chispas por un cable (nervio óptico) al cerebro chibi, que solo tiene un botón: 'LUZ'. Escena 5 (21–26 s, SORPRESA): cambio a nave espacial; astronauta dormido con los ojos cerrados ve un destello. Escena 6 (26–32 s): partículas brillantes (rayos cósmicos) atraviesan casco y ojo; mini Luna y cohete Apolo con rótulo 'desde los viajes a la Luna'. Escena 7 (32–37 s): de vuelta a la recámara, mano tallando con señal de alto y córnea con curita. Remate: letreros A 'Colores' / B 'Puntitos'. Pieza nueva reutilizable: PM.ojo en corte (córnea, retina, nervio) y efecto de fosfenos (espirales de colores en pantalla).",
+  "titulo_yt": "¿Por qué ves LUCECITAS al tallarte los ojos? 👀 #shorts",
+  "descripcion_yt": "¿Y tú: ves colores o puros puntitos cuando te tallas? 👇\nSe llaman fosfenos: la presión activa las células de la retina y el cerebro lo lee como luz, aunque no entre nada de luz. Y lo más cósmico: los astronautas ven destellos con los ojos cerrados por los rayos cósmicos. Eso sí, no te talles fuerte.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #ojos #astronautas #espacio #shorts",
+  "titulo_tt": "¿Por qué ves LUCECITAS al tallarte los ojos? 👀",
+  "texto_tt": "No es luz… y los astronautas lo ven por el espacio 🚀 Comenta: ¿ves colores o puros puntitos cuando te tallas? #datoscuriosos #ciencia #ojos #astronautas #espacio",
+  "prueba": "largo-40s",
+  "pedido": false
+ }
+]

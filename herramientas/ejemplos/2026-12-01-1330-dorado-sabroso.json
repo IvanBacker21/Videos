@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-01-1330-dorado-sabroso",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué la tortilla doradita sabe MÁS rica?"
+   ]
+  },
+  {
+   "tipo": "quemado",
+   "titulo": "",
+   "frases": [
+    "No está quemada: el calor hace reaccionar sus azúcares y proteínas."
+   ]
+  },
+  {
+   "tipo": "maillard",
+   "titulo": "",
+   "frases": [
+    "Es la reacción de Maillard: crea cientos de sabores nuevos, como el olor a pan tostado."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Truco: seca la carne y no llenes el sartén, o se cuece sin dorarse."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú cómo quieres la tortilla: doradita o suavecita?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
