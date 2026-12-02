@@ -1497,5 +1497,24 @@
   "titulo": "¿Qué fue REALMENTE la estrella de Belén? 🌟 #shorts",
   "prueba": "normal",
   "publicacion": "Buffer: TikTok 2026-12-01 18:00; YouTube SIN CUPO en Buffer (límite 2/24 h): MP4 y textos enviados a Iván para subirlo a mano a las 18:00"
+ },
+ {
+  "fecha": "2026-12-01",
+  "hora": "21:30",
+  "tema": "¿Por qué ves lucecitas de colores cuando te tallas los ojos? (fosfenos: luz que se ve sin que entre luz; la presión al tallar o apretar el ojo estimula las células de la retina, que mandan señal por el nervio óptico, y el cerebro la interpreta como luz; sorpresa: desde Apolo 11 los astronautas reportan destellos con los ojos cerrados, causados por rayos cósmicos —partículas de alta energía— que atraviesan el ojo; advertencia: tallarse fuerte y seguido puede lastimar la córnea). Fuentes: Cleveland Clinic (Phosphenes), Ohio State Wexner Medical Center, Duke Eye Center / Mental Floss, NASA (Seeing cosmic rays in space), Universe Today",
+  "formato": "¿por qué siempre…? + explicación + sorpresa espacial + advertencia útil",
+  "categoria": "cuerpo / ojos / espacio",
+  "tendencia": "Algo que todos han vivido (tallarse los ojos al despertar, más en mañanas frías y secas) + giro cósmico de astronautas",
+  "disparadores": [
+   "eres tú",
+   "sorpresa",
+   "truco útil"
+  ],
+  "duracion": 44.5,
+  "mejora": "papel_pm.js: PM.fosfenos (velo oscuro con espirales de colores que giran, puntitos que titilan y destello blanco)",
+  "archivo": "shorts/2026-12-01-2130-estrellitas-ojos.mp4",
+  "titulo": "¿Por qué ves LUCECITAS al tallarte los ojos? 👀 #shorts",
+  "prueba": "largo-40s",
+  "publicacion": "pendiente"
  }
 ]
