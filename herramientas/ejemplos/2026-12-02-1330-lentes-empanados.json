@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-02-1330-lentes-empanados",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué al destapar los tamales se te empañan los lentes?"
+   ]
+  },
+  {
+   "tipo": "frios",
+   "titulo": "",
+   "frases": [
+    "Tus lentes están más fríos que el vapor calientito que sale de la olla."
+   ]
+  },
+  {
+   "tipo": "neblina",
+   "titulo": "",
+   "frases": [
+    "Al tocar el vidrio frío, el vapor se vuelve gotitas diminutas: una mini neblina."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Truco: no los talles mojados, se rayan. Espera tantito y se desempañan solos."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú te quitas los lentes o te aguantas empañado?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

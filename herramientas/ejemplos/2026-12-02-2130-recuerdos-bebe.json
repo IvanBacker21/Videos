@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-02-2130-recuerdos-bebe",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué no te acuerdas de nada de cuando eras bebé?"
+   ]
+  },
+  {
+   "tipo": "amnesia",
+   "titulo": "",
+   "frases": [
+    "Casi nadie tiene recuerdos de antes de los tres años. Se llama amnesia infantil."
+   ]
+  },
+  {
+   "tipo": "creencia",
+   "titulo": "",
+   "frases": [
+    "Por años se creyó que los bebés simplemente no guardaban recuerdos."
+   ]
+  },
+  {
+   "tipo": "sorpresa",
+   "titulo": "",
+   "frases": [
+    "Pero científicos de Yale escanearon cerebros de bebés… ¡y sí los guardan!"
+   ]
+  },
+  {
+   "tipo": "camino",
+   "titulo": "",
+   "frases": [
+    "Lo que falla es encontrarlos después: el recuerdo podría seguir ahí, pero sin camino para llegar."
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "",
+   "frases": [
+    "Y ojo: casi cuatro de cada diez personas juran recordar algo de cuando eran bebés."
+   ]
+  },
+  {
+   "tipo": "fotos",
+   "titulo": "",
+   "frases": [
+    "Pero probablemente lo construyeron con fotos y con lo que les contó la familia."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tu primer recuerdo es de antes o después de entrar al kínder?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

@@ -1,0 +1,86 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "lentes-empanados",
+  "estado": "listo",
+  "tema": "¿Por qué al destapar los tamales se te empañan los lentes? (los lentes están más fríos que el vapor; al tocar el vidrio frío el vapor se condensa en gotitas diminutas que forman neblina; pasa igual al entrar del frío a un lugar calientito; truco: no tallarlos mojados porque se rayan, esperar a que se calienten y se desempañan solos). Fuentes: USGS (Water condensing on chilled eye glasses), Correio Braziliense (por qué los lentes se empañan al entrar a lugares cerrados), Maldita Ciencia",
+  "fuentes": [
+   "https://www.usgs.gov/media/images/water-condensing-chilled-eye-glasses-can-be-annoying",
+   "https://www.correiobraziliense.com.br/cbradar/o-motivo-de-oculos-embacarem-tao-rapido-ao-entrar-em-ambientes-fechados/",
+   "https://maldita.es/malditaciencia/20210119/evitar-gafas-empanen-mascarilla"
+  ],
+  "tendencia": "Frentes fríos de diciembre y arranque de temporada de tamales/posadas; todo el que usa lentes lo ha vivido",
+  "formato": "¿por qué? cotidiano + truco útil",
+  "categoria": "casa / física / frío",
+  "disparadores": [
+   "eres tú",
+   "truco útil",
+   "lo mexicano"
+  ],
+  "prueba": "normal",
+  "pedido": false,
+  "visual": "Escenario PM.cocina() con luz cálida. Escena 1: protagonista chibi con lentes destapa una vaporera de tamales; sube una nube de vapor y sus lentes se ponen blancos de golpe (cara de 'no veo nada', brazos estirados). Escena 2: acercamiento a los lentes con etiqueta 'frío' (azul) y al vapor con 'calientito' (rojo). Escena 3: zoom al cristal: bolitas de vapor chocan y se vuelven gotitas que se pegan formando neblina; mini inserto del chibi entrando por una puerta desde la calle fría y empañándose igual. Escena 4: el chibi va a tallar los lentes con la playera, aparece una X roja; luego espera con los brazos cruzados y la neblina se desvanece de las orillas al centro. Remate: letreros A 'Me los quito' / B 'Me aguanto empañado'. Pieza nueva reutilizable: PM.lentes(personaje) con opacidad de empañado animable y PM.vaporera (olla de tamales con vapor).",
+  "guion": "herramientas/ejemplos/2026-12-02-1330-lentes-empanados.json",
+  "titulo_yt": "¿Por qué se te EMPAÑAN los lentes? 👓 #shorts",
+  "descripcion_yt": "¿Tú te quitas los lentes o te aguantas empañado? 👇\nTus lentes están más fríos que el vapor de los tamales (o que el aire de un lugar calientito cuando vienes del frío). Al tocar el vidrio, el vapor se vuelve gotitas diminutas: una mini neblina. Truco: no los talles mojados porque se rayan; espera tantito y se desempañan solos.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #lentes #tamales #frio #shorts",
+  "titulo_tt": "Por esto se te EMPAÑAN los lentes 👓",
+  "texto_tt": "Tamales + lentes = neblina 🌫️ Comenta: ¿te quitas los lentes o te aguantas empañado? #datoscuriosos #ciencia #lentes #tamales #frio"
+ },
+ {
+  "hora": "18:00",
+  "slug": "villancico-pegado",
+  "estado": "listo",
+  "serie": "Navidad Cósmica",
+  "episodio": 4,
+  "tema": "Navidad Cósmica ep. 4: ¿Por qué no te puedes sacar un villancico de la cabeza? (gusanos musicales: a casi nueve de cada diez personas se les pega una canción cada semana; el cerebro repite el fragmento incompleto, como un pendiente (efecto Zeigarnik); trucos con estudios: terminar la canción completa o mascar chicle, que ocupa la 'voz interna' (Beaman, Universidad de Reading)). Fuentes: Cleveland Clinic, Scientific American, British Psychological Society",
+  "fuentes": [
+   "https://health.clevelandclinic.org/songs-get-stuck-head",
+   "https://www.scientificamerican.com/article/how-do-you-solve-a-problem-like-an-earworm/",
+   "https://bps.org.uk/research-digest/how-kill-earworm"
+  ],
+  "tendencia": "Temporada navideña: empiezan los villancicos en tiendas y radio; serie Navidad Cósmica (episodio 4, pedido de Iván)",
+  "formato": "¿por qué? cotidiano + truco útil",
+  "categoria": "Navidad / mente",
+  "disparadores": [
+   "eres tú",
+   "truco útil",
+   "lo mexicano"
+  ],
+  "prueba": "normal",
+  "pedido": true,
+  "visual": "SERIE NAVIDAD CÓSMICA: en la primera escena rótulo dorado rotulo('Navidad Cósmica', 'episodio 4', …), nieve ligera con PM.copos() y luces cálidas (PM.navidad si ya existe). Escena 1: protagonista chibi intenta dormir/trabajar y alrededor de su cabeza giran notas musicales en bucle; se tapa los oídos (las notas siguen, vienen de adentro). Escena 2: aparece una multitud de 10 chibis mini; 9 se iluminan con notas sobre la cabeza. Escena 3: dentro de la cabeza (corte tipo burbuja) una cinta con un pedacito de canción da vueltas y vueltas con un letrero 'pendiente'. Escena 4: el chibi canta hasta el final (la cinta llega a 'FIN' y se apaga) y luego masca chicle (mejillas que se mueven, burbuja rosa) y las notas se desvanecen. Remate: letreros A 'Los peces en el río' / B 'Campana sobre campana' con un pececito y una campana dibujados. NO cantar los villancicos: solo mencionar el título. Pieza nueva reutilizable: PM.notas(pos) (notas musicales que orbitan) y PM.burbujaCabeza (corte del pensamiento).",
+  "guion": "herramientas/ejemplos/2026-12-02-1800-villancico-pegado.json",
+  "titulo_yt": "¿Por qué se te PEGA el villancico? 🎄 #shorts",
+  "descripcion_yt": "¿Cuál se te pega más: Los peces en el río o Campana sobre campana? 👇\n🎄 Serie Navidad Cósmica · episodio 4\nSe llaman gusanos musicales: a casi nueve de cada diez personas se les pega una canción cada semana. El cerebro repite el pedacito que quedó sin terminar. Truco con estudios: termina la canción completa o masca chicle.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #navidad #villancicos #cerebro #ciencia #shorts",
+  "titulo_tt": "¿Por qué no te sacas el villancico de la cabeza? 🎄",
+  "texto_tt": "Navidad Cósmica ep. 4: el truco para soltar la canción pegada 🎶 Comenta: ¿cuál se te pega más, Los peces en el río o Campana sobre campana? #datoscuriosos #navidad #villancicos #cerebro #ciencia"
+ },
+ {
+  "hora": "21:30",
+  "slug": "recuerdos-bebe",
+  "estado": "listo",
+  "tema": "¿Por qué no te acuerdas de nada de cuando eras bebé? (amnesia infantil: los primeros recuerdos suelen ser de alrededor de los tres años; un estudio de Yale publicado en Science en 2025 escaneó con resonancia a 26 bebés de 4 meses a 2 años y vio que el hipocampo sí guarda recuerdos, sobre todo después del año: el problema sería recuperarlos después, no formarlos; segundo dato: en una encuesta de 6,641 personas, casi 40% reportó un primer recuerdo de los 2 años o antes, probablemente ficticio, armado con fotos y pláticas familiares (Akhtar, Conway y col., Psychological Science, 2018)). Fuentes: Yale News, NPR, Association for Psychological Science, City University of London",
+  "fuentes": [
+   "https://news.yale.edu/2025/03/20/why-dont-we-remember-being-baby-new-study-provides-clues",
+   "https://www.npr.org/sections/shots-health-news/2025/03/20/nx-s1-5332387/baby-brain-scans-new-clues-infant-memories",
+   "https://www.psychologicalscience.org/news/releases/many-peoples-earliest-memories-may-be-fictional.html",
+   "https://www.citystgeorges.ac.uk/news-and-events/news/2018/07/forty-per-cent-of-people-have-a-fictional-first-memory-says-study"
+  ],
+  "tendencia": "Diciembre: reuniones familiares donde salen las fotos de cuando eras bebé y las historias de la familia; algo que todos se han preguntado",
+  "formato": "¿por qué? + sorpresa a la mitad + segundo mito",
+  "categoria": "mente / memoria",
+  "disparadores": [
+   "eres tú",
+   "sorpresa",
+   "¿ves? te dije"
+  ],
+  "prueba": "largo-40s",
+  "pedido": false,
+  "visual": "LARGO (36–42 s), una acción nueva cada 4–6 s. Escenario PM.cuarto() con luz cálida. Escena 1 (gancho): protagonista chibi adulto mira un álbum de fotos; en la foto un bebé chibi; el chibi se rasca la cabeza con un '?' grande. Escena 2: línea del tiempo de cartulina en el piso (bebé → niño de 3 años); la parte antes de los 3 se ve borrosa/gris; etiqueta 'amnesia infantil'. Escena 3: un bebé chibi con una cajita de recuerdos VACÍA y un letrero tachado 'no guardan nada'. Escena 4 (sorpresa): el bebé entra a un escáner de cartulina tipo dona; en pantalla un cerebro con el hipocampo (forma de caballito de mar) que se ilumina: '¡sí guarda!'. Escena 5: el recuerdo es una esfera de luz dentro de un laberinto; el chibi adulto busca con linterna y el camino se cierra (puerta con candado). Escena 6: aparece una fila de 10 chibis mini, 4 levantan la mano 'yo sí me acuerdo'. Escena 7: uno de ellos arma su 'recuerdo' pegando piezas de fotos y globos de diálogo de la familia, como rompecabezas. Remate: letreros A 'Antes del kínder' / B 'Después del kínder'. Pieza nueva reutilizable: PM.album (álbum de fotos que se hojea) y PM.cerebro con hipocampo resaltable.",
+  "guion": "herramientas/ejemplos/2026-12-02-2130-recuerdos-bebe.json",
+  "titulo_yt": "¿Por qué NO recuerdas cuando eras bebé? 👶 #shorts",
+  "descripcion_yt": "¿Tu primer recuerdo es de antes o después de entrar al kínder? 👇\nSe llama amnesia infantil. Un estudio de Yale escaneó cerebros de bebés y encontró que sí guardan recuerdos: lo que falla es encontrarlos después. Y casi cuatro de cada diez personas juran recordar algo de cuando eran bebés, pero probablemente lo construyeron con fotos y pláticas de la familia.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #cerebro #memoria #bebes #shorts",
+  "titulo_tt": "¿Por qué NO recuerdas cuando eras bebé? 👶",
+  "texto_tt": "Sí guardaste recuerdos… pero se perdió el camino 🧠 Comenta: ¿tu primer recuerdo es de antes o después del kínder? #datoscuriosos #ciencia #cerebro #memoria #bebes"
+ }
+]

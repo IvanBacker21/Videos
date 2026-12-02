@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-02-1800-villancico-pegado",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué no te puedes sacar un villancico de la cabeza?"
+   ]
+  },
+  {
+   "tipo": "comun",
+   "titulo": "",
+   "frases": [
+    "A casi nueve de cada diez personas se les pega una canción cada semana."
+   ]
+  },
+  {
+   "tipo": "pendiente",
+   "titulo": "",
+   "frases": [
+    "Tu cerebro repite el pedacito que quedó sin terminar, como un pendiente."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Truco: termina la canción o masca chicle: mover la boca le gana a la música."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Cuál se te pega más: Los peces en el río o Campana sobre campana?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
