@@ -127,6 +127,7 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 - 1-dic 18:00 (estrella de Belén, Navidad Cósmica ep. 3): `PM.cometa(pos, r, {L, color, coma, colaCol})` cometa con núcleo, coma azulada y cola de 3 capas (`g.brilla(t)` ondula la cola, `g.cola` para alargarla); `PM.jupiter(pos, r)` Júpiter con franjas y Gran Mancha Roja (como PM.saturno); `PM.establo(pos, {s, madera, techo})` nacimiento de cartulina (establo con techo de dos aguas, paja y pesebre con luz cálida `g.brillo(t)`).
 
 - 1-dic 21:30 (fosfenos, lucecitas al tallarte los ojos): `PM.fosfenos(pos, {w, h, velo, n, puntos, fondo})` velo oscuro semitransparente (PlaneGeometry + MeshBasic) con espirales de colores que giran/laten y puntitos que titilan; `g.update(t, k, 'colores'|'puntos')`, `g.destello(k)` estallido blanco (destellos de rayos cósmicos). Sirve a pantalla completa (w 4.2 × h 7.5, z .8) o chiquito en una nube de pensamiento (velo 0).
+- 2-dic 13:30 (lentes empañados con tamales): `PM.lentes(p, {color, r})` lentes redondos de armazón sobre la cara de un chibi (vidrio azulito con brillo, puente y patitas) con `g.empana(k, t)`: neblina blanca (MeshBasic) con gotitas que tapa los ojos en k = 1 y se despeja de las orillas al centro al bajar k. Sirve para vapor, frío, lluvia, cubrebocas o sopa caliente.
 
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).

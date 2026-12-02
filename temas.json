@@ -1516,5 +1516,23 @@
   "titulo": "¿Por qué ves LUCECITAS al tallarte los ojos? 👀 #shorts",
   "prueba": "largo-40s",
   "publicacion": "Buffer: TikTok 2026-12-01 21:30; YouTube 2026-12-01 21:45 (corrido 15 min por el límite de 24 h)"
+ },
+ {
+  "fecha": "2026-12-02",
+  "hora": "13:30",
+  "tema": "¿Por qué al destapar los tamales se te empañan los lentes? (los lentes están más fríos que el vapor; al tocar el vidrio frío el vapor se condensa en gotitas diminutas que forman neblina; pasa igual al entrar del frío a un lugar calientito; truco: no tallarlos mojados porque se rayan, esperar a que se calienten y se desempañan solos). Fuentes: USGS (Water condensing on chilled eye glasses), Correio Braziliense (por qué los lentes se empañan al entrar a lugares cerrados), Maldita Ciencia",
+  "formato": "¿por qué? cotidiano + truco útil",
+  "categoria": "casa / física / frío",
+  "tendencia": "Frentes fríos de diciembre y arranque de temporada de tamales/posadas; todo el que usa lentes lo ha vivido",
+  "disparadores": [
+   "eres tú",
+   "truco útil",
+   "lo mexicano"
+  ],
+  "duracion": 27.8,
+  "mejora": "papel_pm.js: PM.lentes (lentes redondos sobre un chibi que se empañan con g.empana(k): neblina blanca con gotitas que se despeja de las orillas al centro)",
+  "archivo": "shorts/2026-12-02-1330-lentes-empanados.mp4",
+  "titulo": "¿Por qué se te EMPAÑAN los lentes? 👓 #shorts",
+  "prueba": "normal"
  }
 ]
