@@ -2810,5 +2810,33 @@ export function kitPM(P, THREE, group) {
       g.niebla.forEach(n => { n.scale.setScalar(Math.max(.001, .25 + .75 * Math.sqrt(e))); }); mN.opacity = .93 * Math.min(1, e * 1.6);
       mG.opacity = .9 * Math.min(1, e * 1.4) * (k > .2 ? 1 : k / .2); mV.opacity = .28; };
     g.empana(0); return g; }
-  return { lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // PM.notasOrbita(pos, o, padre) (2-dic 18:00): notas musicales de cartulina que DAN VUELTAS en bucle alrededor de una cabeza (canción pegada,
+  //   mareo musical, "no me lo saco de la cabeza"). Las de atrás se ven más chicas y pasan detrás (z negativo). Ponla en la posición de la cabeza (mundo).
+  //   g.update(t, on 0..1, vel): gira (on escala las notas: 0 = desaparecen, sirve para que se desvanezcan). o: {n (5), rx (.55), ry (.16), rz (.5), s, colores}
+  function notasOrbita(pos, o = {}, parent = null) { const g = group(pos, parent), n = o.n ?? 5, cols = o.colores ?? [0x7b5cff, 0xff6b5b, 0x2ec4a6, 0xffc83d, 0x3d9bff];
+    const rx = o.rx ?? .55, ry = o.ry ?? .16, rz = o.rz ?? .5, s0 = o.s ?? 1; g.ns = [];
+    for (let i = 0; i < n; i++) { const q = group([0, 0, 0], g), c = cols[i % cols.length];
+      pz(F.elipse(.09, .07), c, [0, 0, 0], q, { tinta: .012, papel: .03, rot: .3 }); pz(F.rect(.03, .3, .01), c, [.075, .15, .002], q, { tinta: .01, papel: .03 });
+      if (i % 2) pz(F.poly([[.06, .3], [.2, .2], [.2, .14], [.06, .22]]), c, [0, 0, .003], q, { tinta: .01, papel: .03 });
+      else { pz(F.elipse(.09, .07), c, [.26, -.04, 0], q, { tinta: .012, papel: .03, rot: .3 }); pz(F.rect(.03, .3, .01), c, [.335, .11, .002], q, { tinta: .01, papel: .03 });
+        pz(F.poly([[.075, .29], [.35, .25], [.35, .19], [.075, .23]]), c, [0, 0, .003], q, { tinta: .01, papel: .03 }); }
+      q.i = i; g.ns.push(q); }
+    g.update = (t, on = 1, vel = 1.6) => g.ns.forEach(q => { const a = t * vel + q.i / n * Math.PI * 2, fr = Math.sin(a);
+      q.position.set(Math.cos(a) * rx, Math.sin(a * 2 + q.i) * .04 + fr * ry, fr * rz); q.rotation.z = Math.sin(t * 4 + q.i) * .25;
+      const k = Math.max(0, Math.min(1, on)); q.visible = k > .02; q.scale.setScalar(Math.max(.001, s0 * k * (.62 + .38 * (fr + 1) / 2))); });
+    g.update(0); return g; }
+  // PM.burbujaCabeza(pos, o, padre) (2-dic 18:00): BURBUJA DE PENSAMIENTO de cartulina (nube blanca con borde) que sale de una cabeza con 3 bolitas;
+  //   adentro (g.dentro) va lo que piensa / lo que pasa "dentro de la cabeza". o: {w (2.2), h (1.6), cola: [dx, dy] de la nube a la cabeza (-.6, -1.1), color}
+  //   g.abre(k 0..1): primero salen las bolitas (de la cabeza a la nube) y luego la nube con resorte · g.flota(t): se mece tantito.
+  function burbujaCabeza(pos, o = {}, parent = null) { const g = group(pos, parent), W = o.w ?? 2.2, H = o.h ?? 1.6, col = o.color ?? 0xffffff, [cx, cy] = o.cola ?? [-.6, -1.1];
+    const nube = g.nube = group([0, 0, 0], g), pts = [];
+    for (let i = 0; i < 28; i++) { const a = i / 28 * Math.PI * 2, b = 1 + .085 * Math.cos(a * 9); pts.push([Math.cos(a) * W / 2 * b, Math.sin(a) * H / 2 * b]); }
+    pz(blob(pts), col, [0, 0, 0], nube, { tinta: .02, papel: .07 }); det(F.arco(Math.min(W, H) * .36, .035, 1.95, 2.6), 0xe3f2ff, [-W * .12, H * .05, .016], nube);
+    g.dentro = group([0, 0, .03], nube);
+    const ex = cx * .3, ey = -H / 2 * .88; g.bolitas = [[.18, .05], [.48, .072], [.78, .1]].map(([u, r]) => pz(F.circ(r), col, [cx + (ex - cx) * u, cy + (ey - cy) * u, 0], g, { tinta: .014, papel: .05 }));
+    g.abre = k => { k = Math.max(0, Math.min(1, k)); g.bolitas.forEach((b, i) => b.scale.setScalar(Math.max(.001, Math.min(1, k * 4 - i * .7))));
+      const kn = Math.max(0, Math.min(1, (k - .35) / .65)), sp = 1 + Math.sin(kn * Math.PI * 1.5) * (1 - kn) * .25; nube.scale.setScalar(Math.max(.001, kn * sp)); nube.visible = kn > .01; };
+    g.flota = t => { nube.rotation.z = Math.sin(t * 1.3) * .02; nube.position.y = Math.sin(t * 1.7) * .03; };
+    g.abre(1); return g; }
+  return { notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }

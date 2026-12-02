@@ -1535,5 +1535,23 @@
   "titulo": "¿Por qué se te EMPAÑAN los lentes? 👓 #shorts",
   "prueba": "normal",
   "publicacion": "Buffer: TikTok 2026-12-02 13:30; YouTube 2026-12-02 13:50 (corrido 20 min por el límite de 24 h)"
+ },
+ {
+  "fecha": "2026-12-02",
+  "hora": "18:00",
+  "tema": "Navidad Cósmica ep. 4: ¿Por qué no te puedes sacar un villancico de la cabeza? (gusanos musicales: a casi nueve de cada diez personas se les pega una canción cada semana; el cerebro repite el fragmento incompleto, como un pendiente (efecto Zeigarnik); trucos con estudios: terminar la canción completa o mascar chicle, que ocupa la 'voz interna' (Beaman, Universidad de Reading)). Fuentes: Cleveland Clinic, Scientific American, British Psychological Society",
+  "formato": "¿por qué? cotidiano + truco útil",
+  "categoria": "Navidad / mente",
+  "tendencia": "Temporada navideña: empiezan los villancicos en tiendas y radio; serie Navidad Cósmica (episodio 4, pedido de Iván)",
+  "disparadores": [
+   "eres tú",
+   "truco útil",
+   "lo mexicano"
+  ],
+  "duracion": 28.2,
+  "mejora": "papel_pm.js: PM.notasOrbita (notas que giran en bucle alrededor de la cabeza) y PM.burbujaCabeza (burbuja de pensamiento con g.dentro y g.abre)",
+  "archivo": "shorts/2026-12-02-1800-villancico-pegado.mp4",
+  "titulo": "¿Por qué se te PEGA el villancico? 🎄 #shorts",
+  "prueba": "normal"
  }
 ]
