@@ -1592,5 +1592,23 @@
   "titulo": "¿Por qué la herida da COMEZÓN al sanar? 🩹 #shorts",
   "prueba": "normal",
   "publicacion": "Buffer: TikTok 2026-12-03 13:30; YouTube por Metricool 2026-12-03 13:30 (id 452884927; Buffer sin cupo)"
+ },
+ {
+  "fecha": "2026-12-03",
+  "hora": "18:00",
+  "tema": "Navidad Cósmica ep. 5: La nochebuena es mexicana (y lo rojo no son pétalos) (Euphorbia pulcherrima, originaria de México; los mexicas la llamaban cuetlaxóchitl; Joel R. Poinsett la llevó a Estados Unidos en el siglo XIX y de ahí el nombre poinsettia; lo rojo son brácteas, hojas modificadas que se pintan cuando las noches se alargan (fotoperiodo de días cortos); la flor verdadera son los ciatios, los botoncitos amarillos del centro). Fuentes: Gaceta UNAM, UNAM Global, Gobierno de México (SADER/SNICS), México Desconocido",
+  "formato": "orgullo mexicano + mito",
+  "categoria": "Navidad / plantas",
+  "tendencia": "Temporada navideña: las nochebuenas llegan a casas, mercados y viveros; serie Navidad Cósmica (episodio 5, pedido de Iván)",
+  "disparadores": [
+   "lo mexicano",
+   "¿ves? te dije",
+   "sorpresa"
+  ],
+  "duracion": 27.2,
+  "mejora": "papel_pm.js: PM.nochebuena (nochebuena de cartulina con brácteas con nervaduras, ciatios amarillos, maceta; g.rojo(k) verde→rojo por tono, g.seca(k))",
+  "archivo": "shorts/2026-12-03-1800-nochebuena-mexicana.mp4",
+  "titulo": "¿La nochebuena es MEXICANA? 🎄 #shorts",
+  "prueba": "normal"
  }
 ]

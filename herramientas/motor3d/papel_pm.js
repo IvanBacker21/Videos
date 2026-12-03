@@ -2896,5 +2896,47 @@ export function kitPM(P, THREE, group) {
     g.update = (t, k = 1) => { g.visible = k > .02; ls.forEach((l, i) => { const p = .5 + .5 * Math.sin(t * 11 + l.f);
       l.scale.setScalar(Math.max(.001, k * (.75 + .35 * p))); l.rotation.z = l.a + Math.sin(t * 17 + l.f) * .12; }); };
     g.traverse(m => { if (m.isMesh) m.castShadow = false; }); g.update(0, 0); return g; }
-  return { curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // ================= NOCHEBUENA (3-dic 18:00) =================
+  // PM.nochebuena(pos, o, padre): planta de nochebuena de cartulina. Brácteas (hojas modificadas, CON nervaduras) alrededor de los ciatios
+  //   (botoncitos amarillos = la flor de verdad) y hojas verdes abajo; maceta de barro opcional.
+  //   g.rojo(k 0..1): las brácteas pasan de verde a rojo · g.seca(k 0..1): se agacha y se pone café · g.mece(t) · g.copa (grupo de la planta)
+  //   g.centro (botoncitos, para lupa) · g.nervios(k) resalta las nervaduras (0..1). o: {s (1), maceta:true, rojo (1), colMaceta (0xc4683a)}
+  function nochebuena(pos, o = {}, parent = null) { const g = group(pos, parent); g.scale.setScalar(o.s ?? 1);
+    const ROJO = 0xe8283c, VERDE = 0x46b35c, SECA = 0xa8743c, HV = 0x2f8f4a, mac = o.maceta !== false, y0 = mac ? .95 : 0;
+    const hoja = (L, W) => blob([[0, 0], [W * .5, L * .22], [W * .55, L * .5], [W * .32, L * .78], [0, L], [-W * .32, L * .78], [-W * .55, L * .5], [-W * .5, L * .22]]);
+    const propio = (gr, c) => { const m = gr.children[0]; m.material = m.material.clone(); m.material.color.setHex(c); return m.material; };
+    if (mac) { const mc = o.colMaceta ?? 0xc4683a; const ma = group([0, 0, 0], g);
+      pz(F.poly([[-.36, .5], [.36, .5], [.27, 0], [-.27, 0]]), mc, [0, 0, 0], ma, { tinta: .016, papel: .06 });
+      pz(F.rect(.84, .14, .02), osc(mc, 1.12), [0, .52, .02], ma, { tinta: .014, papel: false });
+      det(F.rect(.5, .03, .004), osc(mc, .8), [0, .22, .02], ma);
+      pz(F.rect(.06, .45, .02), HV, [0, .72, -.06], g, { tinta: .01, papel: false }); }
+    const copa = g.copa = group([0, y0, .02], g);
+    const verdes = [], brac = [], nerv = [];
+    for (let i = 0; i < 5; i++) { const a = group([0, 0, -.05], copa); a.rotation.z = i / 5 * Math.PI * 2 + .6; a.r0 = a.rotation.z;
+      verdes.push(propio(pz(hoja(.6, .34), HV, [0, .05, 0], a, { tinta: .012, papel: .04 }), HV)); a.capa = 0; brac.push(a); }
+    const capa = (n, L, W, z, off, cap) => { for (let i = 0; i < n; i++) { const a = group([0, 0, z], copa); a.rotation.z = i / n * Math.PI * 2 + off; a.r0 = a.rotation.z; a.capa = cap;
+      a.mat = propio(pz(hoja(L, W), ROJO, [0, .02, 0], a, { tinta: .012, papel: .04 }), ROJO);
+      const v = group([0, .02, .014], a); v.mats = [];
+      v.mats.push(propio(det(F.rect(.016, L * .78, .004), 0xb0142a, [0, L * .44, 0], v), 0xb0142a));
+      for (const [y, s] of [[.32, 1], [.32, -1], [.55, 1], [.55, -1]]) { const d = det(F.rect(.012, W * .36, .004), 0xb0142a, [s * W * .13, L * y, 0], v, -s * .9); v.mats.push(propio(d, 0xb0142a)); }
+      a.v = v; nerv.push(v); brac.push(a); } };
+    capa(7, .52, .3, .02, 0, 1); capa(5, .36, .24, .06, .63, 2);
+    const ce = g.centro = group([0, 0, .1], copa); const yel = [];
+    for (const [x, y] of [[0, 0], [.07, .05], [-.07, .04], [.05, -.07], [-.06, -.06], [.0, .09]]) { const b = group([x, y, 0], ce);
+      pz(F.circ(.05), 0x7cc043, [0, 0, 0], b, { tinta: .01, papel: .02 }); yel.push(propio(det(F.circ(.032), 0xffd23f, [0, .006, .014], b), 0xffd23f)); det(F.circ(.012), 0xff9f1c, [0, .01, .02], b); }
+    let kr = o.rojo ?? 1, ks = 0;
+    // verde → amarillo → naranja → rojo (por el tono, sin pasar por café)
+    const hsl = (a, b, k) => { const A = {}, B = {}; new THREE.Color(a).getHSL(A); new THREE.Color(b).getHSL(B); let hb = B.h; if (hb > A.h) hb -= 1;
+      const h = A.h + (hb - A.h) * k; return new THREE.Color().setHSL((h + 1) % 1, A.s + (B.s - A.s) * k, A.l + (B.l - A.l) * k).getHex(); };
+    const pinta = () => { const c = hsl(VERDE, ROJO, kr), cv = hsl(0x2a7a40, 0xb0142a, kr);
+      brac.forEach(a => { if (a.mat) a.mat.color.setHex(mez(c, SECA, ks)); if (a.v) a.v.mats.forEach(m => m.color.setHex(mez(cv, 0x6e4a26, ks))); });
+      verdes.forEach(m => m.color.setHex(mez(HV, SECA, ks))); yel.forEach(m => m.color.setHex(mez(0xffd23f, 0xc9a25a, ks))); };
+    g.rojo = k => { kr = Math.max(0, Math.min(1, k)); pinta(); };
+    g.seca = k => { ks = Math.max(0, Math.min(1, k)); pinta();
+      brac.forEach(a => { const s = Math.sin(a.r0); a.rotation.z = a.r0 + ks * .55 * (Math.cos(a.r0) > 0 ? -1 : 1) * (1 - Math.abs(Math.sin(a.r0)) * .3); a.scale.set(1, 1 - ks * .25, 1); });
+      copa.position.y = y0 - ks * .12; copa.rotation.z = ks * .25; };
+    g.nervios = k => nerv.forEach(v => v.scale.set(1 + k * .6, 1, 1));
+    g.mece = t => { copa.rotation.z = ks * .25 + Math.sin(t * 2.1) * .04; };
+    pinta(); return g; }
+  return { nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }
