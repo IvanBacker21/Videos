@@ -1573,5 +1573,23 @@
   "titulo": "¿Por qué NO recuerdas cuando eras bebé? 👶 #shorts",
   "prueba": "largo-40s",
   "publicacion": "Buffer: TikTok 2026-12-02 21:30; YouTube 2026-12-02 21:50 (corrido 20 min por el límite de 24 h)"
+ },
+ {
+  "fecha": "2026-12-03",
+  "hora": "13:30",
+  "tema": "¿Por qué la herida te da comezón cuando ya se está curando? (al sanar, las células del sistema inmune (mastocitos) sueltan histamina, que ayuda a la reparación y además activa los nervios de la comezón; los nervios de la piel se regeneran y al reconectarse mandan señales revueltas; la piel nueva se estira y la costra se seca; truco: no rascar (arrancar la costra retrasa la curación y puede dejar cicatriz), mejor algo frío, humectar o dar palmaditas). Fuentes: Healthline, HMP Wounds, Scientific American",
+  "formato": "¿por qué? cotidiano + truco útil",
+  "categoria": "cuerpo / salud",
+  "tendencia": "Algo que todos han vivido (raspones, cortadas, tatuajes); diciembre con más cocina y prisas = más cortaditas",
+  "disparadores": [
+   "eres tú",
+   "truco útil",
+   "sorpresa"
+  ],
+  "duracion": 28.1,
+  "mejora": "papel_pm.js: PM.curita (curita de cartulina para brazos/rodillas) y PM.comezon (rayitas rojas en zigzag que tiemblan alrededor de un punto: piel que pica)",
+  "archivo": "shorts/2026-12-03-1330-herida-comezon.mp4",
+  "titulo": "¿Por qué la herida da COMEZÓN al sanar? 🩹 #shorts",
+  "prueba": "normal"
  }
 ]

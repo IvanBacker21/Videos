@@ -2,7 +2,7 @@
  {
   "hora": "13:30",
   "slug": "herida-comezon",
-  "estado": "listo",
+  "estado": "producido",
   "tema": "¿Por qué la herida te da comezón cuando ya se está curando? (al sanar, las células del sistema inmune (mastocitos) sueltan histamina, que ayuda a la reparación y además activa los nervios de la comezón; los nervios de la piel se regeneran y al reconectarse mandan señales revueltas; la piel nueva se estira y la costra se seca; truco: no rascar (arrancar la costra retrasa la curación y puede dejar cicatriz), mejor algo frío, humectar o dar palmaditas). Fuentes: Healthline, HMP Wounds, Scientific American",
   "fuentes": [
    "https://healthline.com/health/why-do-scabs-itch",
