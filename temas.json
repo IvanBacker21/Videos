@@ -1554,5 +1554,23 @@
   "titulo": "¿Por qué se te PEGA el villancico? 🎄 #shorts",
   "prueba": "normal",
   "publicacion": "Buffer: TikTok 2026-12-02 18:00; YouTube SIN CUPO en Buffer (código 3): MP4 y textos enviados a Iván para subirlo a mano a las 18:00"
+ },
+ {
+  "fecha": "2026-12-02",
+  "hora": "21:30",
+  "tema": "¿Por qué no te acuerdas de nada de cuando eras bebé? (amnesia infantil: los primeros recuerdos suelen ser de alrededor de los tres años; un estudio de Yale publicado en Science en 2025 escaneó con resonancia a 26 bebés de 4 meses a 2 años y vio que el hipocampo sí guarda recuerdos, sobre todo después del año: el problema sería recuperarlos después, no formarlos; segundo dato: en una encuesta de 6,641 personas, casi 40% reportó un primer recuerdo de los 2 años o antes, probablemente ficticio, armado con fotos y pláticas familiares (Akhtar, Conway y col., Psychological Science, 2018)). Fuentes: Yale News, NPR, Association for Psychological Science, City University of London",
+  "formato": "¿por qué? + sorpresa a la mitad + segundo mito",
+  "categoria": "mente / memoria",
+  "tendencia": "Diciembre: reuniones familiares donde salen las fotos de cuando eras bebé y las historias de la familia; algo que todos se han preguntado",
+  "disparadores": [
+   "eres tú",
+   "sorpresa",
+   "¿ves? te dije"
+  ],
+  "duracion": 43.5,
+  "mejora": "papel_pm.js: PM.bebe (bebé chibi con mameluco, rulito y chupón), PM.album (álbum de fotos que se hojea) y PM.hipocampo (caballito que se ilumina sobre PM.cerebro)",
+  "archivo": "shorts/2026-12-02-2130-recuerdos-bebe.mp4",
+  "titulo": "¿Por qué NO recuerdas cuando eras bebé? 👶 #shorts",
+  "prueba": "largo-40s"
  }
 ]

@@ -2838,5 +2838,44 @@ export function kitPM(P, THREE, group) {
       const kn = Math.max(0, Math.min(1, (k - .35) / .65)), sp = 1 + Math.sin(kn * Math.PI * 1.5) * (1 - kn) * .25; nube.scale.setScalar(Math.max(.001, kn * sp)); nube.visible = kn > .01; };
     g.flota = t => { nube.rotation.z = Math.sin(t * 1.3) * .02; nube.position.y = Math.sin(t * 1.7) * .03; };
     g.abre(1); return g; }
-  return { notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+
+  // ---- 2-dic 21:30 (¿por qué no recuerdas cuando eras bebé?) ----
+  // PM.bebe(pos, o): bebé chibi (chibi chiquito con mameluco pastel, pañal blanco, piecitos descalzos, cabeza un poco más grande y RULITO arriba).
+  //   o: {escala (.5), ropa (rosa pastel), colPelo, boca, mira, chupon: true → chupón en la boca (g.chupon)}. Regresa el chibi (brazos, head, boca, parpadeo igual).
+  function bebe(pos, o = {}) { const ropa = o.ropa ?? 0xffc4d8;
+    const g = chibi(pos, { escala: o.escala ?? .5, ropa, pantalon: 0xffffff, tenis: o.piel ?? 0xe8b48c, colPelo: o.colPelo ?? 0x8a5a32, boca: o.boca ?? 'feliz', mira: o.mira ?? 0, inclina: o.inclina ?? .06 });
+    g.head.scale.setScalar(1.16); g.head.position.y -= .06;
+    linea([[-.02, .5], [.05, .64], [.15, .66], [.2, .58], [.13, .53], [.08, .58]], .045, o.colPelo ?? 0x8a5a32, g.head, .03);   // rulito
+    for (const sx of [-1, 1]) det(F.circ(.075), 0xff9eb5, [sx * .3, -.1, .034], g.head);                                     // chapitas
+    if (o.chupon) { const c = g.chupon = group([0, -.2, .05], g.head); pz(F.elipse(.13, .08), 0x7fd1ff, [0, 0, 0], c, { tinta: .01, papel: .03 });
+      pz(F.arco(.07, .03, Math.PI * .1, Math.PI * .9), 0x7fd1ff, [0, .0, -.01], c, { tinta: .008, papel: false }).rotation.z = Math.PI; det(F.circ(.035), 0xffffff, [0, 0, .016], c); }
+    return g; }
+  // PM.album(pos, o, padre): ÁLBUM DE FOTOS abierto de cartulina (pastas cafés, dos páginas crema con una foto en cada una y esquineros).
+  //   g.fotos = [izq, der]: grupos en el centro de cada foto (mete ahí lo que sale en la foto; fondo azul claro ya puesto).
+  //   g.hojea(k 0..1): una hoja da la vuelta de derecha a izquierda (para "hojear"). o: {w (1.5 abierto), h (1.0), color (pastas), fondo (de las fotos)}
+  function album(pos, o = {}, parent = null) { const g = group(pos, parent), W = o.w ?? 1.5, H = o.h ?? 1.0, col = o.color ?? 0x9a5b34, pw = W / 2 - .06;
+    pz(F.rect(W + .1, H + .1, .06), col, [0, 0, 0], g, { tinta: .018, papel: .06 });
+    const foto = (x, par, z) => { const f = group([x, .04, z], par); pz(F.rect(pw * .78, H * .7, .02), 0xffffff, [0, 0, 0], f, { tinta: .012, papel: .04 });
+      pz(F.rect(pw * .66, H * .54, .01), o.fondo ?? 0xbfe3f5, [0, .03, .012], f, { tinta: false, papel: false });
+      for (const [sx, sy] of [[-1, 1], [1, 1], [-1, -1], [1, -1]]) det(F.poly([[0, 0], [-sx * .09, 0], [0, -sy * .09]]), 0x2b2f4a, [sx * pw * .39, sy * H * .35, .02], f);
+      const d = group([0, .03, .03], f); return d; };
+    g.fotos = [-1, 1].map(sx => { pz(F.rect(pw, H - .02, .02), 0xfff6e0, [sx * (pw / 2 + .02), 0, .03], g, { tinta: .012, papel: .04 }); return foto(sx * (pw / 2 + .02), g, .05); });
+    det(F.rect(.03, H - .04, .01), osc(0xfff6e0, .8), [0, 0, .06], g);                                                            // lomo
+    g.hoja = group([0, 0, .09], g); const hp = group([pw / 2 + .02, 0, 0], g.hoja); pz(F.rect(pw, H - .02, .02), 0xfff3d6, [0, 0, 0], hp, { tinta: .012, papel: .04 });
+    det(F.rect(pw * .7, H * .62, .01), 0xffffff, [0, .03, .014], hp);
+    g.hojea = k => { k = Math.max(0, Math.min(1, k)); g.hoja.rotation.y = -Math.PI * k; g.hoja.visible = k > .01 && k < .99; g.hoja.position.z = .09 + Math.sin(k * Math.PI) * .25; };
+    g.hojea(0); return g; }
+  // PM.hipocampo(pos, s, padre): HIPOCAMPO de cartulina (curvita en forma de caballito de mar, la parte del cerebro que guarda recuerdos),
+  //   para poner encima de PM.cerebro. g.brilla(k 0..1, t): de rosa oscuro a amarillo con halo y rayitos que laten.
+  function hipocampo(pos, s = 1, parent = null) { const g = group(pos, parent); g.scale.setScalar(s);
+    const pts = [[-.05, .3], [.08, .26], [.12, .14], [.06, .02], [.0, -.1], [.04, -.22], [.14, -.26], [.17, -.18], [.1, -.15]];
+    g.halo = det(F.circ(.36), 0xfff2a8, [.04, .02, -.01], g); g.halo.children[0].material = g.halo.children[0].material.clone(); g.halo.children[0].material.transparent = true;
+    g.off = pz(tubo(pts, .11, .05), 0xc95b7e, [0, 0, 0], g, { tinta: .012, papel: .03 }); g.on = pz(tubo(pts, .11, .05), 0xffd23d, [0, 0, .004], g, { tinta: .012, papel: .03 });
+    pz(F.poly([[-.05, .3], [-.12, .4], [.02, .36]]), 0xc95b7e, [0, 0, 0], g.off, { tinta: .008, papel: false });   // hocico del caballito
+    det(F.circ(.022), 0x2b2f4a, [.02, .27, .02], g);                                                                     // ojito
+    g.rayos = group([.04, .02, -.005], g); for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2; det(F.rect(.035, .1, .01), 0xffc83d, [Math.cos(a) * .44, Math.sin(a) * .44, 0], g.rayos, a - Math.PI / 2); }
+    g.brilla = (k, t = 0) => { k = Math.max(0, Math.min(1, k)); g.on.visible = k > .5; g.off.visible = k <= .5; g.rayos.visible = k > .5; g.halo.visible = k > .05;
+      g.halo.children[0].material.opacity = .65 * k; g.halo.scale.setScalar(.7 + .3 * k + .06 * Math.sin(t * 8)); g.rayos.scale.setScalar(.85 + .15 * Math.abs(Math.sin(t * 6))); };
+    g.brilla(0); return g; }
+  return { bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }
