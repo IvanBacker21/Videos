@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-03-1330-herida-comezon",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué la herida te da comezón cuando ya se está curando?"
+   ]
+  },
+  {
+   "tipo": "histamina",
+   "titulo": "",
+   "frases": [
+    "Es buena señal: tu cuerpo suelta histamina para reparar, y esa misma sustancia da comezón."
+   ]
+  },
+  {
+   "tipo": "nervios",
+   "titulo": "",
+   "frases": [
+    "Y los nerviecitos de la piel se están reconectando y mandan señales revueltas."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Truco: no te rasques; ponle algo frío o dale palmaditas."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Qué te da más comezón al sanar: un raspón o una cortada?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

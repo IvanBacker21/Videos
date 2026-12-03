@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-03-1800-nochebuena-mexicana",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "La flor de Navidad que adorna medio mundo nació en México."
+   ]
+  },
+  {
+   "tipo": "nombre",
+   "titulo": "",
+   "frases": [
+    "Los mexicas la llamaban cuetlaxóchitl; en otros países le dicen poinsettia."
+   ]
+  },
+  {
+   "tipo": "hojas",
+   "titulo": "",
+   "frases": [
+    "Y lo rojo no son pétalos: son hojas que se pintan cuando las noches se hacen largas."
+   ]
+  },
+  {
+   "tipo": "flor",
+   "titulo": "",
+   "frases": [
+    "La flor de verdad es el botoncito amarillo del centro."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tu nochebuena llega viva a enero o se te seca antes?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

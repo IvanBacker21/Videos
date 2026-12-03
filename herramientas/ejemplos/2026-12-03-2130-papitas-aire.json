@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-03-2130-papitas-aire",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué tu bolsa de papitas viene medio llena de aire?"
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "",
+   "frases": [
+    "Parece que te venden aire, pero no es cualquier aire: casi siempre es nitrógeno."
+   ]
+  },
+  {
+   "tipo": "rancio",
+   "titulo": "",
+   "frases": [
+    "El oxígeno vuelve rancio el aceite de las papas; el nitrógeno no, y las deja crujientes."
+   ]
+  },
+  {
+   "tipo": "colchon",
+   "titulo": "",
+   "frases": [
+    "Además funciona como colchón: sin él, llegarían hechas migajas."
+   ]
+  },
+  {
+   "tipo": "sorpresa",
+   "titulo": "",
+   "frases": [
+    "Y lo más chistoso: el aire que respiras ya es casi todo nitrógeno, como ocho de cada diez partes."
+   ]
+  },
+  {
+   "tipo": "globo",
+   "titulo": "",
+   "frases": [
+    "En la sierra o en un avión la bolsa se infla como globo: allá arriba el aire empuja menos."
+   ]
+  },
+  {
+   "tipo": "gramos",
+   "titulo": "",
+   "frases": [
+    "Ojo: el paquete promete gramos, no qué tan llena viene."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú cierras la bolsa con pinza o te la acabas de una?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

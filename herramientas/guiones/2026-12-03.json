@@ -1,0 +1,89 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "herida-comezon",
+  "estado": "listo",
+  "tema": "¿Por qué la herida te da comezón cuando ya se está curando? (al sanar, las células del sistema inmune (mastocitos) sueltan histamina, que ayuda a la reparación y además activa los nervios de la comezón; los nervios de la piel se regeneran y al reconectarse mandan señales revueltas; la piel nueva se estira y la costra se seca; truco: no rascar (arrancar la costra retrasa la curación y puede dejar cicatriz), mejor algo frío, humectar o dar palmaditas). Fuentes: Healthline, HMP Wounds, Scientific American",
+  "fuentes": [
+   "https://healthline.com/health/why-do-scabs-itch",
+   "https://www.hmpgloballearningnetwork.com/site/wounds/article/why-do-wounds-itch",
+   "https://www.scientificamerican.com/article/why-we-itch/"
+  ],
+  "tendencia": "Algo que todos han vivido (raspones, cortadas, tatuajes); diciembre con más cocina y prisas = más cortaditas",
+  "formato": "¿por qué? cotidiano + truco útil",
+  "categoria": "cuerpo / salud",
+  "disparadores": [
+   "eres tú",
+   "truco útil",
+   "sorpresa"
+  ],
+  "prueba": "normal",
+  "pedido": false,
+  "guion": "herramientas/ejemplos/2026-12-03-1330-herida-comezon.json",
+  "visual": "Escenario PM.casa() (sala) con luz de día. Escena 1: protagonista chibi con una curita en el brazo se rasca con cara de desesperación; aparecen rayitas de 'comezón' alrededor. Escena 2: corte tipo lupa a la piel: bolitas (mastocitos) sueltan chispitas amarillas con etiqueta 'histamina' que reparan la piel con mini cintas adhesivas y a la vez hacen cosquillas (rayitas). Escena 3: cables de nervios de cartulina se reconectan como enchufes y sueltan chispazos de colores desordenados. Escena 4: el chibi detiene su mano (✋ tache sobre 'rascar'), pone un hielito envuelto en tela y da palmaditas; las rayitas desaparecen. Remate: letreros A 'raspón' (rodilla raspada) / B 'cortada' (dedo con curita) con pop. Pieza nueva reutilizable: PM.lupaPiel() (corte de capas de piel) y PM.curita().",
+  "titulo_yt": "¿Por qué la herida da COMEZÓN al sanar? 🩹 #shorts",
+  "descripcion_yt": "¿Qué te da más comezón al sanar: un raspón o una cortada? 👇\nLa comezón es buena señal: el cuerpo suelta histamina para reparar la piel y los nervios se reconectan. Truco: no te rasques, ponle algo frío o dale palmaditas.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #cuerpohumano #ciencia #salud #shorts",
+  "titulo_tt": "¿Por qué la herida te da comezón al sanar? 🩹",
+  "texto_tt": "La comezón es buena señal (y el truco para no rascarte) 🩹 Comenta: ¿qué te da más comezón al sanar, un raspón o una cortada? #datoscuriosos #cuerpohumano #ciencia #salud"
+ },
+ {
+  "hora": "18:00",
+  "slug": "nochebuena-mexicana",
+  "estado": "listo",
+  "serie": "Navidad Cósmica",
+  "episodio": 5,
+  "tema": "Navidad Cósmica ep. 5: La nochebuena es mexicana (y lo rojo no son pétalos) (Euphorbia pulcherrima, originaria de México; los mexicas la llamaban cuetlaxóchitl; Joel R. Poinsett la llevó a Estados Unidos en el siglo XIX y de ahí el nombre poinsettia; lo rojo son brácteas, hojas modificadas que se pintan cuando las noches se alargan (fotoperiodo de días cortos); la flor verdadera son los ciatios, los botoncitos amarillos del centro). Fuentes: Gaceta UNAM, UNAM Global, Gobierno de México (SADER/SNICS), México Desconocido",
+  "fuentes": [
+   "https://www.gaceta.unam.mx/nochebuena-la-flor-que-mexico-le-regalo-a-la-navidad/",
+   "https://unamglobal.unam.mx/global_revista/la-nochebuena-orgullo-mexicano-y-un-emblema-navideno-mundial/",
+   "https://www.gob.mx/cms/uploads/attachment/file/398329/MGDVNochebuena.pdf",
+   "https://www.mexicodesconocido.com.mx/origen-de-la-nochebuena.html"
+  ],
+  "tendencia": "Temporada navideña: las nochebuenas llegan a casas, mercados y viveros; serie Navidad Cósmica (episodio 5, pedido de Iván)",
+  "formato": "orgullo mexicano + mito",
+  "categoria": "Navidad / plantas",
+  "disparadores": [
+   "lo mexicano",
+   "¿ves? te dije",
+   "sorpresa"
+  ],
+  "prueba": "normal",
+  "pedido": true,
+  "guion": "herramientas/ejemplos/2026-12-03-1800-nochebuena-mexicana.json",
+  "visual": "SERIE NAVIDAD CÓSMICA: en la primera escena rótulo dorado rotulo('Navidad Cósmica', 'episodio 5', …), nieve ligera con PM.copos() y luces cálidas (PM.navidad si existe). Escena 1: globo terráqueo de cartulina gira y se detiene en México; brota una nochebuena roja gigante y aparecen mini nochebuenas en otros países. Escena 2: letrero de papel amate 'cuetlaxóchitl' junto a un chibi con penacho sencillo; luego otro letrero 'poinsettia' (sin rostros de personas reales). Escena 3: acercamiento: las 'hojas' rojas tienen nervaduras de hoja y una flecha 'son HOJAS'; fondo pasa de día a noche larga (luna, reloj) y las hojas verdes se pintan de rojo. Escena 4: lupa sobre los botoncitos amarillos del centro con letrero 'la flor de verdad'. Remate: letreros A 'viva en enero' (nochebuena feliz, calendario enero) / B 'se secó' (nochebuena chuecona) con pop. Pieza nueva reutilizable: PM.nochebuena(pos, rojo) con brácteas que cambian de color.",
+  "titulo_yt": "¿La nochebuena es MEXICANA? 🎄 #shorts",
+  "descripcion_yt": "¿Tu nochebuena llega viva a enero o se te seca antes? 👇\n🎄 Serie Navidad Cósmica · episodio 5\nLa flor de nochebuena nació en México: los mexicas la llamaban cuetlaxóchitl. Lo rojo no son pétalos, son hojas (brácteas) que se pintan cuando las noches se alargan; la flor de verdad es el botoncito amarillo del centro.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #navidad #nochebuena #mexico #ciencia #shorts",
+  "titulo_tt": "La flor de Navidad es mexicana 🎄🇲🇽",
+  "texto_tt": "Navidad Cósmica ep. 5: lo rojo de la nochebuena NO son pétalos 🌺 Comenta: ¿tu nochebuena llega viva a enero o se te seca antes? #datoscuriosos #navidad #nochebuena #mexico #ciencia"
+ },
+ {
+  "hora": "21:30",
+  "slug": "papitas-aire",
+  "estado": "listo",
+  "tema": "¿Por qué tu bolsa de papitas viene medio llena de aire? (no es aire común: las bolsas se llenan con nitrógeno; el oxígeno oxida el aceite y las papas se ponen rancias, el nitrógeno es inerte y las mantiene crujientes; además el gas hace de colchón para que no lleguen hechas migajas; sorpresa: el aire que respiras ya es cerca de 78 % nitrógeno (como ocho de cada diez partes); segundo dato: en lugares altos o en un avión la bolsa se infla porque la presión del aire afuera es menor; ojo: el contenido neto se declara en gramos, no por qué tan llena va la bolsa). Fuentes: Mental Floss, IFLScience, NBC, Mashed, Science Sparks",
+  "fuentes": [
+   "https://www.mentalfloss.com/article/51993/why-are-potato-chip-bags-always-half-empty",
+   "https://www.iflscience.com/why-is-there-so-much-air-in-potato-chip-packets-77360",
+   "https://www.nbclosangeles.com/news/national-international/chips-and-air-why-your-favorite-snacks-are-always-half-full/3106832/",
+   "https://mashed.com/790750/if-you-live-in-a-high-altitude-area-heres-why-your-chip-bags-look-inflated",
+   "https://www.science-sparks.com/why-do-crisp-packets-puff-up-at-high-altitude-the-science-explained/"
+  ],
+  "tendencia": "Diciembre de posadas, botanas y viajes por carretera/avión en vacaciones; mito clásico de 'te venden puro aire'",
+  "formato": "mito + sorpresa a la mitad + segundo dato + truco",
+  "categoria": "comida / física",
+  "disparadores": [
+   "¿ves? te dije",
+   "sorpresa",
+   "eres tú",
+   "truco útil"
+  ],
+  "prueba": "largo-40s",
+  "pedido": false,
+  "guion": "herramientas/ejemplos/2026-12-03-2130-papitas-aire.json",
+  "visual": "Escenario PM.cocina() o tiendita de esquina. Acción nueva cada 4–6 s. Escena 1 (0–4 s): chibi abre una bolsa de papitas enorme, mete la mano y saca solo tres papitas; cara de indignación. Escena 2: la bolsa se vuelve transparente: adentro flotan bolitas azules con 'N' (nitrógeno) y un letrero tachado 'aire'. Escena 3: duelo: bolita roja 'O' (oxígeno) intenta entrar y pone una papa verde-gris con olor 'rancio'; las bolitas 'N' la sacan a empujones y las papas brillan 'crunch'. Escena 4: la bolsa cae de una repisa y rebota como colchón; al lado una bolsa sin gas queda aplastada con migajas. Escena 5 (sorpresa): zoom al aire de la cocina: casi todas las bolitas que flotan alrededor del chibi también son 'N' (8 de 10 azules); el chibi respira y se sorprende. Escena 6: el chibi va en carretera subiendo la sierra / en ventanilla de avión; la bolsa se infla como globo mientras flechas de presión de afuera se hacen pequeñas. Escena 7: lupa sobre la etiqueta 'Contenido neto: g' con una báscula. Remate: letreros A 'pinza' (bolsa cerrada con pinza de ropa) / B 'de una' (bolsa vacía y chibi satisfecho) con pop. Pieza nueva reutilizable: PM.bolsaPapitas(inflado) con parámetro de inflado y PM.moleculas(tipo, n).",
+  "titulo_yt": "¿Por qué las papitas traen tanto AIRE? 🥔 #shorts",
+  "descripcion_yt": "¿Tú cierras la bolsa con pinza o te la acabas de una? 👇\nNo es cualquier aire: casi siempre es nitrógeno, que no deja que el aceite se ponga rancio y sirve de colchón. Sorpresa: el aire que respiras ya es casi todo nitrógeno. Y en la sierra o en un avión la bolsa se infla porque allá arriba el aire empuja menos. Ojo: el paquete promete gramos, no qué tan llena viene.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #papitas #comida #ciencia #shorts",
+  "titulo_tt": "¿Te venden puro aire en las papitas? 🥔",
+  "texto_tt": "No es aire: es el truco para que no se pongan rancias 🥔 Comenta: ¿tú cierras la bolsa con pinza o te la acabas de una? #datoscuriosos #papitas #comida #ciencia"
+ }
+]
