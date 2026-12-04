@@ -1,0 +1,92 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "hielo-revienta",
+  "estado": "listo",
+  "tema": "¿Por qué el refresco olvidado en el congelador revienta? (el agua es rara: al congelarse no se encoge, crece cerca de 9 % (casi una décima parte); sus moléculas, unidas por puentes de hidrógeno, se acomodan en una red hexagonal tipo panal con huecos y ocupan más lugar; por eso el hielo es menos denso y flota, y los lagos se congelan por arriba mientras abajo sigue el agua líquida). Fuentes: HyperPhysics (Georgia State), Iowa DNR, BBC Science Focus, UT Marine Science Institute",
+  "fuentes": [
+   "http://hyperphysics.phy-astr.gsu.edu/hbase/Chemical/waterdens.html",
+   "https://iowadnr.gov/About-DNR/DNR-News-Releases/ArticleID/447/Why-does-water-expand-when-it-freezes",
+   "https://www.sciencefocus.com/science/why-does-ice-float-on-water",
+   "https://utmsi.utexas.edu/science-and-the-sea/radio-program/floating-ice/"
+  ],
+  "tendencia": "Temporada de posadas y frío: refrescos al congelador para enfriarlos rápido antes de la fiesta",
+  "formato": "¿por qué SIEMPRE…? + algo que todos han vivido",
+  "categoria": "casa / física",
+  "disparadores": [
+   "eres tú",
+   "sorpresa",
+   "truco útil"
+  ],
+  "prueba": "normal",
+  "pedido": false,
+  "guion": "herramientas/ejemplos/2026-12-04-1330-hielo-revienta.json",
+  "visual": "Escenario cocina del kit con refrigerador abierto. Escena 1 (gancho): lata/botella de refresco chibi dentro del congelador con reloj que corre rápido; se hincha y ¡pum! salpica escarcha. Escena 2: gota de agua chibi que se estira y crece (flecha '+1/10'), cara de sorpresa. Escena 3: acercamiento a moléculas (bolitas azul/blanco) que pasan de revueltas a formar un panal hexagonal con huecos. Escena 4: cubo de hielo flotando en un vaso; luego corte de un lago con capa de hielo arriba y agua azul abajo. Remate: protagonista con letreros A 'al congelador' (congelador) y B 'con hielo' (vaso con hielos), pop al decirse. Pieza nueva reutilizable: PM.panalHielo(pos) (red hexagonal de moléculas que se arma).",
+  "titulo_yt": "¿Por qué el refresco REVIENTA en el congelador? 🧊 #shorts",
+  "descripcion_yt": "¿Tú enfrías el refresco en el congelador o le echas hielo? 👇\nEl agua es rara: al congelarse crece casi una décima parte porque sus moléculas se acomodan como un panal con huequitos. Por eso el hielo flota y los lagos se congelan por arriba.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #hielo #fisica #shorts",
+  "titulo_tt": "Por esto revienta el refresco en el congelador 🧊",
+  "texto_tt": "El agua al congelarse CRECE 🧊 por eso el hielo flota. Comenta: ¿tú enfrías el refresco en el congelador o le echas hielo? #datoscuriosos #ciencia #hielo #fisica"
+ },
+ {
+  "hora": "18:00",
+  "slug": "heno-nacimiento",
+  "estado": "listo",
+  "serie": "Navidad Cósmica",
+  "episodio": 6,
+  "tema": "Navidad Cósmica ep. 6: El heno del nacimiento (el heno, Tillandsia usneoides, no es musgo: es una bromelia, pariente de la piña; no tiene raíces, cuelga de los árboles y toma agua y nutrientes del aire y la lluvia con escamitas; es epífita, no parásita: no daña al árbol; entre sus hilos viven insectos y otros animalitos; SEMARNAT pide no comprar heno ni musgo silvestres porque su extracción daña los ecosistemas y requiere autorización; es FALSO que multen a quien lo tenga en su casa (verificado por Grupo Animal), por eso no se menciona multa; alternativas: papel, aserrín pintado, ramitas secas). Fuentes: El Financiero (SEMARNAT pide no comprarlo), UnoTV, Grupo Animal, Chilango",
+  "fuentes": [
+   "https://www.elfinanciero.com.mx/nacional/2023/12/05/pones-heno-o-musgo-en-tu-nacimiento-de-navidad-por-esta-razon-semarnat-pide-no-comprarlo/",
+   "https://www.unotv.com/ciencia-y-tecnologia/razones-por-las-que-no-debes-usar-musgo-y-heno-en-tu-nacimiento/",
+   "https://grupoanimal.mx/explicaciones/te-explico-heno-navideno",
+   "https://grupoanimal.mx/verificacion-viral/falso-multar-por-musgo-y-heno-en-navidad",
+   "https://www.chilango.com/noticias/por-que-no-comprar-heno-musgo-razon-para-no-usarlo-en-nacimiento/"
+  ],
+  "tendencia": "Temporada de poner el nacimiento; heno y musgo a la venta en mercados; serie Navidad Cósmica (episodio 6, pedido de Iván)",
+  "formato": "sorpresa + truco útil",
+  "categoria": "Navidad / plantas",
+  "disparadores": [
+   "lo mexicano",
+   "sorpresa",
+   "truco útil"
+  ],
+  "prueba": "normal",
+  "pedido": true,
+  "guion": "herramientas/ejemplos/2026-12-04-1800-heno-nacimiento.json",
+  "visual": "SERIE NAVIDAD CÓSMICA: en la primera escena rótulo dorado rotulo('Navidad Cósmica', 'episodio 6', …), nieve ligera con PM.copos() y luces cálidas. Escena 1: nacimiento de cartulina con heno gris; aparece una piña chibi que abraza al heno con letrero 'parientes'. Escena 2: rama de árbol con heno colgando; gotitas de lluvia y neblina que el heno 'bebe' (sin raíces, flechita 'sin raíces'). Escena 3: el árbol sonríe tranquilo; entre los hilos se asoman una mariquita, una arañita y un grillo chibi. Escena 4: mano que deja el heno en el árbol; en el nacimiento el heno se cambia por tiras de papel, aserrín verde y ramitas (pop por cada una), sin logos de dependencias. Remate: letreros A 'sí lleva' / B 'ya no' junto al nacimiento, pop al decirse. Pieza nueva reutilizable: PM.heno(pos, largo) (mechones colgantes que se mecen).",
+  "titulo_yt": "¿El heno del nacimiento es MUSGO? 🎄 #shorts",
+  "descripcion_yt": "¿En tu casa el nacimiento lleva heno, sí o no? 👇\n🎄 Serie Navidad Cósmica · episodio 6\nEl heno no es musgo: es pariente de la piña. No tiene raíces, cuelga de los árboles y bebe agua del aire. Semarnat pide no comprarlo silvestre; para tu nacimiento usa papel, aserrín o ramitas.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #navidad #nacimiento #mexico #ciencia #shorts",
+  "titulo_tt": "El heno es pariente de la piña 🎄🍍",
+  "texto_tt": "Navidad Cósmica ep. 6: el heno de tu nacimiento NO es musgo 🌿 Comenta: ¿en tu casa el nacimiento lleva heno, sí o no? #datoscuriosos #navidad #nacimiento #mexico #ciencia"
+ },
+ {
+  "hora": "21:30",
+  "slug": "cielo-negro",
+  "estado": "listo",
+  "tema": "Si hay miles de millones de estrellas, ¿por qué de noche el cielo es negro? (paradoja de Olbers: si el universo fuera infinito, eterno y lleno de estrellas, cada línea de vista acabaría en una estrella y la noche brillaría; sorpresa: la primera explicación cualitativa correcta la dio el escritor Edgar Allan Poe en su ensayo 'Eureka' de 1848: la luz de las estrellas más lejanas aún no ha tenido tiempo de llegar; el universo tiene edad finita (unos trece mil ochocientos millones de años); segundo dato: el universo se expande y estira la luz más antigua hasta microondas (fondo cósmico de microondas), invisible para el ojo; una pequeña parte (cerca de 1 %) de la 'lluvia' de las teles analógicas era esa radiación). Fuentes: AMNH, Penn State Astro 801, Caltech, Scientific American (Poe cosmólogo), Wikipedia (paradoja de Olbers), NPR, Universe Today",
+  "fuentes": [
+   "https://amnh.org/exhibitions/journey-to-the-stars/educator-resources/stars/olbers-paradox",
+   "https://courses.ems.psu.edu/astro801/content/l10_p2.html",
+   "https://caltech.edu/about/news/question-week-why-night-dark-and-not-light-day-144",
+   "https://www.scientificamerican.com/blog/guest-blog/edgar-allan-poe-cosmologist/",
+   "https://en.wikipedia.org/wiki/Olbers%27_paradox",
+   "https://www.npr.org/transcripts/105339922",
+   "https://www.universetoday.com/25560/the-switch-to-digital-switches-off-big-bang-tv-signal/"
+  ],
+  "tendencia": "Noches largas de diciembre y cielo despejado por el frío; se acercan las Gemínidas (13–14 dic) y la gente mira más al cielo",
+  "formato": "¿por qué…? + sorpresa a la mitad + segundo dato",
+  "categoria": "espacio",
+  "disparadores": [
+   "sorpresa",
+   "¿ves? te dije",
+   "eres tú"
+  ],
+  "prueba": "largo-40s",
+  "pedido": false,
+  "guion": "herramientas/ejemplos/2026-12-04-2130-cielo-negro.json",
+  "visual": "Escenario cielo nocturno 3D del kit sobre azotea de casa mexicana; protagonista chibi mirando arriba. Escena 1 (gancho, 0–5 s): zoom out a miles de estrellitas, pero el fondo sigue negro; signo '?' sobre el protagonista. Escena 2 (5–11 s): rayos desde sus ojos en todas direcciones y cada uno termina en una estrella; el cielo se llena de luz hasta quedar blanco-dorado y él se pone lentes oscuros. Escena 3 (11–16 s): SORPRESA: aparece un escritor chibi genérico con pluma y libro 'Eureka' (sin parecido a fotos reales), letrero 'un ESCRITOR'. Escena 4 (16–22 s): rayos de luz como corredores que vienen de muy lejos y aún no llegan; reloj cósmico/cinta 'edad del universo'. Escena 5 (22–28 s): el universo se estira como liga y la onda de luz se alarga y pasa de amarilla a roja a invisible. Escena 6 (28–34 s): tele vieja de perilla con 'lluvia'; flecha que dice 'una partecita = Big Bang'. Remate: letreros A 'sí veo' (cielo con estrellas) / B 'puras luces' (ciudad iluminada), pop. Pieza nueva reutilizable: PM.teleVieja(pos) con estática animada.",
+  "titulo_yt": "¿Por qué el cielo es NEGRO de noche? 🌌 #shorts",
+  "descripcion_yt": "¿Tú alcanzas a ver estrellas desde tu casa, sí o no? 👇\nSi hubiera estrellas en todas direcciones, la noche brillaría como de día. La respuesta la dio primero el escritor Edgar Allan Poe: el universo tiene edad y la luz más lejana aún no llega; además el universo se estira y la luz más antigua ya no la ven tus ojos (¡parte de la lluvia de las teles viejas era eso!).\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #espacio #universo #astronomia #ciencia #shorts",
+  "titulo_tt": "¿Por qué la noche es oscura? 🌌",
+  "texto_tt": "Con tantas estrellas el cielo debería brillar de noche 🌌 y la respuesta la dio un escritor. Comenta: ¿tú alcanzas a ver estrellas desde tu casa, sí o no? #datoscuriosos #espacio #universo #astronomia #ciencia"
+ }
+]

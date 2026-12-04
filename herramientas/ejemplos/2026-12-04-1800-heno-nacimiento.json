@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-04-1800-heno-nacimiento",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "El heno de tu nacimiento no es musgo: es pariente de la piña."
+   ]
+  },
+  {
+   "tipo": "sin-raices",
+   "titulo": "",
+   "frases": [
+    "Es una planta sin raíces: cuelga de los árboles y bebe agua del aire."
+   ]
+  },
+  {
+   "tipo": "hogar",
+   "titulo": "",
+   "frases": [
+    "No daña al árbol, y entre sus hilos viven insectos y otros animalitos."
+   ]
+  },
+  {
+   "tipo": "alternativas",
+   "titulo": "",
+   "frases": [
+    "Por eso Semarnat pide no comprarlo: mejor usa papel, aserrín o ramitas."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿En tu casa el nacimiento lleva heno, sí o no?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

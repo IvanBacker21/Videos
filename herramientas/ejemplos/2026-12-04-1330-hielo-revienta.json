@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-04-1330-hielo-revienta",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué el refresco olvidado en el congelador revienta?"
+   ]
+  },
+  {
+   "tipo": "agua-rara",
+   "titulo": "",
+   "frases": [
+    "Porque el agua es rara: al congelarse no se encoge, crece casi una décima parte."
+   ]
+  },
+  {
+   "tipo": "panal",
+   "titulo": "",
+   "frases": [
+    "Sus moléculas se acomodan como un panal con huequitos, y ocupan más lugar."
+   ]
+  },
+  {
+   "tipo": "flota",
+   "titulo": "",
+   "frases": [
+    "Por eso el hielo flota, y los lagos se congelan solo por arriba."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú enfrías el refresco en el congelador o le echas hielo?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

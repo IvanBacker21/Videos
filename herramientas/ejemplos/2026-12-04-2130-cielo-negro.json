@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-04-2130-cielo-negro",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "Si hay miles de millones de estrellas, ¿por qué de noche el cielo es negro?"
+   ]
+  },
+  {
+   "tipo": "infinito",
+   "titulo": "",
+   "frases": [
+    "Si el universo fuera infinito y eterno, mires a donde mires habría una estrella, y la noche brillaría como de día."
+   ]
+  },
+  {
+   "tipo": "poe",
+   "titulo": "",
+   "frases": [
+    "Y la primera respuesta no la dio un astrónomo: la dio el escritor Edgar Allan Poe."
+   ]
+  },
+  {
+   "tipo": "edad",
+   "titulo": "",
+   "frases": [
+    "El universo tiene edad: la luz de las estrellas más lejanas todavía no nos alcanza."
+   ]
+  },
+  {
+   "tipo": "estira",
+   "titulo": "",
+   "frases": [
+    "Y además se estira: la luz más antigua se estiró tanto que ya no la ves."
+   ]
+  },
+  {
+   "tipo": "estatica",
+   "titulo": "",
+   "frases": [
+    "Ese brillo sigue ahí, en microondas: parte de la lluvia de las teles viejas era eso."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú alcanzas a ver estrellas desde tu casa, sí o no?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
