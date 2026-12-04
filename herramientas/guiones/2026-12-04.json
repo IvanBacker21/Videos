@@ -2,7 +2,7 @@
  {
   "hora": "13:30",
   "slug": "hielo-revienta",
-  "estado": "listo",
+  "estado": "producido",
   "tema": "¿Por qué el refresco olvidado en el congelador revienta? (el agua es rara: al congelarse no se encoge, crece cerca de 9 % (casi una décima parte); sus moléculas, unidas por puentes de hidrógeno, se acomodan en una red hexagonal tipo panal con huecos y ocupan más lugar; por eso el hielo es menos denso y flota, y los lagos se congelan por arriba mientras abajo sigue el agua líquida). Fuentes: HyperPhysics (Georgia State), Iowa DNR, BBC Science Focus, UT Marine Science Institute",
   "fuentes": [
    "http://hyperphysics.phy-astr.gsu.edu/hbase/Chemical/waterdens.html",

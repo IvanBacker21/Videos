@@ -1631,5 +1631,23 @@
   "titulo": "¿Por qué las papitas traen tanto AIRE? 🥔 #shorts",
   "prueba": "largo-40s",
   "publicacion": "Buffer: TikTok 2026-12-03 21:30; YouTube por Metricool 2026-12-03 21:30 (id 453413728; Buffer sin cupo)"
+ },
+ {
+  "fecha": "2026-12-04",
+  "hora": "13:30",
+  "tema": "¿Por qué el refresco olvidado en el congelador revienta? (el agua es rara: al congelarse no se encoge, crece cerca de 9 % (casi una décima parte); sus moléculas, unidas por puentes de hidrógeno, se acomodan en una red hexagonal tipo panal con huecos y ocupan más lugar; por eso el hielo es menos denso y flota, y los lagos se congelan por arriba mientras abajo sigue el agua líquida). Fuentes: HyperPhysics (Georgia State), Iowa DNR, BBC Science Focus, UT Marine Science Institute",
+  "formato": "¿por qué SIEMPRE…? + algo que todos han vivido",
+  "categoria": "casa / física",
+  "tendencia": "Temporada de posadas y frío: refrescos al congelador para enfriarlos rápido antes de la fiesta",
+  "disparadores": [
+   "eres tú",
+   "sorpresa",
+   "truco útil"
+  ],
+  "duracion": 27.7,
+  "mejora": "papel_pm.js: PM.panalHielo (moléculas de agua que pasan de revueltas a panal hexagonal con puentes y huequitos, y se abre)",
+  "archivo": "shorts/2026-12-04-1330-hielo-revienta.mp4",
+  "titulo": "¿Por qué el refresco REVIENTA en el congelador? 🧊 #shorts",
+  "prueba": "normal"
  }
 ]
