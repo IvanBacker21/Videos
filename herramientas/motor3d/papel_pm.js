@@ -2938,5 +2938,50 @@ export function kitPM(P, THREE, group) {
     g.nervios = k => nerv.forEach(v => v.scale.set(1 + k * .6, 1, 1));
     g.mece = t => { copa.rotation.z = ks * .25 + Math.sin(t * 2.1) * .04; };
     pinta(); return g; }
-  return { nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+
+  // ================= BOLSA DE PAPITAS (3-dic 21:30, short de por qué las papitas traen tanto aire) =================
+  // PM.papita(pos, s, padre): papita (chip) de cartulina, ondulada con manchitas tostadas. g.rancia(k 0..1) la pone gris-verdosa (aceite rancio).
+  function papita(pos, s = 1, parent = null) { const g = group(pos, parent); g.scale.setScalar(s);
+    const cu = pz(blob([[-.2, -.02], [-.16, .12], [-.04, .17], [.1, .15], [.2, .06], [.19, -.08], [.08, -.15], [-.08, -.14]]), 0xf7c948, [0, 0, 0], g, { tinta: .012, papel: .035 });
+    const ms = [cu.children[0]]; ms[0].material = ms[0].material.clone();
+    for (const [x, y, r] of [[-.08, .05, .025], [.07, -.04, .02], [.1, .07, .015]]) { const d = det(F.circ(r), 0xd9902e, [x, y, .016], g); d.children[0].material = d.children[0].material.clone(); ms.push(d.children[0]); }
+    det(F.arco(.14, .012, .3, 2.2), 0xe0a93a, [0, -.06, .016], g);
+    g.rancia = k => { ms[0].material.color.setHex(mez(0xf7c948, 0xa3ad7c, k)); for (let i = 1; i < ms.length; i++) ms[i].material.color.setHex(mez(0xd9902e, 0x6f7a52, k)); };
+    return g; }
+  // PM.bolsaPapitas(pos, o, padre): bolsa de papitas de cartulina (almohada con costuras dentadas arriba y abajo, franja con marca, papita dibujada
+  //   y "45 g"). La base de la bolsa queda en y = 0 (alto h). g.infla(k): 0 = aplastada con arrugas (sin gas), 1 = normal, 1.5 = globo (en la
+  //   sierra o en avión). g.rayosX(k 0..1): la bolsa se vuelve transparente y deja ver g.dentro (va DELANTE: mete ahí bolitas de gas, etc.)
+  //   con g.papitas (papitas al fondo). g.abre(k 0..1): se arranca la costura de arriba (bolsa abierta). g.cuerpo escala con infla.
+  //   o: {w (1), h (1.4), color (amarillo), franja (rojo), marca ('PAPITAS'), gramos ('45 g'), n (papitas adentro, 7)}
+  function bolsaPapitas(pos, o = {}, parent = null) { const g = group(pos, parent), W = o.w ?? 1, H = o.h ?? 1.4, col = o.color ?? 0xffc83d, fr = o.franja ?? 0xe8283c;
+    const cu = g.cuerpo = group([0, H / 2, 0], g), piel = [];
+    const propios = gr => gr.traverse(m => { if (m.isMesh) { m.material = m.material.clone(); m.material.transparent = true; m.userData.op0 = m.material.opacity ?? 1; piel.push(m); } });
+    const cuerpoF = blob([[-W / 2, -H / 2 + .08], [-W / 2 - .05, -H * .2], [-W / 2 - .06, H * .2], [-W / 2, H / 2 - .08], [0, H / 2 - .04], [W / 2, H / 2 - .08], [W / 2 + .06, H * .2], [W / 2 + .05, -H * .2], [W / 2, -H / 2 + .08], [0, -H / 2 + .04]]);
+    propios(pz(cuerpoF, col, [0, 0, 0], cu, { tinta: .018, papel: .06 }));
+    const dientes = (y, d) => { const pts = [[-W / 2 + .02, y - d * .06]]; const n = 12; for (let i = 0; i <= n; i++) pts.push([-W / 2 + .02 + i * (W - .04) / n, y + d * (i % 2 ? .1 : .06)]); pts.push([W / 2 - .02, y - d * .06]); return F.poly(pts); };
+    const abajo = group([0, 0, .01], cu); propios(pz(dientes(-H / 2 + .07, -1), osc(col, .85), [0, 0, 0], abajo, { tinta: .012, papel: false }));
+    const tapa = g.tapa = group([0, H / 2 - .07, .01], cu); propios(pz(dientes(0, 1), osc(col, .85), [0, 0, 0], tapa, { tinta: .012, papel: false }));
+    for (let i = 0; i < 9; i++) { propios(det(F.rect(.012, .07, .002), osc(col, .7), [-W * .4 + i * W * .1, -H / 2 + .1, .03], cu)); propios(det(F.rect(.012, .07, .002), osc(col, .7), [-W * .4 + i * W * .1, H / 2 - .1, .03], cu)); }
+    const hueco = g.hueco = det(F.elipse(W * .4, .07), 0x3a2416, [0, H / 2 - .1, .02], cu); hueco.visible = false;
+    // franja con la marca
+    const fg = group([0, H * .16, .02], cu); fg.rotation.z = .08; propios(pz(F.elipse(W * .46, H * .13), fr, [0, 0, 0], fg, { tinta: .012, papel: .03 }));
+    const tx = textoTx(o.marca ?? 'PAPITAS', W * .78, H * .14, fr, '#ffffff'); const pl = new THREE.Mesh(new THREE.PlaneGeometry(W * .78, H * .14), new THREE.MeshStandardMaterial({ map: tx, roughness: 1, transparent: true })); pl.position.z = .03; pl.userData.op0 = 1; fg.add(pl); piel.push(pl);
+    // papita dibujada al frente y gramos
+    const pd = papita([0, -H * .14, .03], W * 1.35, cu); propios(pd);
+    const tg = textoTx(o.gramos ?? '45 g', W * .36, H * .08, col, '#7a3a10'); const gm = new THREE.Mesh(new THREE.PlaneGeometry(W * .36, H * .08), new THREE.MeshStandardMaterial({ map: tg, roughness: 1, transparent: true })); gm.position.set(W * .26, -H * .36, .03); gm.userData.op0 = 1; cu.add(gm); piel.push(gm);
+    // brillito y arrugas (aplastada)
+    propios(det(F.elipse(.04, H * .22), 0xffffff, [-W * .36, H * .1, .03], cu, .1));
+    const arr = g.arrugas = group([0, 0, .035], cu); for (const [x, y, a] of [[-.25, .25, .6], [.22, .3, -.5], [-.18, -.3, -.7], [.25, -.22, .8], [0, .02, .2]]) propios(det(F.rect(.012, .22, .002), osc(col, .6), [x * W, y * H, 0], arr, a));
+    // contenido (para rayos X): delante de la bolsa
+    g.dentro = group([0, H / 2, .09], g); g.papitas = Array.from({ length: o.n ?? 7 }, (_, i) => { const q = papita([(-.36 + (i % 4) * .24 + (i > 3 ? .12 : 0)) * W, (-H / 2 + .2 + (i > 3 ? .14 : 0)), .01 * i], .9 * W, g.dentro); q.rotation.z = (i * 1.7) % 1 - .5; return q; });
+    g.dentro.visible = false;
+    let kx = 0;
+    g.rayosX = k => { kx = Math.max(0, Math.min(1, k)); g.dentro.visible = kx > .02;
+      piel.forEach(m => { m.material.opacity = m.userData.op0 * (1 - .72 * kx); m.material.depthWrite = kx < .02; m.castShadow = kx < .02; });
+      [fg, pd, gm].forEach(q => q.visible = kx < .9); };
+    g.infla = k => { const sx = k <= 1 ? 1.08 - .08 * k : 1 + .2 * (k - 1), sy = k <= 1 ? .55 + .45 * k : 1 + .26 * (k - 1); cu.scale.set(sx, sy, 1); cu.position.y = H / 2 * sy;
+      arr.visible = k < .7; arr.scale.setScalar(Math.max(.001, 1 - k / .7)); g.dentro.scale.set(sx, sy, 1); g.dentro.position.y = H / 2 * sy; g.alto = H * sy; };
+    g.abre = k => { tapa.position.set(k * W * .35, H / 2 - .07 + k * .35, .01 + k * .05); tapa.rotation.z = -k * .9; tapa.visible = k < .98; hueco.visible = k > .1; };
+    g.infla(o.infla ?? 1); g.rayosX(0); g.abre(0); return g; }
+  return { bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }

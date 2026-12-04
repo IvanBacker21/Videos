@@ -1611,5 +1611,24 @@
   "titulo": "¿La nochebuena es MEXICANA? 🎄 #shorts",
   "prueba": "normal",
   "publicacion": "Buffer: TikTok 2026-12-03 18:00; YouTube por Metricool 2026-12-03 18:00 (id 453211660; Buffer sin cupo)"
+ },
+ {
+  "fecha": "2026-12-03",
+  "hora": "21:30",
+  "tema": "¿Por qué tu bolsa de papitas viene medio llena de aire? (no es aire común: las bolsas se llenan con nitrógeno; el oxígeno oxida el aceite y las papas se ponen rancias, el nitrógeno es inerte y las mantiene crujientes; además el gas hace de colchón para que no lleguen hechas migajas; sorpresa: el aire que respiras ya es cerca de 78 % nitrógeno (como ocho de cada diez partes); segundo dato: en lugares altos o en un avión la bolsa se infla porque la presión del aire afuera es menor; ojo: el contenido neto se declara en gramos, no por qué tan llena va la bolsa). Fuentes: Mental Floss, IFLScience, NBC, Mashed, Science Sparks",
+  "formato": "mito + sorpresa a la mitad + segundo dato + truco",
+  "categoria": "comida / física",
+  "tendencia": "Diciembre de posadas, botanas y viajes por carretera/avión en vacaciones; mito clásico de 'te venden puro aire'",
+  "disparadores": [
+   "¿ves? te dije",
+   "sorpresa",
+   "eres tú",
+   "truco útil"
+  ],
+  "duracion": 42.6,
+  "mejora": "papel_pm.js: PM.bolsaPapitas (infla/aplastada/globo, rayos X, abre) y PM.papita (se pone rancia)",
+  "archivo": "shorts/2026-12-03-2130-papitas-aire.mp4",
+  "titulo": "¿Por qué las papitas traen tanto AIRE? 🥔 #shorts",
+  "prueba": "largo-40s"
  }
 ]

@@ -59,7 +59,7 @@
  {
   "hora": "21:30",
   "slug": "papitas-aire",
-  "estado": "listo",
+  "estado": "producido",
   "tema": "¿Por qué tu bolsa de papitas viene medio llena de aire? (no es aire común: las bolsas se llenan con nitrógeno; el oxígeno oxida el aceite y las papas se ponen rancias, el nitrógeno es inerte y las mantiene crujientes; además el gas hace de colchón para que no lleguen hechas migajas; sorpresa: el aire que respiras ya es cerca de 78 % nitrógeno (como ocho de cada diez partes); segundo dato: en lugares altos o en un avión la bolsa se infla porque la presión del aire afuera es menor; ojo: el contenido neto se declara en gramos, no por qué tan llena va la bolsa). Fuentes: Mental Floss, IFLScience, NBC, Mashed, Science Sparks",
   "fuentes": [
    "https://www.mentalfloss.com/article/51993/why-are-potato-chip-bags-always-half-empty",
