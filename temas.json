@@ -1650,5 +1650,25 @@
   "titulo": "¿Por qué el refresco REVIENTA en el congelador? 🧊 #shorts",
   "prueba": "normal",
   "publicacion": "Buffer: TikTok 2026-12-04 13:30 (id 6b12f2ac806128bcd43d2084); YouTube por Metricool 2026-12-04 13:30 (id 454438534; Buffer sin cupo)"
+ },
+ {
+  "fecha": "2026-12-04",
+  "hora": "18:00",
+  "tema": "Navidad Cósmica ep. 6: El heno del nacimiento (el heno, Tillandsia usneoides, no es musgo: es una bromelia, pariente de la piña; no tiene raíces, cuelga de los árboles y toma agua y nutrientes del aire y la lluvia con escamitas; es epífita, no parásita: no daña al árbol; entre sus hilos viven insectos y otros animalitos; SEMARNAT pide no comprar heno ni musgo silvestres porque su extracción daña los ecosistemas y requiere autorización; es FALSO que multen a quien lo tenga en su casa (verificado por Grupo Animal), por eso no se menciona multa; alternativas: papel, aserrín pintado, ramitas secas). Fuentes: El Financiero (SEMARNAT pide no comprarlo), UnoTV, Grupo Animal, Chilango",
+  "formato": "sorpresa + truco útil",
+  "categoria": "Navidad / plantas",
+  "tendencia": "Temporada de poner el nacimiento; heno y musgo a la venta en mercados; serie Navidad Cósmica (episodio 6, pedido de Iván)",
+  "disparadores": [
+   "lo mexicano",
+   "sorpresa",
+   "truco útil"
+  ],
+  "duracion": 26.6,
+  "mejora": "papel_pm.js: PM.heno (mechones de heno gris plata que cuelgan, se mecen y se ponen verdes al beber)",
+  "archivo": "shorts/2026-12-04-1800-heno-nacimiento.mp4",
+  "titulo": "¿El heno del nacimiento es MUSGO? 🎄 #shorts",
+  "prueba": "normal",
+  "serie": "Navidad Cósmica",
+  "episodio": 6
  }
 ]

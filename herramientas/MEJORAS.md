@@ -134,6 +134,7 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 - 3-dic 18:00: PM.nochebuena(pos, o, padre) — nochebuena de cartulina con brácteas con nervaduras, ciatios amarillos (g.centro), maceta opcional; g.rojo(k) pasa de verde a rojo por el tono (sin café), g.seca(k), g.nervios(k), g.mece(t).
 - 3-dic 21:30 (papitas con aire): `PM.bolsaPapitas(pos, {w, h, color, franja, marca, gramos, n, infla}, padre)` bolsa de papitas de cartulina con costuras dentadas; g.infla(k) 0 = aplastada con arrugas → 1 normal → 1.5 globo (altura/avión), g.rayosX(k) la vuelve transparente y muestra g.dentro + g.papitas, g.abre(k) arranca la costura; y `PM.papita(pos, s, padre)` con g.rancia(k).
 - 4-dic 13:30 (refresco que revienta en el congelador): `PM.panalHielo(pos, {a, R, r, hueco}, padre)` moléculas de agua chibi (bolita azul con carita + dos bolitas blancas) para PM.lupa; `g.update(t, {orden, crece, huecos, puentes})`: de agua líquida revuelta y apretada a red hexagonal tipo PANAL con puentes y huequitos que se abre (hielo, congelación, densidad, cristales, nieve).
+- 4-dic 18:00 (heno del nacimiento, Navidad Cósmica ep. 6): `PM.heno(pos, {n, largo, ancho, s, color, verde}, padre)` heno de cartulina: mechones gris plata rizados con escamitas que cuelgan de un nudito (ramas, techos); `g.mece(t, k)` los columpia y `g.verde(k)` lo pone verde (mojado, "bebiendo").
 
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).
