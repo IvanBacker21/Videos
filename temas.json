@@ -1709,5 +1709,22 @@
   "titulo": "¿Por qué se te TAPAN los oídos? 👂 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool id 455585653 (Buffer sin cupo) 13:30; TikTok: Buffer 6b14437e13cbf224990a712c 13:30"
+ },
+ {
+  "fecha": "2026-12-05",
+  "hora": "18:00",
+  "tema": "Navidad Cósmica ep. 7: ¿Los renos de Santa ven en la oscuridad? (los renos ven luz ultravioleta, que el ojo humano bloquea con el cristalino; la nieve refleja mucha luz UV, mientras que el liquen que comen y el pelaje de los lobos la absorben y se ven oscuros, así que resaltan (Hogg y Jeffery, UCL / City University, Journal of Experimental Biology, 2011); sorpresa: el tapetum lucidum de sus ojos pasa de dorado en verano a azul profundo en invierno, lo que los hace más sensibles a la poca luz del invierno ártico (Stokkan y col., Proc. R. Soc. B, 2013)). Fuentes: UCL News (2011 y 2016), Phys.org, National Geographic, PubMed (Stokkan 2013)",
+  "formato": "sorpresa + Navidad",
+  "categoria": "Navidad / animales",
+  "tendencia": "Temporada navideña; serie Navidad Cósmica (episodio 7, pedido de Iván)",
+  "disparadores": [
+   "sorpresa",
+   "¿ves? te dije"
+  ],
+  "duracion": 26.2,
+  "mejora": "papel_pm.js: PM.reno (reno chibi con astas, gorrito, ojos dorado→azul y brillo) y PM.filtroVista (velo de visión animal)",
+  "archivo": "shorts/2026-12-05-1800-renos-ultravioleta.mp4",
+  "titulo": "¿Los renos de Santa ven en la OSCURIDAD? 🎄 #shorts",
+  "prueba": "normal"
  }
 ]

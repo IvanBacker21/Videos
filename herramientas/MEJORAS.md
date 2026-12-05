@@ -139,6 +139,7 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 - 4-dic 21:30 (cielo-negro): `PM.teleVieja(pos, o, padre)` tele de perilla con antena de conejo y LLUVIA animada; `g.update(t, k, bb)` (bb resalta en amarillo "una partecita" = fondo cósmico de microondas).
 - 5-dic 13:30 (oidos-tapados): `PM.oidoCorte(pos, o, padre)` corte de cabeza de perfil con oreja, canal, TÍMPANO-tambor que se hunde (`g.tambor`), cajita de aire con burbujas (`g.aire`), flechas de presión (`g.presion`) y trompa de Eustaquio que se abre (`g.abre`, `g.burbuja`) hasta la garganta.
 
+- 5-dic 18:00 (renos-ultravioleta): `PM.reno(pos, o)` reno chibi de cartulina (cuerpo de perfil, cabeza de frente con astas, melena clara, gorrito navideño opcional), `g.ojosColor(k)` dorado→azul y `g.brillo(k, color)`; y `PM.filtroVista(o)` velo de color con viñeta para "visión animal" (`g.set(k, color)`). Lección: en escenarios nevados quita `receiveShadow` al fondo (las sombras se veían como fantasmas grises).
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).
 0bd. (PAPEL PM) `PM.empana(obj, k)`: vidrio/lentes/espejo que se empañan con gotitas (usa `PM.vapor`) para shorts de frío y baño.

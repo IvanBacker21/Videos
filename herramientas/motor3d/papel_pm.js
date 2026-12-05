@@ -3101,5 +3101,58 @@ export function kitPM(P, THREE, group) {
       f.position.set(1.9 - q * 1.25, .06 + Math.sin(q * 9) * .02, .1); f.scale.setScalar(Math.max(.001, (.45 + .55 * k) * k * Math.min(1, q * 6, (1 - q) * 6))); });
     g.tambor(0, 0); g.aire(0, 0); g.abre(0); g.burbuja(0, 0); g.presion(0, 0); return g; }
   const lerpL = (a, b, k) => a + (b - a) * Math.min(1, Math.max(0, k));
-  return { oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+
+  // PM.reno(pos, o) (5-dic 18:00): RENO chibi de cartulina: cuerpo de perfil (mira a +x local; para mirar a -x: g.scale.x = -es) y CABEZA DE FRENTE
+  //   con astas ramificadas, orejitas, hocico claro, melena clara en el cuello y colita. Sirve con A.anda (g.patas), A.parpadea (g.head.ojos), A.cola.
+  //   g.ojosColor(k 0..1): iris DORADO (verano) → AZUL (invierno). g.brillo(k, color): aro brillante alrededor de los ojos (ve luz UV, magia…).
+  //   g.boca('feliz'|'abierta'). o: {escala (.6), color, claro, cuerno, nariz (0x3a2a2a), gorro:false (gorrito navideño), ojos (0..1 inicial)}
+  function reno(pos, o = {}) { const g = group(pos), es = o.escala ?? .6; g.scale.set(es, es, es * .3); g.es = es;
+    const CU = o.color ?? 0x9b6b45, CL = o.claro ?? 0xf3e7d2, CO = o.cuerno ?? 0xd9b98a, PZ = 0x3e2c22, OR = 0xf2b23a, AZ = 0x2f74e0;
+    g.patas = [[-.32, -.03], [-.18, .02], [.2, -.03], [.34, .02]].map(([x, z]) => { const p = group([x, .6, z], g); p.r0 = 0; const c = z < 0 ? osc(CU, .82) : CU;
+      pz(F.rect(.1, .58, .03), c, [0, -.29, 0], p, { tinta: .01, papel: .03 }); det(F.rect(.1, .05, .01), CL, [0, -.46, .014], p);
+      pz(F.rect(.12, .07, .02), PZ, [.01, -.57, .01], p, { tinta: .008, papel: false }); return p; });
+    g.cola = group([-.5, .92, -.01], g); g.cola.r0 = 0; pz(F.elipse(.1, .06), CL, [-.05, .02, 0], g.cola, { tinta: .01, papel: .03, rot: .5 });
+    const cu = group([0, 0, .03], g);
+    pz(F.elipse(.54, .3), CU, [0, .84, 0], cu, { tinta: .014, papel: .05 }); det(F.elipse(.38, .1), mez(CU, CL, .45), [-.03, .63, .014], cu);
+    det(F.arco(.3, .03, .4, 1.6), osc(CU, .86), [-.1, .82, .014], cu);
+    pz(blob([[.22, .98], [.36, 1.28], [.56, 1.32], [.62, 1.06], [.5, .7], [.3, .7]]), CU, [0, 0, .02], cu, { tinta: .014, papel: .05 });
+    pz(blob([[.33, 1.1], [.56, 1.16], [.6, .96], [.52, .72], [.4, .66], [.36, .8], [.42, .94]]), CL, [0, 0, .036], cu, { tinta: false, papel: false });
+    for (const [x, y] of [[.42, .7], [.5, .74], [.36, .8]]) det(F.estrella(3, .05, .02), CL, [x, y - .03, .036], cu, 3.1);
+    const h = group([.52, 1.42, .1], g); g.head = h; h.r0 = 0;
+    for (const sx of [-1, 1]) {
+      const cu2 = group([sx * .09, .16, -.03], h);
+      pz(tubo([[0, 0], [sx * .1, .2], [sx * .08, .42], [sx * .16, .6]], .06, .04), CO, [0, 0, 0], cu2, { tinta: .012, papel: .04 });
+      for (const pts of [[[sx * .1, .22], [sx * .25, .3]], [[sx * .09, .4], [-sx * .03, .52]], [[sx * .13, .52], [sx * .28, .6]]]) pz(tubo(pts, .045, .03), CO, [0, 0, -.004], cu2, { tinta: .01, papel: .035 });
+      const or = group([sx * .2, .1, -.01], h); or.r0 = sx * -.5; or.rotation.z = or.r0; (h.orejas ??= []).push(or);
+      pz(F.elipse(.12, .055), CU, [sx * .08, 0, 0], or, { tinta: .01, papel: .035 }); det(F.elipse(.07, .028), 0xf2b8b8, [sx * .08, 0, .014], or); }
+    pz(blob([[-.2, .13], [-.12, .25], [.12, .25], [.2, .13], [.19, -.06], [.11, -.25], [-.11, -.25], [-.19, -.06]]), CU, [0, 0, 0], h, { tinta: .014, papel: .05 });
+    pz(F.elipse(.13, .09), CL, [0, -.16, .02], h, { tinta: .01, papel: false });
+    pz(F.elipse(.058, .042), o.nariz ?? 0x3a2a2a, [0, -.1, .036], h, { tinta: .008, papel: false }); det(F.elipse(.018, .011), 0xffffff, [.018, -.088, .05], h);
+    const bocas = { feliz: det(F.arco(.045, .016, Math.PI * 1.15, Math.PI * 1.85), INK, [0, -.17, .04], h), abierta: det(F.elipse(.035, .03), 0x7a1f30, [0, -.19, .04], h) };
+    g.boca = (e = 'feliz') => { for (const k in bocas) bocas[k].visible = k === e; }; g.boca(o.boca ?? 'feliz');
+    for (const sx of [-1, 1]) det(F.elipse(.04, .024), 0xff9a8a, [sx * .15, -.07, .02], h);
+    const iris = [], aros = [];
+    for (const sx of [-1, 1]) { const e = group([sx * .085, .04, .03], h); (h.ojos ??= []).push(e);
+      det(F.elipse(.064, .08), INK, [0, 0, 0], e); const ir = det(F.elipse(.05, .064), OR, [0, -.004, .002], e); ir.children[0].material = ir.children[0].material.clone(); iris.push(ir.children[0].material);
+      det(F.elipse(.024, .032), INK, [0, -.008, .004], e); det(F.elipse(.017, .014), 0xffffff, [.016, .026, .006], e); det(F.circ(.008), 0xffffff, [-.015, -.024, .006], e);
+      const a = det(F.arco(.1, .022, 0, Math.PI * 2), 0xb57bff, [sx * .085, .04, .028], h); a.children[0].material = new THREE.MeshBasicMaterial({ color: 0xb57bff, transparent: true, opacity: 0 }); aros.push(a); }
+    g.ojosColor = k => iris.forEach(m => m.color.setHex(mez(OR, AZ, Math.min(1, Math.max(0, k))))); g.ojosColor(o.ojos ?? 0);
+    g.brillo = (k, color) => aros.forEach(a => { const m = a.children[0].material; m.opacity = Math.min(1, Math.max(0, k)); if (color != null) m.color.setHex(color); a.visible = k > .01; a.scale.setScalar(.9 + .2 * k); });
+    g.brillo(0);
+    if (o.gorro) { const go = g.gorro = group([0, .2, .05], h); go.rotation.z = -.15;
+      pz(blob([[-.17, 0], [-.08, .16], [.06, .3], [.2, .32], [.14, .2], [.17, 0]]), 0xe8283c, [0, 0, 0], go, { tinta: .012, papel: .04 });
+      pz(F.rect(.4, .085, .04), 0xffffff, [0, 0, .02], go, { tinta: .01, papel: false }); pz(F.circ(.055), 0xffffff, [.21, .32, .02], go, { tinta: .01, papel: false }); }
+    sombraPiso(g, .62); return g; }
+  // PM.filtroVista(o) (5-dic 18:00): FILTRO "VISIÓN ANIMAL": velo de color que cubre todo el cuadro (plano delante del escenario en z = o.z (2.4))
+  //   con viñeta oscura opcional en las orillas. g.set(k 0..1, color): k = intensidad. o: {color (0x9b6bff), op (.32), z, vineta:true}
+  function filtroVista(o = {}) { const g = group([0, 1.15, o.z ?? 2.4]);
+    const mv = new THREE.MeshBasicMaterial({ color: o.color ?? 0x9b6bff, transparent: true, opacity: 0, depthWrite: false });
+    const pl = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), mv); g.add(pl);
+    const cv = document.createElement('canvas'); cv.width = cv.height = 256; const x = cv.getContext('2d'); const gr = x.createRadialGradient(128, 128, 60, 128, 128, 128);
+    gr.addColorStop(0, 'rgba(20,10,40,0)'); gr.addColorStop(1, 'rgba(20,10,40,1)'); x.fillStyle = gr; x.fillRect(0, 0, 256, 256);
+    const tx = new THREE.CanvasTexture(cv); const mo = new THREE.MeshBasicMaterial({ map: tx, transparent: true, opacity: 0, depthWrite: false });
+    const vi = new THREE.Mesh(new THREE.PlaneGeometry(3.6, 6.2), mo); vi.position.z = .01; vi.visible = o.vineta !== false; g.add(vi);
+    const op = o.op ?? .32; g.set = (k, color) => { k = Math.min(1, Math.max(0, k)); mv.opacity = op * k; mo.opacity = .55 * k; if (color != null) mv.color.setHex(color); g.visible = k > .005; };
+    g.set(0); return g; }
+  return { reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }

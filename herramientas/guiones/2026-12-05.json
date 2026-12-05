@@ -29,7 +29,7 @@
  {
   "hora": "18:00",
   "slug": "renos-ultravioleta",
-  "estado": "listo",
+  "estado": "producido",
   "serie": "Navidad Cósmica",
   "episodio": 7,
   "tema": "Navidad Cósmica ep. 7: ¿Los renos de Santa ven en la oscuridad? (los renos ven luz ultravioleta, que el ojo humano bloquea con el cristalino; la nieve refleja mucha luz UV, mientras que el liquen que comen y el pelaje de los lobos la absorben y se ven oscuros, así que resaltan (Hogg y Jeffery, UCL / City University, Journal of Experimental Biology, 2011); sorpresa: el tapetum lucidum de sus ojos pasa de dorado en verano a azul profundo en invierno, lo que los hace más sensibles a la poca luz del invierno ártico (Stokkan y col., Proc. R. Soc. B, 2013)). Fuentes: UCL News (2011 y 2016), Phys.org, National Geographic, PubMed (Stokkan 2013)",
@@ -51,8 +51,8 @@
   "pedido": true,
   "guion": "herramientas/ejemplos/2026-12-05-1800-renos-ultravioleta.json",
   "visual": "Escenario nevado del kit (Ártico de noche, PM.copos()) con un reno chibi y gorrito navideño; aplica la estética de la serie Navidad Cósmica.\nEsc. 1: el reno mira el cielo con 'lentes' mágicos y aparece un brillo violeta que el protagonista humano no ve (él ve todo normal).\nEsc. 2: ojo del protagonista con un escudo que rebota rayitos violeta; ojo del reno que los deja pasar.\nEsc. 3: 'modo visión de reno': la nieve se pone blanca-violeta brillante y el liquen y un lobo de caricatura (lejos, sin miedo) quedan como manchas oscuras con un ¡tin! de resaltado.\nEsc. 4: primer plano de los ojos del reno: dorados con solecito, transición a azules con luna y copos.\nPieza nueva reutilizable: 'filtro visión animal' (capa de color que cambia el escenario). Remate: letreros A 'veo bien 🌙' / B 'me tropiezo 🙈'.",
-  "titulo_yt": "¿Los renos de Santa ven en la OSCURIDAD? 🦌 #shorts",
-  "descripcion_yt": "¿Y tú ves bien de noche o te tropiezas con todo?\nNavidad Cósmica ep. 7: los renos ven luz ultravioleta y sus ojos se vuelven azules en invierno.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #navidad #renos #shorts",
+  "titulo_yt": "¿Los renos de Santa ven en la OSCURIDAD? 🎄 #shorts",
+  "descripcion_yt": "¿Y tú ves bien de noche o te tropiezas con todo?\n🎄 Serie Navidad Cósmica · episodio 7\nLos renos ven luz ultravioleta y sus ojos se vuelven azules en invierno.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #navidad #renos #shorts",
   "titulo_tt": "Los renos de Santa tienen visión secreta 🦌",
   "texto_tt": "Ven una luz que tú no puedes ver… y sus ojos cambian de color en invierno 🦌✨ Comenta: ¿tú ves bien de noche o te tropiezas con todo? #navidad #datoscuriosos #ciencia #renos #aprendeentiktok"
  },
