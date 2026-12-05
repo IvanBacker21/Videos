@@ -61,7 +61,7 @@
  {
   "hora": "21:30",
   "slug": "cielo-negro",
-  "estado": "listo",
+  "estado": "producido",
   "tema": "Si hay miles de millones de estrellas, ¿por qué de noche el cielo es negro? (paradoja de Olbers: si el universo fuera infinito, eterno y lleno de estrellas, cada línea de vista acabaría en una estrella y la noche brillaría; sorpresa: la primera explicación cualitativa correcta la dio el escritor Edgar Allan Poe en su ensayo 'Eureka' de 1848: la luz de las estrellas más lejanas aún no ha tenido tiempo de llegar; el universo tiene edad finita (unos trece mil ochocientos millones de años); segundo dato: el universo se expande y estira la luz más antigua hasta microondas (fondo cósmico de microondas), invisible para el ojo; una pequeña parte (cerca de 1 %) de la 'lluvia' de las teles analógicas era esa radiación). Fuentes: AMNH, Penn State Astro 801, Caltech, Scientific American (Poe cosmólogo), Wikipedia (paradoja de Olbers), NPR, Universe Today",
   "fuentes": [
    "https://amnh.org/exhibitions/journey-to-the-stars/educator-resources/stars/olbers-paradox",

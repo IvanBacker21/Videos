@@ -3030,5 +3030,32 @@ export function kitPM(P, THREE, group) {
     g.mece = (t, k = 1) => g.mechones.forEach(m => { m.rotation.z = Math.sin(t * 1.8 + m.f) * .07 * k; });
     g.verde = k => mats.forEach(mm => mm.color.copy(C0).lerp(CV, Math.max(0, Math.min(1, k))));
     return g; }
-  return { heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // PM.teleVieja(pos, o, padre) (4-dic 21:30): tele de perilla de cartulina (caja de madera, pantalla gris abombada, dos perillas,
+  //   patitas y antena de "orejas de conejo"). La pantalla muestra LLUVIA (estática) animada. El fondo de la tele queda en y = 0.
+  //   g.update(t, k 0..1 intensidad de la lluvia, bb 0..1 resalta en amarillo "una partecita" de puntitos = fondo cósmico de microondas)
+  //   o: {w 1.1, color (madera 0xb5763f), pantalla 0x8e96a3}. g.pantalla = grupo centrado en la pantalla (para poner cosas encima).
+  function teleVieja(pos, o = {}, parent = null) { const g = group(pos, parent), W = o.w ?? 1.1, H = W * .74, col = o.color ?? 0xb5763f, PA = o.pantalla ?? 0x8e96a3;
+    for (const sx of [-1, 1]) pz(F.rect(.06, .14, .02), osc(col, .6), [sx * W * .36, .07, -.02], g, { tinta: .01, papel: .03 });
+    const cj = pz(F.rect(W, H, .08), col, [0, .12 + H / 2, 0], g, { tinta: .02, papel: .06 });
+    for (let i = 0; i < 4; i++) det(F.rect(W * .96, .012, .004), osc(col, .85), [0, -H * .42 + i * H * .28, .016], cj);
+    const sw = W * .68, sh = H * .8, sx0 = -W * .12;
+    det(F.rect(sw + .07, sh + .07, .09), 0x2b2f4a, [sx0, 0, .018], cj);
+    const pa = g.pantalla = group([sx0, 0, .03], cj); det(F.rect(sw, sh, .08), PA, [0, 0, 0], pa);
+    let sm = 77; const rnd = () => (sm = (sm * 16807) % 2147483647) / 2147483647;
+    const mk = (c, n) => Array.from({ length: n }, () => { const d = det(F.rect(.035 + rnd() * .05, .018, .004), c, [0, 0, .004], pa); d.f = rnd() * 100; return d; });
+    const bl = mk(0xf4f6fb, 70), ne = mk(0x3a3f55, 55), am = mk(0xffd36b, 16);
+    det(F.elipse(sw * .2, sh * .12), 0xffffff, [-sw * .28, sh * .3, .006], pa).scale.set(1, 1, 1);
+    for (const [y, c] of [[.18, 0xe9e4da], [-.08, 0xe9e4da]]) { const k = pz(F.circ(.07), c, [W * .36, y * H / .74 * .74, .02], cj, { tinta: .012, papel: false }); det(F.rect(.1, .02, .005), 0x6a6678, [0, 0, .014], k); }
+    det(F.rect(.16, .1, .01), osc(col, .7), [W * .36, -H * .3, .016], cj);
+    for (let i = 0; i < 3; i++) det(F.rect(.12, .012, .003), 0x3a2416, [W * .36, -H * .3 - .03 + i * .03, .02], cj);
+    const an = g.antena = group([0, .12 + H, -.03], g); pz(F.elipse(.14, .07), 0x4a4560, [0, .02, 0], an, { tinta: .012, papel: .03 });
+    for (const sx of [-1, 1]) { linea([[0, .04], [sx * .32, .5]], .014, 0x9aa0b4, an, 0); pz(F.circ(.03), 0x9aa0b4, [sx * .32, .5, .01], an, { tinta: .008, papel: false }); }
+    const pon = (d, f, vis) => { d.visible = vis; if (!vis) return; const h1 = Math.sin(d.f * 12.9898 + f * 78.233) * 43758.5453, r1 = h1 - Math.floor(h1), h2 = Math.sin(d.f * 4.1 + f * 17.7) * 9631.7, r2 = h2 - Math.floor(h2);
+      d.position.set((r1 - .5) * sw * .92, (r2 - .5) * sh * .9, .004); };
+    g.update = (t, k = 1, bb = 0) => { const f = Math.floor(t * 12);
+      bl.forEach((d, i) => pon(d, f, k > .02 && i / bl.length < k)); ne.forEach((d, i) => pon(d, f + 3, k > .02 && i / ne.length < k));
+      am.forEach(d => { pon(d, f + 7, bb > .02); if (d.visible) d.scale.set(Math.max(.001, bb * 2.2), Math.max(.001, bb * 2.2), 1); });
+      an.rotation.z = Math.sin(t * 1.5) * .03; };
+    g.update(0, 1, 0); g.traverse(m => { if (m.isMesh) m.castShadow = false; }); return g; }
+  return { teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }

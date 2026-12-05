@@ -136,6 +136,8 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 - 4-dic 13:30 (refresco que revienta en el congelador): `PM.panalHielo(pos, {a, R, r, hueco}, padre)` moléculas de agua chibi (bolita azul con carita + dos bolitas blancas) para PM.lupa; `g.update(t, {orden, crece, huecos, puentes})`: de agua líquida revuelta y apretada a red hexagonal tipo PANAL con puentes y huequitos que se abre (hielo, congelación, densidad, cristales, nieve).
 - 4-dic 18:00 (heno del nacimiento, Navidad Cósmica ep. 6): `PM.heno(pos, {n, largo, ancho, s, color, verde}, padre)` heno de cartulina: mechones gris plata rizados con escamitas que cuelgan de un nudito (ramas, techos); `g.mece(t, k)` los columpia y `g.verde(k)` lo pone verde (mojado, "bebiendo").
 
+- 4-dic 21:30 (cielo-negro): `PM.teleVieja(pos, o, padre)` tele de perilla con antena de conejo y LLUVIA animada; `g.update(t, k, bb)` (bb resalta en amarillo "una partecita" = fondo cósmico de microondas).
+
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).
 0bd. (PAPEL PM) `PM.empana(obj, k)`: vidrio/lentes/espejo que se empañan con gotitas (usa `PM.vapor`) para shorts de frío y baño.
