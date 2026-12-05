@@ -3057,5 +3057,49 @@ export function kitPM(P, THREE, group) {
       am.forEach(d => { pon(d, f + 7, bb > .02); if (d.visible) d.scale.set(Math.max(.001, bb * 2.2), Math.max(.001, bb * 2.2), 1); });
       an.rotation.z = Math.sin(t * 1.5) * .03; };
     g.update(0, 1, 0); g.traverse(m => { if (m.isMesh) m.castShadow = false; }); return g; }
-  return { teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // ================= OÍDO TAPADO (5-dic-2026 13:30) =================
+  // PM.oidoCorte(pos, o, padre): CORTE de caricatura de la cabeza para el oído: oreja a la DERECHA, canal que entra hacia la izquierda,
+  //   TÍMPANO (tambor rosa), CAJITA DE AIRE (oído medio, azul clarito con burbujitas) y el TUBITO (trompa de Eustaquio) que baja a la
+  //   garganta (abajo a la izquierda). Mide ~3.35 × 3 sin escalar (x -1.7..1.65, y -1.75..1.3); usa escala ≈ .64. g.head.ojos sirve con A.parpadea. Partes:
+  //   g.tambor(t, k, vibra): el tímpano se hunde hacia adentro (k 0 plano → 1 estirado); vibra 0..1 lo hace temblar (sonido).
+  //   g.presion(t, k): flechas rojas de presión que entran por el canal desde afuera (k 0..1 tamaño). g.aire(t, k): burbujitas en la cajita.
+  //   g.abre(k): el tubito se abre (k > .5 muestra el canal azul). g.burbuja(u, k): burbuja que sube por el tubito (u 0 garganta → 1 cajita).
+  //   g.pTim (tímpano), g.pCaja (centro de la cajita), g.pTubo (mitad del tubito), g.pGar (garganta) = puntos locales para etiquetas.
+  function oidoCorte(pos, o = {}, parent = null) { const g = group(pos, parent), piel = o.piel ?? 0xe8b48c, ROSA = 0xff9fb2, AIRE = 0xcfeeff, CAN = osc(piel, .72);
+    pz(blob([[-1.45, 1.1], [-.4, 1.3], [.9, 1.15], [1.15, .6], [1.2, -.5], [.9, -1.2], [-.2, -1.75], [-1.3, -1.75], [-1.32, -.95], [-1.55, -.72], [-1.62, -.45],
+      [-1.55, -.28], [-1.7, -.05], [-1.56, .1], [-1.5, .5]]), piel, [0, 0, 0], g, { tinta: .02, papel: .07 });                                  // cabeza de perfil (mira a la izquierda)
+    g.head = group([0, 0, .02], g); g.head.ojos = [det(F.elipse(.07, .12), INK, [-1.18, .42, .01], g.head)]; det(F.circ(.025), 0xffffff, [-1.2, .47, .03], g);
+    det(F.arco(.1, .03, Math.PI * .2, Math.PI * .8), 0x3a2416, [-1.18, .6, .02], g); det(F.elipse(.12, .06), mez(piel, 0xff6f86, .45), [-1.05, .12, .02], g);   // ceja y chapita
+    det(F.arco(.09, .03, Math.PI * .95, Math.PI * 1.45), 0x7a1f30, [-1.44, -.36, .02], g);                                                   // boca
+    pz(blob([[-1.5, 1.1], [-.4, 1.3], [.9, 1.15], [1.0, .9], [.2, 1.02], [-.8, .95], [-1.5, .7]]), 0x3a2416, [0, 0, .015], g, { tinta: .014, papel: .03 });   // pelo
+    const or = pz(blob([[1.02, .78], [1.42, .98], [1.64, .55], [1.58, -.1], [1.38, -.58], [1.08, -.42]]), mez(piel, 0xff6f86, .18), [0, 0, .03], g, { tinta: .018, papel: .05 });
+    det(F.arco(.3, .07, -1.3, 1.3), osc(piel, .82), [1.22, .18, .016], or);                                                                         // pliegue de la oreja
+    pz(tubo([[1.42, .08], [1.0, .02], [.44, .05]], .3, .26), CAN, [0, 0, .04], g, { tinta: .016, papel: false });                                    // canal
+    det(F.circ(.025), 0x3a2416, [.8, .17, .06], g); det(F.circ(.02), 0x3a2416, [1.0, -.06, .06], g);                                             // pelitos/cerilla
+    g.pCaja = [-.12, .03]; pz(blob([[-.58, .42], [-.1, .52], [.3, .44], [.36, -.36], [-.05, -.46], [-.52, -.4]]), AIRE, [0, 0, .025], g, { tinta: .018, papel: .04 });
+    // huesitos (martillo, yunque, estribo) chiquitos pegados al tímpano
+    for (const [x, y, r, a] of [[.2, .22, .07, .4], [.04, .3, .06, -.2], [-.12, .2, .05, .8]]) det(F.elipse(r * 1.6, r), 0xfff6e8, [x, y, .04], g, a);
+    // tímpano: arco que se hunde a la izquierda (scale.x)
+    g.pTim = [.4, .05]; g.tim = group([.4, .05, .07], g); pz(F.arco(.7, .075, Math.PI - .6, Math.PI + .6), 0xff7f98, [.7 * Math.cos(.6), 0, 0], g.tim, { tinta: .012, papel: false });
+    g.tambor = (t, k, vibra = 0) => { g.tim.scale.x = Math.max(.05, lerpL(.2, 2.6, k) + Math.sin(t * 40) * .5 * vibra); };
+    // burbujitas de aire en la cajita
+    g.bur = [[-.35, .15], [-.15, -.2], [.12, -.1], [-.4, -.22], [.05, .1]].map(([x, y], i) => { const b = pz(F.circ(.05 + (i % 2) * .02), 0xffffff, [x, y, .05], g, { tinta: .008, papel: false }); b.x0 = x; b.y0 = y; b.f = i * 1.3; return b; });
+    g.aire = (t, k) => g.bur.forEach(b => { b.visible = k > .01; b.position.set(b.x0 + Math.sin(t * 1.7 + b.f) * .05, b.y0 + Math.cos(t * 1.3 + b.f) * .05, .05); b.scale.setScalar(Math.max(.001, k)); });
+    // tubito (trompa de Eustaquio) → garganta
+    const ctrl = [[-.22, -.4], [-.34, -.72], [-.62, -1.0], [-.95, -1.22]], cur = new THREE.CatmullRomCurve3(ctrl.map(([a, b]) => new THREE.Vector3(a, b, 0)));
+    g.pGar = [-1.1, -1.3]; pz(blob([[-1.27, -.55], [-1.08, -.6], [-.95, -1.0], [-.9, -1.75], [-1.18, -1.75], [-1.2, -.95]]), osc(ROSA, .92), [0, 0, .02], g, { tinta: .016, papel: .04 });   // garganta (de la boca hacia abajo)
+    det(F.elipse(.07, .3), osc(ROSA, .75), [-1.06, -1.35, .014], g, .12);
+    pz(tubo(ctrl, .17, .13), ROSA, [0, 0, .035], g, { tinta: .016, papel: false });
+    const pm = cur.getPointAt(.5); g.pTubo = [pm.x, pm.y];
+    g.cerr = det(tubo(ctrl, .028, .022), osc(ROSA, .55), [0, 0, .055], g); g.abi = det(tubo(ctrl, .1, .075), AIRE, [0, 0, .055], g);
+    g.abre = k => { g.abi.visible = k > .5; g.cerr.visible = !g.abi.visible; };
+    g.bb = pz(F.circ(.11), AIRE, [0, 0, .09], g, { tinta: .01, papel: false }); det(F.circ(.03), 0xffffff, [-.04, .04, .016], g.bb);
+    g.burbuja = (u, k) => { g.bb.visible = k > .01; const p = cur.getPointAt(1 - Math.min(1, Math.max(0, u))); g.bb.position.set(p.x, p.y, .09); g.bb.scale.setScalar(Math.max(.001, k)); };
+    // flechas de presión que entran por el canal
+    g.fl = [0, 1, 2].map(i => { const f = flechaAire([0, 0, .1], g, .8); f.rotation.z = Math.PI; f.color(0xff5b4d); f.f = i / 3; return f; });
+    g.presion = (t, k) => g.fl.forEach(f => { f.visible = k > .01; if (!f.visible) return; const q = (t * .7 + f.f) % 1;
+      f.position.set(1.9 - q * 1.25, .06 + Math.sin(q * 9) * .02, .1); f.scale.setScalar(Math.max(.001, (.45 + .55 * k) * k * Math.min(1, q * 6, (1 - q) * 6))); });
+    g.tambor(0, 0); g.aire(0, 0); g.abre(0); g.burbuja(0, 0); g.presion(0, 0); return g; }
+  const lerpL = (a, b, k) => a + (b - a) * Math.min(1, Math.max(0, k));
+  return { oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }
