@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-05-2130-colores-cohetes",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué los cohetes de las fiestas explotan rojos, verdes o azules?"
+   ]
+  },
+  {
+   "tipo": "metal",
+   "titulo": "",
+   "frases": [
+    "El secreto: cada color viene de un metal escondido en el cohete."
+   ]
+  },
+  {
+   "tipo": "paleta",
+   "titulo": "",
+   "frases": [
+    "El estroncio pinta de rojo, el bario de verde, el cobre de azul y el sodio de amarillo."
+   ]
+  },
+  {
+   "tipo": "electrones",
+   "titulo": "",
+   "frases": [
+    "Con el calor, sus electrones brincan y, al regresar a su lugar, sueltan luz de un color exacto."
+   ]
+  },
+  {
+   "tipo": "azul",
+   "titulo": "",
+   "frases": [
+    "Y sorpresa: el más difícil es el azul; si el fuego se calienta de más, el cobre se deshace."
+   ]
+  },
+  {
+   "tipo": "trueno",
+   "titulo": "",
+   "frases": [
+    "¿Y por qué ves la luz antes del trueno? La luz llega casi al instante; el sonido, después."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿A ti cuáles te gustan más: los rojos o los azules?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

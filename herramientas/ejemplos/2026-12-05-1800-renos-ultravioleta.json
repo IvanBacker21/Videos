@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-05-1800-renos-ultravioleta",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "Los renos de Santa ven una luz invisible para ti: la ultravioleta."
+   ]
+  },
+  {
+   "tipo": "ojos",
+   "titulo": "",
+   "frases": [
+    "Tus ojos la bloquean; los suyos, no."
+   ]
+  },
+  {
+   "tipo": "nieve",
+   "titulo": "",
+   "frases": [
+    "En la nieve, el liquen que comen y los lobos se ven oscuros: ¡resaltan!"
+   ]
+  },
+  {
+   "tipo": "sorpresa",
+   "titulo": "",
+   "frases": [
+    "Y sorpresa: sus ojos cambian de dorados en verano a azules en invierno, para ver en la oscuridad."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Y tú ves bien de noche o te tropiezas con todo?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

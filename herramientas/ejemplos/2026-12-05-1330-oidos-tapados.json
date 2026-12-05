@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-05-1330-oidos-tapados",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué se te tapan los oídos al bajar a Cuernavaca?"
+   ]
+  },
+  {
+   "tipo": "presion",
+   "titulo": "",
+   "frases": [
+    "Detrás del tímpano hay aire, y al bajar, la presión de afuera aumenta."
+   ]
+  },
+  {
+   "tipo": "tambor",
+   "titulo": "",
+   "frases": [
+    "Empuja el tímpano como tambor estirado y todo se oye apagado."
+   ]
+  },
+  {
+   "tipo": "tubito",
+   "titulo": "",
+   "frases": [
+    "Un tubito une oído y garganta: al tragar o mascar chicle se abre y ¡pop!"
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿A ti se te tapan más en avión o en carretera?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

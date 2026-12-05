@@ -1,0 +1,88 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "oidos-tapados",
+  "estado": "listo",
+  "tema": "¿Por qué se te tapan los oídos al bajar a Cuernavaca o en avión? (detrás del tímpano, en el oído medio, hay aire; al cambiar de altura cambia la presión de afuera (al bajar aumenta) y empuja el tímpano, que queda estirado y oyes apagado; la trompa de Eustaquio, un tubito que une el oído medio con la garganta, se abre al tragar, bostezar o mascar chicle y deja pasar aire para igualar la presión: el ¡pop!). Fuentes: Mayo Clinic (airplane ear), MedlinePlus (ear blocked at high altitudes), Mount Sinai",
+  "fuentes": [
+   "https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701",
+   "https://medlineplus.gov/ency/article/002077.htm",
+   "https://mountsinai.org/health-library/special-topic/ear-blocked-at-high-altitudes"
+  ],
+  "tendencia": "Arrancan los viajes de diciembre (carretera de la CDMX a Cuernavaca, Puebla o la costa, y vuelos de vacaciones)",
+  "formato": "¿por qué SIEMPRE…? + algo que todos han vivido + truco útil",
+  "categoria": "cuerpo / viajes",
+  "disparadores": [
+   "eres tú",
+   "truco útil",
+   "lo mexicano"
+  ],
+  "prueba": "normal",
+  "pedido": false,
+  "guion": "herramientas/ejemplos/2026-12-05-1330-oidos-tapados.json",
+  "visual": "Escenario carretera del kit (curvas bajando de un cerro) con el protagonista chibi en un coche; letrero 'Cuernavaca'.\nEsc. 1: el protagonista se tapa las orejas con cara de '¿qué?'; las ondas de sonido se ven borrosas.\nEsc. 2: corte en caricatura de la cabeza: cajita de aire detrás del tímpano; flechas de 'presión' entrando desde afuera, cada vez más grandes.\nEsc. 3: el tímpano como tambor de papel que se hunde y se estira; notas musicales apagadas/grises.\nEsc. 4: tubito (trompa de Eustaquio) de la oreja a la garganta; el protagonista traga/masca chicle, el tubito se abre, burbuja de aire pasa y ¡POP! con estrellitas; las notas vuelven a color.\nPieza nueva reutilizable: 'corte de oído' (oreja, tímpano-tambor, tubito) para futuros temas de oído. Remate: letreros A 'avión ✈️' / B 'carretera 🚗'.",
+  "titulo_yt": "¿Por qué se te TAPAN los oídos? 👂 #shorts",
+  "descripcion_yt": "¿A ti se te tapan más en avión o en carretera?\nDetrás del tímpano hay aire; al bajar la presión cambia y un tubito que va a la garganta lo destapa al tragar.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #cuerpohumano #viajes #shorts",
+  "titulo_tt": "¿Por qué se te tapan los oídos? 👂",
+  "texto_tt": "Bajas a Cuernavaca y de repente todo se oye apagado… y al tragar, ¡pop! 👂 Comenta: ¿a ti se te tapan más en avión o en carretera? #datoscuriosos #ciencia #cuerpohumano #viajes #aprendeentiktok"
+ },
+ {
+  "hora": "18:00",
+  "slug": "renos-ultravioleta",
+  "estado": "listo",
+  "serie": "Navidad Cósmica",
+  "episodio": 7,
+  "tema": "Navidad Cósmica ep. 7: ¿Los renos de Santa ven en la oscuridad? (los renos ven luz ultravioleta, que el ojo humano bloquea con el cristalino; la nieve refleja mucha luz UV, mientras que el liquen que comen y el pelaje de los lobos la absorben y se ven oscuros, así que resaltan (Hogg y Jeffery, UCL / City University, Journal of Experimental Biology, 2011); sorpresa: el tapetum lucidum de sus ojos pasa de dorado en verano a azul profundo en invierno, lo que los hace más sensibles a la poca luz del invierno ártico (Stokkan y col., Proc. R. Soc. B, 2013)). Fuentes: UCL News (2011 y 2016), Phys.org, National Geographic, PubMed (Stokkan 2013)",
+  "fuentes": [
+   "https://www.ucl.ac.uk/news/headlines/2011/may/reindeer-gained-uv-vision-after-moving-arctic",
+   "https://www.ucl.ac.uk/news/headlines/2016/dec/reindeers-amazing-ultraviolet-vision",
+   "https://phys.org/news/2011-05-reindeer-weird-world-ultraviolet.pdf",
+   "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter",
+   "https://pubmed.ncbi.nlm.nih.gov/24174115/"
+  ],
+  "tendencia": "Temporada navideña; serie Navidad Cósmica (episodio 7, pedido de Iván)",
+  "formato": "sorpresa + Navidad",
+  "categoria": "Navidad / animales",
+  "disparadores": [
+   "sorpresa",
+   "¿ves? te dije"
+  ],
+  "prueba": "normal",
+  "pedido": true,
+  "guion": "herramientas/ejemplos/2026-12-05-1800-renos-ultravioleta.json",
+  "visual": "Escenario nevado del kit (Ártico de noche, PM.copos()) con un reno chibi y gorrito navideño; aplica la estética de la serie Navidad Cósmica.\nEsc. 1: el reno mira el cielo con 'lentes' mágicos y aparece un brillo violeta que el protagonista humano no ve (él ve todo normal).\nEsc. 2: ojo del protagonista con un escudo que rebota rayitos violeta; ojo del reno que los deja pasar.\nEsc. 3: 'modo visión de reno': la nieve se pone blanca-violeta brillante y el liquen y un lobo de caricatura (lejos, sin miedo) quedan como manchas oscuras con un ¡tin! de resaltado.\nEsc. 4: primer plano de los ojos del reno: dorados con solecito, transición a azules con luna y copos.\nPieza nueva reutilizable: 'filtro visión animal' (capa de color que cambia el escenario). Remate: letreros A 'veo bien 🌙' / B 'me tropiezo 🙈'.",
+  "titulo_yt": "¿Los renos de Santa ven en la OSCURIDAD? 🦌 #shorts",
+  "descripcion_yt": "¿Y tú ves bien de noche o te tropiezas con todo?\nNavidad Cósmica ep. 7: los renos ven luz ultravioleta y sus ojos se vuelven azules en invierno.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #navidad #renos #shorts",
+  "titulo_tt": "Los renos de Santa tienen visión secreta 🦌",
+  "texto_tt": "Ven una luz que tú no puedes ver… y sus ojos cambian de color en invierno 🦌✨ Comenta: ¿tú ves bien de noche o te tropiezas con todo? #navidad #datoscuriosos #ciencia #renos #aprendeentiktok"
+ },
+ {
+  "hora": "21:30",
+  "slug": "colores-cohetes",
+  "estado": "listo",
+  "tema": "¿Por qué los cohetes (fuegos artificiales) explotan de colores? (cada color viene de sales metálicas: estroncio rojo, bario verde, cobre azul, sodio amarillo; el calor excita los electrones, que al regresar a su nivel sueltan luz de un color exacto (emisión); sorpresa: el azul es el más difícil, porque el compuesto de cobre que da el azul se descompone si la flama está demasiado caliente; dato extra: ves el destello antes del trueno porque la luz llega casi al instante y el sonido viaja mucho más lento (unos 340 m/s)). Fuentes: USGS, PBS NOVA, PBS NewsHour, Mental Floss, APS News",
+  "fuentes": [
+   "https://www.usgs.gov/faqs/what-minerals-produce-colors-fireworks",
+   "https://www.pbs.org/wgbh/nova/article/fireworks-chemistry-colors",
+   "https://www.pbs.org/newshour/science/how-chemistry-lights-up-the-sky-for-the-fourth-of-july",
+   "https://www.mentalfloss.com/science/chemistry/how-do-fireworks-get-their-colors",
+   "https://www.aps.org/apsnews/2026/06/the-showy-science-of-fireworks"
+  ],
+  "tendencia": "Temporada de cohetes y pirotecnia: fiestas guadalupanas (12 de diciembre), posadas y Año Nuevo",
+  "formato": "¿por qué…? + sorpresa a la mitad + dato extra (largo)",
+  "categoria": "química / fiestas",
+  "disparadores": [
+   "sorpresa",
+   "lo mexicano",
+   "eres tú"
+  ],
+  "prueba": "largo-40s",
+  "pedido": false,
+  "guion": "herramientas/ejemplos/2026-12-05-2130-colores-cohetes.json",
+  "visual": "Escenario cielo nocturno de pueblo/colonia del kit con papel picado; el protagonista chibi mira desde la calle. Una acción nueva cada 4–6 s:\nEsc. 1 (gancho): tres cohetes suben y estallan rojo, verde y azul con chispas de papel. Esc. 2: rayos X del cohete: adentro, cuatro frasquitos chibi de metales con carita. Esc. 3: cada frasquito salta al cielo y pinta su chispa (rojo estroncio, verde bario, azul cobre, amarillo sodio) con etiqueta.\nEsc. 4: zoom a un átomo de caricatura: electrón-bolita brinca a un escalón alto con el calor y al bajar suelta un fotón de color. Esc. 5 (sorpresa a la mitad): termómetro que se dispara, el frasquito de cobre se 'desarma' y la chispa azul se vuelve blancuzca; letrero '¡el más difícil!'.\nEsc. 6: el destello llega volando al ojo del protagonista mientras el 'BUM' camina lento detrás como caracol y llega después.\nPiezas nuevas reutilizables: 'cohete de papel con estallido de color' y 'átomo con electrón que brinca'. Remate: letreros A 'rojos ❤️' / B 'azules 💙'.",
+  "titulo_yt": "¿Por qué los cohetes explotan de COLORES? 🎆 #shorts",
+  "descripcion_yt": "¿A ti cuáles te gustan más: los rojos o los azules?\nCada color de los fuegos artificiales viene de un metal distinto, y el azul es el más difícil de lograr.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #quimica #fuegosartificiales #shorts",
+  "titulo_tt": "El secreto de los colores de los cohetes 🎆",
+  "texto_tt": "Cada color es un metal distinto… y el azul es el más difícil de lograr 🎆 Comenta: ¿a ti cuáles te gustan más, los rojos o los azules? #datoscuriosos #ciencia #quimica #fuegosartificiales #aprendeentiktok"
+ }
+]
