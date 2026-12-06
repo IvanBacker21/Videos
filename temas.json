@@ -1765,5 +1765,22 @@
   "titulo": "¿Por qué la piña te RASPA la lengua? 🍍 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool id 456605683 (Buffer sin cupo) 13:30; TikTok: Buffer 6b1594a9d2f760b73386d1f8 13:30"
+ },
+ {
+  "fecha": "2026-12-06",
+  "hora": "18:00",
+  "tema": "Navidad Cósmica ep. 8: ¿Por qué Rodolfo tendría la nariz roja? (estudio Ince y col., BMJ 2012, 'Why Rudolph's nose is red': la mucosa nasal de los renos tiene una densidad de vasos capilares cerca de 25 % mayor que la humana; esa microcirculación lleva mucha sangre que calienta la nariz para que no se congele y ayuda a regular la temperatura del cerebro; con cámara infrarroja (térmica) la nariz de los renos se ve caliente/brillante). Fuentes: PMC (artículo BMJ), ScienceDaily, NPR",
+  "formato": "pregunta divertida + Navidad + sorpresa",
+  "categoria": "Navidad / animales",
+  "tendencia": "Temporada navideña; serie Navidad Cósmica (episodio 8, pedido de Iván)",
+  "disparadores": [
+   "sorpresa",
+   "eres tú"
+  ],
+  "duracion": 25.1,
+  "mejora": "papel_pm.js: PM.termica (filtro cámara de calor con manchas de calor g.foco) y PM.venas (red de capilares que crece, para PM.lupa)",
+  "archivo": "shorts/2026-12-06-1800-nariz-rodolfo.mp4",
+  "titulo": "¿Por qué Rodolfo tendría la nariz ROJA? 🎄 #shorts",
+  "prueba": "normal"
  }
 ]

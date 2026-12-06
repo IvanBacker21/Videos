@@ -3231,5 +3231,46 @@ export function kitPM(P, THREE, group) {
       g.hilos.forEach((h, i) => { const p = g.bs[i].position, q = g.bs[i + 1].position, roto = g.bs[i].lado !== g.bs[i + 1].lado && k > .05;
         h.visible = !roto; h.position.set((p.x + q.x) / 2, (p.y + q.y) / 2, -.02); h.rotation.z = Math.atan2(q.y - p.y, q.x - p.x); h.scale.x = Math.hypot(q.x - p.x, q.y - p.y) / sep; }); };
     g.update(0); return g; }
-  return { pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // ---- 6-dic 18:00 (Navidad Cósmica ep. 8: la nariz roja de Rodolfo) ----
+  // PM.termica(o): FILTRO "CÁMARA DE CALOR" (termográfica) de caricatura: velo azul-morado que cubre todo el cuadro (plano en z = o.z (2.4)),
+  //   visor con esquinitas blancas, punto rojo de grabación que parpadea y barrita de colores (escala frío→caliente) a la derecha.
+  //   g.set(k 0..1, t) lo prende. g.foco(padre, pos, r, o) crea una MANCHA DE CALOR (blanco→amarillo→naranja→rojo, se dibuja ENCIMA del velo)
+  //   pegada a cualquier pieza (nariz, cara, taza, foco…): f.set(k, t) la prende con latido suave. o.tibio:true = mancha naranja-magenta
+  //   más tenue (cuerpo tibio). o: {color (0x2b1d8f), op (.78), z, w (.85), h (1.05)} (w/h = medio ancho/alto del visor en el plano).
+  function termica(o = {}) { const g = group([0, 1.15, o.z ?? 2.4]), W = o.w ?? .85, H = o.h ?? 1.05;
+    const bas = (color, op = 1, ord = 6) => new THREE.MeshBasicMaterial({ color, transparent: true, opacity: op, depthWrite: false, depthTest: ord < 6 });
+    const mv = bas(o.color ?? 0x2b1d8f, 0, 5); const pl = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), mv); pl.renderOrder = 5; g.add(pl);
+    const mats = []; const plano = (w, h, x, y, color, mat = null) => { const m = mat ?? bas(color); const me = new THREE.Mesh(new THREE.PlaneGeometry(w, h), m); me.position.set(x, y, .01); me.renderOrder = 7; g.add(me); mats.push(m); return me; };
+    const L = .16, T = .022;
+    for (const sx of [-1, 1]) for (const sy of [-1, 1]) { plano(L, T, sx * (W - L / 2), sy * H, 0xffffff); plano(T, L, sx * W, sy * (H - L / 2), 0xffffff); }
+    const rec = plano(.05, .05, -W + .1, H - .1, 0xff3b3b); rec.geometry = new THREE.CircleGeometry(.028, 20);
+    const cv = document.createElement('canvas'); cv.width = 8; cv.height = 128; const x = cv.getContext('2d'), gr = x.createLinearGradient(0, 0, 0, 128);
+    [[0, '#fff6a8'], [.25, '#ffb21f'], [.5, '#e8283c'], [.75, '#8a2be2'], [1, '#2340c8']].forEach(([s, c]) => gr.addColorStop(s, c)); x.fillStyle = gr; x.fillRect(0, 0, 8, 128);
+    const tb = new THREE.CanvasTexture(cv); tb.colorSpace = THREE.SRGBColorSpace;
+    plano(.07, .62, W - .1, 0, 0, new THREE.MeshBasicMaterial({ map: tb, transparent: true, opacity: 1, depthWrite: false, depthTest: false }));
+    plano(.1, .66, W - .1, 0, 0xffffff).position.z = .005;
+    const ops = mats.map(m => m.opacity);
+    g.set = (k, t = 0) => { k = Math.min(1, Math.max(0, k)); mv.opacity = (o.op ?? .78) * k; mats.forEach((m, i) => m.opacity = ops[i] * k); rec.visible = Math.sin(t * 5) > -.3; g.visible = k > .005; };
+    const tex = {}; const grad = tibio => { const key = tibio ? 't' : 'c'; if (tex[key]) return tex[key];
+      const c = document.createElement('canvas'); c.width = c.height = 128; const q = c.getContext('2d'), rg = q.createRadialGradient(64, 64, 0, 64, 64, 64);
+      (tibio ? [[0, 'rgba(255,170,60,.95)'], [.45, 'rgba(230,60,150,.7)'], [1, 'rgba(140,40,200,0)']] : [[0, 'rgba(255,255,240,1)'], [.22, 'rgba(255,240,110,1)'], [.48, 'rgba(255,140,30,.95)'], [.72, 'rgba(232,40,60,.7)'], [1, 'rgba(160,20,90,0)']]).forEach(([s, cc]) => rg.addColorStop(s, cc));
+      q.fillStyle = rg; q.fillRect(0, 0, 128, 128); const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; return tex[key] = tx; };
+    g.foco = (parent, pos = [0, 0, 0], r = .2, fo = {}) => { const m = new THREE.MeshBasicMaterial({ map: grad(fo.tibio), transparent: true, opacity: 0, depthWrite: false, depthTest: false });
+      const f = new THREE.Mesh(new THREE.PlaneGeometry(r * 2, r * 2), m); f.position.set(...pos); f.renderOrder = fo.tibio ? 18 : 20; parent.add(f);
+      f.set = (k, t = 0) => { k = Math.min(1, Math.max(0, k)); m.opacity = k; f.visible = k > .005; f.scale.setScalar(.85 + .15 * k + .06 * Math.sin(t * 6) * k); }; f.set(0); return f; };
+    g.set(0); return g; }
+  // PM.venas(pos, o, padre): RED DE VENITAS/CAPILARES de caricatura (ramas rojas que se abren como mapa de carreteras) para meter en PM.lupa
+  //   (piel vista de cerca, circulación, ojos rojos, mejillas). Crece de un tronco abajo hacia arriba. g.crece(k 0..1) las va mostrando
+  //   (del tronco a las puntas); g.late(t, k) las hace latir. o: {R (.6) radio que no deben pasar, nivel (4: 31 ramas; 2: 7 ramas), color, grosor, semilla}
+  function venas(pos, o = {}, parent = null) { const g = group(pos, parent), R = o.R ?? .6, col = o.color ?? 0xd9263c, gr0 = o.grosor ?? .05; let sm = o.semilla ?? 7;
+    const rnd = () => (sm = (sm * 16807) % 2147483647) / 2147483647, segs = [];
+    const rama = (x, y, ang, len, gro, niv) => { let x1 = x + Math.cos(ang) * len, y1 = y + Math.sin(ang) * len; const d = Math.hypot(x1, y1); if (d > R * .92) { x1 *= R * .92 / d; y1 *= R * .92 / d; }
+      const mx = (x + x1) / 2 + (rnd() - .5) * len * .25, my = (y + y1) / 2 + (rnd() - .5) * len * .25;
+      const s = group([x, y, .002 * niv], g); pz(tubo([[0, 0], [mx - x, my - y], [x1 - x, y1 - y]], gro, gro * .75), niv === 0 ? col : mez(col, 0xff6b7a, Math.min(.5, niv * .12)), [0, 0, 0], s, { tinta: .006, papel: false }); s.niv = niv; segs.push(s);
+      if (niv < (o.nivel ?? 4)) for (const sg of [-1, 1]) rama(x1, y1, ang + sg * (.45 + rnd() * .35), len * (.68 + rnd() * .12), gro * .72, niv + 1); };
+    rama(0, -R * .95, Math.PI / 2 + (rnd() - .5) * .2, R * .55, gr0, 0);
+    segs.sort((a, b) => a.niv - b.niv); const N = (o.nivel ?? 4) + 1;
+    g.crece = k => segs.forEach(s => { const q = Math.min(1, Math.max(0, k * N - s.niv)); s.visible = q > .02; s.scale.setScalar(Math.max(.001, q)); });
+    g.late = (t, k = 1) => g.scale.setScalar(1 + .025 * Math.sin(t * 7) * k); g.crece(1); return g; }
+  return { termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }
