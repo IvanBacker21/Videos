@@ -3187,5 +3187,49 @@ export function kitPM(P, THREE, group) {
         r.l.scale.set(L, Math.max(.001, fade), 1); r.l.position.x = rr - L / 2; r.st.position.x = rr; r.st.scale.setScalar(Math.max(.001, fade * (.85 + .25 * Math.sin(t * 20 + i)))); r.st.rotation.z = t * 4 + i; });
       fl.scale.setScalar(Math.max(.001, d2 < .12 ? d2 / .12 * 1.3 : 1.3 * (1 - c01((d2 - .12) / .3)))); };
     g.update(-1, 0); return g; }
-  return { cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // ================= PIÑA Y ENZIMAS (6-dic 13:30, short de la piña que raspa la lengua) =================
+  // PM.pina(pos, o, padre): PIÑA entera chibi (cuerpo amarillo con rombitos de cáscara, corona de hojas y carita de astro: g.cara(e),
+  //   g.head para A.parpadea/A.ladea). g.update(t) mece la corona y la hace rebotar. o: {r .45, expr, cara:true}
+  function pina(pos, o = {}, parent = null) { const g = group(pos, parent), r = o.r ?? .45;
+    const co = g.corona = group([0, r * 1.05, -.08], g);
+    g.hojas = [[-.55, .75], [-.28, .95], [0, 1.15], [.28, .95], [.55, .75]].map(([a, l], i) => { const h = group([0, 0, i % 2 ? -.012 : 0], co); h.rotation.z = h.a = -a;
+      pz(F.gota(r * .9 * l), i % 2 ? 0x3fae5a : 0x2e8b57, [0, r * .32 * l, 0], h, { tinta: .012, papel: .05 }); return h; });
+    const a = astro([0, 0, 0], r, 0xffc23d, { forma: F.elipse(r * .86, r * 1.08), expr: o.expr ?? 'feliz', cara: o.cara, sombra: 0xf0a52a }); g.add(a);
+    const cu = a.cuerpo, rx = r * .86, ry = r * 1.08;
+    for (let i = -3; i <= 3; i++) for (const s of [1, -1]) { const pts = []; for (let k = 0; k <= 12; k++) { const y = -ry + k / 12 * 2 * ry, x = i * r * .34 + s * y * .55; if ((x / rx) ** 2 + (y / ry) ** 2 < .86) pts.push([x, y]); }
+      if (pts.length > 1) linea(pts, .014, 0xd98a1f, cu, .013); }
+    for (let i = -2; i <= 2; i++) for (let j = -2; j <= 2; j++) { const x = i * r * .34 + (j & 1 ? r * .17 : 0), y = j * r * .31; if ((x / rx) ** 2 + (y / ry) ** 2 < .7) det(F.circ(.018), 0x9a5a12, [x, y, .014], cu); }
+    a.head.position.z = .04; g.cuerpo = a; g.head = a.head; g.cara = a.cara;
+    g.update = (t, salta = 0) => { co.rotation.z = Math.sin(t * 3) * .06; g.hojas.forEach((h, i) => h.rotation.z = h.a + Math.sin(t * 4 + i) * .05); a.position.y = Math.abs(Math.sin(t * 6)) * .06 * salta; };
+    sombraPiso(g, r * .9); return g; }
+  // PM.rebanadaPina(pos, s, padre): triángulo de piña (pulpa amarilla con fibritas, cáscara café-verde en la orilla curva, punta hacia abajo).
+  //   g.muerde(k 0..1): se va acortando desde la punta (se la van comiendo).
+  function rebanadaPina(pos, s = 1, parent = null) { const g = group(pos, parent); g.scale.setScalar(s);
+    const cu = group([0, 0, 0], g); pz(F.poly([[0, -.3], [.22, .14], [.12, .2], [0, .22], [-.12, .2], [-.22, .14]]), 0xffd84d, [0, 0, 0], cu, { tinta: .012, papel: .05 });
+    pz(F.arco(.3, .07, Math.PI * .27, Math.PI * .73), 0xb5822e, [0, -.08, .006], cu, { tinta: .01, papel: false });
+    for (const a of [-.4, 0, .4]) linea([[0, -.24], [Math.sin(a) * .2, .1]], .01, 0xf3b52d, cu, .014);
+    g.muerde = k => { const sy = Math.max(.001, 1 - .6 * cl01(k)); cu.scale.y = sy; cu.position.y = .22 * (1 - sy); }; return g; }
+  // PM.enzima(pos, o, padre): ENZIMA-TIJERITA chibi (para digestión, saliva, jugos, piña, papaya): tijeritas con cabecita de astro con carita
+  //   en el tornillo. g.corta(k 0..1) cierra las hojas (puntas a +x local); g.duerme(t, k) cierra los ojos y saca "Z" que flotan;
+  //   g.cara(e); g.head (A.parpadea). o: {color 0xff5d8f, s 1}
+  function enzima(pos, o = {}, parent = null) { const g = group(pos, parent); g.scale.setScalar(o.s ?? 1);
+    const tj = g.tij = tijeras([.02, 0, -.02], 1, g, { color: o.color ?? 0xff5d8f });
+    const a = astro([-.02, .02, .06], .13, o.color ?? 0xff5d8f, { expr: o.expr ?? 'feliz', papel: .04 }); g.add(a); g.cuerpo = a; g.head = a.head; g.cara = a.cara;
+    g.zs = [0, 1, 2].map(i => { const z = pz(F.letraZ(.12 + i * .03), 0xffffff, [0, 0, .1], g, { tinta: .01, papel: false }); z.f = i / 3; z.visible = false; return z; });
+    g.corta = k => tj.corta(k);
+    g.duerme = (t, k) => { const on = k > .02; (a.head.ojos ?? []).forEach(e => e.scale.y = on ? Math.max(.12, 1 - k) : 1);
+      g.zs.forEach(z => { const q = (t * .45 + z.f) % 1; z.visible = on; z.position.set(.1 + q * .35, .18 + q * .55, .1); z.scale.setScalar(Math.max(.001, k * Math.sin(q * Math.PI))); }); };
+    return g; }
+  // PM.cadena(pos, o, padre): CADENITA DE PROTEÍNA de bolitas de colores unidas por un hilito (proteína vista de cerca, para lupas).
+  //   g.update(t, corte 0..1): se mueve ondulando; con corte se parte a la mitad (g.xc) y las dos mitades se separan.
+  //   o: {n 9, sep .16, r .07, colores, amp .05}
+  function cadena(pos, o = {}, parent = null) { const g = group(pos, parent), n = o.n ?? 9, sep = o.sep ?? .16, r = o.r ?? .07, cols = o.colores ?? [0xff8fc2, 0x8fd3ff, 0xffd23d, 0x9be37a];
+    g.bs = Array.from({ length: n }, (_, i) => { const b = pz(F.circ(r), cols[i % cols.length], [0, 0, 0], g, { tinta: .01, papel: .03 }); b.x0 = (i - (n - 1) / 2) * sep; b.lado = i < n / 2 ? -1 : 1; return b; });
+    g.hilos = g.bs.slice(1).map(() => pz(F.rect(sep, .025, .01), 0xfffdf6, [0, 0, -.02], g, { tinta: .006, papel: false })); g.xc = 0;
+    g.update = (t, corte = 0, f = 0) => { const k = cl01(corte), amp = o.amp ?? .05;
+      g.bs.forEach((b, i) => { b.position.set(b.x0 + b.lado * .14 * k, Math.sin(t * 4 + i * .9 + f) * amp - b.lado * .03 * k * Math.abs(b.x0) * 3, 0); b.rotation.z = b.lado * .3 * k; });
+      g.hilos.forEach((h, i) => { const p = g.bs[i].position, q = g.bs[i + 1].position, roto = g.bs[i].lado !== g.bs[i + 1].lado && k > .05;
+        h.visible = !roto; h.position.set((p.x + q.x) / 2, (p.y + q.y) / 2, -.02); h.rotation.z = Math.atan2(q.y - p.y, q.x - p.x); h.scale.x = Math.hypot(q.x - p.x, q.y - p.y) / sep; }); };
+    g.update(0); return g; }
+  return { pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }

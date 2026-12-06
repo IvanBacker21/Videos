@@ -141,6 +141,7 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 
 - 5-dic 18:00 (renos-ultravioleta): `PM.reno(pos, o)` reno chibi de cartulina (cuerpo de perfil, cabeza de frente con astas, melena clara, gorrito navideño opcional), `g.ojosColor(k)` dorado→azul y `g.brillo(k, color)`; y `PM.filtroVista(o)` velo de color con viñeta para "visión animal" (`g.set(k, color)`). Lección: en escenarios nevados quita `receiveShadow` al fondo (las sombras se veían como fantasmas grises).
 - 5-dic 21:30 (colores-cohetes): `PM.cohete(pos, o, padre)` cohete de fiesta de cartulina (tubito, cono, mecha y varita) que sube con chispitas y ESTALLA en anillo de rayitas con estrellitas + destello; `g.update(t, t0)`, `g.color(hex)` para cambiar el color del estallido, `o.oculto` para que solo aparezca al despegar. Sirve para fiestas, Año Nuevo, química de colores, luz vs sonido.
+- 6-dic 13:30 (pina-lengua): `PM.pina(pos, o, padre)` piña entera chibi (rombitos, corona que se mece, carita de astro), `PM.rebanadaPina(pos, s, padre)` triángulo de piña con `g.muerde(k)`, `PM.enzima(pos, o, padre)` ENZIMA-TIJERITA chibi (`g.corta(k)`, `g.duerme(t, k)` con Z flotando; sirve para digestión/saliva) y `PM.cadena(pos, o, padre)` cadenita de proteína de bolitas que se parte con `g.update(t, corte)`.
 
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).

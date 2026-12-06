@@ -1746,5 +1746,23 @@
   "titulo": "¿Por qué los cohetes explotan de COLORES? 🎆 #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube: Metricool id 455922493 (Buffer sin cupo) 21:30; TikTok: Buffer 6b14a97d1835e1e9e9fd28a0 21:30"
+ },
+ {
+  "fecha": "2026-12-06",
+  "hora": "13:30",
+  "tema": "¿Por qué la piña te raspa la lengua? (la piña trae bromelina, un grupo de enzimas que cortan proteínas (proteasas); deshace un poco la capa protectora de la boca (mucinas) y su acidez (pH 3–4) arde más; las células de la boca se reponen rápido; por eso el jugo de piña ablanda la carne; truco: asada o cocida ya no raspa porque el calor desactiva la enzima). Fuentes: Live Science, McGill Office for Science and Society, SBS Food",
+  "formato": "¿por qué…? + algo que todos han vivido + truco útil",
+  "categoria": "comida / cuerpo",
+  "tendencia": "Comida de todos los días y de temporada de fiestas: tacos al pastor con piña, ponche y fruta de diciembre",
+  "disparadores": [
+   "eres tú",
+   "lo mexicano",
+   "truco útil"
+  ],
+  "duracion": 25.4,
+  "mejora": "papel_pm.js: PM.pina, PM.rebanadaPina, PM.enzima (tijerita chibi que corta y duerme) y PM.cadena (cadenita de proteína)",
+  "archivo": "shorts/2026-12-06-1330-pina-lengua.mp4",
+  "titulo": "¿Por qué la piña te RASPA la lengua? 🍍 #shorts",
+  "prueba": "normal"
  }
 ]
