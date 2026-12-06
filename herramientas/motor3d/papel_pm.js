@@ -3154,5 +3154,38 @@ export function kitPM(P, THREE, group) {
     const vi = new THREE.Mesh(new THREE.PlaneGeometry(3.6, 6.2), mo); vi.position.z = .01; vi.visible = o.vineta !== false; g.add(vi);
     const op = o.op ?? .32; g.set = (k, color) => { k = Math.min(1, Math.max(0, k)); mv.opacity = op * k; mo.opacity = .55 * k; if (color != null) mv.color.setHex(color); g.visible = k > .005; };
     g.set(0); return g; }
-  return { reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // PM.cohete(pos, o, padre) (5-dic 21:30): COHETE DE FIESTA de cartulina (tubito con cono, mecha y varita de carrizo) que SUBE desde pos
+  //   dejando chispitas y ESTALLA en un anillo de rayitas con estrellita en la punta + destello blanco; se abren, caen y se apagan.
+  //   g.update(t, t0): t0 = despegue (antes queda parado en el suelo; o.oculto: true lo esconde hasta t0). Sube en o.sube (.7 s) hasta
+  //   o.alto (1.6) y estalla; g.tEst = sube. g.color(hex) cambia el color del estallido (p. ej. azul → blancuzco). g.fin = duración del estallido.
+  //   o: {color (0xff4d5e), tubo (0xff6b5b), alto, sube, n (14 rayitas), r (.7 radio), oculto}
+  function cohete(pos, o = {}, parent = null) { const g = group(pos, parent), alto = o.alto ?? 1.6, sube = o.sube ?? .7, n = o.n ?? 14, R = o.r ?? .7;
+    const c01 = x => Math.min(1, Math.max(0, x)), eo = x => 1 - Math.pow(1 - c01(x), 3);
+    const cu = g.cuerpo = group([0, 0, 0], g);
+    pz(F.rect(.025, .5, .01), 0xc8a06a, [.06, .05, -.02], cu, { tinta: .008, papel: false });
+    pz(F.rect(.13, .34, .05), o.tubo ?? 0xff6b5b, [0, .42, 0], cu, { tinta: .012, papel: .04 });
+    det(F.rect(.13, .05, .01), 0xffc83d, [0, .46, .03], cu); det(F.rect(.13, .03, .01), 0xffffff, [0, .36, .03], cu);
+    pz(blob([[-.08, 0], [.08, 0], [0, .16]]), 0xffc83d, [0, .59, 0], cu, { tinta: .012, papel: .04 });
+    const me = det(F.rect(.02, .08, .01), 0x4a4560, [0, .23, .02], cu);
+    g.chis = Array.from({ length: 6 }, (_, i) => det(F.estrella(4, .05, .02), i % 2 ? 0xffc83d : 0xfff2a8, [0, 0, .04], g));
+    const mat = new THREE.MeshStandardMaterial({ color: o.color ?? 0xff4d5e, roughness: .7, emissive: o.color ?? 0xff4d5e, emissiveIntensity: .35 });
+    const es = g.est = group([0, alto, .05], g);
+    g.ray = Array.from({ length: n }, (_, i) => { const r = group([0, 0, 0], es); r.rotation.z = i / n * Math.PI * 2 + .1;
+      const l = det(F.rect(1, .04, .01), 0xffffff, [0, 0, 0], r); const st = det(F.estrella(5, .075, .035), 0xffffff, [0, 0, .01], r);
+      [l, st].forEach(q => q.traverse(m => { if (m.isMesh) { m.material = mat; m.castShadow = false; } })); r.l = l; r.st = st; return r; });
+    const fl = det(F.circ(.22), 0xffffff, [0, 0, .03], es); fl.traverse(m => { if (m.isMesh) m.castShadow = false; });
+    g.tEst = sube; g.fin = 1.9;
+    g.color = hex => { mat.color.setHex(hex); mat.emissive.setHex(hex); };
+    g.update = (t, t0) => { const d = t - t0, ks = c01(d / sube), d2 = d - sube;
+      cu.visible = o.oculto ? (d >= 0 && d < sube) : d < sube; cu.position.y = d < 0 ? 0 : (alto - .7) * eo(ks); cu.rotation.z = d > 0 ? Math.sin(t * 30) * .03 : 0;
+      me.scale.y = d < 0 ? 1 : .001;
+      g.chis.forEach((c, i) => { const f = ((d * 3 + i / 6) % 1); c.visible = d > 0 && d < sube + .05; c.position.set(Math.sin(i * 2.3 + t * 9) * .05, cu.position.y + .2 - f * .45, .04); c.scale.setScalar(Math.max(.001, 1 - f)); });
+      const on = d2 > 0 && d2 < g.fin; es.visible = on; if (!on) return;
+      const kr = eo(d2 / .45), fade = 1 - c01((d2 - 1.0) / .8);
+      es.position.y = alto - .25 * d2 * d2;
+      g.ray.forEach((r, i) => { const rr = R * kr * (.92 + .08 * Math.sin(i * 1.7)), L = Math.max(.001, .3 * (1 - c01((d2 - .35) / .9)));
+        r.l.scale.set(L, Math.max(.001, fade), 1); r.l.position.x = rr - L / 2; r.st.position.x = rr; r.st.scale.setScalar(Math.max(.001, fade * (.85 + .25 * Math.sin(t * 20 + i)))); r.st.rotation.z = t * 4 + i; });
+      fl.scale.setScalar(Math.max(.001, d2 < .12 ? d2 / .12 * 1.3 : 1.3 * (1 - c01((d2 - .12) / .3)))); };
+    g.update(-1, 0); return g; }
+  return { cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }

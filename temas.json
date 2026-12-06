@@ -1727,5 +1727,23 @@
   "titulo": "¿Los renos de Santa ven en la OSCURIDAD? 🎄 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool id 455790665 (Buffer sin cupo) 18:00; TikTok: Buffer 6b147c3a1835e1e9e9e76384 18:00"
+ },
+ {
+  "fecha": "2026-12-05",
+  "hora": "21:30",
+  "tema": "¿Por qué los cohetes (fuegos artificiales) explotan de colores? (cada color viene de sales metálicas: estroncio rojo, bario verde, cobre azul, sodio amarillo; el calor excita los electrones, que al regresar a su nivel sueltan luz de un color exacto (emisión); sorpresa: el azul es el más difícil, porque el compuesto de cobre que da el azul se descompone si la flama está demasiado caliente; dato extra: ves el destello antes del trueno porque la luz llega casi al instante y el sonido viaja mucho más lento (unos 340 m/s); truco: cada 3 s entre destello y trueno ≈ 1 km). Fuentes: USGS, PBS NOVA, PBS NewsHour, Mental Floss, APS News",
+  "formato": "¿por qué…? + sorpresa a la mitad + dato extra (largo)",
+  "categoria": "química / fiestas",
+  "tendencia": "Temporada de cohetes y pirotecnia: fiestas guadalupanas (12 de diciembre), posadas y Año Nuevo",
+  "disparadores": [
+   "sorpresa",
+   "lo mexicano",
+   "eres tú"
+  ],
+  "duracion": 45.1,
+  "mejora": "papel_pm.js: PM.cohete (cohete de fiesta que sube y estalla de color, g.color para cambiar el estallido)",
+  "archivo": "shorts/2026-12-05-2130-colores-cohetes.mp4",
+  "titulo": "¿Por qué los cohetes explotan de COLORES? 🎆 #shorts",
+  "prueba": "largo-40s"
  }
 ]

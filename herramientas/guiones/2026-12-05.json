@@ -59,8 +59,8 @@
  {
   "hora": "21:30",
   "slug": "colores-cohetes",
-  "estado": "listo",
-  "tema": "¿Por qué los cohetes (fuegos artificiales) explotan de colores? (cada color viene de sales metálicas: estroncio rojo, bario verde, cobre azul, sodio amarillo; el calor excita los electrones, que al regresar a su nivel sueltan luz de un color exacto (emisión); sorpresa: el azul es el más difícil, porque el compuesto de cobre que da el azul se descompone si la flama está demasiado caliente; dato extra: ves el destello antes del trueno porque la luz llega casi al instante y el sonido viaja mucho más lento (unos 340 m/s)). Fuentes: USGS, PBS NOVA, PBS NewsHour, Mental Floss, APS News",
+  "estado": "producido",
+  "tema": "¿Por qué los cohetes (fuegos artificiales) explotan de colores? (cada color viene de sales metálicas: estroncio rojo, bario verde, cobre azul, sodio amarillo; el calor excita los electrones, que al regresar a su nivel sueltan luz de un color exacto (emisión); sorpresa: el azul es el más difícil, porque el compuesto de cobre que da el azul se descompone si la flama está demasiado caliente; dato extra: ves el destello antes del trueno porque la luz llega casi al instante y el sonido viaja mucho más lento (unos 340 m/s); truco: cada 3 s entre destello y trueno ≈ 1 km). Fuentes: USGS, PBS NOVA, PBS NewsHour, Mental Floss, APS News",
   "fuentes": [
    "https://www.usgs.gov/faqs/what-minerals-produce-colors-fireworks",
    "https://www.pbs.org/wgbh/nova/article/fireworks-chemistry-colors",
