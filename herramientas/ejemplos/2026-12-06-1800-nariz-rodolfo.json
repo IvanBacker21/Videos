@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-06-1800-nariz-rodolfo",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué Rodolfo tendría la nariz roja? ¡Hay ciencia!"
+   ]
+  },
+  {
+   "tipo": "microscopio",
+   "titulo": "",
+   "frases": [
+    "Al microscopio, la nariz de los renos está llena de venitas, más que la tuya."
+   ]
+  },
+  {
+   "tipo": "calor",
+   "titulo": "",
+   "frases": [
+    "Llevan calorcito para que no se congele en el Ártico."
+   ]
+  },
+  {
+   "tipo": "camara",
+   "titulo": "",
+   "frases": [
+    "Con una cámara de calor, su nariz brilla. ¡Rodolfo era casi real!"
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿A ti con el frío se te pone nariz de Rodolfo, sí o no?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

@@ -1,0 +1,87 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "pina-lengua",
+  "estado": "listo",
+  "tema": "¿Por qué la piña te raspa la lengua? (la piña trae bromelina, un grupo de enzimas que cortan proteínas (proteasas); deshace un poco la capa protectora de la boca (mucinas) y su acidez (pH 3–4) arde más; las células de la boca se reponen rápido; por eso el jugo de piña ablanda la carne; truco: asada o cocida ya no raspa porque el calor desactiva la enzima). Fuentes: Live Science, McGill Office for Science and Society, SBS Food",
+  "fuentes": [
+   "https://livescience.com/why-pineapple-makes-mouth-tingle",
+   "https://www.mcgill.ca/oss/node/9520",
+   "https://www.sbs.com.au/food/article/why-your-mouth-burns-when-you-eat-pineapple/3okxwxj7b"
+  ],
+  "tendencia": "Comida de todos los días y de temporada de fiestas: tacos al pastor con piña, ponche y fruta de diciembre",
+  "formato": "¿por qué…? + algo que todos han vivido + truco útil",
+  "categoria": "comida / cuerpo",
+  "disparadores": [
+   "eres tú",
+   "lo mexicano",
+   "truco útil"
+  ],
+  "prueba": "normal",
+  "pedido": false,
+  "guion": "herramientas/ejemplos/2026-12-06-1330-pina-lengua.json",
+  "visual": "Escenario cocina/puesto de tacos del kit con trompo al pastor y una piña chibi con carita traviesa; protagonista chibi comiendo piña.\nEsc. 1: el protagonista muerde piña y saca la lengua con rayitas de 'raspado' y cara de ardor.\nEsc. 2: zoom dentro de la piña: tijeritas chibi (bromelina) con etiqueta 'bromelina' que cortan cadenitas de bolitas (proteínas).\nEsc. 3: las tijeritas saltan a la lengua (hecha de bolitas) y le cortan tantito; gotitas de limón/ácido con chispa de ardor.\nEsc. 4: un bistec duro se vuelve suavecito con jugo de piña; luego la piña al comal/parrilla, las tijeritas se duermen (zzz) y el protagonista come feliz.\nPieza nueva reutilizable: 'enzima-tijerita' (sirve para temas de digestión). Remate: letreros A 'con piña 🍍' / B 'sin piña 🚫'.",
+  "titulo_yt": "¿Por qué la piña te RASPA la lengua? 🍍 #shorts",
+  "descripcion_yt": "¿Y tú: tus tacos al pastor con piña o sin piña?\nLa piña trae bromelina, una enzima que corta proteínas… y tu lengua es proteína.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #comida #piña #shorts",
+  "titulo_tt": "La piña te está mordiendo 🍍",
+  "texto_tt": "Trae una enzima que corta proteínas… y tu lengua es proteína 🍍 Truco: asada ya no raspa. Comenta: ¿tus tacos al pastor con piña o sin piña? #datoscuriosos #ciencia #comida #tacosalpastor #aprendeentiktok"
+ },
+ {
+  "hora": "18:00",
+  "slug": "nariz-rodolfo",
+  "estado": "listo",
+  "serie": "Navidad Cósmica",
+  "episodio": 8,
+  "tema": "Navidad Cósmica ep. 8: ¿Por qué Rodolfo tendría la nariz roja? (estudio Ince y col., BMJ 2012, 'Why Rudolph's nose is red': la mucosa nasal de los renos tiene una densidad de vasos capilares cerca de 25 % mayor que la humana; esa microcirculación lleva mucha sangre que calienta la nariz para que no se congele y ayuda a regular la temperatura del cerebro; con cámara infrarroja (térmica) la nariz de los renos se ve caliente/brillante). Fuentes: PMC (artículo BMJ), ScienceDaily, NPR",
+  "fuentes": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3524369",
+   "https://www.sciencedaily.com/releases/2012/12/121217190634.htm",
+   "https://www.npr.org/2012/12/25/168031862/study-red-noses-help-reindeers-cope-with-polar-air"
+  ],
+  "tendencia": "Temporada navideña; serie Navidad Cósmica (episodio 8, pedido de Iván)",
+  "formato": "pregunta divertida + Navidad + sorpresa",
+  "categoria": "Navidad / animales",
+  "disparadores": [
+   "sorpresa",
+   "eres tú"
+  ],
+  "prueba": "normal",
+  "pedido": true,
+  "guion": "herramientas/ejemplos/2026-12-06-1800-nariz-rodolfo.json",
+  "visual": "Escenario nevado del kit (Ártico de noche, PM.copos()) con el reno chibi del ep. 7 (reutilízalo) con gorrito; estética de la serie Navidad Cósmica; tono divertido.\nEsc. 1: el reno con nariz que parpadea roja; signo de interrogación gigante.\nEsc. 2: lupa/microscopio de caricatura sobre la nariz: dentro, una red de venitas rojas como mapa de carreteras; al lado una nariz humana con menos venitas.\nEsc. 3: gotitas rojas con carita llevando calorcito (ondas naranjas) a la nariz; copos que tocan la nariz se derriten (¡tss!).\nEsc. 4: 'cámara de calor': el escenario se pinta azul/morado y la nariz del reno brilla roja-amarilla como foco; letrero '¡casi real!'.\nPieza nueva reutilizable: 'filtro cámara térmica'. Remate: el protagonista humano con nariz roja; letreros A 'sí 🔴' / B 'no 🙂'.",
+  "titulo_yt": "¿Por qué Rodolfo tendría la nariz ROJA? 🎄 #shorts",
+  "descripcion_yt": "¿A ti con el frío se te pone nariz de Rodolfo, sí o no?\n🎄 Serie Navidad Cósmica · episodio 8\nUn estudio encontró que la nariz de los renos está llena de venitas que la mantienen calientita.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #navidad #renos #shorts",
+  "titulo_tt": "La nariz roja de Rodolfo tiene ciencia 🦌🔴",
+  "texto_tt": "Un estudio miró narices de reno al microscopio… y Rodolfo era casi real 🦌🎄 Comenta: ¿a ti con el frío se te pone nariz de Rodolfo, sí o no? #navidad #datoscuriosos #ciencia #renos #aprendeentiktok"
+ },
+ {
+  "hora": "21:30",
+  "slug": "tierra-gira",
+  "estado": "listo",
+  "tema": "¿Por qué no sientes que la Tierra gira? (en el ecuador la superficie gira a unos 1,670 km/h; en la Ciudad de México (latitud ~19°) a unos 1,575 km/h; no se siente porque la velocidad es constante (sin aceleración), como en un avión o coche a velocidad pareja, y la atmósfera gira con nosotros; la Tierra además orbita al Sol a ~107,000 km/h; sorpresa: la Tierra se está frenando por la fricción de las mareas que provoca la Luna, y el día se alarga ~1.8 milisegundos por siglo (Stephenson y col., 2016); mito: el efecto Coriolis no decide hacia dónde gira el agua del lavabo o el excusado; depende de la forma del recipiente y de cómo entra el agua). Fuentes: Live Science, EarthSky, Scientific American, CORDIS (UE), Snopes, HowStuffWorks",
+  "fuentes": [
+   "https://www.livescience.com/physics-mathematics/why-dont-we-feel-earth-spinning",
+   "https://earthsky.org/earth/why-cant-we-feel-earths-spin/",
+   "https://www.scientificamerican.com/article/earth-rotation-summer-solstice/",
+   "https://cordis.europa.eu/article/id/120604-trending-science-earths-days-are-getting-longer-by-two-milliseconds-a-century",
+   "https://snopes.com/science/coriolis.asp",
+   "https://science.howstuffworks.com/science-vs-myth/everyday-myths/rotation-earth-toilet-baseball2.htm"
+  ],
+  "tendencia": "Diciembre: días más cortos y se acerca el solsticio (21-dic); viajes en avión de vacaciones",
+  "formato": "¿por qué…? + sorpresa a la mitad + segundo mito (largo)",
+  "categoria": "espacio / física",
+  "disparadores": [
+   "sorpresa",
+   "¿ves? te dije",
+   "eres tú"
+  ],
+  "prueba": "largo-40s",
+  "pedido": false,
+  "guion": "herramientas/ejemplos/2026-12-06-2130-tierra-gira.json",
+  "visual": "Escenario: protagonista chibi parado en su azotea de la CDMX sobre una Tierra de papel que gira; una acción nueva cada 4–6 s.\nEsc. 1 (gancho): velocímetro de papel junto al protagonista que sube hasta '1500+ km/h' mientras él toma un café tranquilo. Esc. 2: vista desde el espacio: la Tierra gira parejita, flechita en México.\nEsc. 3: dentro de un avión de caricatura: el vaso de refresco sobre la charola ni se mueve; un bache hace temblar todo (solo los cambios se sienten). Esc. 4: nubes y pajaritos giran junto con la Tierra; letrero 'el aire también va contigo'.\nEsc. 5 (sorpresa a la mitad): la Luna con carita jala la marea como cobija y la Tierra frena tantito; reloj con '+ un pelito'. Esc. 6: lavabo con remolino; tacha sobre 'por el hemisferio' y flecha a la forma del lavabo.\nPiezas nuevas reutilizables: 'Tierra de papel que gira con personaje encima' y 'velocímetro de papel'. Remate: letreros A 'dormir 😴' / B 'hacer cosas 🏃'.",
+  "titulo_yt": "¿Por qué no sientes que la Tierra GIRA? 🌍 #shorts",
+  "descripcion_yt": "Si el día durara una hora más, ¿dormirías más o harías más cosas?\nVas a más de mil quinientos km/h y no lo sientes; además, la Luna está frenando a la Tierra.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #espacio #tierra #shorts",
+  "titulo_tt": "Vas a 1500 km/h y no lo sientes 🌍",
+  "texto_tt": "La Tierra gira rapidísimo… y la Luna la está frenando 🌍🌙 Además, el mito del lavabo. Comenta: si el día durara una hora más, ¿dormirías más o harías más cosas? #datoscuriosos #ciencia #espacio #tierra #aprendeentiktok"
+ }
+]

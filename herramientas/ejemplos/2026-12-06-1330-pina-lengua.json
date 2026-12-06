@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-06-1330-pina-lengua",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué la piña te raspa la lengua?"
+   ]
+  },
+  {
+   "tipo": "enzima",
+   "titulo": "",
+   "frases": [
+    "Trae bromelina, una enzima que corta proteínas."
+   ]
+  },
+  {
+   "tipo": "lengua",
+   "titulo": "",
+   "frases": [
+    "Y tu lengua es proteína: la piña te digiere tantito, y su ácido arde más."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Por eso su jugo ablanda la carne. Truco: asada ya no raspa, el calor la apaga."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Y tú: tus tacos al pastor con piña o sin piña?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

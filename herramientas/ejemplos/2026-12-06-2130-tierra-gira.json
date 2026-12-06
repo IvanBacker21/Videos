@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-06-2130-tierra-gira",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "Ahorita vas a más de mil quinientos kilómetros por hora… y no sientes nada."
+   ]
+  },
+  {
+   "tipo": "giro",
+   "titulo": "",
+   "frases": [
+    "Es lo que gira la Tierra en la Ciudad de México, pero va parejita y sin frenar."
+   ]
+  },
+  {
+   "tipo": "avion",
+   "titulo": "",
+   "frases": [
+    "Como en el avión: a velocidad constante, tu refresco ni se mueve."
+   ]
+  },
+  {
+   "tipo": "aire",
+   "titulo": "",
+   "frases": [
+    "Además el aire gira contigo, por eso no hay ventarrón."
+   ]
+  },
+  {
+   "tipo": "sorpresa",
+   "titulo": "",
+   "frases": [
+    "Sorpresa: la Tierra se está frenando. Las mareas de la Luna la jalan y cada siglo el día dura un pelito más."
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "",
+   "frases": [
+    "Y el mito del lavabo: el agua no se arremolina por la Tierra, sino por la forma del lavabo."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "Si el día durara una hora más, ¿dormirías más o harías más cosas?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
