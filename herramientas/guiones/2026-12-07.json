@@ -1,0 +1,84 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "cielo-gris",
+  "estado": "listo",
+  "tema": "¿Por qué en diciembre la ciudad amanece gris? (inversión térmica: normalmente el aire tibio del suelo sube y se mezcla con el de arriba llevándose los contaminantes; en las noches largas, frías, despejadas y sin viento el suelo pierde calor y enfría el aire pegado a él, mientras arriba queda una capa más tibia que funciona como tapa; las montañas que rodean la cuenca de la CDMX impiden que el aire se mueva de lado; en la CDMX se forma entre las once o doce de la noche y dura hasta cerca de las nueve de la mañana, cuando el sol calienta el suelo y la rompe; las emisiones casi no cambian en el año, lo que cambia es la meteorología). Fuentes: Gaceta UNAM (ICAyCC), Meteored México (Dr. Ricardo Torres Jardón)",
+  "fuentes": [
+   "https://www.gaceta.unam.mx/en-invierno-mala-calidad-del-aire/",
+   "https://www.meteored.mx/noticias/divulgacion/inversiones-termicas-durante-el-invierno-en-mexico-calidad-del-aire-contingencia-ambiebtal.html",
+   "https://www.chilango.com/noticias/inversion-termica-frio-contaminacion/"
+  ],
+  "tendencia": "Inversión térmica y mala calidad del aire en la CDMX en estos días de diciembre (noticias del 7-dic); temporada de frentes fríos",
+  "formato": "¿por qué…? + algo que todos han visto + lo mexicano",
+  "categoria": "clima / ciudad",
+  "disparadores": [
+   "lo mexicano",
+   "eres tú",
+   "sorpresa"
+  ],
+  "prueba": "normal",
+  "pedido": false,
+  "guion": "herramientas/ejemplos/2026-12-07-1330-cielo-gris.json",
+  "visual": "Escenario: ciudad de papel (edificios chibi) dentro de un valle con montañas a los lados; el protagonista chibi se asoma por la ventana en pijama.\nEsc. 1: amanece y el cielo de la ciudad es gris; el protagonista frunce la cara con signo de interrogación.\nEsc. 2: de día: coches chibi echan humito que sube con flechitas rojas de 'aire calientito' y se va hacia arriba.\nEsc. 3: de noche con luna y estrellas: el suelo se pinta azul (frío) y una tapa de olla gigante de papel (aire tibio, color naranja) baja sobre el valle.\nEsc. 4: el humo choca con la tapa y se queda abajo; sale el sol con carita, calienta, y la tapa se levanta como olla destapada; el cielo se vuelve azul.\nPieza nueva reutilizable: 'tapa de olla del cielo' (inversión térmica), sirve para temas de clima y contaminación. Remate: letreros A 'gris 🌫️' / B 'azul ☀️'.",
+  "titulo_yt": "¿Por qué la ciudad amanece GRIS en diciembre? 🌫️ #shorts",
+  "descripcion_yt": "¿Y donde vives, hoy amaneció gris o azul?\nEn las noches largas y frías se forma una inversión térmica: una capa de aire tibio tapa la ciudad como tapa de olla.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #clima #cdmx #shorts",
+  "titulo_tt": "La ciudad tiene tapa 🌫️",
+  "texto_tt": "En las noches frías se forma una 'tapa' de aire tibio y el humo se queda abajo hasta que sale el sol 🌫️ Comenta: ¿donde vives, hoy amaneció gris o azul? #datoscuriosos #ciencia #clima #cdmx #aprendeentiktok"
+ },
+ {
+  "hora": "18:00",
+  "slug": "ponte-sueter",
+  "estado": "listo",
+  "serie": "Navidad Cósmica",
+  "episodio": 9,
+  "tema": "Navidad Cósmica ep. 9: 'Ponte un suéter o te vas a enfermar' (los resfriados los causan virus, no el frío; estudio de Mass Eye and Ear y Northeastern University (Bleier y col., Journal of Allergy and Clinical Immunology, 2022): al bajar unos 5 °C la temperatura dentro de la nariz, la respuesta de defensa (vesículas extracelulares que atrapan virus) baja casi a la mitad (más de 40 %); además en invierno pasamos más tiempo encerrados y juntos; tu mamá tenía razón a medias). Fuentes: Healthline, PBS NewsHour",
+  "fuentes": [
+   "https://healthline.com/health-news/scientists-finally-figure-out-why-youre-more-likely-to-get-sick-in-cold-weather",
+   "https://www.pbs.org/newshour/show/the-connection-between-cold-weather-and-catching-a-cold"
+  ],
+  "tendencia": "Temporada de frío y frentes fríos de diciembre; serie Navidad Cósmica (episodio 9, pedido de Iván)",
+  "formato": "mito de mamá + ¿ves? te dije a medias",
+  "categoria": "Navidad / salud",
+  "disparadores": [
+   "¿ves? te dije",
+   "eres tú",
+   "lo mexicano"
+  ],
+  "prueba": "normal",
+  "pedido": true,
+  "guion": "herramientas/ejemplos/2026-12-07-1800-ponte-sueter.json",
+  "visual": "Escenario: sala de casa mexicana con arbolito y nacimiento (estética de la serie Navidad Cósmica, copos por la ventana); la mamá chibi con suéter en la mano persigue al protagonista.\nEsc. 1: la mamá con globo de diálogo '¡Ponte un suéter!' y el protagonista en playera; signo de interrogación.\nEsc. 2: virus chibi verdes con carita traviesa entran en escena; un copo de nieve levanta las manos como diciendo 'yo no fui'.\nEsc. 3: zoom a la nariz del protagonista: termómetro que baja; soldaditos de defensa (bolitas blancas) se encogen de frío y la mitad se duerme.\nEsc. 4: la familia apretadita en la posada/sala, los virus saltan de uno a otro; la mamá cruza los brazos con letrero 'a medias ✔️'.\nPieza nueva reutilizable: 'soldaditos de defensa de la nariz' (sistema inmune chibi). Remate: letreros A 'sin suéter 👕' / B 'bufanda hasta la nariz 🧣'.",
+  "titulo_yt": "¿El frío te ENFERMA? 🧣 #shorts",
+  "descripcion_yt": "¿Tú sales sin suéter o con bufanda hasta la nariz?\n🎄 Serie Navidad Cósmica · episodio 9\nLos resfriados los causan virus, no el frío… pero una nariz fría se defiende peor. Tu mamá tenía razón a medias. Etiqueta a tu mamá.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #navidad #invierno #shorts",
+  "titulo_tt": "¿Tu mamá tenía razón con el suéter? 🧣",
+  "texto_tt": "El frío no te enferma… pero una nariz fría se defiende casi a la mitad 🤧 Tu mamá tenía razón a medias. Etiqueta a tu mamá. Comenta: ¿tú sales sin suéter o con bufanda hasta la nariz? #datoscuriosos #ciencia #navidad #invierno #aprendeentiktok"
+ },
+ {
+  "hora": "21:30",
+  "slug": "agua-oxigenada",
+  "estado": "listo",
+  "tema": "¿La espuma del agua oxigenada significa que la herida está infectada? (no: la sangre y casi todas las células vivas tienen la enzima catalasa, que rompe el agua oxigenada (peróxido de hidrógeno) en agua y oxígeno; las burbujas son oxígeno y salen con o sin infección; sorpresa: una papa cruda también hace espuma; casi todos los seres vivos, incluidas las bacterias, tienen catalasa; segundo mito: 'entre más burbujea mejor cura' — también daña células sanas de la piel y del sistema inmune y puede hacer más lenta la cicatrización; hoy se recomienda lavar con agua limpia (o suero) y cubrir). Fuentes: Live Science, Houston Methodist, University of Utah Health",
+  "fuentes": [
+   "https://www.livescience.com/33061-why-does-hydrogen-peroxide-fizz-on-cuts.html",
+   "https://www.houstonmethodist.org/blog/articles/2022/jun/should-you-put-hydrogen-peroxide-on-a-cut-or-scrape/",
+   "https://healthcare.utah.edu/the-scope/health-library/all/2023/04/should-you-use-hydrogen-peroxide-clean-wound"
+  ],
+  "tendencia": "Algo que todos vivieron de niños (la mamá con el agua oxigenada); diciembre de fiestas, piñatas y raspones",
+  "formato": "mito + sorpresa a la mitad (papa) + segundo mito + truco útil (largo)",
+  "categoria": "cuerpo / química de casa",
+  "disparadores": [
+   "eres tú",
+   "sorpresa",
+   "truco útil"
+  ],
+  "prueba": "largo-40s",
+  "pedido": false,
+  "guion": "herramientas/ejemplos/2026-12-07-2130-agua-oxigenada.json",
+  "visual": "Escenario: baño/cocina de casa con botiquín de papel; protagonista chibi con raspón en la rodilla y la mamá con botella café de agua oxigenada; una acción nueva cada 4–6 s.\nEsc. 1 (gancho): chorrito en la rodilla y espuma blanca que crece; el protagonista asustado con letrero '¿infección?'. Esc. 2: gran tache rojo sobre el letrero; la espuma sigue igual.\nEsc. 3: zoom dentro de la piel: células chibi con tijeritas (reutiliza la 'enzima-tijerita' del 6-dic, etiqueta 'catalasa') que parten moléculas en gotita de agua + burbujita O₂.\nEsc. 4 (sorpresa a la mitad): una papa cruda chibi recibe agua oxigenada y hace espuma; cara de asombro del protagonista. Esc. 5: desfile rápido de seres vivos (hoja, champiñón, bacteria chibi) cada uno con su tijerita.\nEsc. 6: las burbujas también golpean a células sanas que se quejan ('¡auch!'); reloj de curita que avanza más lento. Esc. 7: la mamá lava la rodilla con agua de la llave y pone curita; estrella de ✔️.\nPieza nueva reutilizable: 'botella de agua oxigenada + espuma' (botiquín). Remate: letreros A 'agua oxigenada 🫧' / B 'alcohol 🧴'.",
+  "titulo_yt": "¿Por qué el agua oxigenada hace ESPUMA? 🫧 #shorts",
+  "descripcion_yt": "¿En tu casa te curaban con agua oxigenada o con alcohol?\nLa espuma no significa infección: es la catalasa de tus células rompiendo el agua oxigenada en agua y oxígeno. ¡Hasta una papa cruda hace espuma!\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #salud #mitos #shorts",
+  "titulo_tt": "La espuma NO es infección 🫧",
+  "texto_tt": "La espuma del agua oxigenada sale con o sin infección… ¡hasta en una papa cruda! 🥔🫧 Y no, entre más burbujea no cura mejor. Comenta: ¿en tu casa te curaban con agua oxigenada o con alcohol? #datoscuriosos #ciencia #salud #mitos #aprendeentiktok"
+ }
+]

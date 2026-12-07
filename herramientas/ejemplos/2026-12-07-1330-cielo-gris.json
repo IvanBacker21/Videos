@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-07-1330-cielo-gris",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué en diciembre la ciudad amanece gris?"
+   ]
+  },
+  {
+   "tipo": "normal",
+   "titulo": "",
+   "frases": [
+    "Normalmente, el aire calientito del suelo sube y se lleva el humo de los coches."
+   ]
+  },
+  {
+   "tipo": "tapa",
+   "titulo": "",
+   "frases": [
+    "Pero en noches largas y frías, el suelo se enfría y arriba queda aire tibio, como tapa de olla."
+   ]
+  },
+  {
+   "tipo": "atrapado",
+   "titulo": "",
+   "frases": [
+    "El humo queda atrapado hasta que el sol calienta y levanta la tapa."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Y donde vives, hoy amaneció gris o azul?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

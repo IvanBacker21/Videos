@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-07-2130-agua-oxigenada",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "Si el agua oxigenada hace espuma en tu herida, ¿está infectada?"
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "",
+   "frases": [
+    "¡No! La espuma sale igual, con infección o sin ella."
+   ]
+  },
+  {
+   "tipo": "catalasa",
+   "titulo": "",
+   "frases": [
+    "Tus células traen una enzima, la catalasa, que la rompe en agua y oxígeno: esas son las burbujas."
+   ]
+  },
+  {
+   "tipo": "papa",
+   "titulo": "",
+   "frases": [
+    "Y aquí viene lo raro: échale agua oxigenada a una papa cruda… ¡y también hace espuma!"
+   ]
+  },
+  {
+   "tipo": "vivo",
+   "titulo": "",
+   "frases": [
+    "Casi todo lo vivo tiene catalasa, hasta las bacterias."
+   ]
+  },
+  {
+   "tipo": "mito2",
+   "titulo": "",
+   "frases": [
+    "Otro mito: que entre más burbujea, mejor cura. También daña tus células sanas y puede hacer que sanes más lento."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Por eso hoy los doctores recomiendan lavar con agua limpia y tapar la herida."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿En tu casa te curaban con agua oxigenada o con alcohol?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

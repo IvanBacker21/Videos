@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-07-1800-ponte-sueter",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "«¡Ponte un suéter o te vas a enfermar!» ¿Tu mamá tenía razón?"
+   ]
+  },
+  {
+   "tipo": "virus",
+   "titulo": "",
+   "frases": [
+    "Los resfriados los causan virus, no el frío."
+   ]
+  },
+  {
+   "tipo": "nariz",
+   "titulo": "",
+   "frases": [
+    "Pero un estudio encontró que si se te enfría la nariz, sus defensas bajan casi a la mitad."
+   ]
+  },
+  {
+   "tipo": "encerrados",
+   "titulo": "",
+   "frases": [
+    "Y en invierno estamos encerrados y juntitos. Tu mamá tenía razón… a medias."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú sales sin suéter o con bufanda hasta la nariz?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
