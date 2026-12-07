@@ -1802,5 +1802,23 @@
   "titulo": "¿Por qué no sientes que la Tierra GIRA? 🌍 #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube: Metricool id 457008832 (Buffer sin cupo) 21:30; TikTok: Buffer 6b15f943e154bdb5d433ae87 21:30"
+ },
+ {
+  "fecha": "2026-12-07",
+  "hora": "13:30",
+  "tema": "¿Por qué en diciembre la ciudad amanece gris? (inversión térmica: normalmente el aire tibio del suelo sube y se mezcla con el de arriba llevándose los contaminantes; en las noches largas, frías, despejadas y sin viento el suelo pierde calor y enfría el aire pegado a él, mientras arriba queda una capa más tibia que funciona como tapa; las montañas que rodean la cuenca de la CDMX impiden que el aire se mueva de lado; en la CDMX se forma entre las once o doce de la noche y dura hasta cerca de las nueve de la mañana, cuando el sol calienta el suelo y la rompe; las emisiones casi no cambian en el año, lo que cambia es la meteorología). Fuentes: Gaceta UNAM (ICAyCC), Meteored México (Dr. Ricardo Torres Jardón)",
+  "formato": "¿por qué…? + algo que todos han visto + lo mexicano",
+  "categoria": "clima / ciudad",
+  "tendencia": "Inversión térmica y mala calidad del aire en la CDMX en estos días de diciembre (noticias del 7-dic); temporada de frentes fríos",
+  "disparadores": [
+   "lo mexicano",
+   "eres tú",
+   "sorpresa"
+  ],
+  "duracion": 27.0,
+  "mejora": "papel_pm.js: PM.tapaCielo (tapa de olla del cielo = inversión térmica, con carita; g.pon(baja, levanta, t), g.empuja, g.cara)",
+  "archivo": "shorts/2026-12-07-1330-cielo-gris.mp4",
+  "titulo": "¿Por qué la ciudad amanece GRIS en diciembre? 🌫️ #shorts",
+  "prueba": "normal"
  }
 ]

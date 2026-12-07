@@ -2,7 +2,7 @@
  {
   "hora": "13:30",
   "slug": "cielo-gris",
-  "estado": "listo",
+  "estado": "producido",
   "tema": "¿Por qué en diciembre la ciudad amanece gris? (inversión térmica: normalmente el aire tibio del suelo sube y se mezcla con el de arriba llevándose los contaminantes; en las noches largas, frías, despejadas y sin viento el suelo pierde calor y enfría el aire pegado a él, mientras arriba queda una capa más tibia que funciona como tapa; las montañas que rodean la cuenca de la CDMX impiden que el aire se mueva de lado; en la CDMX se forma entre las once o doce de la noche y dura hasta cerca de las nueve de la mañana, cuando el sol calienta el suelo y la rompe; las emisiones casi no cambian en el año, lo que cambia es la meteorología). Fuentes: Gaceta UNAM (ICAyCC), Meteored México (Dr. Ricardo Torres Jardón)",
   "fuentes": [
    "https://www.gaceta.unam.mx/en-invierno-mala-calidad-del-aire/",
