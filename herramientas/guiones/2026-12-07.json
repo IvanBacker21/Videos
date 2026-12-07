@@ -29,7 +29,7 @@
  {
   "hora": "18:00",
   "slug": "ponte-sueter",
-  "estado": "listo",
+  "estado": "producido",
   "serie": "Navidad Cósmica",
   "episodio": 9,
   "tema": "Navidad Cósmica ep. 9: 'Ponte un suéter o te vas a enfermar' (los resfriados los causan virus, no el frío; estudio de Mass Eye and Ear y Northeastern University (Bleier y col., Journal of Allergy and Clinical Immunology, 2022): al bajar unos 5 °C la temperatura dentro de la nariz, la respuesta de defensa (vesículas extracelulares que atrapan virus) baja casi a la mitad (más de 40 %); además en invierno pasamos más tiempo encerrados y juntos; tu mamá tenía razón a medias). Fuentes: Healthline, PBS NewsHour",
@@ -49,7 +49,7 @@
   "pedido": true,
   "guion": "herramientas/ejemplos/2026-12-07-1800-ponte-sueter.json",
   "visual": "Escenario: sala de casa mexicana con arbolito y nacimiento (estética de la serie Navidad Cósmica, copos por la ventana); la mamá chibi con suéter en la mano persigue al protagonista.\nEsc. 1: la mamá con globo de diálogo '¡Ponte un suéter!' y el protagonista en playera; signo de interrogación.\nEsc. 2: virus chibi verdes con carita traviesa entran en escena; un copo de nieve levanta las manos como diciendo 'yo no fui'.\nEsc. 3: zoom a la nariz del protagonista: termómetro que baja; soldaditos de defensa (bolitas blancas) se encogen de frío y la mitad se duerme.\nEsc. 4: la familia apretadita en la posada/sala, los virus saltan de uno a otro; la mamá cruza los brazos con letrero 'a medias ✔️'.\nPieza nueva reutilizable: 'soldaditos de defensa de la nariz' (sistema inmune chibi). Remate: letreros A 'sin suéter 👕' / B 'bufanda hasta la nariz 🧣'.",
-  "titulo_yt": "¿El frío te ENFERMA? 🧣 #shorts",
+  "titulo_yt": "¿El frío te ENFERMA? 🎄 #shorts",
   "descripcion_yt": "¿Tú sales sin suéter o con bufanda hasta la nariz?\n🎄 Serie Navidad Cósmica · episodio 9\nLos resfriados los causan virus, no el frío… pero una nariz fría se defiende peor. Tu mamá tenía razón a medias. Etiqueta a tu mamá.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #navidad #invierno #shorts",
   "titulo_tt": "¿Tu mamá tenía razón con el suéter? 🧣",
   "texto_tt": "El frío no te enferma… pero una nariz fría se defiende casi a la mitad 🤧 Tu mamá tenía razón a medias. Etiqueta a tu mamá. Comenta: ¿tú sales sin suéter o con bufanda hasta la nariz? #datoscuriosos #ciencia #navidad #invierno #aprendeentiktok"

@@ -1821,5 +1821,25 @@
   "titulo": "¿Por qué la ciudad amanece GRIS en diciembre? 🌫️ #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool id 458092375 (Buffer sin cupo) 13:30; TikTok: Buffer 6b16e7ffab7aa782acb3fae0 13:30"
+ },
+ {
+  "fecha": "2026-12-07",
+  "hora": "18:00",
+  "tema": "Navidad Cósmica ep. 9: 'Ponte un suéter o te vas a enfermar' (los resfriados los causan virus, no el frío; estudio de Mass Eye and Ear y Northeastern University (Bleier y col., Journal of Allergy and Clinical Immunology, 2022): al bajar unos 5 °C la temperatura dentro de la nariz, la respuesta de defensa (vesículas extracelulares que atrapan virus) baja casi a la mitad (más de 40 %); además en invierno pasamos más tiempo encerrados y juntos; tu mamá tenía razón a medias). Fuentes: Healthline, PBS NewsHour",
+  "formato": "mito de mamá + ¿ves? te dije a medias",
+  "categoria": "Navidad / salud",
+  "tendencia": "Temporada de frío y frentes fríos de diciembre; serie Navidad Cósmica (episodio 9, pedido de Iván)",
+  "disparadores": [
+   "¿ves? te dije",
+   "eres tú",
+   "lo mexicano"
+  ],
+  "duracion": 26.5,
+  "mejora": "papel_pm.js: PM.virus (virus chibi verde) y PM.defensa (soldadito de defensa con casco y escudo; g.frio, g.duerme, g.listo)",
+  "archivo": "shorts/2026-12-07-1800-ponte-sueter.mp4",
+  "titulo": "¿El frío te ENFERMA? 🎄 #shorts",
+  "serie": "Navidad Cósmica",
+  "episodio": 9,
+  "prueba": "normal"
  }
 ]
