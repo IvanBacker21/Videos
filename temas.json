@@ -1783,5 +1783,23 @@
   "titulo": "¿Por qué Rodolfo tendría la nariz ROJA? 🎄 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool id 456840984 (Buffer sin cupo) 18:00; TikTok: Buffer 6b15ccf65a62e4e01aec8358 18:00"
+ },
+ {
+  "fecha": "2026-12-06",
+  "hora": "21:30",
+  "tema": "¿Por qué no sientes que la Tierra gira? (en el ecuador la superficie gira a unos 1,670 km/h; en la Ciudad de México (latitud ~19°) a unos 1,575 km/h; no se siente porque la velocidad es constante (sin aceleración), como en un avión o coche a velocidad pareja, y la atmósfera gira con nosotros; la Tierra además orbita al Sol a ~107,000 km/h; sorpresa: la Tierra se está frenando por la fricción de las mareas que provoca la Luna, y el día se alarga ~1.8 milisegundos por siglo (Stephenson y col., 2016); mito: el efecto Coriolis no decide hacia dónde gira el agua del lavabo o el excusado; depende de la forma del recipiente y de cómo entra el agua). Fuentes: Live Science, EarthSky, Scientific American, CORDIS (UE), Snopes, HowStuffWorks",
+  "formato": "¿por qué…? + sorpresa a la mitad + segundo mito (largo)",
+  "categoria": "espacio / física",
+  "tendencia": "Diciembre: días más cortos y se acerca el solsticio (21-dic); viajes en avión de vacaciones",
+  "disparadores": [
+   "sorpresa",
+   "¿ves? te dije",
+   "eres tú"
+  ],
+  "duracion": 43.6,
+  "mejora": "papel_pm.js: PM.velocimetro (velocímetro de cartulina con aguja y arco de colores; g.aguja(k, t, tiembla))",
+  "archivo": "shorts/2026-12-06-2130-tierra-gira.mp4",
+  "titulo": "¿Por qué no sientes que la Tierra GIRA? 🌍 #shorts",
+  "prueba": "largo-40s"
  }
 ]

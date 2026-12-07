@@ -57,7 +57,7 @@
  {
   "hora": "21:30",
   "slug": "tierra-gira",
-  "estado": "listo",
+  "estado": "producido",
   "tema": "¿Por qué no sientes que la Tierra gira? (en el ecuador la superficie gira a unos 1,670 km/h; en la Ciudad de México (latitud ~19°) a unos 1,575 km/h; no se siente porque la velocidad es constante (sin aceleración), como en un avión o coche a velocidad pareja, y la atmósfera gira con nosotros; la Tierra además orbita al Sol a ~107,000 km/h; sorpresa: la Tierra se está frenando por la fricción de las mareas que provoca la Luna, y el día se alarga ~1.8 milisegundos por siglo (Stephenson y col., 2016); mito: el efecto Coriolis no decide hacia dónde gira el agua del lavabo o el excusado; depende de la forma del recipiente y de cómo entra el agua). Fuentes: Live Science, EarthSky, Scientific American, CORDIS (UE), Snopes, HowStuffWorks",
   "fuentes": [
    "https://www.livescience.com/physics-mathematics/why-dont-we-feel-earth-spinning",
