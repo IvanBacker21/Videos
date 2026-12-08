@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-08-1800-temblar-frio",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué tiemblas cuando tienes frío?"
+   ]
+  },
+  {
+   "tipo": "calefaccion",
+   "titulo": "",
+   "frases": [
+    "Temblar es tu calefacción de emergencia."
+   ]
+  },
+  {
+   "tipo": "musculos",
+   "titulo": "",
+   "frases": [
+    "Cuando te enfrías, tu cerebro manda a los músculos a apretarse y soltarse rapidísimo, muchas veces por segundo."
+   ]
+  },
+  {
+   "tipo": "calor",
+   "titulo": "",
+   "frases": [
+    "Ese movimiento quema energía y suelta calor. Truco: muévete, abrázate y tápate cabeza y cuello."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú tiemblas con todo y suéter o andas en playera?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

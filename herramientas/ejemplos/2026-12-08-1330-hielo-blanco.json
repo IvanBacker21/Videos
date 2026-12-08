@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-08-1330-hielo-blanco",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué tu hielo casero sale blanco por dentro?"
+   ]
+  },
+  {
+   "tipo": "aire",
+   "titulo": "",
+   "frases": [
+    "El agua de la llave trae aire disuelto que no ves."
+   ]
+  },
+  {
+   "tipo": "congela",
+   "titulo": "",
+   "frases": [
+    "El cubo se congela de afuera hacia adentro y empuja ese aire al centro."
+   ]
+  },
+  {
+   "tipo": "burbujas",
+   "titulo": "",
+   "frases": [
+    "Ahí quedan burbujitas atrapadas: eso es lo blanco. El de bolsa se congela despacio y sale transparente."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿En tu casa hacen hielo en charolas o lo compran en bolsa?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

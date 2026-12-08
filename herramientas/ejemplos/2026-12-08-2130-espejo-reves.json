@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-08-2130-espejo-reves",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "Tu espejo te engaña. ¿Por qué voltea izquierda y derecha, pero no arriba y abajo?"
+   ]
+  },
+  {
+   "tipo": "mano",
+   "titulo": "",
+   "frases": [
+    "Spoiler: no las voltea. Levanta tu mano derecha: el reflejo levanta la del mismo lado."
+   ]
+  },
+  {
+   "tipo": "nariz",
+   "titulo": "",
+   "frases": [
+    "Lo que invierte es adelante y atrás: tu nariz apunta al espejo y la suya, hacia ti."
+   ]
+  },
+  {
+   "tipo": "vuelta",
+   "titulo": "",
+   "frases": [
+    "Tu cerebro imagina que el reflejo se dio la vuelta."
+   ]
+  },
+  {
+   "tipo": "sorpresa",
+   "titulo": "",
+   "frases": [
+    "Lo mejor: esa cara no es la que ven los demás."
+   ]
+  },
+  {
+   "tipo": "fotos",
+   "titulo": "",
+   "frases": [
+    "En un estudio, la gente prefirió su cara de espejo; sus amigos, la de foto. Por eso odias tus fotos."
+   ]
+  },
+  {
+   "tipo": "ambulancia",
+   "titulo": "",
+   "frases": [
+    "Y por eso 'ambulancia' va escrito al revés: para leerlo en el retrovisor."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú volteas tus selfies o las dejas como en el espejo?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

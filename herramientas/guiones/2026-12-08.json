@@ -1,0 +1,86 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "hielo-blanco",
+  "estado": "listo",
+  "tema": "¿Por qué el hielo casero sale blanco por dentro? (el agua de la llave trae aire disuelto y minerales; en la charola del congelador el cubo se congela de afuera hacia adentro y el hielo que se forma empuja el aire hacia el centro, donde queda atrapado en burbujitas diminutas que dispersan la luz: lo blanco; el hielo de bolsa/industrial se congela despacio y en una sola dirección (con agua en movimiento), así el aire escapa y sale transparente; truco casero: congelación direccional en una hielera chica sin tapa dentro del congelador). Fuentes: HowStuffWorks, Purdue Engineering (MSE), America's Test Kitchen",
+  "fuentes": [
+   "https://science.howstuffworks.com/nature/climate-weather/atmospheric/why-ice-usually-freezes-cloudy-and-not-clear.htm",
+   "https://engineering.purdue.edu/MSE/aboutus/gotmaterials/Other/yoder.html",
+   "https://www.americastestkitchen.com/cooksillustrated/articles/2090-what-is-clear-ice-and-how-can-i-make-it-at-home"
+  ],
+  "tendencia": "Temporada de posadas y reuniones de diciembre (ponche, refrescos con hielo); algo que todos han visto en su congelador",
+  "formato": "¿por qué SIEMPRE…? + casero vs de bolsa",
+  "categoria": "casa / física",
+  "disparadores": [
+   "eres tú",
+   "sorpresa",
+   "lo mexicano"
+  ],
+  "prueba": "normal",
+  "pedido": false,
+  "guion": "herramientas/ejemplos/2026-12-08-1330-hielo-blanco.json",
+  "visual": "Escenario: cocina mexicana con refri abierto (kit cocina), protagonista chibi sacando una charola de hielos.\nEsc. 1: acercamiento a un cubo con el centro blanco; signo de interrogación.\nEsc. 2: vaso de agua de la llave con burbujitas de aire chibi (carita) escondidas que se asoman.\nEsc. 3: corte del cubo: el hielo crece desde las paredes hacia adentro (anillos que se cierran) y arrinconan a las burbujitas al centro.\nEsc. 4: burbujitas apretadas en el centro = nube blanca; al lado una bolsa de hielo de tienda con cubo transparente y brillo.\nPieza nueva reutilizable: 'cubo de hielo en corte' con capas animables. Remate: letreros A 'charola 🧊' / B 'bolsa de la tienda 🛍️'.",
+  "titulo_yt": "¿Por qué tu hielo sale BLANCO? 🧊 #shorts",
+  "descripcion_yt": "¿En tu casa hacen hielo en charolas o lo compran en bolsa?\nEl hielo casero sale blanco por el aire atrapado en el centro; el de bolsa se congela despacio y sale transparente.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #hielo #shorts",
+  "titulo_tt": "¿Por qué tu hielo sale blanco? 🧊",
+  "texto_tt": "Lo blanco de tu hielo es aire atrapado 🫧 El de bolsa sale transparente por cómo se congela. Comenta: ¿en tu casa hacen hielo en charolas o lo compran en bolsa? #datoscuriosos #ciencia #hielo #aprendeentiktok"
+ },
+ {
+  "hora": "18:00",
+  "slug": "temblar-frio",
+  "estado": "listo",
+  "serie": "Navidad Cósmica",
+  "episodio": 10,
+  "tema": "Navidad Cósmica ep. 10: ¿Por qué tiemblas cuando tienes frío? (temblar es la calefacción de emergencia: cuando baja tu temperatura, el hipotálamo manda a los músculos a contraerse y relajarse rápido, muchas veces por segundo; ese trabajo quema energía y libera calor (termogénesis por escalofrío), por eso también castañean los dientes; truco: moverte, abrazarte y cubrir cabeza y cuello). Fuentes: Live Science, The Conversation, Physiological Society",
+  "fuentes": [
+   "https://www.livescience.com/32475-why-do-we-shiver-when-cold.html",
+   "https://theconversation.com/curious-kids-why-do-we-shiver-when-we-feel-cold-222863",
+   "https://www.physoc.org/?p=87326"
+  ],
+  "tendencia": "Frío de diciembre; serie Navidad Cósmica (episodio 10, pedido de Iván)",
+  "formato": "¿por qué SIEMPRE…? + truco útil",
+  "categoria": "Navidad / cuerpo",
+  "disparadores": [
+   "eres tú",
+   "truco útil"
+  ],
+  "prueba": "normal",
+  "pedido": true,
+  "guion": "herramientas/ejemplos/2026-12-08-1800-temblar-frio.json",
+  "visual": "Escenario: sala con arbolito y nacimiento (estética de la serie Navidad Cósmica, copos por la ventana); protagonista chibi temblando con suéter.\nEsc. 1: protagonista vibrando con líneas de temblor y dientes castañeando.\nEsc. 2: aparece un calentador/termostato chibi con letrero 'EMERGENCIA' que se enciende en su pecho.\nEsc. 3: cerebro chibi con megáfono manda rayitos a los músculos (brazos que se aprietan y sueltan rápido, ondas).\nEsc. 4: de los músculos salen ondas naranjas de calor; luego el protagonista se abraza, brinca y se pone gorro y bufanda.\nPieza nueva reutilizable: 'músculo chibi que se aprieta y suelta' (bíceps con carita). Remate: letreros A 'tiemblo con suéter 🧥' / B 'en playera 👕'.",
+  "titulo_yt": "¿Por qué TIEMBLAS de frío? 🎄 #shorts",
+  "descripcion_yt": "¿Tú tiemblas con todo y suéter o andas en playera?\n🎄 Serie Navidad Cósmica · episodio 10\nTemblar es tu calefacción de emergencia: tus músculos se aprietan y sueltan rapidísimo para hacer calor. Mándaselo al friolento.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #navidad #invierno #shorts",
+  "titulo_tt": "Temblar es tu calefacción 🥶",
+  "texto_tt": "Cuando tiemblas, tus músculos se aprietan y sueltan rapidísimo para hacer calor 🔥 Truco: muévete y tápate cabeza y cuello. Comenta: ¿tú tiemblas con todo y suéter o andas en playera? #datoscuriosos #ciencia #navidad #invierno #aprendeentiktok"
+ },
+ {
+  "hora": "21:30",
+  "slug": "espejo-reves",
+  "estado": "listo",
+  "tema": "¿Por qué el espejo invierte izquierda y derecha pero no arriba y abajo? (mito: no invierte izquierda-derecha; lo que invierte es adelante-atrás (el eje perpendicular al espejo); sentimos que cambió de mano porque imaginamos al reflejo como otra persona que se dio la vuelta; sorpresa: la cara del espejo no es la que ven los demás; estudio Mita, Dermer y Knight (1977): la gente prefirió su imagen de espejo y sus amigos su imagen real (efecto de mera exposición), por eso no nos gustan nuestras fotos; dato extra: 'AMBULANCIA' va escrito en espejo en el cofre para leerse bien por el retrovisor). Fuentes: West Texas A&M (C. Baird), Big Think (Ethan Siegel), Psychology Today, Gizmodo, Wikipedia (mirror writing)",
+  "fuentes": [
+   "https://wtamu.edu/~cbaird/sq/2013/01/05/why-do-mirrors-flip-left-to-right-and-not-up-to-down/",
+   "https://bigthink.com/starts-with-a-bang/ask-ethan-why-do-mirrors-flip-left-and-right-but-not-up-and-down/",
+   "https://www.psychologytoday.com/us/blog/the-clarity/202209/why-your-photos-dont-look-like-you",
+   "https://gizmodo.com/why-do-we-hate-seeing-photos-of-ourselves-5929667",
+   "https://en.wikipedia.org/wiki/Mirror_image"
+  ],
+  "tendencia": "Temporada de fotos de posadas y fiestas de diciembre (selfies); algo que todos han vivido frente al espejo",
+  "formato": "mito + sorpresa a la mitad + dato extra",
+  "categoria": "física / percepción",
+  "disparadores": [
+   "eres tú",
+   "sorpresa",
+   "¿ves? te dije"
+  ],
+  "prueba": "largo-40s",
+  "pedido": false,
+  "guion": "herramientas/ejemplos/2026-12-08-2130-espejo-reves.json",
+  "visual": "Escenario: baño/recámara con espejo de cuerpo entero; protagonista chibi y su reflejo (misma pieza volteada). Una acción nueva cada 4–6 s.\nEsc. 1-2: el reflejo le guiña; protagonista levanta la mano derecha, flecha y brillo en la mano del reflejo del MISMO lado; letrero 'no voltea' tachando 'izq ↔ der'.\nEsc. 3-4: vista de lado (cenital): flechas de nariz que apuntan una al espejo y otra hacia afuera (adelante ↔ atrás); luego una silueta fantasma 'da la vuelta' alrededor del espejo y se tacha.\nEsc. 5-6 (sorpresa): el espejo se parte en dos marcos: 'cara de espejo' vs 'cara de foto'; el protagonista sonríe a la de espejo y hace cara de asco a la foto; sus amigos chibi aplauden la foto.\nEsc. 7: ambulancia chibi con 'ICNALUBMA' que aparece en un retrovisor y se lee 'AMBULANCIA'.\nPieza nueva reutilizable: 'espejo con reflejo' (personaje + copia volteada sincronizada). Remate: letreros A 'la volteo 🔄' / B 'como espejo 🪞'.",
+  "titulo_yt": "¿El espejo te ENGAÑA? 🪞 #shorts",
+  "descripcion_yt": "¿Tú volteas tus selfies o las dejas como en el espejo?\nEl espejo no invierte izquierda y derecha: invierte adelante y atrás. Y la cara del espejo no es la que ven los demás; por eso no te gustan tus fotos.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #espejo #selfie #shorts",
+  "titulo_tt": "Tu espejo te ha engañado toda la vida 🪞",
+  "texto_tt": "El espejo no voltea izquierda y derecha… y la cara que ves ahí no es la que ven los demás 😳 Por eso odias tus fotos. Comenta: ¿tú volteas tus selfies o las dejas como en el espejo? #datoscuriosos #ciencia #espejo #selfie #aprendeentiktok"
+ }
+]
