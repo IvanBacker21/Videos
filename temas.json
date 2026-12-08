@@ -1880,5 +1880,22 @@
   "titulo": "¿Por qué tu hielo sale BLANCO? 🧊 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool id 459622870 (Buffer sin cupo) 13:30; TikTok: Buffer 6b183894db0248932938cb1a 13:30"
+ },
+ {
+  "fecha": "2026-12-08",
+  "hora": "18:00",
+  "tema": "Navidad Cósmica ep. 10: ¿Por qué tiemblas cuando tienes frío? (temblar es la calefacción de emergencia: cuando baja tu temperatura, el hipotálamo manda a los músculos a contraerse y relajarse rápido, muchas veces por segundo; ese trabajo quema energía y libera calor (termogénesis por escalofrío), por eso también castañean los dientes; truco: moverte, abrazarte y cubrir cabeza y cuello). Fuentes: Live Science, The Conversation, Physiological Society",
+  "formato": "¿por qué SIEMPRE…? + truco útil",
+  "categoria": "Navidad / cuerpo",
+  "tendencia": "Frío de diciembre; serie Navidad Cósmica (episodio 10, pedido de Iván)",
+  "disparadores": [
+   "eres tú",
+   "truco útil"
+  ],
+  "duracion": 28.1,
+  "mejora": "papel_pm.js: PM.musculo (músculo chibi que se aprieta y suelta rapidísimo con ojos cerrados de esfuerzo y suelta ondas de calor)",
+  "archivo": "shorts/2026-12-08-1800-temblar-frio.mp4",
+  "titulo": "¿Por qué TIEMBLAS de frío? 🎄 #shorts",
+  "prueba": "normal"
  }
 ]
