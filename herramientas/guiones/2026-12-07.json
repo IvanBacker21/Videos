@@ -57,7 +57,7 @@
  {
   "hora": "21:30",
   "slug": "agua-oxigenada",
-  "estado": "listo",
+  "estado": "producido",
   "tema": "¿La espuma del agua oxigenada significa que la herida está infectada? (no: la sangre y casi todas las células vivas tienen la enzima catalasa, que rompe el agua oxigenada (peróxido de hidrógeno) en agua y oxígeno; las burbujas son oxígeno y salen con o sin infección; sorpresa: una papa cruda también hace espuma; casi todos los seres vivos, incluidas las bacterias, tienen catalasa; segundo mito: 'entre más burbujea mejor cura' — también daña células sanas de la piel y del sistema inmune y puede hacer más lenta la cicatrización; hoy se recomienda lavar con agua limpia (o suero) y cubrir). Fuentes: Live Science, Houston Methodist, University of Utah Health",
   "fuentes": [
    "https://www.livescience.com/33061-why-does-hydrogen-peroxide-fizz-on-cuts.html",

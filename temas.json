@@ -1842,5 +1842,23 @@
   "episodio": 9,
   "prueba": "normal",
   "publicacion": "YouTube: Metricool id 458443036 (Buffer sin cupo) 18:00; TikTok: Buffer 6b1720ffbafd59d948ad1b0d 18:00"
+ },
+ {
+  "fecha": "2026-12-07",
+  "hora": "21:30",
+  "tema": "¿La espuma del agua oxigenada significa que la herida está infectada? (no: la sangre y casi todas las células vivas tienen la enzima catalasa, que rompe el agua oxigenada (peróxido de hidrógeno) en agua y oxígeno; las burbujas son oxígeno y salen con o sin infección; sorpresa: una papa cruda también hace espuma; casi todos los seres vivos, incluidas las bacterias, tienen catalasa; segundo mito: 'entre más burbujea mejor cura' — también daña células sanas de la piel y del sistema inmune y puede hacer más lenta la cicatrización; hoy se recomienda lavar con agua limpia (o suero) y cubrir). Fuentes: Live Science, Houston Methodist, University of Utah Health",
+  "formato": "mito + sorpresa a la mitad (papa) + segundo mito + truco útil (largo)",
+  "categoria": "cuerpo / química de casa",
+  "tendencia": "Algo que todos vivieron de niños (la mamá con el agua oxigenada); diciembre de fiestas, piñatas y raspones",
+  "disparadores": [
+   "eres tú",
+   "sorpresa",
+   "truco útil"
+  ],
+  "duracion": 43.3,
+  "mejora": "papel_pm.js: PM.aguaOxigenada (botella café de botiquín con chorrito en coordenadas del mundo), PM.espuma (burbujas que crecen y truenan) y PM.papa (papa cruda chibi)",
+  "archivo": "shorts/2026-12-07-2130-agua-oxigenada.mp4",
+  "titulo": "¿Por qué el agua oxigenada hace ESPUMA? 🫧 #shorts",
+  "prueba": "largo-40s"
  }
 ]
