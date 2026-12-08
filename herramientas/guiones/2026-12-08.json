@@ -2,7 +2,7 @@
  {
   "hora": "13:30",
   "slug": "hielo-blanco",
-  "estado": "listo",
+  "estado": "producido",
   "tema": "¿Por qué el hielo casero sale blanco por dentro? (el agua de la llave trae aire disuelto y minerales; en la charola del congelador el cubo se congela de afuera hacia adentro y el hielo que se forma empuja el aire hacia el centro, donde queda atrapado en burbujitas diminutas que dispersan la luz: lo blanco; el hielo de bolsa/industrial se congela despacio y en una sola dirección (con agua en movimiento), así el aire escapa y sale transparente; truco casero: congelación direccional en una hielera chica sin tapa dentro del congelador). Fuentes: HowStuffWorks, Purdue Engineering (MSE), America's Test Kitchen",
   "fuentes": [
    "https://science.howstuffworks.com/nature/climate-weather/atmospheric/why-ice-usually-freezes-cloudy-and-not-clear.htm",

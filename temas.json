@@ -1861,5 +1861,23 @@
   "titulo": "¿Por qué el agua oxigenada hace ESPUMA? 🫧 #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube: Metricool id 458636660 (Buffer sin cupo) 21:30; TikTok: Buffer 6b174a72471145638bdcd216 21:30"
+ },
+ {
+  "fecha": "2026-12-08",
+  "hora": "13:30",
+  "tema": "¿Por qué el hielo casero sale blanco por dentro? (el agua de la llave trae aire disuelto y minerales; en la charola del congelador el cubo se congela de afuera hacia adentro y el hielo que se forma empuja el aire hacia el centro, donde queda atrapado en burbujitas diminutas que dispersan la luz: lo blanco; el hielo de bolsa/industrial se congela despacio y en una sola dirección (con agua en movimiento), así el aire escapa y sale transparente; truco casero: congelación direccional en una hielera chica sin tapa dentro del congelador). Fuentes: HowStuffWorks, Purdue Engineering (MSE), America's Test Kitchen",
+  "formato": "¿por qué SIEMPRE…? + casero vs de bolsa",
+  "categoria": "casa / física",
+  "tendencia": "Temporada de posadas y reuniones de diciembre (ponche, refrescos con hielo); algo que todos han visto en su congelador",
+  "disparadores": [
+   "eres tú",
+   "sorpresa",
+   "lo mexicano"
+  ],
+  "duracion": 27.4,
+  "mejora": "papel_pm.js: PM.hieloNube (cubo de hielo en corte que se congela de afuera hacia adentro y arrincona burbujitas de aire al centro; versión clara de bolsa) y PM.burbujaAire (burbujita de aire chibi)",
+  "archivo": "shorts/2026-12-08-1330-hielo-blanco.mp4",
+  "titulo": "¿Por qué tu hielo sale BLANCO? 🧊 #shorts",
+  "prueba": "normal"
  }
 ]
