@@ -2,7 +2,7 @@
  {
   "hora": "13:30",
   "slug": "flama-arriba",
-  "estado": "listo",
+  "estado": "producido",
   "tema": "¿Por qué la flama de una vela siempre apunta hacia arriba? (la flama calienta el aire; el aire caliente es menos denso y sube por flotación (convección), estirando la flama en forma de gota y jalando aire fresco con oxígeno por abajo; en microgravedad no hay convección: la flama es esférica, sin hollín y azul, y arde más fría). Fuentes: NASA (Candle Flame 1g vs Microgravity), University of Illinois Physics Van",
   "fuentes": [
    "https://www.nasa.gov/image-article/candle-flame-1g-vs-microgravity/",

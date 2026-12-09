@@ -151,6 +151,8 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 - 2026-12-08 18:00 (temblar-frio) · `PM.musculo(pos, o, padre)` MÚSCULO chibi (bíceps en huso con fibras, tendones y carita): `g.update(t, {late, calor})` se aprieta y suelta 6 veces por segundo (ojos cerrados y dientes de esfuerzo en cada apretón) y suelta ondas de calor; sirve para escalofríos, ejercicio, calambres, agujetas o fuerza.
 - 2026-12-08 21:30 (espejo-reves) · `PM.espejo(pos, o, padre)` espejo de cartulina (cuerpo entero con `pata`, o `retrovisor:true` negro con patita) con `g.dentro` entre vidrio y marco del frente (el marco tapa orillas), `g.brilla(t)`, `g.estrella(k)` (guiño); `PM.reflejo(p, pos, o)` copia ESPEJEADA de un chibi con `r.copia(p)` (brazos, piernas, cabeza, boca, ojos, cejas); `PM.espalda(p)` chibi de espaldas (espejéalo con scale.x = -es); `PM.ambulancia(pos, o, padre)` de frente con 'AMBULANCIA' en espejo en el cofre y `g.sirena(t)`.
 
+- 2026-12-09 13:30 (flama-arriba) · `PM.vela(pos, o, padre)` VELA de cera en candelero de barro (o `barro:false`), con carita opcional (`cara:true`, sirve con A.parpadea) y flama que titila y SIEMPRE queda vertical aunque inclines la vela (`g.rotation.z`); `g.update(t, {estira, micro, apaga})`: estira la gota por el aire caliente, `micro` la convierte en BOLITA AZUL de microgravedad, `apaga` la extingue. `g.topY`, `g.puntaY`, `g.flama`. Sirve para posadas, veladoras, cumpleaños, apagones, oxígeno/combustión.
+
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).
 0bd. (PAPEL PM) `PM.empana(obj, k)`: vidrio/lentes/espejo que se empañan con gotitas (usa `PM.vapor`) para shorts de frío y baño.
