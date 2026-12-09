@@ -1935,5 +1935,22 @@
   "titulo": "¿Por qué la flama SIEMPRE apunta arriba? 🕯️ #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool id 461170116 (Buffer sin cupo) 13:30; TikTok: Buffer 6b1989b30db49ed3d3fe0643 13:30"
+ },
+ {
+  "fecha": "2026-12-09",
+  "hora": "18:00",
+  "tema": "Navidad Cósmica ep. 11: ¿Por qué la nieve es blanca si el agua es transparente? (el agua pura y un bloque liso de hielo dejan pasar la luz; un copo de nieve está hecho de muchísimos cristalitos de hielo con muchas caras; la luz se refleja y refracta en esas caras y rebota en todas direcciones; todas las longitudes de onda (colores) regresan casi por igual y juntas se ven blancas; igual que un vidrio hecho pedacitos o el hielo raspado). Fuentes: Live Science, Union University",
+  "formato": "¿por qué…? + comparación cotidiana (raspado)",
+  "categoria": "Navidad / física de la luz",
+  "tendencia": "Frío de diciembre y temporada navideña; serie Navidad Cósmica (episodio 11, pedido de Iván)",
+  "disparadores": [
+   "sorpresa",
+   "lo mexicano"
+  ],
+  "duracion": 27.6,
+  "mejora": "papel_pm.js: PM.copoCristal (copo gigante de cristalitos facetados con carita) y PM.raspado (raspado con hielo blanco y jarabe)",
+  "archivo": "shorts/2026-12-09-1800-nieve-blanca.mp4",
+  "titulo": "¿Por qué la nieve es BLANCA si el agua es transparente? 🎄 #shorts",
+  "prueba": "normal"
  }
 ]
