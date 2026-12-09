@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-09-1800-nieve-blanca",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "Si el agua es transparente, ¿por qué la nieve es blanca?"
+   ]
+  },
+  {
+   "tipo": "copo",
+   "titulo": "",
+   "frases": [
+    "Cada copo tiene muchísimos cristalitos de hielo llenos de caritas."
+   ]
+  },
+  {
+   "tipo": "rebote",
+   "titulo": "",
+   "frases": [
+    "La luz choca con esas caritas y rebota para todos lados, con todos sus colores."
+   ]
+  },
+  {
+   "tipo": "blanco",
+   "titulo": "",
+   "frases": [
+    "Todos los colores juntos se ven blancos; por eso el hielo del raspado también es blanco."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú ya conoces la nieve o sigues soñando con verla?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

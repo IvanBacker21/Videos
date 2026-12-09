@@ -1,0 +1,83 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "flama-arriba",
+  "estado": "listo",
+  "tema": "¿Por qué la flama de una vela siempre apunta hacia arriba? (la flama calienta el aire; el aire caliente es menos denso y sube por flotación (convección), estirando la flama en forma de gota y jalando aire fresco con oxígeno por abajo; en microgravedad no hay convección: la flama es esférica, sin hollín y azul, y arde más fría). Fuentes: NASA (Candle Flame 1g vs Microgravity), University of Illinois Physics Van",
+  "fuentes": [
+   "https://www.nasa.gov/image-article/candle-flame-1g-vs-microgravity/",
+   "https://van.physics.illinois.edu/qa/listing.php?id=1541"
+  ],
+  "tendencia": "Semana de la Virgen de Guadalupe (12-dic: veladoras y mañanitas) y velitas de las posadas que se acercan; algo que todos han visto",
+  "formato": "¿por qué SIEMPRE…? + sorpresa espacial",
+  "categoria": "física / espacio",
+  "disparadores": [
+   "sorpresa",
+   "lo mexicano"
+  ],
+  "prueba": "normal",
+  "pedido": false,
+  "guion": "herramientas/ejemplos/2026-12-09-1330-flama-arriba.json",
+  "visual": "Escenario: mesa de casa de noche con una veladora/vela de cartulina (crear pieza reutilizable PM.vela() con flama animada que titila).\nEsc. 1: protagonista chibi mira la vela; flechita '↑' sobre la flama; inclina la vela y la flama sigue apuntando arriba.\nEsc. 2: burbujitas de aire rojo (caliente) suben desde la flama estirándola en gota.\nEsc. 3: flechas azules de aire fresco entran por abajo con etiqueta 'O₂'.\nEsc. 4: cambio a PM.espacio(): astronauta chibi en nave con la vela; la flama se vuelve bolita azul flotando.\nRemate: protagonista con letreros 'SOPLANDO' y 'CON LOS DEDOS' (pop en cada uno) y gesto de duda.",
+  "titulo_yt": "¿Por qué la flama SIEMPRE apunta arriba? 🕯️ #shorts",
+  "descripcion_yt": "¿Tú apagas las velas soplando o con los dedos?\n¿Por qué la flama de una vela SIEMPRE apunta hacia arriba? El aire caliente sube, la estira y jala oxígeno fresco por abajo. Y en el espacio… se vuelve una bolita azul.\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #ciencia #velas #espacio #fisica",
+  "titulo_tt": "La flama de la vela SIEMPRE apunta arriba 🕯️",
+  "texto_tt": "¿Por qué la flama nunca apunta de lado? Y en el espacio se vuelve bolita azul 😳 Comenta: ¿tú apagas las velas soplando o con los dedos? #datoscuriosos #ciencia #aprendeentiktok #velas #espacio"
+ },
+ {
+  "hora": "18:00",
+  "slug": "nieve-blanca",
+  "estado": "listo",
+  "serie": "Navidad Cósmica",
+  "episodio": 11,
+  "tema": "Navidad Cósmica ep. 11: ¿Por qué la nieve es blanca si el agua es transparente? (el agua pura y un bloque liso de hielo dejan pasar la luz; un copo de nieve está hecho de muchísimos cristalitos de hielo con muchas caras; la luz se refleja y refracta en esas caras y rebota en todas direcciones; todas las longitudes de onda (colores) regresan casi por igual y juntas se ven blancas; igual que un vidrio hecho pedacitos o el hielo raspado). Fuentes: Live Science, Union University",
+  "fuentes": [
+   "https://www.livescience.com/why-is-snow-white.html",
+   "https://www.uu.edu/blog/2001/why-is-water-clear-but-when-it-freezes-it-is-often-white-as-in-snow/"
+  ],
+  "tendencia": "Frío de diciembre y temporada navideña; serie Navidad Cósmica (episodio 11, pedido de Iván)",
+  "formato": "¿por qué…? + comparación cotidiana (raspado)",
+  "categoria": "Navidad / física de la luz",
+  "disparadores": [
+   "sorpresa",
+   "lo mexicano"
+  ],
+  "prueba": "normal",
+  "pedido": true,
+  "guion": "herramientas/ejemplos/2026-12-09-1800-nieve-blanca.json",
+  "visual": "Escenario: ventana con paisaje nevado de cartulina, estética Navidad Cósmica (rótulo dorado rotulo('Navidad Cósmica','episodio 11') en la esc. 1, PM.copos() cayendo, luces cálidas).\nEsc. 1: protagonista chibi con vaso de agua transparente en una mano y bola de nieve blanca en la otra, gesto de duda.\nEsc. 2: zoom a un copo gigante: se ve hecho de muchos cristalitos con caritas (facetas) brillando.\nEsc. 3: rayo de luz arcoíris entra y rebota en zigzag por todas las caritas saliendo en todas direcciones.\nEsc. 4: los colores se juntan en un círculo blanco; aparece un raspado de cartulina (pieza nueva reutilizable PM.raspado()) blanco antes del jarabe.\nRemate: letreros 'YA LA CONOZCO' y 'SIGO SOÑANDO' con pop.",
+  "titulo_yt": "¿Por qué la nieve es BLANCA si el agua es transparente? 🎄 #shorts",
+  "descripcion_yt": "¿Tú ya conoces la nieve o sigues soñando con verla?\n🎄 Serie Navidad Cósmica · episodio 11\nSi el agua es transparente, ¿por qué la nieve es blanca? Sus cristalitos de hielo rebotan la luz con todos sus colores… y todos juntos se ven blancos.\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #navidad #nieve #ciencia #NavidadCosmica",
+  "titulo_tt": "¿Por qué la nieve es blanca? ❄️ Navidad Cósmica ep. 11",
+  "texto_tt": "El agua es transparente… ¿y la nieve blanca? 🤔 Comenta: ¿tú ya conoces la nieve o sigues soñando con verla? #datoscuriosos #ciencia #aprendeentiktok #navidad #nieve"
+ },
+ {
+  "hora": "21:30",
+  "slug": "agruras-cena",
+  "estado": "listo",
+  "tema": "¿Por qué después de una cena pesada te arden las agruras? (el esfínter esofágico inferior es una válvula de músculo entre el esófago y el estómago que se cierra para que el ácido no regrese; comidas grandes, grasosas, chocolate, alcohol y acostarse después de comer la debilitan y el ácido sube (reflujo); sorpresa: la 'agrura' (heartburn) no tiene que ver con el corazón: arde el esófago, detrás del esternón, que no tiene la protección del estómago; mito: la leche la quita — alivio pasajero en algunos, pero la grasa de la leche entera puede empeorarla y la evidencia no la respalda; truco: esperar al menos dos horas antes de acostarse y dormir del lado izquierdo (estudio en American Journal of Gastroenterology, 2022: el ácido sale más rápido del esófago); si hay dolor u opresión en el pecho, buscar atención médica). Fuentes: AboutGERD (IFFGD), Cleveland Clinic, Harvard Health, Healthline, Optum",
+  "fuentes": [
+   "https://aboutgerd.org/signs-and-symptoms/heartburn-nothing-to-do-with-the-heart/",
+   "https://health.clevelandclinic.org/7-tips-to-control-your-acid-reflux-symptoms/",
+   "https://content.health.harvard.edu/blog/whatrsquos-the-best-sleep-position-to-combat-heartburn/",
+   "https://www.healthline.com/nutrition/milk-for-heartburn",
+   "https://perks.optum.com/blog/does-milk-help-heartburn"
+  ],
+  "tendencia": "Temporada de cenas, tamales y posadas de diciembre; algo que casi todos han sentido",
+  "formato": "¿por qué…? + sorpresa a la mitad + mito + truco útil",
+  "categoria": "cuerpo / comida",
+  "disparadores": [
+   "eres tú",
+   "¿ves? te dije",
+   "truco útil"
+  ],
+  "prueba": "largo-40s",
+  "pedido": false,
+  "guion": "herramientas/ejemplos/2026-12-09-2130-agruras-cena.json",
+  "visual": "Escenario: mesa de cena navideña con tamales y pozole de cartulina; protagonista chibi lleno, tocándose el pecho con llamita dibujada (0–5 s).\nEsc. 2 (5–10 s): corte tipo rayos X del torso: tubo (esófago) y bolsa (estómago); entre ellos una puertita/válvula que se cierra con 'clic' (pieza nueva reutilizable PM.estomago() con válvula animable).\nEsc. 3 (10–16 s): van cayendo íconos de grasa, chocolate, copa y plato gigante; la puertita se afloja y burbujas verdes de ácido suben.\nEsc. 4 (16–22 s): SORPRESA: aparece un corazón con letrero 'YO NO FUI' y la flecha señala al esófago que se pone rojo; el estómago tiene un escudo.\nEsc. 5 (22–28 s): vaso de leche con sello 'MITO'; alivio breve (carita feliz) y luego gotas de grasa con carita triste.\nEsc. 6 (28–35 s): reloj marca 'dos horas', protagonista se acuesta del lado izquierdo y el ácido baja de regreso al estómago.\nRemate: letreros 'IZQUIERDO' y 'DERECHO' con pop.",
+  "titulo_yt": "¿Por qué te ARDE el pecho después de cenar? 🔥 #shorts",
+  "descripcion_yt": "¿Tú duermes del lado izquierdo o del derecho?\n¿Por qué después de una cena pesada te arde el pecho? Es el ácido del estómago que se escapa por una válvula floja. No es el corazón, la leche no la quita… y dormir del lado izquierdo ayuda.\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #agruras #salud #posadas #ciencia",
+  "titulo_tt": "Por qué te dan AGRURAS después de cenar 🔥",
+  "texto_tt": "No es el corazón y la leche no la quita 😳 + el truco para dormir. Comenta: ¿tú duermes del lado izquierdo o del derecho? #datoscuriosos #ciencia #aprendeentiktok #agruras #posadas"
+ }
+]

@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-09-2130-agruras-cena",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué después de una cena pesada te arde el pecho como lumbre?"
+   ]
+  },
+  {
+   "tipo": "valvula",
+   "titulo": "",
+   "frases": [
+    "Entre tu esófago y tu estómago hay una válvula que se cierra para que el ácido no suba."
+   ]
+  },
+  {
+   "tipo": "afloja",
+   "titulo": "",
+   "frases": [
+    "La comida grasosa, el chocolate, el alcohol y comer de más la aflojan, y el ácido se regresa."
+   ]
+  },
+  {
+   "tipo": "sorpresa",
+   "titulo": "",
+   "frases": [
+    "Sorpresa: no tiene nada que ver con el corazón; arde tu esófago, que no tiene la protección del estómago."
+   ]
+  },
+  {
+   "tipo": "leche",
+   "titulo": "",
+   "frases": [
+    "Mito: la leche te la quita. Alivia un ratito, pero su grasa puede empeorarla."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Truco: espera dos horas antes de acostarte y duerme del lado izquierdo; así el ácido baja más rápido."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú duermes del lado izquierdo o del derecho?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

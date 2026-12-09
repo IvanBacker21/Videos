@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-09-1330-flama-arriba",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué la flama de una vela siempre apunta hacia arriba?"
+   ]
+  },
+  {
+   "tipo": "aire",
+   "titulo": "",
+   "frases": [
+    "La flama calienta el aire; el aire caliente es más ligero y sube, estirándola."
+   ]
+  },
+  {
+   "tipo": "oxigeno",
+   "titulo": "",
+   "frases": [
+    "Al subir, jala aire fresco por abajo que la alimenta de oxígeno."
+   ]
+  },
+  {
+   "tipo": "espacio",
+   "titulo": "",
+   "frases": [
+    "En el espacio el aire caliente no sube: ¡la flama se vuelve una bolita azul!"
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú apagas las velas soplando o con los dedos?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
