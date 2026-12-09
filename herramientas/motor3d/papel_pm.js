@@ -3449,5 +3449,62 @@ export function kitPM(P, THREE, group) {
       cu.rotation.z = on ? .04 * Math.sin(t * 50) : 0;
       const kc = Math.min(1, Math.max(0, e.calor ?? 0)); g.ondas.forEach(q => { q.visible = kc > .02; q.update(t, kc); }); };
     g.update(0, {}); return g; }
-  return { musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // ================= ESPEJO CON REFLEJO, ESPALDA Y AMBULANCIA (8-dic-2026 21:30, short del espejo) =================
+  // PM.espejo(pos, o, padre): espejo de cartulina (marco, vidrio azul pálido con brillos). Mete el reflejo en g.dentro (queda entre
+  //   el vidrio y el marco del frente, así el marco tapa las orillas). o: {w, h, marco, vidrio, retrovisor:true → marco negro redondeado
+  //   con patita arriba (retrovisor del coche), pata:true → base de espejo de cuerpo entero}. g.brilla(t): los brillos se deslizan;
+  //   g.estrella(k): estrellita de brillo en la esquina (guiño).
+  function espejo(pos, o = {}, parent = null) { const g = group(pos, parent), W = o.w ?? 1.0, H = o.h ?? 2.0, rv = !!o.retrovisor;
+    const mc = o.marco ?? (rv ? 0x2b2f4a : 0xc98f5e), b = o.borde ?? (rv ? .1 : .12);
+    pz(F.rect(W + b * 2, H + b * 2, rv ? .14 : .04), mc, [0, 0, -.04], g, { tinta: .016, papel: .05 });
+    pz(F.rect(W, H, rv ? .08 : .01), o.vidrio ?? 0xd6eef8, [0, 0, 0], g, { tinta: false, papel: false });
+    g.br = group([0, 0, .006], g); for (const [x, w] of [[-.18, .12], [.02, .05]]) det(F.rect(w * W, Math.min(H, W) * .9, 0), 0xf3fbff, [x * W, 0, 0], g.br, -.5);
+    g.dentro = group([0, 0, .03], g);
+    // marco del frente (cuatro tiras) para tapar lo que se salga del vidrio
+    const fz = .16; for (const [x, y, w, h] of [[0, H / 2 + b / 2, W + b * 2, b], [0, -H / 2 - b / 2, W + b * 2, b], [-W / 2 - b / 2, 0, b, H + b * 2], [W / 2 + b / 2, 0, b, H + b * 2]])
+      pz(F.rect(w + .004, h + .004, 0), mc, [x, y, fz], g, { tinta: false, papel: false, sombra: false });
+    if (!rv) det(F.rect(W + b * 2 - .06, .02, 0), osc(mc, .75), [0, H / 2 + b * .5, fz + .03], g);
+    if (rv) pz(F.rect(.08, .32, .02), mc, [0, H / 2 + b + .14, -.06], g, { tinta: .012, papel: .04 });
+    if (o.pata) for (const sx of [-1, 1]) pz(F.rect(.07, .34, .02), mc, [sx * W * .32, -H / 2 - b - .12, -.06], g, { tinta: .012, papel: .04, rot: sx * .2 });
+    g.est = group([W * .34, H * .38, fz + .05], g); pz(F.poly([[0, .13], [.035, .035], [.13, 0], [.035, -.035], [0, -.13], [-.035, -.035], [-.13, 0], [-.035, .035]]), 0xffffff, [0, 0, 0], g.est, { tinta: .008, papel: false });
+    g.estrella = k => { g.est.visible = k > .02; g.est.scale.setScalar(Math.max(.001, k)); g.est.rotation.z = k * 1.5; }; g.estrella(0);
+    g.brilla = t => { g.br.position.x = Math.sin(t * .8) * W * .08; };
+    return g; }
+  // PM.reflejo(p, pos, o): copia del chibi p ESPEJEADA (scale.x negativo: logo y peinado del otro lado). Pásale las mismas opciones de
+  //   PM.chibi. r.copia(p): copia brazos, piernas, cabeza, boca, ojos y cejas del original (en espejo salen del lado correcto).
+  function reflejo(p, pos, o = {}) { const r = chibi(pos, o); r.scale.x = -r.es;
+    r.copia = src => { ['brazos', 'piernas'].forEach(k => (src[k] ?? []).forEach((b, i) => { if (r[k]?.[i]) r[k][i].rotation.z = b.rotation.z; }));
+      if (src.head && r.head) { r.head.rotation.z = src.head.rotation.z; r.head.position.x = src.head.position.x;
+        src.head.ojos.forEach((e, i) => r.head.ojos[i].scale.y = e.scale.y); src.head.cejas.forEach((c, i) => { r.head.cejas[i].rotation.z = c.rotation.z; r.head.cejas[i].position.y = c.position.y; });
+        for (const k in src.head.bocas) r.head.bocas[k].visible = src.head.bocas[k].visible; } };
+    return r; }
+  // PM.espalda(p, colPelo): pone a un chibi DE ESPALDAS: tapa la cara con la nuca de pelo (para el chibi visto por detrás, espejéalo
+  //   con p.scale.x = -p.es: así su mano derecha queda a la derecha de la pantalla, como al ver a alguien de espaldas).
+  function espalda(p, cp = 0x3a2416) { const h = p.head;
+    pz(blob([[-.5, -.02], [-.47, .3], [-.3, .47], [0, .5], [.3, .47], [.47, .3], [.5, -.02], [.44, -.26], [.26, -.4], [0, -.43], [-.26, -.4], [-.44, -.26]]), cp, [0, 0, .07], h, { papel: false });
+    for (const x of [-.2, 0, .2]) linea([[x * .9, .38], [x, .05], [x * 1.1, -.25]], .016, mez(cp, 0xffffff, .22), h, .09);
+    h.ojos.forEach(e => e.visible = false); return p; }
+  // PM.ambulancia(pos, o): ambulancia de cartulina DE FRENTE (caja blanca, franja roja, parabrisas, torreta roja y azul, faros,
+  //   defensa y llantas). En el cofre lleva 'AMBULANCIA' escrito EN ESPEJO (o.espejo:false → normal). g.sirena(t) prende la torreta.
+  //   Para verla "en el retrovisor" ponle a otra copia scale.x negativo: el texto se lee bien. o: {escala, texto}. Alto ≈ 1.75·escala.
+  function ambulancia(pos, o = {}, parent = null) { const g = group(pos, parent), es = o.escala ?? 1; g.scale.setScalar(es); g.es = es;
+    const BL = 0xfbfbf6, RJ = 0xe8283c;
+    pz(F.rect(1.7, 1.15, .12), BL, [0, .78, 0], g, { tinta: .016, papel: .05 });                                              // caja
+    pz(F.poly([[-.66, .02], [.66, .02], [.56, .42], [-.56, .42]]), 0x9fd6f0, [0, .98, .03], g, { tinta: .012, papel: false });  // parabrisas
+    det(F.poly([[-.4, .06], [-.28, .06], [-.48, .38], [-.54, .38]]), 0xe4f6ff, [0, .98, .06], g);
+    pz(F.rect(1.7, .12, 0), RJ, [0, .86, .03], g, { tinta: false, papel: false });                                              // franja
+    pz(F.rect(1.9, .62, .1), BL, [0, .34, .05], g, { tinta: .016, papel: .05 });                                                 // cofre / frente
+    pz(F.rect(1.9, .08, 0), RJ, [0, .6, .09], g, { tinta: false, papel: false });
+    const cv = textoTx(o.texto ?? 'AMBULANCIA', 1.36, .3, BL, '#e8283c');
+    const tm = new THREE.Mesh(new THREE.PlaneGeometry(1.36, .3), new THREE.MeshStandardMaterial({ map: cv, roughness: 1, metalness: 0 })); tm.position.set(0, .43, .1); if (o.espejo !== false) tm.scale.x = -1; g.add(tm); g.texto = tm;
+    for (const sx of [-1, 1]) { pz(F.circ(.1), 0xfff2b0, [sx * .78, .17, .11], g, { tinta: .012, papel: false }); det(F.circ(.04), 0xffffff, [sx * .78 - .03, .2, .13], g);
+      pz(F.rect(.1, .26, .03), 0x2b2f4a, [sx * .72, -.06, -.02], g, { tinta: .01, papel: false }); }                           // faros y llantas
+    for (let i = -2; i <= 2; i++) det(F.rect(.06, .1, .01), 0xc9ced6, [i * .1, .17, .11], g);                                 // parrilla
+    pz(F.rect(2.0, .14, .05), 0xc9ced6, [0, .04, .1], g, { tinta: .012, papel: .03 });                                          // defensa
+    g.luces = [[-.28, RJ], [.28, 0x3d7bff]].map(([x, c]) => { const l = group([x, 1.43, .02], g); pz(F.rect(.42, .16, .05), c, [0, 0, 0], l, { tinta: .012, papel: .03 });
+      l.br = det(F.rect(.3, .06, .03), 0xffffff, [0, .02, .03], l); return l; });
+    const cz = group([0, 1.27, .06], g); pz(F.circ(.1), 0xffffff, [0, 0, 0], cz, { tinta: .01, papel: false }); det(F.rect(.12, .035, 0), RJ, [0, 0, .015], cz); det(F.rect(.035, .12, 0), RJ, [0, 0, .016], cz);
+    g.sirena = t => { const a = Math.floor(t * 6) % 2; g.luces.forEach((l, i) => { l.br.visible = a === i; l.scale.setScalar(a === i ? 1.08 : 1); }); };
+    g.sirena(0); return g; }
+  return { espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }
