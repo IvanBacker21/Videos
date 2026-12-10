@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-10-1330-agua-hierve-cdmx",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "En la Ciudad de México el agua hierve sin llegar a cien grados."
+   ]
+  },
+  {
+   "tipo": "presion",
+   "titulo": "",
+   "frases": [
+    "Allá arriba hay menos aire empujando: hierve cerca de los noventa y tres."
+   ]
+  },
+  {
+   "tipo": "frijoles",
+   "titulo": "",
+   "frases": [
+    "Por eso los frijoles tardan más: el agua hierve, pero menos caliente."
+   ]
+  },
+  {
+   "tipo": "olla",
+   "titulo": "",
+   "frases": [
+    "La olla exprés encierra el vapor y le regresa esos grados."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿En tu casa los frijoles son de olla exprés o de barro?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

@@ -1,0 +1,86 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "agua-hierve-cdmx",
+  "estado": "listo",
+  "tema": "¿Por qué en la CDMX el agua hierve sin llegar a cien grados? (a unos 2,240 m de altura hay menos presión de aire sobre la olla, así que el agua hierve antes, cerca de 92–93 °C (aprox. 1 °C menos por cada 300 m); por eso frijoles y pasta tardan más en cocerse: el agua burbujea pero está menos caliente; la olla exprés encierra el vapor, sube la presión y la temperatura del agua vuelve a pasar los 100 °C). Fuentes: Meteored, USDA FSIS (cocina en altitud), Billiken",
+  "fuentes": [
+   "https://www.meteored.com.ar/noticias/ciencia/por-que-el-agua-hierve-antes-en-la-montana-la-relacion-inversa-entre-el-punto-de-ebullicion-del-agua-y-la-altitud.html",
+   "https://webarchive.library.unt.edu/web/20120915114427/http:/www.fsis.usda.gov/PDF/High_Altitude_Cooking_&_Food_Safety_SP.pdf",
+   "https://billiken.lat/saber-mas/por-que-el-agua-hierve-a-menor-temperatura-en-las-montanas/"
+  ],
+  "tendencia": "Temporada de posadas y cocina navideña en casa (frijoles, ponche, tamales); contexto chilango de altura",
+  "formato": "'¿por qué…?' + lo mexicano + truco útil",
+  "categoria": "cocina / física (presión)",
+  "disparadores": [
+   "lo mexicano",
+   "sorpresa",
+   "truco útil"
+  ],
+  "prueba": "normal",
+  "pedido": false,
+  "guion": "herramientas/ejemplos/2026-12-10-1330-agua-hierve-cdmx.json",
+  "visual": "Escenario: cocina mexicana de cartulina del kit (estufa, olla de barro y olla exprés), ventana con skyline de CDMX y volcanes al fondo.\n1) gancho: protagonista mira un termómetro de papel metido en la olla hirviendo; la aguja se queda antes del 100 y él se rasca la cabeza.\n2) presión: columna de aire de papel (flechitas) encima de la olla: a nivel del mar una pila alta, en CDMX una pila más baja; burbujas que salen más fácil; letrero '≈93°'.\n3) frijoles: frijoles chibi en la olla bostezando/tardando; reloj de papel que gira rápido.\n4) olla exprés: la tapa se cierra con 'clac', la válvula silba y el termómetro sube; frijoles felices.\n5) remate: letreros 'OLLA EXPRÉS' y 'OLLA DE BARRO' con pop. Piezas nuevas reutilizables: PM.ollaExpres() con válvula animada y PM.termometro(valor).",
+  "titulo_yt": "¿Por qué en CDMX el agua NO llega a cien grados? 🫘 #shorts",
+  "descripcion_yt": "¿En tu casa los frijoles son de olla exprés o de barro?\nEn la Ciudad de México el agua hierve cerca de los noventa y tres grados: allá arriba hay menos aire empujando. Por eso los frijoles tardan más… y la olla exprés lo arregla.\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #ciencia #cdmx #cocina #frijoles",
+  "titulo_tt": "En CDMX el agua no llega a 100° 🫘",
+  "texto_tt": "Por eso tus frijoles tardan más 🫘 Comenta: ¿en tu casa los frijoles son de olla exprés o de barro? #datoscuriosos #ciencia #cdmx #cocina #aprendeentiktok"
+ },
+ {
+  "hora": "18:00",
+  "slug": "azucar-hiperactivos",
+  "estado": "listo",
+  "serie": "Navidad Cósmica",
+  "episodio": 12,
+  "tema": "Navidad Cósmica ep. 12: ¿El dulce del aguinaldo pone a los niños hiperactivos? (mito: metaanálisis de Wolraich y col., JAMA 1995, de 16 estudios doble ciego: el azúcar no cambia la conducta ni la atención de los niños; experimento de Hoover y Milich (1994): a mamás les dijeron que su hijo había tomado azúcar —era placebo— y lo calificaron más hiperactivo y lo vigilaban más; la emoción viene de la fiesta, los otros niños y la desvelada). Fuentes: PubMed 7474248 (JAMA 1995), PubMed 7963081 (Hoover y Milich 1994), Medical News Today",
+  "fuentes": [
+   "https://pubmed.ncbi.nlm.nih.gov/7474248/",
+   "https://pubmed.ncbi.nlm.nih.gov/7963081/",
+   "https://www.medicalnewstoday.com/articles/medical-myths-does-sugar-make-children-hyperactive"
+  ],
+  "tendencia": "Temporada de posadas y bolsitas de aguinaldo; serie Navidad Cósmica (episodio 12, pedido de Iván)",
+  "formato": "mito + '¿ves? te dije'",
+  "categoria": "Navidad / mito (comportamiento)",
+  "disparadores": [
+   "¿ves? te dije (mito)",
+   "eres tú / tu familia",
+   "lo mexicano (aguinaldo, posada)"
+  ],
+  "prueba": "normal",
+  "pedido": true,
+  "guion": "herramientas/ejemplos/2026-12-10-1800-azucar-hiperactivos.json",
+  "visual": "Escenario: patio de posada de cartulina con papel picado, luces cálidas y PM.copos() suaves; rótulo dorado rotulo('Navidad Cósmica','episodio 12') en la esc. 1.\n1) gancho: niños chibi con bolsitas de aguinaldo (pieza nueva reutilizable PM.bolsaAguinaldo() con dulces y cacahuates) brincando; una tía al fondo con cara de 'te lo dije'.\n2) estudios: dos vasitos de papel 'AZÚCAR' y '¿?' frente a dos niños que se portan igual (mismo movimiento lado a lado); palomita.\n3) mamás: mamá chibi mirando a su hijo quieto con una lupa; aparecen rayitas de 'inquieto' imaginarias sobre él (en burbuja de pensamiento) y luego un letrero 'ERA MENTIRA'.\n4) posada: corte a primos corriendo, piñata girando y un reloj de papel marcando tarde; niños bostezando pero acelerados.\n5) remate: protagonista con letreros 'ME DURABA DÍAS' y 'SE ACABÓ ESA NOCHE' con pop.",
+  "titulo_yt": "¿El dulce pone a los niños HIPERACTIVOS? 🎄 #shorts",
+  "descripcion_yt": "¿Tu bolsita de aguinaldo te duraba días o la acababas esa noche?\n🎄 Serie Navidad Cósmica · episodio 12\nLos estudios no encuentran que el azúcar acelere a los niños… pero cuando a las mamás les dicen que sí comieron azúcar, ¡los ven más inquietos! Lo que alborota es la posada.\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #navidad #posadas #mitos #NavidadCosmica",
+  "titulo_tt": "¿El dulce pone hiperactivos a los niños? 🍬 Navidad Cósmica ep. 12",
+  "texto_tt": "Es mito… y la culpa es de la posada 🎄 Comenta: ¿tu bolsita de aguinaldo te duraba días o la acababas esa noche? #datoscuriosos #ciencia #navidad #posadas #aprendeentiktok"
+ },
+ {
+  "hora": "21:30",
+  "slug": "ampollas",
+  "estado": "listo",
+  "tema": "¿Por qué te salen ampollas al caminar mucho? (peregrinación del 12 de diciembre a la Basílica; la fricción repetida del zapato separa las capas de la epidermis; el hueco se llena de un líquido transparente (suero) que se filtra de los vasos sanguíneos, no es pus; la ampolla funciona como un vendaje natural que protege la piel nueva; reventarla aumenta el riesgo de infección: mejor cubrirla; la humedad y el sudor aumentan la fricción, así que pies secos y calcetines de repuesto previenen). Fuentes: Harvard Health (Friction blisters), Cleveland Clinic, PubMed 8570998 (Knapik y col., Friction blisters: pathophysiology, prevention and treatment)",
+  "fuentes": [
+   "https://www.health.harvard.edu/a_to_z/friction-blisters-a-to-z",
+   "https://health.clevelandclinic.org/5-ways-to-avoid-blisters-and-the-best-ways-treat-them",
+   "https://pubmed.ncbi.nlm.nih.gov/8570998/"
+  ],
+  "tendencia": "Peregrinación a la Basílica de Guadalupe (12 de diciembre): millones caminan días a la CDMX",
+  "formato": "'¿por qué…?' + sorpresa + mito + truco útil (largo)",
+  "categoria": "cuerpo / salud cotidiana",
+  "disparadores": [
+   "lo mexicano (peregrinación)",
+   "eres tú",
+   "truco útil",
+   "sorpresa (curita natural)"
+  ],
+  "prueba": "largo-40s",
+  "pedido": false,
+  "guion": "herramientas/ejemplos/2026-12-10-2130-ampollas.json",
+  "visual": "Escenario: carretera/calle de cartulina rumbo a la Basílica con peregrinos chibi (mochilas, sombreros, banderines de papel), amanecer; sin imágenes religiosas detalladas, solo la silueta de la Basílica al fondo.\n1) 0–5 s gancho: protagonista caminando con mochila entre peregrinos; zoom a su tenis y un '¡auch!'. 2) 5–10 s fricción: corte transversal de la piel en 3 capas de papel; el zapato talla adelante-atrás y la capa de arriba se levanta como calcomanía. 3) 10–15 s líquido: el hueco se llena de líquido transparente que sube desde vasitos rojos de abajo; letrero 'NO ES PUS' tachando. 4) 15–20 s SORPRESA: la burbuja se convierte en una curita chibi con capa de superhéroe protegiendo una piel bebé rosita. 5) 20–26 s mito: una aguja de papel se acerca, letrero rojo ✋ y la curita tapa la ampolla con una venda; palomita. 6) 26–32 s truco: calcetín mojado con gotitas de sudor y chispas de fricción vs calcetín seco de repuesto que sale de la mochila; sonrisa. 7) remate: letreros 'TALÓN' y 'DEDOS' con pop. Piezas nuevas reutilizables: PM.corteCapasPiel() y PM.calcetin(mojado).",
+  "titulo_yt": "¿Por qué te salen AMPOLLAS al caminar? 🦶 #shorts",
+  "descripcion_yt": "¿A ti te salen más en el talón o en los dedos?\nCon tanta caminata rumbo al 12 de diciembre, las ampollas aparecen. La fricción despega las capas de tu piel, el hueco se llena de un líquido de tu sangre (no es pus) y esa burbuja funciona como curita natural. Por eso mejor no reventarla… y lleva calcetines de repuesto.\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #ciencia #ampollas #peregrinacion #12dediciembre",
+  "titulo_tt": "¿Por qué salen ampollas al caminar? 🦶",
+  "texto_tt": "Esa burbuja es una curita natural 🦶 Comenta: ¿a ti te salen más en el talón o en los dedos? #datoscuriosos #ciencia #ampollas #salud #aprendeentiktok"
+ }
+]

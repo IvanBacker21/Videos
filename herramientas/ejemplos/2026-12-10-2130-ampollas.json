@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-10-2130-ampollas",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "Este doce de diciembre millones caminarán a la Basílica… y muchos regresarán con ampollas."
+   ]
+  },
+  {
+   "tipo": "friccion",
+   "titulo": "",
+   "frases": [
+    "Cuando el zapato talla y talla, las capas de tu piel se despegan como una calcomanía."
+   ]
+  },
+  {
+   "tipo": "liquido",
+   "titulo": "",
+   "frases": [
+    "Ese hueco se llena de un líquido transparente que sale de tu propia sangre; no es pus."
+   ]
+  },
+  {
+   "tipo": "curita",
+   "titulo": "",
+   "frases": [
+    "Y la sorpresa: esa burbuja es una curita natural que protege la piel nueva de abajo."
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "",
+   "frases": [
+    "Por eso reventarla no es buena idea: puede infectarse. Mejor tápala y déjala sanar."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "El truco: pies secos. El sudor hace que el calcetín talle más; lleva un par de repuesto."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿A ti te salen más en el talón o en los dedos?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

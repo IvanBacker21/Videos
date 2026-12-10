@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-10-1800-azucar-hiperactivos",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Los dulces del aguinaldo ponen a los niños como locos?"
+   ]
+  },
+  {
+   "tipo": "estudios",
+   "titulo": "",
+   "frases": [
+    "En estudios les dieron azúcar o un endulzante falso… y se portaron igual."
+   ]
+  },
+  {
+   "tipo": "mamas",
+   "titulo": "",
+   "frases": [
+    "A unas mamás les dijeron que su hijo comió azúcar; era mentira… ¡y lo vieron más inquieto!"
+   ]
+  },
+  {
+   "tipo": "posada",
+   "titulo": "",
+   "frases": [
+    "Lo que los alborota es la posada: primos, piñata y desvelada."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tu bolsita de aguinaldo te duraba días o la acababas esa noche?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
