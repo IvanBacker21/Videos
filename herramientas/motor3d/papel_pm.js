@@ -3592,5 +3592,52 @@ export function kitPM(P, THREE, group) {
     g.head.ojos = [-1, 1].map(sx => det(F.elipse(.025, .038), INK, [sx * .07, .02, 0], g.head)); const bF = det(F.arco(.045, .016, Math.PI * 1.15, Math.PI * 1.85), INK, [0, -.02, 0], g.head);
     const bA = det(F.elipse(.03, .035), 0x7a2030, [0, -.06, 0], g.head); g.cara = e => { bF.visible = e !== 'abierta'; bA.visible = e === 'abierta'; }; g.cara('feliz');
     return g; }
-  return { copoCristal, raspado, vela, espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // PM.estomago(pos, o, padre) (9-dic 21:30, agruras): CORTE de cartulina del ESÓFAGO (tubo rosa vertical, arriba) y el ESTÓMAGO (bolsa con
+  //   carita y charquito de ácido verde) con la VÁLVULA de músculo entre los dos (dos puertitas rojas). Mide ~1.9 × 2.5 sin escalar
+  //   (panel de rayos X de y ≈ -1.0 a 1.45; unión esófago-estómago en y = g.yv = .3, x = g.xe = -.15).
+  //   g.valvula(k 0..1): 0 cerrada (puertitas juntas), 1 abierta/floja (caen hacia abajo) · g.acido(t, k, modo): burbujitas verdes de ácido:
+  //   modo 'rebota' (chocan con la válvula cerrada), 'sube' (suben por el esófago), 'baja' (regresan al estómago) · g.arde(k, t): el esófago
+  //   se pone rojo con llamitas · g.escudo(k): escudo azul en la pared del estómago · g.cara('feliz'|'abierta'|'triste') · g.head.ojos (A.parpadea).
+  //   o: {panel: true, fondo 0x1f3a5c, color 0xff9fb6}
+  function estomago(pos, o = {}, parent = null) { const g = group(pos, parent), ES = o.color ?? 0xff9fb6, XE = g.xe = -.15, YV = g.yv = .3, AC = 0x8fe05a;
+    if (o.panel !== false) { pz(F.rect(1.9, 2.5, .1), 0x3d6bff, [.08, .22, -.04], g, { tinta: .018, papel: .07 });
+      pz(F.rect(1.78, 2.38, .07), o.fondo ?? 0x1f3a5c, [.08, .22, -.025], g, { tinta: false, papel: false });
+      for (const [x, y] of [[-.74, 1.33], [.9, 1.33]]) det(F.circ(.035), 0x9fb8d6, [x, y, -.01], g); }
+    // esófago (tubo) y su interior
+    pz(F.rect(.3, 1.08, .12), ES, [XE, YV + .5, 0], g, { tinta: .014, papel: .04 });
+    det(F.rect(.1, 1.0, .05), osc(ES, .78), [XE, YV + .52, .014], g);
+    const rojo = matPropio(det(F.rect(.3, 1.08, .12), 0xff3b2f, [XE, YV + .5, .02], g), 0xff3b2f, 0);
+    g.llamas = [0, 1, 2].map(i => { const l = group([XE + (i - 1) * .05, YV + .3 + i * .3, .05], g);
+      pz(F.poly([[0, .2], [.06, .07], [.09, -.04], [.05, -.1], [-.05, -.1], [-.09, -.04], [-.06, .07]]), 0xff8a1f, [0, 0, 0], l, { tinta: .01, papel: .025 });
+      det(F.poly([[0, .1], [.04, -.02], [.02, -.07], [-.02, -.07], [-.04, -.02]]), 0xffd84a, [0, -.02, .012], l); l.scale.setScalar(.001); return l; });
+    // estómago (bolsa) con charquito de ácido
+    pz(blob([[-.3, YV - .02], [.02, YV + .04], [.36, YV - .02], [.6, .06], [.66, -.32], [.46, -.66], [.04, -.8], [-.36, -.66], [-.48, -.36], [-.4, -.06], [-.3, .12]]), ES, [0, 0, -.005], g, { tinta: .016, papel: .05 });
+    det(blob([[-.44, -.38], [-.1, -.46], [.3, -.42], [.62, -.36], [.46, -.64], [.04, -.77], [-.34, -.64]]), AC, [0, 0, .012], g);
+    for (const [x, y, r] of [[-.2, -.55, .035], [.1, -.62, .028], [.32, -.5, .03]]) det(F.circ(r), 0xd6ffb8, [x, y, .016], g);
+    // carita del estómago
+    g.head = group([.12, -.12, .02], g); g.head.r0 = 0;
+    g.head.ojos = [-1, 1].map(sx => { const e = group([sx * .13, .04, 0], g.head); det(F.elipse(.045, .065), INK, [0, 0, 0], e); det(F.circ(.016), 0xffffff, [.012, .025, .004], e); return e; });
+    g.head.cejas = [-1, 1].map(sx => { const c = det(F.rect(.09, .018, .009), INK, [sx * .13, .16, 0], g.head); c.sx = sx; return c; });
+    for (const sx of [-1, 1]) det(F.elipse(.05, .03), 0xff6f8a, [sx * .22, -.06, 0], g.head);
+    const bocas = { feliz: det(F.arco(.07, .022, Math.PI * 1.15, Math.PI * 1.85), INK, [0, -.04, 0], g.head),
+      abierta: det(F.elipse(.05, .06), 0x7a2030, [0, -.1, 0], g.head), triste: det(F.arco(.06, .022, Math.PI * .15, Math.PI * .85), INK, [0, -.14, 0], g.head) };
+    g.cara = (e = 'feliz') => { for (const k in bocas) bocas[k].visible = k === e; }; g.cara(o.cara ?? 'feliz');
+    // válvula: anillo de músculo y dos puertitas con bisagra en las paredes del esófago
+    for (const sx of [-1, 1]) pz(F.elipse(.06, .085), 0xe0475a, [XE + sx * .17, YV, .03], g, { tinta: .01, papel: .025 });
+    g.puertas = [-1, 1].map(sx => { const b = group([XE + sx * .15, YV, .035], g); b.sx = sx;
+      pz(F.rect(.15, .05, .02), 0xff5b6e, [-sx * .075, 0, 0], b, { tinta: .01, papel: .02 }); return b; });
+    g.valvula = k => g.puertas.forEach(b => { b.rotation.z = b.sx * (Math.PI / 2 * .85) * Math.min(1, Math.max(0, k)); });
+    // burbujitas de ácido
+    g.bur = Array.from({ length: 6 }, (_, i) => { const b = group([0, 0, .06], g); b.i = i;
+      pz(F.circ(.045 + (i % 3) * .01), AC, [0, 0, 0], b, { tinta: .008, papel: .02 }); det(F.circ(.013), 0xffffff, [-.014, .014, .006], b); b.visible = false; return b; });
+    g.acido = (t, k = 1, modo = 'sube') => g.bur.forEach(b => { b.visible = k > .02; if (!b.visible) return; const f = (t * .55 + b.i / 6) % 1, w = Math.sin(t * 6 + b.i * 2) * .04;
+      let y; if (modo === 'rebota') y = YV - .38 + Math.abs(Math.sin(t * 4 + b.i * 1.1)) * .3; else if (modo === 'baja') y = YV + 1.0 - f * 1.35; else y = YV - .3 + f * 1.35;
+      b.position.set(XE + w + (modo === 'rebota' ? (b.i - 2.5) * .07 : 0), y, .06); const fin = modo === 'rebota' ? 1 : Math.sin(f * Math.PI); b.scale.setScalar(Math.max(.001, k * Math.min(1, fin * 2.2))); });
+    g.arde = (k, t = 0) => { rojo.traverse(m => { if (m.isMesh) m.material.opacity = .85 * Math.min(1, k); }); rojo.visible = k > .01;
+      g.llamas.forEach((l, i) => { l.scale.set(Math.max(.001, k * (1 + .12 * Math.sin(t * 13 + i * 2))), Math.max(.001, k * (1 + .2 * Math.sin(t * 17 + i))), 1); }); };
+    g.esc = group([.5, -.12, .07], g); pz(F.poly([[-.15, .17], [.15, .17], [.15, -.02], [0, -.2], [-.15, -.02]]), 0x3d9bff, [0, 0, 0], g.esc, { tinta: .012, papel: .04 });
+    det(tubo([[-.07, .0], [-.02, -.06], [.08, .07]], .035, .035), 0xffffff, [0, 0, .014], g.esc); g.esc.scale.setScalar(.001);
+    g.escudo = k => { g.esc.scale.setScalar(Math.max(.001, k)); };
+    g.valvula(0); g.arde(0); return g; }
+  return { estomago, copoCristal, raspado, vela, espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }
