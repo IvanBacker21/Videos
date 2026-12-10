@@ -1972,5 +1972,23 @@
   "titulo": "¿Por qué te ARDE el pecho después de cenar? 🔥 #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube: Buffer 6b19ed7e98a36609c6cd518b 21:36 (corrido por cupo); TikTok: Buffer 6b19ed7e98a36609c6cd5193 21:30"
+ },
+ {
+  "fecha": "2026-12-10",
+  "hora": "13:30",
+  "tema": "¿Por qué en la CDMX el agua hierve sin llegar a cien grados? (a unos 2,240 m de altura hay menos presión de aire sobre la olla, así que el agua hierve antes, cerca de 92–93 °C (aprox. 1 °C menos por cada 300 m); por eso frijoles y pasta tardan más en cocerse: el agua burbujea pero está menos caliente; la olla exprés encierra el vapor, sube la presión y la temperatura del agua vuelve a pasar los 100 °C). Fuentes: Meteored, USDA FSIS (cocina en altitud), Billiken",
+  "formato": "'¿por qué…?' + lo mexicano + truco útil",
+  "categoria": "cocina / física (presión)",
+  "tendencia": "Temporada de posadas y cocina navideña en casa (frijoles, ponche, tamales); contexto chilango de altura",
+  "disparadores": [
+   "lo mexicano",
+   "sorpresa",
+   "truco útil"
+  ],
+  "duracion": 26.2,
+  "mejora": "papel_pm.js: PM.ollaExpres (tapa que se traba con 'clac', válvula que se mece y silba vapor, vibra de presión)",
+  "archivo": "shorts/2026-12-10-1330-agua-hierve-cdmx.mp4",
+  "titulo": "¿Por qué en CDMX el agua NO llega a cien grados? 🫘 #shorts",
+  "prueba": "normal"
  }
 ]

@@ -2,7 +2,7 @@
  {
   "hora": "13:30",
   "slug": "agua-hierve-cdmx",
-  "estado": "listo",
+  "estado": "producido",
   "tema": "¿Por qué en la CDMX el agua hierve sin llegar a cien grados? (a unos 2,240 m de altura hay menos presión de aire sobre la olla, así que el agua hierve antes, cerca de 92–93 °C (aprox. 1 °C menos por cada 300 m); por eso frijoles y pasta tardan más en cocerse: el agua burbujea pero está menos caliente; la olla exprés encierra el vapor, sube la presión y la temperatura del agua vuelve a pasar los 100 °C). Fuentes: Meteored, USDA FSIS (cocina en altitud), Billiken",
   "fuentes": [
    "https://www.meteored.com.ar/noticias/ciencia/por-que-el-agua-hierve-antes-en-la-montana-la-relacion-inversa-entre-el-punto-de-ebullicion-del-agua-y-la-altitud.html",
