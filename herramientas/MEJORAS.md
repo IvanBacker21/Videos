@@ -156,6 +156,7 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 
 - 2026-12-09 21:30 (agruras-cena) · `PM.estomago(pos, o, padre)` CORTE de cartulina del esófago + estómago (panel de rayos X, carita en el estómago y charquito de ácido) con la VÁLVULA de músculo entre los dos: `g.valvula(k)` abre/cierra las puertitas, `g.acido(t, k, 'rebota'|'sube'|'baja')` burbujitas de ácido, `g.arde(k, t)` esófago rojo con llamitas, `g.escudo(k)`, `g.cara(e)`. Sirve para agruras, reflujo, hipo, vómito, digestión.
 - 2026-12-10 13:30 (agua-hierve-cdmx) · `PM.ollaExpres(pos, o, padre)` OLLA EXPRÉS de cartulina de frente (cuerpo plateado, mango largo, hornilla con llamitas): `g.cierra(k)` baja la tapa y la traba con brinquito "clac", `g.valvula(t, k)` la válvula se mece y silba chorritos de vapor, `g.tiembla(t, k)` vibra de presión, `g.fuego(k, t)`. Sirve para cocina, presión, vapor, altura.
+- 2026-12-10 18:00 (azucar-hiperactivos) · `PM.bolsaAguinaldo(pos, o, padre)` BOLSITA DE AGUINALDO de posada (celofán con ventanita: mandarina, cacahuate, colación y caramelo; olanes y moño; origen = cuello): `g.mece(t, k)` colgada, `g.agita(t, k)` los dulces brincan, `g.vacia(k)` se vacía y se desinfla. Sirve para posadas, Navidad, piñatas, dulces y "se acabó".
 
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).

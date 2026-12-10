@@ -1991,5 +1991,23 @@
   "titulo": "¿Por qué en CDMX el agua NO llega a cien grados? 🫘 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool 462733622 13:30 (Buffer sin cupo); TikTok: Buffer 6b1adb071116ece2fe92af9c 13:30"
+ },
+ {
+  "fecha": "2026-12-10",
+  "hora": "18:00",
+  "tema": "Navidad Cósmica ep. 12: ¿El dulce del aguinaldo pone a los niños hiperactivos? (mito: metaanálisis de Wolraich y col., JAMA 1995, de 16 estudios doble ciego: el azúcar no cambia la conducta ni la atención de los niños; experimento de Hoover y Milich (1994): a mamás les dijeron que su hijo había tomado azúcar —era placebo— y lo calificaron más hiperactivo y lo vigilaban más; la emoción viene de la fiesta, los otros niños y la desvelada). Fuentes: PubMed 7474248 (JAMA 1995), PubMed 7963081 (Hoover y Milich 1994), Medical News Today",
+  "formato": "mito + '¿ves? te dije'",
+  "categoria": "Navidad / mito (comportamiento)",
+  "tendencia": "Temporada de posadas y bolsitas de aguinaldo; serie Navidad Cósmica (episodio 12, pedido de Iván)",
+  "disparadores": [
+   "¿ves? te dije (mito)",
+   "eres tú / tu familia",
+   "lo mexicano (aguinaldo, posada)"
+  ],
+  "duracion": 28.1,
+  "mejora": "papel_pm.js: PM.bolsaAguinaldo (bolsita de celofán con dulces, olanes y moño: se mece, los dulces brincan y se vacía)",
+  "archivo": "shorts/2026-12-10-1800-azucar-hiperactivos.mp4",
+  "titulo": "¿El dulce pone a los niños HIPERACTIVOS? 🎄 #shorts",
+  "prueba": "normal"
  }
 ]
