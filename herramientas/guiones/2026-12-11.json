@@ -1,29 +1,31 @@
 [
  {
   "hora": "13:30",
-  "slug": "oidos-tapados",
-  "estado": "listo",
-  "tema": "¿Por qué se te tapan los oídos en el avión (o bajando la carretera)? (detrás del tímpano, el oído medio tiene aire y se conecta con la garganta por la trompa de Eustaquio, que empareja la presión; si la presión de afuera cambia rápido —despegue, aterrizaje, carretera de montaña, elevador— la trompa no alcanza y el tímpano se estira: oído tapado; al aterrizar suele molestar más; truco: tragar, bostezar, mascar chicle o la maniobra de Valsalva suave abren la trompa; bebés: biberón al despegar y aterrizar). Fuentes: Mayo Clinic (airplane ear), Cleveland Clinic (airplane ear)",
+  "slug": "primera-noche",
+  "estado": "producido",
+  "tema": "¿Por qué la primera noche fuera de casa duermes tan mal? (efecto de la primera noche: en un lugar nuevo, durante el sueño profundo la mitad izquierda del cerebro duerme menos profundo, queda 'de guardia', reacciona más a sonidos raros y te despierta más rápido; parecido a delfines y aves que duermen con medio cerebro; a la segunda noche desaparece). Fuentes: Tamaki et al. 2016 Current Biology (PubMed 27112296), Brown University News 21-abr-2016, PBS NewsHour",
   "fuentes": [
-   "https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701",
-   "https://my.clevelandclinic.org/health/diseases/17929-airplane-ear"
+   "https://pubmed.ncbi.nlm.nih.gov/27112296/",
+   "https://www.brown.edu/news/2016-04-21/sleep",
+   "https://www.pbs.org/newshour/science/why-you-slept-lousy-on-vacation"
   ],
-  "tendencia": "Arranque de vacaciones de diciembre: viajes en avión y carretera a ver a la familia",
-  "formato": "'¿por qué SIEMPRE…?' + truco útil",
-  "categoria": "cuerpo / viajes",
+  "tendencia": "Arranque de vacaciones de diciembre: dormir en casa de los abuelos, hoteles y viajes a ver a la familia",
+  "formato": "'¿por qué SIEMPRE…?' + sorpresa",
+  "categoria": "cuerpo / sueño",
   "disparadores": [
    "eres tú",
-   "truco útil",
-   "sorpresa (duele más al bajar)"
+   "sorpresa (medio cerebro de guardia, como los delfines)",
+   "lo de vacaciones"
   ],
   "prueba": "normal",
   "pedido": false,
-  "guion": "herramientas/ejemplos/2026-12-11-1330-oidos-tapados.json",
-  "visual": "Escenario: interior de avión de cartulina (fila de asientos, ventanilla con nubes) — pieza nueva reutilizable PM.avion() (cabina con 2 asientos y ventanilla redonda).\n1) gancho: protagonista sentado en ventanilla, el avión se inclina, se lleva las manos a las orejas con cara de molestia; ondas de sonido 'apagadas'.\n2) tubito: corte del oído de papel (tímpano como membrana de tambor, burbuja de aire detrás y un tubito que baja a la garganta) — pieza reutilizable PM.corteOido().\n3) presión: flechas grandes empujan desde afuera, el tímpano se abomba como globo; el tubito queda cerrado con un nudito.\n4) bajada: mini-avión bajando con letrero 'BAJANDO = PEOR' y el protagonista haciendo mueca más fuerte.\n5) truco: masca chicle / bosteza; el tubito se abre, sale una burbujita y aparece un '¡POP!' con estrellitas; sonrisa de alivio.\n6) remate: letreros 'CHICLE' y 'NARIZ Y SOPLAR' con pop, gesto de duda.",
-  "titulo_yt": "¿Por qué se te TAPAN los oídos en el avión? ✈️ #shorts",
-  "descripcion_yt": "¿Te destapas con chicle o tapándote la nariz y soplando?\nDetrás del tímpano hay aire y un tubito que llega a tu garganta (la trompa de Eustaquio). Si la presión cambia rápido, como al despegar, aterrizar o bajar una carretera de montaña, el tubito no alcanza a emparejarla y el tímpano se estira. Tragar, bostezar o mascar chicle lo abre: ¡pop!\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #ciencia #viajes #avion #vacaciones",
-  "titulo_tt": "¿Por qué se tapan los oídos en el avión? ✈️",
-  "texto_tt": "Y casi siempre duele más al aterrizar ✈️ Comenta: ¿te destapas con chicle o tapándote la nariz y soplando? #datoscuriosos #ciencia #viajes #vacaciones #aprendeentiktok"
+  "guion": "herramientas/ejemplos/2026-12-11-1330-primera-noche.json",
+  "visual": "Recámara de visita de noche (cama, maleta, despertador a las 3); PM.cerebroMitades (pieza nueva) con una mitad dormida y la izquierda de guardia; ruido raro → alarma → chibi se despierta; delfín con medio cerebro dormido; segunda noche: las dos mitades duermen; remate con letreros 'MI ALMOHADA' / 'ME AGUANTO'.",
+  "titulo_yt": "¿Por qué duermes MAL la primera noche fuera de casa? 😴 #shorts",
+  "descripcion_yt": "¿Tú te llevas tu almohada de viaje, o te aguantas?\nLa primera noche en un lugar nuevo, la mitad izquierda de tu cerebro duerme menos profundo y se queda de guardia: escucha cada ruidito y, si oye algo raro, te despierta. Algo parecido a los delfines, que duermen con medio cerebro. A la segunda noche se relaja y ya duermes mejor.\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #ciencia #sueño #cerebro #vacaciones #viajes",
+  "titulo_tt": "¿Por qué duermes mal la primera noche fuera de casa? 😴",
+  "texto_tt": "Medio cerebro se queda de guardia 🧠 Comenta: ¿te llevas tu almohada de viaje o te aguantas? #datoscuriosos #ciencia #sueño #vacaciones #aprendeentiktok",
+  "nota": "El guion de la mañana (oídos tapados) repetía el short del 5-dic 13:30 (repetido.py ⚠️); la tarde lo cambió por el efecto de la primera noche."
  },
  {
   "hora": "18:00",

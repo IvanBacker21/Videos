@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-11-1330-primera-noche",
+ "voz": {"modelo": "em_alex", "lang": "es-419", "speed": 1.0},
+ "escenas": [
+  {"tipo": "gancho", "titulo": "", "frases": ["¿Por qué la primera noche fuera de casa duermes tan mal?"]},
+  {"tipo": "guardia", "titulo": "", "frases": ["Tu cerebro deja una mitad medio despierta, de guardia."]},
+  {"tipo": "izquierdo", "titulo": "", "frases": ["El lado izquierdo escucha cada ruidito y, si oye algo raro, te despierta."]},
+  {"tipo": "delfines", "titulo": "", "frases": ["Algo parecido a los delfines, que duermen con medio cerebro."]},
+  {"tipo": "segunda", "titulo": "", "frases": ["A la segunda noche se relaja y ya duermes mejor."]},
+  {"tipo": "remate", "titulo": "", "frases": ["¿Tú te llevas tu almohada de viaje, o te aguantas?"]},
+  {"tipo": "cierre", "titulo": "", "frases": ["¿Tienes algún dato curioso del que te gustaría que habláramos?", "Déjalo en los comentarios y síguenos para más datos."]}
+ ],
+ "resaltar": []
+}
