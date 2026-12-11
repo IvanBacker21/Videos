@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-11-2130-geminidas",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "Este fin de semana caerán hasta ciento cincuenta estrellas fugaces por hora… y ninguna es estrella."
+   ]
+  },
+  {
+   "tipo": "roca",
+   "titulo": "",
+   "frases": [
+    "Son pedacitos de roca que chocan con el aire tan rápido que se calientan y brillan."
+   ]
+  },
+  {
+   "tipo": "rapidez",
+   "titulo": "",
+   "frases": [
+    "Irían de la Ciudad de México a Puebla en cuatro segundos."
+   ]
+  },
+  {
+   "tipo": "sorpresa",
+   "titulo": "",
+   "frases": [
+    "Y la sorpresa: casi todas las lluvias de estrellas vienen de cometas. Esta viene de un asteroide: Faetón."
+   ]
+  },
+  {
+   "tipo": "camino",
+   "titulo": "",
+   "frases": [
+    "La Tierra cruza su camino de polvo cada diciembre. Por eso siempre vuelven."
+   ]
+  },
+  {
+   "tipo": "cuando",
+   "titulo": "",
+   "frases": [
+    "Las mejores: la noche del domingo, después de medianoche."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Truco: lejos de las luces, acuéstate y deja que tus ojos se acostumbren. Sin telescopio."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú le pides deseos a las estrellas fugaces, sí o no?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

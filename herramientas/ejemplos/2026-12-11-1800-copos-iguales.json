@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-11-1800-copos-iguales",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿De verdad no hay dos copos de nieve iguales?"
+   ]
+  },
+  {
+   "tipo": "cristal",
+   "titulo": "",
+   "frases": [
+    "Cada copo es un cristalito de hielo que crece al caer."
+   ]
+  },
+  {
+   "tipo": "viaje",
+   "titulo": "",
+   "frases": [
+    "Aire más frío o más húmedo le dibuja ramas distintas."
+   ]
+  },
+  {
+   "tipo": "brazos",
+   "titulo": "",
+   "frases": [
+    "Sus seis brazos viajan juntos… pero ningún otro copo hace ese camino."
+   ]
+  },
+  {
+   "tipo": "laboratorio",
+   "titulo": "",
+   "frases": [
+    "En laboratorio salen casi gemelos, pero de cerquita nunca idénticos."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú ya viste nevar o solo en películas?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

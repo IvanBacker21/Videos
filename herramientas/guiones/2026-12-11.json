@@ -1,0 +1,83 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "oidos-tapados",
+  "estado": "listo",
+  "tema": "¿Por qué se te tapan los oídos en el avión (o bajando la carretera)? (detrás del tímpano, el oído medio tiene aire y se conecta con la garganta por la trompa de Eustaquio, que empareja la presión; si la presión de afuera cambia rápido —despegue, aterrizaje, carretera de montaña, elevador— la trompa no alcanza y el tímpano se estira: oído tapado; al aterrizar suele molestar más; truco: tragar, bostezar, mascar chicle o la maniobra de Valsalva suave abren la trompa; bebés: biberón al despegar y aterrizar). Fuentes: Mayo Clinic (airplane ear), Cleveland Clinic (airplane ear)",
+  "fuentes": [
+   "https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701",
+   "https://my.clevelandclinic.org/health/diseases/17929-airplane-ear"
+  ],
+  "tendencia": "Arranque de vacaciones de diciembre: viajes en avión y carretera a ver a la familia",
+  "formato": "'¿por qué SIEMPRE…?' + truco útil",
+  "categoria": "cuerpo / viajes",
+  "disparadores": [
+   "eres tú",
+   "truco útil",
+   "sorpresa (duele más al bajar)"
+  ],
+  "prueba": "normal",
+  "pedido": false,
+  "guion": "herramientas/ejemplos/2026-12-11-1330-oidos-tapados.json",
+  "visual": "Escenario: interior de avión de cartulina (fila de asientos, ventanilla con nubes) — pieza nueva reutilizable PM.avion() (cabina con 2 asientos y ventanilla redonda).\n1) gancho: protagonista sentado en ventanilla, el avión se inclina, se lleva las manos a las orejas con cara de molestia; ondas de sonido 'apagadas'.\n2) tubito: corte del oído de papel (tímpano como membrana de tambor, burbuja de aire detrás y un tubito que baja a la garganta) — pieza reutilizable PM.corteOido().\n3) presión: flechas grandes empujan desde afuera, el tímpano se abomba como globo; el tubito queda cerrado con un nudito.\n4) bajada: mini-avión bajando con letrero 'BAJANDO = PEOR' y el protagonista haciendo mueca más fuerte.\n5) truco: masca chicle / bosteza; el tubito se abre, sale una burbujita y aparece un '¡POP!' con estrellitas; sonrisa de alivio.\n6) remate: letreros 'CHICLE' y 'NARIZ Y SOPLAR' con pop, gesto de duda.",
+  "titulo_yt": "¿Por qué se te TAPAN los oídos en el avión? ✈️ #shorts",
+  "descripcion_yt": "¿Te destapas con chicle o tapándote la nariz y soplando?\nDetrás del tímpano hay aire y un tubito que llega a tu garganta (la trompa de Eustaquio). Si la presión cambia rápido, como al despegar, aterrizar o bajar una carretera de montaña, el tubito no alcanza a emparejarla y el tímpano se estira. Tragar, bostezar o mascar chicle lo abre: ¡pop!\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #ciencia #viajes #avion #vacaciones",
+  "titulo_tt": "¿Por qué se tapan los oídos en el avión? ✈️",
+  "texto_tt": "Y casi siempre duele más al aterrizar ✈️ Comenta: ¿te destapas con chicle o tapándote la nariz y soplando? #datoscuriosos #ciencia #viajes #vacaciones #aprendeentiktok"
+ },
+ {
+  "hora": "18:00",
+  "slug": "copos-iguales",
+  "estado": "listo",
+  "serie": "Navidad Cósmica",
+  "episodio": 13,
+  "tema": "Navidad Cósmica ep. 13: ¿No hay dos copos de nieve iguales? (cada copo es un cristal de hielo que crece mientras cae por la nube; la temperatura y la humedad que encuentra en su recorrido deciden si forma placas o ramas, así que su forma es 'la historia' de su viaje; los seis brazos (por la red hexagonal del hielo) viven el mismo viaje y salen casi simétricos; ningún otro copo hace exactamente el mismo recorrido; Libbrecht (Caltech) logra en laboratorio copos que se ven casi gemelos, pero a nivel molecular no son idénticos). Fuentes: Snopes (fact-check con Libbrecht), PBS NewsHour (The science of snowflakes)",
+  "fuentes": [
+   "https://www.snopes.com/fact-check/no-two-snowflakes-identical/",
+   "https://www.pbs.org/newshour/science/the-science-of-snowflakes"
+  ],
+  "tendencia": "Serie Navidad Cósmica (episodio 13, pedido de Iván); temporada de frentes fríos y adornos de copos",
+  "formato": "mito / '¿de verdad…?'",
+  "categoria": "Navidad / clima (física del hielo)",
+  "disparadores": [
+   "sorpresa",
+   "¿ves? te dije (casi gemelos en laboratorio)",
+   "lo navideño"
+  ],
+  "prueba": "normal",
+  "pedido": true,
+  "guion": "herramientas/ejemplos/2026-12-11-1800-copos-iguales.json",
+  "visual": "Escenario: PM.espacio()/cielo nocturno navideño con nube de cartulina y PM.copos() cayendo; rótulo dorado rotulo('Navidad Cósmica','episodio 13') en la esc. 1.\n1) gancho: protagonista con bufanda atrapa dos copos en guantes y los compara con lupa; signo '?'.\n2) cristal: zoom a un hexágono de hielo diminuto que va creciendo mientras baja por la nube.\n3) viaje: el copo atraviesa franjas de colores 'FRÍO' y 'HÚMEDO'; en cada franja le brotan ramitas nuevas (pieza nueva reutilizable PM.copoCrece(etapa) con ramas que aparecen por pasos).\n4) brazos: los seis brazos crecen a la vez (pop sincronizado); un segundo copo baja por otro camino (línea punteada distinta) y queda con otra forma.\n5) laboratorio: dos copos casi iguales en un portaobjetos bajo microscopio de papel; al acercar aparece una diferencia pequeña marcada con círculo rojo.\n6) remate: letreros 'YA VI NEVAR' y 'SOLO EN PELÍCULAS' con pop, gesto de duda.",
+  "titulo_yt": "¿No hay dos copos de nieve IGUALES? 🎄 #shorts",
+  "descripcion_yt": "¿Tú ya viste nevar o solo en películas?\n🎄 Serie Navidad Cósmica · episodio 13\nCada copo es un cristalito de hielo que crece mientras cae, y el frío y la humedad de su camino le dibujan las ramas. Como ningún otro copo hace el mismo viaje, nunca salen idénticos… ni en laboratorio.\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #navidad #nieve #ciencia #NavidadCosmica",
+  "titulo_tt": "¿No hay dos copos de nieve iguales? ❄️ Navidad Cósmica ep. 13",
+  "texto_tt": "Cada copo cuenta la historia de su viaje ❄️ Comenta: ¿tú ya viste nevar o solo en películas? #datoscuriosos #ciencia #navidad #nieve #aprendeentiktok"
+ },
+ {
+  "hora": "21:30",
+  "slug": "geminidas",
+  "estado": "listo",
+  "tema": "Gemínidas: ¿las estrellas fugaces son estrellas? (son pedacitos de roca y polvo que entran a la atmósfera a unos 35 km/s, se calientan y brillan; las Gemínidas vienen del asteroide 3200 Faetón y no de un cometa como casi todas las lluvias; la Tierra cruza su rastro de polvo cada diciembre (actividad 4–17/20 dic); máximo en 2026 la noche del 13 al 14 de diciembre, hasta ~150 meteoros por hora con cielo muy oscuro; mejor después de medianoche porque el radiante (Géminis) sube más hacia las 2 a. m.; no se necesita telescopio). Fuentes: NASA Science (Geminids), Star Walk (Gemínidas 2026), Excélsior (eventos astronómicos dic 2026)",
+  "fuentes": [
+   "https://science.nasa.gov/solar-system/meteors-meteorites/geminids",
+   "https://starwalk.space/es/news/66D7B9E5-6774-F3A1-8478-732832D52E24",
+   "https://www.excelsior.com.mx/estilo-de-vida/eventos-astronomicos-diciembre-2026"
+  ],
+  "tendencia": "Lluvia de estrellas Gemínidas: máximo la noche del domingo 13 al lunes 14 de diciembre (nota en medios mexicanos)",
+  "formato": "mito + sorpresa + truco útil (largo)",
+  "categoria": "espacio / cielo",
+  "disparadores": [
+   "sorpresa (viene de un asteroide)",
+   "truco útil (cómo verlas)",
+   "¿ves? te dije (no son estrellas)"
+  ],
+  "prueba": "largo-40s",
+  "pedido": false,
+  "guion": "herramientas/ejemplos/2026-12-11-2130-geminidas.json",
+  "visual": "Escenario: azotea de cartulina de noche con PM.espacio() (cielo estrellado) y tinacos; acción nueva cada 4–6 s.\n1) 0–5 s gancho: protagonista y un amigo en la azotea señalan; cruzan varias estelas brillantes; letrero '¿ESTRELLAS?' tachado. 2) 5–10 s roca: zoom a una piedrita de papel entrando a la atmósfera (capa azul) y poniéndose naranja con chispas (pieza nueva reutilizable PM.meteoro(pos, brillo) con estela). 3) 10–14 s rapidez: mini-mapa de papel CDMX→Puebla con la piedrita cruzándolo en un parpadeo y un cronómetro. 4) 14–20 s SORPRESA: aparece un cometa con cola y una X; en su lugar entra un asteroide chibi rocoso con letrero 'FAETÓN' que suelta polvito. 5) 20–25 s camino: la Tierra gira alrededor del Sol y cruza la franja de polvo de Faetón; calendario de papel en 'DIC'. 6) 25–29 s cuándo: reloj de papel pasa de 11 a 12 y luna pequeña; letrero 'DOMINGO → LUNES'. 7) 29–35 s truco: protagonista apaga un foco, se acuesta en un petate con cobija y los ojos se 'abren' poco a poco; un telescopio de papel se va con X. 8) remate: letreros 'SÍ PIDO DESEO' y 'NO' con pop, gesto de duda.",
+  "titulo_yt": "¿Las estrellas fugaces son ESTRELLAS? 🌠 #shorts",
+  "descripcion_yt": "¿Tú le pides deseos a las estrellas fugaces, sí o no?\nEste fin de semana llegan las Gemínidas: hasta ciento cincuenta estrellas fugaces por hora con cielo oscuro. No son estrellas: son pedacitos de roca que se calientan al chocar con el aire, y estas vienen de un asteroide, Faetón. Lo mejor: la noche del domingo al lunes, después de medianoche, lejos de las luces y sin telescopio.\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #geminidas #lluviadeestrellas #astronomia #espacio",
+  "titulo_tt": "¿Las estrellas fugaces son estrellas? 🌠 Gemínidas",
+  "texto_tt": "Hasta 150 por hora este fin de semana… y vienen de un asteroide 🌠 Comenta: ¿tú le pides deseos a las estrellas fugaces, sí o no? #datoscuriosos #ciencia #geminidas #lluviadeestrellas #aprendeentiktok"
+ }
+]

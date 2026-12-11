@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-11-1330-oidos-tapados",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué en el avión se te tapan los oídos?"
+   ]
+  },
+  {
+   "tipo": "trompa",
+   "titulo": "",
+   "frases": [
+    "Detrás del tímpano hay aire y un tubito a tu garganta."
+   ]
+  },
+  {
+   "tipo": "presion",
+   "titulo": "",
+   "frases": [
+    "Si la presión cambia rápido, el tubito no alcanza: el tímpano se estira."
+   ]
+  },
+  {
+   "tipo": "bajada",
+   "titulo": "",
+   "frases": [
+    "Y casi siempre duele más al bajar."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Traga, bosteza o masca chicle: el tubito se abre y ¡pop!"
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Te destapas con chicle o tapándote la nariz y soplando?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
