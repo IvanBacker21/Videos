@@ -58,7 +58,7 @@
  {
   "hora": "21:30",
   "slug": "ampollas",
-  "estado": "listo",
+  "estado": "producido",
   "tema": "¿Por qué te salen ampollas al caminar mucho? (peregrinación del 12 de diciembre a la Basílica; la fricción repetida del zapato separa las capas de la epidermis; el hueco se llena de un líquido transparente (suero) que se filtra de los vasos sanguíneos, no es pus; la ampolla funciona como un vendaje natural que protege la piel nueva; reventarla aumenta el riesgo de infección: mejor cubrirla; la humedad y el sudor aumentan la fricción, así que pies secos y calcetines de repuesto previenen). Fuentes: Harvard Health (Friction blisters), Cleveland Clinic, PubMed 8570998 (Knapik y col., Friction blisters: pathophysiology, prevention and treatment)",
   "fuentes": [
    "https://www.health.harvard.edu/a_to_z/friction-blisters-a-to-z",
@@ -79,7 +79,7 @@
   "guion": "herramientas/ejemplos/2026-12-10-2130-ampollas.json",
   "visual": "Escenario: carretera/calle de cartulina rumbo a la Basílica con peregrinos chibi (mochilas, sombreros, banderines de papel), amanecer; sin imágenes religiosas detalladas, solo la silueta de la Basílica al fondo.\n1) 0–5 s gancho: protagonista caminando con mochila entre peregrinos; zoom a su tenis y un '¡auch!'. 2) 5–10 s fricción: corte transversal de la piel en 3 capas de papel; el zapato talla adelante-atrás y la capa de arriba se levanta como calcomanía. 3) 10–15 s líquido: el hueco se llena de líquido transparente que sube desde vasitos rojos de abajo; letrero 'NO ES PUS' tachando. 4) 15–20 s SORPRESA: la burbuja se convierte en una curita chibi con capa de superhéroe protegiendo una piel bebé rosita. 5) 20–26 s mito: una aguja de papel se acerca, letrero rojo ✋ y la curita tapa la ampolla con una venda; palomita. 6) 26–32 s truco: calcetín mojado con gotitas de sudor y chispas de fricción vs calcetín seco de repuesto que sale de la mochila; sonrisa. 7) remate: letreros 'TALÓN' y 'DEDOS' con pop. Piezas nuevas reutilizables: PM.corteCapasPiel() y PM.calcetin(mojado).",
   "titulo_yt": "¿Por qué te salen AMPOLLAS al caminar? 🦶 #shorts",
-  "descripcion_yt": "¿A ti te salen más en el talón o en los dedos?\nCon tanta caminata rumbo al 12 de diciembre, las ampollas aparecen. La fricción despega las capas de tu piel, el hueco se llena de un líquido de tu sangre (no es pus) y esa burbuja funciona como curita natural. Por eso mejor no reventarla… y lleva calcetines de repuesto.\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #ciencia #ampollas #peregrinacion #12dediciembre",
+  "descripcion_yt": "¿A ti te salen más en el talón o en los dedos?\nCon tanta caminata rumbo a la Basílica, las ampollas aparecen. La fricción despega las capas de tu piel, el hueco se llena de un líquido transparente de tu propio cuerpo (no es pus) y esa burbuja funciona como curita natural. Por eso mejor no reventarla… y lleva calcetines de repuesto (y no estrenes zapatos ese día).\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #ciencia #ampollas #peregrinacion #peregrinos",
   "titulo_tt": "¿Por qué salen ampollas al caminar? 🦶",
   "texto_tt": "Esa burbuja es una curita natural 🦶 Comenta: ¿a ti te salen más en el talón o en los dedos? #datoscuriosos #ciencia #ampollas #salud #aprendeentiktok"
  }

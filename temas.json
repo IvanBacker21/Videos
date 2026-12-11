@@ -2010,5 +2010,24 @@
   "titulo": "¿El dulce pone a los niños HIPERACTIVOS? 🎄 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Buffer 6b1b1406ca5a90a286cb14ad 18:10 (cupo de 24 h); TikTok: Buffer 6b1b1406299f10b829ef1032 18:00"
+ },
+ {
+  "fecha": "2026-12-10",
+  "hora": "21:30",
+  "tema": "¿Por qué te salen ampollas al caminar mucho? (peregrinación del 12 de diciembre a la Basílica; la fricción repetida del zapato separa las capas de la epidermis; el hueco se llena de un líquido transparente (suero) que se filtra de los vasos sanguíneos, no es pus; la ampolla funciona como un vendaje natural que protege la piel nueva; reventarla aumenta el riesgo de infección: mejor cubrirla; la humedad y el sudor aumentan la fricción, así que pies secos y calcetines de repuesto previenen; no estrenar zapatos ese día). Fuentes: Harvard Health (Friction blisters), Cleveland Clinic, PubMed 8570998 (Knapik y col., Friction blisters: pathophysiology, prevention and treatment)",
+  "formato": "'¿por qué…?' + sorpresa + mito + truco útil (largo)",
+  "categoria": "cuerpo / salud cotidiana",
+  "tendencia": "Peregrinación a la Basílica de Guadalupe (12 de diciembre): millones caminan días a la CDMX",
+  "disparadores": [
+   "lo mexicano (peregrinación)",
+   "eres tú",
+   "truco útil",
+   "sorpresa (curita natural)"
+  ],
+  "duracion": 46.5,
+  "mejora": "papel_pm.js: PM.corteCapasPiel (corte de piel en capas: la de arriba se despega como calcomanía, el hueco se llena de líquido, gotitas, piel nueva, cara y capa de superhéroe) y PM.calcetin (mojado con sudor y chispas de roce)",
+  "archivo": "shorts/2026-12-10-2130-ampollas.mp4",
+  "titulo": "¿Por qué te salen AMPOLLAS al caminar? 🦶 #shorts",
+  "prueba": "largo-40s"
  }
 ]
