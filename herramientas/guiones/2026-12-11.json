@@ -30,7 +30,7 @@
  {
   "hora": "18:00",
   "slug": "copos-iguales",
-  "estado": "listo",
+  "estado": "producido",
   "serie": "Navidad Cósmica",
   "episodio": 13,
   "tema": "Navidad Cósmica ep. 13: ¿No hay dos copos de nieve iguales? (cada copo es un cristal de hielo que crece mientras cae por la nube; la temperatura y la humedad que encuentra en su recorrido deciden si forma placas o ramas, así que su forma es 'la historia' de su viaje; los seis brazos (por la red hexagonal del hielo) viven el mismo viaje y salen casi simétricos; ningún otro copo hace exactamente el mismo recorrido; Libbrecht (Caltech) logra en laboratorio copos que se ven casi gemelos, pero a nivel molecular no son idénticos). Fuentes: Snopes (fact-check con Libbrecht), PBS NewsHour (The science of snowflakes)",
@@ -49,11 +49,12 @@
   "prueba": "normal",
   "pedido": true,
   "guion": "herramientas/ejemplos/2026-12-11-1800-copos-iguales.json",
-  "visual": "Escenario: PM.espacio()/cielo nocturno navideño con nube de cartulina y PM.copos() cayendo; rótulo dorado rotulo('Navidad Cósmica','episodio 13') en la esc. 1.\n1) gancho: protagonista con bufanda atrapa dos copos en guantes y los compara con lupa; signo '?'.\n2) cristal: zoom a un hexágono de hielo diminuto que va creciendo mientras baja por la nube.\n3) viaje: el copo atraviesa franjas de colores 'FRÍO' y 'HÚMEDO'; en cada franja le brotan ramitas nuevas (pieza nueva reutilizable PM.copoCrece(etapa) con ramas que aparecen por pasos).\n4) brazos: los seis brazos crecen a la vez (pop sincronizado); un segundo copo baja por otro camino (línea punteada distinta) y queda con otra forma.\n5) laboratorio: dos copos casi iguales en un portaobjetos bajo microscopio de papel; al acercar aparece una diferencia pequeña marcada con círculo rojo.\n6) remate: letreros 'YA VI NEVAR' y 'SOLO EN PELÍCULAS' con pop, gesto de duda.",
+  "visual": "Escenario: PM.espacio()/cielo nocturno navideño con nube de cartulina y PM.copos() cayendo; rótulo dorado rotulo('Navidad Cósmica','episodio 13') en la esc. 1.\n1) gancho: protagonista con bufanda atrapa dos copos en guantes y los compara con lupa; signo '?'.\n2) cristal: zoom a un hexágono de hielo diminuto que va creciendo mientras baja por la nube.\n3) viaje: el copo atraviesa franjas de colores 'FRÍO' y 'HÚMEDO'; en cada franja le brotan ramitas nuevas (pieza nueva reutilizable PM.copoCrece(etapa) con ramas que aparecen por pasos).\n4) brazos: los seis brazos crecen a la vez (pop sincronizado); un segundo copo baja por otro camino (línea punteada distinta) y queda con otra forma.\n5) laboratorio: dos copos casi iguales en un portaobjetos bajo microscopio de papel; al acercar aparece una diferencia pequeña marcada con círculo rojo.\n6) remate: letreros 'SEIS PICOS' y 'LOS QUE SALGAN' con pop, gesto de duda.",
   "titulo_yt": "¿No hay dos copos de nieve IGUALES? 🎄 #shorts",
-  "descripcion_yt": "¿Tú ya viste nevar o solo en películas?\n🎄 Serie Navidad Cósmica · episodio 13\nCada copo es un cristalito de hielo que crece mientras cae, y el frío y la humedad de su camino le dibujan las ramas. Como ningún otro copo hace el mismo viaje, nunca salen idénticos… ni en laboratorio.\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #navidad #nieve #ciencia #NavidadCosmica",
+  "descripcion_yt": "¿Tus copos de papel tienen seis picos o los que salgan?\n🎄 Serie Navidad Cósmica · episodio 13\nCada copo es un cristalito de hielo que crece mientras cae, y el frío y la humedad de su camino le dibujan las ramas. Como ningún otro copo hace el mismo viaje, nunca salen idénticos… ni en laboratorio.\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #navidad #nieve #ciencia #NavidadCosmica",
   "titulo_tt": "¿No hay dos copos de nieve iguales? ❄️ Navidad Cósmica ep. 13",
-  "texto_tt": "Cada copo cuenta la historia de su viaje ❄️ Comenta: ¿tú ya viste nevar o solo en películas? #datoscuriosos #ciencia #navidad #nieve #aprendeentiktok"
+  "texto_tt": "Cada copo cuenta la historia de su viaje ❄️ Comenta: ¿tus copos de papel tienen seis picos o los que salgan? #datoscuriosos #ciencia #navidad #nieve #aprendeentiktok",
+  "nota": "Remate cambiado en producción: '¿ya viste nevar o solo en películas?' casi repetía la pregunta del 9-dic ('¿ya conoces la nieve?') y no nacía del dato; ahora usa los seis brazos."
  },
  {
   "hora": "21:30",

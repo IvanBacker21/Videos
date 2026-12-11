@@ -2049,5 +2049,23 @@
   "titulo": "¿Por qué duermes MAL la primera noche fuera de casa? 😴 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool 464219212 13:30 (Buffer sin cupo); TikTok: Buffer 6b1c2cc72db604a508903fdb 13:30"
+ },
+ {
+  "fecha": "2026-12-11",
+  "hora": "18:00",
+  "tema": "Navidad Cósmica ep. 13: ¿No hay dos copos de nieve iguales? (cada copo es un cristal de hielo que crece mientras cae por la nube; la temperatura y la humedad que encuentra en su recorrido deciden si forma placas o ramas, así que su forma es 'la historia' de su viaje; los seis brazos (por la red hexagonal del hielo) viven el mismo viaje y salen casi simétricos; ningún otro copo hace exactamente el mismo recorrido; Libbrecht (Caltech) logra en laboratorio copos que se ven casi gemelos, pero a nivel molecular no son idénticos). Fuentes: Snopes (fact-check con Libbrecht), PBS NewsHour (The science of snowflakes)",
+  "formato": "mito / '¿de verdad…?'",
+  "categoria": "Navidad / clima (física del hielo)",
+  "tendencia": "Serie Navidad Cósmica (episodio 13, pedido de Iván); temporada de frentes fríos y adornos de copos",
+  "disparadores": [
+   "sorpresa",
+   "¿ves? te dije (casi gemelos en laboratorio)",
+   "lo navideño"
+  ],
+  "duracion": 28.5,
+  "mejora": "papel_pm.js: PM.copoCrece (copo de nieve que crece por etapas según su viaje: placas o ramas, 6 brazos idénticos, g.extra para copos casi gemelos)",
+  "archivo": "shorts/2026-12-11-1800-copos-iguales.mp4",
+  "titulo": "¿No hay dos copos de nieve IGUALES? 🎄 #shorts",
+  "prueba": "normal"
  }
 ]
