@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-12-1330-gran-muralla",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿De verdad la Gran Muralla China se ve desde el espacio?"
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "",
+   "frases": [
+    "Es mito: desde la Estación Espacial ningún astronauta la ve a simple vista."
+   ]
+  },
+  {
+   "tipo": "camuflaje",
+   "titulo": "",
+   "frases": [
+    "Es larguísima pero angosta, y del mismo color que los cerros: se camufla."
+   ]
+  },
+  {
+   "tipo": "luces",
+   "titulo": "",
+   "frases": [
+    "Lo que sí se ve de noche son las luces de las ciudades."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿A ti te enseñaron este mito en la escuela, sí o no?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

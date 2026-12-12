@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-12-1800-olor-pino",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué el árbol de Navidad huele tan rico?"
+   ]
+  },
+  {
+   "tipo": "resina",
+   "titulo": "",
+   "frases": [
+    "Ese olor viene de la resina, lo pegajoso que te deja las manos chiclosas."
+   ]
+  },
+  {
+   "tipo": "escudo",
+   "titulo": "",
+   "frases": [
+    "Trae terpenos: aromas que el árbol usa de escudo contra insectos y hongos."
+   ]
+  },
+  {
+   "tipo": "sala",
+   "titulo": "",
+   "frases": [
+    "En la casa se evaporan y perfuman la sala; lejos del calor, el olor dura más."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿En tu casa el árbol es natural o de plástico?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

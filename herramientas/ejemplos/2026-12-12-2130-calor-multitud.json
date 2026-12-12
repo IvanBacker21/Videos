@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-12-2130-calor-multitud",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué en el metro lleno sudas aunque afuera haga frío?"
+   ]
+  },
+  {
+   "tipo": "foco",
+   "titulo": "",
+   "frases": [
+    "Cada persona es un calentador: quieto, tu cuerpo suelta tanto calor como un foco de cien watts."
+   ]
+  },
+  {
+   "tipo": "vagon",
+   "titulo": "",
+   "frases": [
+    "Un vagón lleno es como prender decenas de focos en una caja cerrada."
+   ]
+  },
+  {
+   "tipo": "humedad",
+   "titulo": "",
+   "frases": [
+    "Pero lo peor es la humedad: con cada respiración sueltas vapor de agua."
+   ]
+  },
+  {
+   "tipo": "sudor",
+   "titulo": "",
+   "frases": [
+    "Con el aire húmedo tu sudor ya no se evapora y no te enfrías."
+   ]
+  },
+  {
+   "tipo": "basilica",
+   "titulo": "",
+   "frases": [
+    "Por eso en la peregrinación a la Basílica hay bochorno aunque sea diciembre."
+   ]
+  },
+  {
+   "tipo": "suecia",
+   "titulo": "",
+   "frases": [
+    "Y en Suecia hay un edificio que se calienta con el calor de la gente del metro."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿En el metro lleno tú te quitas la chamarra o aguantas?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

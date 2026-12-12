@@ -1,0 +1,83 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "gran-muralla",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿La Gran Muralla China se ve desde el espacio? (mito: desde la Estación Espacial, a unos 400 km, no se ve a simple vista; aunque es larguísima, es angosta —unos diez metros en sus partes anchas— y su piedra no contrasta con el terreno; Chris Hadfield y el primer taikonauta chino, Yang Liwei, dijeron que no la vieron; lo que sí se ve de noche son las luces de las ciudades). Fuentes: Scientific American (No, you can't see the Great Wall of China from space), Live Science (What human-made structures can be seen from space?)",
+  "fuentes": [
+   "https://www.scientificamerican.com/article/no-you-cant-see-the-great-wall-of-china-from-space/",
+   "https://www.livescience.com/human-made-structures-seen-from-space"
+  ],
+  "tendencia": "Semana de cielo (Gemínidas este fin de semana, la gente mira hacia arriba); mito clásico de escuela",
+  "formato": "mito / '¿de verdad…?'",
+  "categoria": "espacio / mito",
+  "disparadores": [
+   "¿ves? te dije (mito de escuela)",
+   "sorpresa",
+   "lo mexicano (luces de la CDMX desde el espacio)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-12-1330-gran-muralla.json",
+  "visual": "Escenario: PM.espacio() con la Tierra de cartulina abajo y la Estación Espacial de papel (pieza nueva reutilizable PM.estacionEspacial()).\n1) gancho: protagonista chibi astronauta con casco pega la cara a la ventanita y busca con binoculares; signo '?'.\n2) mito: letrero 'MITO' con pop; zoom a la Tierra donde solo se ven manchas verdes y cafés.\n3) camuflaje: tira de muralla larguísima pero delgadita como hilo, del mismo color café que los cerros; se 'apaga' hasta desaparecer.\n4) luces: la Tierra pasa a noche y se encienden puntitos dorados de ciudades (uno grande para la CDMX); protagonista sonríe.\n5) remate: letreros 'SÍ' y 'NO' con pop, gesto de duda.",
+  "titulo_yt": "¿La Gran Muralla se ve desde el ESPACIO? 🌏 #shorts",
+  "descripcion_yt": "¿A ti te enseñaron este mito en la escuela, sí o no?\nDesde la Estación Espacial ningún astronauta ve la Gran Muralla a simple vista: es angosta y del color de los cerros. Lo que sí se ve son las luces de las ciudades.\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #espacio #mitos #ciencia",
+  "titulo_tt": "¿La Gran Muralla se ve desde el espacio? 🌏",
+  "texto_tt": "Te lo enseñaron en la escuela… y es mito 🌏 Comenta: ¿a ti te enseñaron este mito en la escuela, sí o no? #datoscuriosos #ciencia #espacio #mitos #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "olor-pino",
+  "estado": "listo",
+  "prueba": "normal",
+  "serie": "Navidad Cósmica",
+  "episodio": 14,
+  "tema": "Navidad Cósmica ep. 14: ¿Por qué el árbol de Navidad huele tan rico? (el olor viene de los terpenos, guardados en la resina —lo pegajoso, que muchos llaman 'savia'— en conductos de la corteza y las hojas; el árbol los usa como defensa contra insectos, hongos y animales que lo muerden, y la resina tapa heridas; dentro de la casa los terpenos pequeños se evaporan y perfuman; la reserva es limitada, y en un cuarto fresco el árbol dura más fresco). Fuentes: Scientific American (What gives Christmas trees their crisp, cozy scent?), UC Davis (Christmas tree's distinctive aroma helps ward off pathogens and pests)",
+  "fuentes": [
+   "https://www.scientificamerican.com/article/what-gives-christmas-trees-their-crisp-cozy-scent/",
+   "https://www.ucdavis.edu/index%2Ephp/news/christmas-trees-distinctive-aroma-helps-ward-pathogens-and-pests"
+  ],
+  "tendencia": "Serie Navidad Cósmica (episodio 14, pedido de Iván); fin de semana de poner el árbol",
+  "formato": "'¿por qué…?' + truco útil",
+  "categoria": "Navidad / química de plantas",
+  "disparadores": [
+   "eres tú (manos pegajosas)",
+   "truco útil (lejos del calor)",
+   "lo navideño"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-12-1800-olor-pino.json",
+  "visual": "Escenario: PM.cuarto() en modo navideño (PM.navidad si existe: luces cálidas, PM.copos() por la ventana); rótulo dorado rotulo('Navidad Cósmica','episodio 14') en la esc. 1.\n1) gancho: protagonista olfatea el árbol con los ojos cerrados y sonrisa; nubecitas de olor de papel verdes.\n2) resina: toca el tronco y se le pega una gota dorada en los dedos; los separa con hilitos (gesto de asco simpático).\n3) escudo: zoom a la corteza: un bichito y un hongo de cartulina se acercan y rebotan contra un escudo de nubecitas de olor.\n4) sala: las nubecitas salen del árbol y llenan la sala; luego el árbol se aleja de un calentador/ventana soleada y un reloj avanza (truco).\n5) remate: letreros 'NATURAL' y 'DE PLÁSTICO' con pop, gesto de duda. Pieza nueva reutilizable: PM.nubeOlor(color) en papel_pm.js.",
+  "titulo_yt": "¿Por qué el árbol de Navidad huele TAN rico? 🎄 #shorts",
+  "descripcion_yt": "¿En tu casa el árbol es natural o de plástico?\n🎄 Serie Navidad Cósmica · episodio 14\nEl olor a pino viene de los terpenos de la resina, aromas que el árbol usa como escudo contra insectos y hongos. En casa se evaporan y perfuman la sala; lejos del calor, el olor dura más.\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #navidad #ciencia #NavidadCosmica",
+  "titulo_tt": "¿Por qué el árbol de Navidad huele tan rico? 🎄 Navidad Cósmica ep. 14",
+  "texto_tt": "Ese olor a pino es un escudo 🌲 Comenta: ¿en tu casa el árbol es natural o de plástico? #datoscuriosos #ciencia #navidad #arboldenavidad #aprendeentiktok",
+  "pedido": true
+ },
+ {
+  "hora": "21:30",
+  "slug": "calor-multitud",
+  "estado": "listo",
+  "prueba": "largo-40s",
+  "tema": "¿Por qué en el metro lleno sudas aunque afuera haga frío? (un adulto en reposo suelta unos cien watts de calor, como un foco incandescente, y caminando el doble; además cada respiración y el sudor sueltan vapor de agua: con el aire muy húmedo el sudor ya no se evapora y el cuerpo no se enfría, por eso se siente bochorno; la Basílica espera unos trece millones de peregrinos en diciembre; el edificio Kungsbrohuset en Estocolmo, sobre la estación central, se calienta en parte con el calor de los viajeros). Fuentes: Big Think (human energy to heat buildings), ARH Foundation (why a room heats up with people), ACI Prensa (13 millones de peregrinos)",
+  "fuentes": [
+   "https://bigthink.com/the-future/human-energy-to-heat-buildings/",
+   "https://www.arhfoundation.org/room-heats-up-people-explained",
+   "https://www.aciprensa.com/noticias/120087/alrededor-de-13-millones-de-peregrinos-llegaran-a-basilica-de-guadalupe-en-ciudad-de-mexico"
+  ],
+  "tendencia": "12 de diciembre: millones de peregrinos en la Basílica de Guadalupe; metro y calles llenos con frente frío",
+  "formato": "'¿por qué SIEMPRE…?' + sorpresa a la mitad (la culpa es de la humedad) + dato extra",
+  "categoria": "cuerpo / física (calor)",
+  "disparadores": [
+   "eres tú (el metro lleno)",
+   "lo mexicano (metro, Basílica)",
+   "sorpresa (edificio calentado con gente)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-12-2130-calor-multitud.json",
+  "visual": "Escenario: vagón de metro de cartulina naranja (pieza nueva reutilizable PM.vagonMetro() con tubos, ventanas y puertas que se abren) + exterior con PM.diorama() frío.\n1) gancho (0–4 s): protagonista con chamarra entra al vagón desde la calle con vaho; adentro se apretuja con 2 chibis y le escurre una gotita de sudor.\n2) foco (4–9 s): a cada chibi se le enciende un foco de papel sobre la cabeza con ondas de calor; letrero '100 W'.\n3) vagón (9–13 s): zoom out: el vagón se llena de focos encendidos y el termómetro de papel sube.\n4) humedad (13–18 s, sorpresa): nubecitas de vapor salen de cada boca y se juntan en el techo; las ventanas se empañan.\n5) sudor (18–23 s): gotas en la frente del protagonista que no se van; flecha 'no se evapora' tachada; cara de bochorno.\n6) Basílica (23–28 s): calle con peregrinos chibi con flores y estandarte de papel, ondas de calor sobre la multitud (sin imágenes religiosas detalladas).\n7) Suecia (28–34 s): edificio de papel sobre una estación; flechas de calor suben de la gente al edificio, bandera sueca pequeña.\n8) remate: protagonista con letreros 'ME LA QUITO' y 'AGUANTO' con pop, gesto de duda.",
+  "titulo_yt": "¿Por qué en el metro lleno SUDAS aunque haga frío? 🥵 #shorts",
+  "descripcion_yt": "¿En el metro lleno tú te quitas la chamarra o aguantas?\nCada persona suelta tanto calor como un foco de cien watts, y con cada respiración echas vapor de agua: con el aire tan húmedo el sudor ya no se evapora y no te enfrías. Por eso hay bochorno en el metro, en los conciertos y en la peregrinación a la Basílica, aunque sea diciembre. ¡Y en Suecia hay un edificio que se calienta con el calor de la gente del metro!\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #ciencia #cuerpohumano #metro",
+  "titulo_tt": "¿Por qué en el metro lleno sudas aunque haga frío? 🥵",
+  "texto_tt": "Eres un foco de cien watts 💡 Comenta: ¿en el metro lleno tú te quitas la chamarra o aguantas? #datoscuriosos #ciencia #metro #cdmx #aprendeentiktok",
+  "pedido": false
+ }
+]
