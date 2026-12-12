@@ -78,7 +78,7 @@ for nombre, t in (("título", a.titulo), ("descripción", a.descripcion)):
     if not t: continue
     low = t.lower()
     for s in SENSIBLES:
-        if s in low: err.append(f"La {nombre} contiene una palabra sensible para anunciantes: '{s.strip()}'.")
+        if re.search(r"\b" + re.escape(s), low): err.append(f"La {nombre} contiene una palabra sensible para anunciantes: '{s.strip()}'.")
     for w in re.findall(r"\b\w+\b", t):
         if re.search(r"[a-záéíóúñ]\d|\d[a-záéíóúñ]", w.lower()) and not w.lower().startswith("#"): err.append(f"La {nombre} tiene letras y números mezclados: '{w}'.")
 if a.titulo and len(a.titulo) > 100: err.append("El título pasa de 100 caracteres.")

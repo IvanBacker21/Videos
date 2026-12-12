@@ -2068,5 +2068,23 @@
   "titulo": "¿No hay dos copos de nieve IGUALES? 🎄 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Buffer 6b1c647df0acc85bade33ea0 18:15 (corrido por cupo de 24 h); TikTok: Buffer 6b1c647e493a6639d4960461 18:00"
+ },
+ {
+  "fecha": "2026-12-11",
+  "hora": "21:30",
+  "tema": "Gemínidas: la lluvia de estrellas que viene de una ROCA (máximo en 2026 la noche del domingo 13 al lunes 14 de diciembre, hasta ~150 meteoros por hora con cielo muy oscuro; casi todas las lluvias vienen de cometas, las Gemínidas del asteroide 3200 Faetón, que pasa más cerca del Sol que Mercurio y se calienta a más de 700 °C, dejando polvo y piedritas en su órbita; la Tierra cruza ese rastro cada diciembre; entran a ~35 km/s (CDMX→Puebla ≈ 130 km en ~4 s); mejor después de medianoche, lejos de las luces, acostado y sin telescopio). Reenfocado por la tarde para no repetir el 14-nov ('¿una estrella fugaz es una estrella?'). Fuentes: NASA Science (Geminids; 3200 Phaethon), Star Walk (Gemínidas 2026), Excélsior (eventos astronómicos dic 2026)",
+  "formato": "mito + sorpresa + truco útil (largo)",
+  "categoria": "espacio / cielo",
+  "tendencia": "Lluvia de estrellas Gemínidas: máximo la noche del domingo 13 al lunes 14 de diciembre (nota en medios mexicanos)",
+  "disparadores": [
+   "sorpresa (viene de un asteroide, no de un cometa)",
+   "truco útil (cuándo y cómo verlas)",
+   "lo mexicano (CDMX→Puebla en 4 segundos)"
+  ],
+  "duracion": "47.7 s (41.1 s de contenido)",
+  "mejora": "papel_pm.js: PM.asteroide (roca chibi con cráteres: calienta(k) halo, grietas y mejillas; suelta(t, k, dir) piedritas); coherencia.py: palabras sensibles por inicio de palabra ('alarma' ya no cuenta como 'arma')",
+  "archivo": "shorts/2026-12-11-2130-geminidas.mp4",
+  "titulo": "¿Esta lluvia de estrellas viene de una ROCA? 🌠 #shorts",
+  "prueba": "largo-40s"
  }
 ]

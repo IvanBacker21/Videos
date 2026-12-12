@@ -59,28 +59,29 @@
  {
   "hora": "21:30",
   "slug": "geminidas",
-  "estado": "listo",
-  "tema": "Gemínidas: ¿las estrellas fugaces son estrellas? (son pedacitos de roca y polvo que entran a la atmósfera a unos 35 km/s, se calientan y brillan; las Gemínidas vienen del asteroide 3200 Faetón y no de un cometa como casi todas las lluvias; la Tierra cruza su rastro de polvo cada diciembre (actividad 4–17/20 dic); máximo en 2026 la noche del 13 al 14 de diciembre, hasta ~150 meteoros por hora con cielo muy oscuro; mejor después de medianoche porque el radiante (Géminis) sube más hacia las 2 a. m.; no se necesita telescopio). Fuentes: NASA Science (Geminids), Star Walk (Gemínidas 2026), Excélsior (eventos astronómicos dic 2026)",
+  "estado": "producido",
+  "tema": "Gemínidas: la lluvia de estrellas que viene de una ROCA (máximo en 2026 la noche del domingo 13 al lunes 14 de diciembre, hasta ~150 meteoros por hora con cielo muy oscuro; casi todas las lluvias vienen de cometas, las Gemínidas del asteroide 3200 Faetón, que pasa más cerca del Sol que Mercurio y se calienta a más de 700 °C, dejando polvo y piedritas en su órbita; la Tierra cruza ese rastro cada diciembre; entran a ~35 km/s (CDMX→Puebla ≈ 130 km en ~4 s); mejor después de medianoche, lejos de las luces, acostado y sin telescopio). Reenfocado por la tarde para no repetir el 14-nov ('¿una estrella fugaz es una estrella?'). Fuentes: NASA Science (Geminids; 3200 Phaethon), Star Walk (Gemínidas 2026), Excélsior (eventos astronómicos dic 2026)",
   "fuentes": [
    "https://science.nasa.gov/solar-system/meteors-meteorites/geminids",
    "https://starwalk.space/es/news/66D7B9E5-6774-F3A1-8478-732832D52E24",
-   "https://www.excelsior.com.mx/estilo-de-vida/eventos-astronomicos-diciembre-2026"
+   "https://www.excelsior.com.mx/estilo-de-vida/eventos-astronomicos-diciembre-2026",
+   "https://science.nasa.gov/solar-system/asteroids/3200-phaethon/"
   ],
   "tendencia": "Lluvia de estrellas Gemínidas: máximo la noche del domingo 13 al lunes 14 de diciembre (nota en medios mexicanos)",
   "formato": "mito + sorpresa + truco útil (largo)",
   "categoria": "espacio / cielo",
   "disparadores": [
-   "sorpresa (viene de un asteroide)",
-   "truco útil (cómo verlas)",
-   "¿ves? te dije (no son estrellas)"
+   "sorpresa (viene de un asteroide, no de un cometa)",
+   "truco útil (cuándo y cómo verlas)",
+   "lo mexicano (CDMX→Puebla en 4 segundos)"
   ],
   "prueba": "largo-40s",
   "pedido": false,
   "guion": "herramientas/ejemplos/2026-12-11-2130-geminidas.json",
-  "visual": "Escenario: azotea de cartulina de noche con PM.espacio() (cielo estrellado) y tinacos; acción nueva cada 4–6 s.\n1) 0–5 s gancho: protagonista y un amigo en la azotea señalan; cruzan varias estelas brillantes; letrero '¿ESTRELLAS?' tachado. 2) 5–10 s roca: zoom a una piedrita de papel entrando a la atmósfera (capa azul) y poniéndose naranja con chispas (pieza nueva reutilizable PM.meteoro(pos, brillo) con estela). 3) 10–14 s rapidez: mini-mapa de papel CDMX→Puebla con la piedrita cruzándolo en un parpadeo y un cronómetro. 4) 14–20 s SORPRESA: aparece un cometa con cola y una X; en su lugar entra un asteroide chibi rocoso con letrero 'FAETÓN' que suelta polvito. 5) 20–25 s camino: la Tierra gira alrededor del Sol y cruza la franja de polvo de Faetón; calendario de papel en 'DIC'. 6) 25–29 s cuándo: reloj de papel pasa de 11 a 12 y luna pequeña; letrero 'DOMINGO → LUNES'. 7) 29–35 s truco: protagonista apaga un foco, se acuesta en un petate con cobija y los ojos se 'abren' poco a poco; un telescopio de papel se va con X. 8) remate: letreros 'SÍ PIDO DESEO' y 'NO' con pop, gesto de duda.",
-  "titulo_yt": "¿Las estrellas fugaces son ESTRELLAS? 🌠 #shorts",
-  "descripcion_yt": "¿Tú le pides deseos a las estrellas fugaces, sí o no?\nEste fin de semana llegan las Gemínidas: hasta ciento cincuenta estrellas fugaces por hora con cielo oscuro. No son estrellas: son pedacitos de roca que se calientan al chocar con el aire, y estas vienen de un asteroide, Faetón. Lo mejor: la noche del domingo al lunes, después de medianoche, lejos de las luces y sin telescopio.\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #geminidas #lluviadeestrellas #astronomia #espacio",
-  "titulo_tt": "¿Las estrellas fugaces son estrellas? 🌠 Gemínidas",
-  "texto_tt": "Hasta 150 por hora este fin de semana… y vienen de un asteroide 🌠 Comenta: ¿tú le pides deseos a las estrellas fugaces, sí o no? #datoscuriosos #ciencia #geminidas #lluviadeestrellas #aprendeentiktok"
+  "visual": "Escenario: azotea de cartulina de noche con PM.espacio() (cielo estrellado) y tinacos; acción nueva cada 4–6 s.\n1) 0–5 s gancho: protagonista y un amigo en la azotea señalan; cruzan varias estelas brillantes; letrero '¿ESTRELLAS?' tachado. 2) 5–10 s roca: zoom a una piedrita de papel entrando a la atmósfera (capa azul) y poniéndose naranja con chispas (pieza nueva reutilizable PM.meteoro(pos, brillo) con estela). 3) 10–14 s rapidez: mini-mapa de papel CDMX→Puebla con la piedrita cruzándolo en un parpadeo y un cronómetro. 4) 14–20 s SORPRESA: aparece un cometa con cola y una X; en su lugar entra un asteroide chibi rocoso con letrero 'FAETÓN' que suelta polvito. 5) 20–25 s camino: la Tierra gira alrededor del Sol y cruza la franja de polvo de Faetón; calendario de papel en 'DIC'. 6) 25–29 s cuándo: reloj de papel pasa de 11 a 12 y luna pequeña; letrero 'DOMINGO → LUNES'. 7) 29–35 s truco: protagonista apaga un foco, se acuesta en un petate con cobija y los ojos se 'abren' poco a poco; un telescopio de papel se va con X. 8) remate: letreros 'SÍ PIDO DESEO' y 'NO' con pop, gesto de duda.\n(Tarde: reenfocado a 'viene de una roca'; escenas finales: azotea con lluvia de fugaces + calendario DOM 13 y '¡150 POR HORA!' → cometa tachado y entra Faetón (PM.asteroide) → Faetón se acerca al Sol, se calienta (+700 °C) y suelta piedritas → órbita de la Tierra cruzando el polvo + calendario DIC → piedrita que arde y mapa de papel CDMX→Puebla '¡EN 4 SEGUNDOS!' → reloj domingo→lunes → apaga el foco, se acuesta en petate, ojos se acostumbran, telescopio tachado → letreros ME DESVELO / PONGO ALARMA.)",
+  "titulo_yt": "¿Esta lluvia de estrellas viene de una ROCA? 🌠 #shorts",
+  "descripcion_yt": "¿Tú te desvelas para verlas o pones alarma de madrugada?\nEste domingo llegan las Gemínidas: hasta ciento cincuenta estrellas fugaces por hora con cielo oscuro. Casi todas las lluvias de estrellas vienen de cometas de hielo, pero esta viene de una roca: el asteroide Faetón, que pasa tan cerca del Sol que se calienta a más de setecientos grados y va soltando piedritas. Cada diciembre la Tierra cruza ese camino. Lo mejor: la noche del domingo al lunes, después de medianoche, lejos de las luces y sin telescopio.\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #geminidas #lluviadeestrellas #astronomia #espacio",
+  "titulo_tt": "Esta lluvia de estrellas viene de una roca 🌠 Gemínidas",
+  "texto_tt": "Hasta 150 por hora este domingo… y vienen del asteroide Faetón 🌠 Comenta: ¿tú te desvelas para verlas o pones alarma de madrugada? #datoscuriosos #ciencia #geminidas #lluviadeestrellas #aprendeentiktok"
  }
 ]
