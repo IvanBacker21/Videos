@@ -2087,5 +2087,23 @@
   "titulo": "¿Esta lluvia de estrellas viene de una ROCA? 🌠 #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube: Buffer 6b1c9300669944ad5fa5da3c 21:46 (corrido por cupo de 24 h); TikTok: Buffer 6b1c9301669944ad5fa5da44 21:30"
+ },
+ {
+  "fecha": "2026-12-12",
+  "hora": "13:30",
+  "tema": "¿La Gran Muralla China se ve desde el espacio? (mito: desde la Estación Espacial, a unos 400 km, no se ve a simple vista; aunque es larguísima, es angosta —unos diez metros en sus partes anchas— y su piedra no contrasta con el terreno; Chris Hadfield y el primer taikonauta chino, Yang Liwei, dijeron que no la vieron; lo que sí se ve de noche son las luces de las ciudades). Fuentes: Scientific American (No, you can't see the Great Wall of China from space), Live Science (What human-made structures can be seen from space?)",
+  "formato": "mito / '¿de verdad…?'",
+  "categoria": "espacio / mito",
+  "tendencia": "Semana de cielo (Gemínidas este fin de semana, la gente mira hacia arriba); mito clásico de escuela",
+  "disparadores": [
+   "¿ves? te dije (mito de escuela)",
+   "sorpresa",
+   "lo mexicano (luces de la CDMX desde el espacio)"
+  ],
+  "duracion": "25.4 s (18.8 s de contenido)",
+  "mejora": "papel_pm.js: PM.estacionEspacial (viga, 4 alas de paneles solares con brillo, módulo con ventanita, radiador, foquito); Tierra grande con polígono de 240 lados (sin facetas)",
+  "archivo": "shorts/2026-12-12-1330-gran-muralla.mp4",
+  "titulo": "¿La Gran Muralla se ve desde el ESPACIO? 🌏 #shorts",
+  "prueba": "normal"
  }
 ]
