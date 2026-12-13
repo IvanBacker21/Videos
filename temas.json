@@ -2144,5 +2144,23 @@
   "titulo": "¿Por qué en el metro lleno SUDAS aunque haga frío? 🥵 #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube: Metricool 465749694 21:30 (sin cupo en Buffer); TikTok: Buffer 6b1de560cc218f1d977546e4 21:30"
+ },
+ {
+  "fecha": "2026-12-13",
+  "hora": "13:30",
+  "tema": "¿Por qué el piso del baño está helado y el tapete no? (mito: no están más fríos; en el mismo cuarto la loseta y el tapete están a la misma temperatura; la loseta conduce el calor mucho mejor y se lo roba rápido a la piel del pie, mientras que la tela del tapete atrapa aire, que conduce muy poco; la piel no mide la temperatura sino qué tan rápido pierde calor; lo mismo pasa con el metal frente a la madera). Fuentes: Christopher Baird, West Texas A&M (Science Questions with Surprising Answers: tile floor vs bathroom mat), OpenStax College Physics 2e §14.5 Conduction",
+  "formato": "'¿por qué SIEMPRE…?' + mito (no está más frío)",
+  "categoria": "casa / física (calor)",
+  "tendencia": "Frente frío y heladas en CDMX (alertas por frío de hasta 1 °C esta semana); mañanas heladas al salir de bañarte",
+  "disparadores": [
+   "eres tú (pisar la loseta al salir de bañarte)",
+   "sorpresa (misma temperatura)",
+   "¿ves? te dije (pantuflas)"
+  ],
+  "duracion": "26.4 s (19.7 s de contenido)",
+  "mejora": "papel_pm.js: PM.bano (escenario de baño con loseta, regadera, toallero y tapete), PM.descalzo (pies descalzos con carámbanos), PM.toallaCabeza, PM.flujoCalor (corriente de calor por conducción)",
+  "archivo": "shorts/2026-12-13-1330-piso-frio.mp4",
+  "titulo": "¿Por qué el piso del baño está TAN helado? 🥶 #shorts",
+  "prueba": "normal"
  }
 ]

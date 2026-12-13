@@ -3969,5 +3969,64 @@ export function kitPM(P, THREE, group) {
     g.update = (t, vel = 0) => { caja.position.y = Math.abs(Math.sin(t * 9)) * .012 * vel; caja.rotation.z = Math.sin(t * 4.5) * .006 * vel; };
     g.puertas(0); return g; }
 
-  return { vagonMetro, pinoNavidad, estacionEspacial, asteroide, copoCrece, cerebroMitades, corteCapasPiel, calcetin, bolsaAguinaldo, ollaExpres, estomago, copoCristal, raspado, vela, espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // ================= BAÑO Y PISO FRÍO (13-dic 13:30) =================
+  // PM.bano(o): escenario de BAÑO de cartulina (como PM.cuarto): pared de azulejo celeste en cuadrícula, piso de LOSETA con juntas,
+  //   regadera con cortina a la izquierda (vapor que sube) y TAPETE afelpado de baño con flecos sobre el piso. Toallero con toalla a la derecha.
+  //   o: {pared, loseta, cortina, tapete (color), tapeteX (.6), tapeteW (1.1), cortinaX (-1.15), toalla, sinTapete, sinCortina}
+  //   devuelve g con g.tapete (grupo), g.tapeteX, g.update(t, vapor 0..1). Pon a los chibis en y = .02, z ≈ .4 (el tapete queda a sus pies).
+  function bano(o = {}) { const g = group([0, 0, 0]), PAR = o.pared ?? 0xbfe6f5, LOS = o.loseta ?? 0xe4f2fb, TX = g.tapeteX = o.tapeteX ?? .6, TW = o.tapeteW ?? 1.1, CX = o.cortinaX ?? -1.15;
+    pz(F.rect(30, 30, 0), PAR, [0, 15, -3], g, { tinta: false, papel: false });
+    for (let i = -16; i <= 16; i++) det(F.rect(.025, 30, 0), osc(PAR, .86), [i * .34, 15, -2.99], g);                          // azulejos
+    for (let j = 0; j < 12; j++) det(F.rect(30, .025, 0), osc(PAR, .86), [0, .3 + j * .34, -2.99], g);
+    pz(F.rect(30, .14, 0), 0xffffff, [0, .07, -2.97], g, { tinta: false, papel: false });                                         // zoclo
+    pz(F.rect(30, 6, 0), LOS, [0, -3, -1.7], g, { tinta: false, papel: false });                                                 // piso de loseta
+    for (let i = -14; i < 14; i++) det(F.rect(.03, 6, 0), osc(LOS, .8), [i * .46, -3, -1.69], g);
+    for (const y of [-.32, -.78, -1.3]) det(F.rect(30, .03, 0), osc(LOS, .8), [0, y, -1.69], g);
+    // toallero con toalla
+    const tb = group([1.15, 1.55, -2.6], g); pz(F.rect(.8, .05, .03), 0xc9ced9, [0, 0, 0], tb, { tinta: .01, papel: false });
+    const tc = o.toalla ?? 0xffc83d; pz(F.rect(.5, .7, .03), tc, [0, -.33, .02], tb, { tinta: .014, papel: .05 });
+    for (const y of [-.5, -.58]) det(F.rect(.5, .035, .01), osc(tc, .8), [0, y, .036], tb);
+    // regadera con cortina
+    g.vap = [];
+    if (!o.sinCortina) { const r = group([CX, 0, -2.2], g); pz(F.rect(1.1, .05, .03), 0xc9ced9, [0, 2.6, 0], r, { tinta: .01, papel: false });
+      const cc = o.cortina ?? 0xffffff; const cu = pz(F.rect(.95, 2.45, .03), cc, [.05, 1.36, .02], r, { tinta: .016, papel: .05 });
+      for (let i = -3; i <= 3; i++) det(F.rect(.03, 2.35, .01), osc(cc, .9), [i * .13, 0, .016], cu);
+      for (let i = -3; i <= 3; i++) det(F.circ(.035), 0x7bc6ff, [i * .13 + .06, .45 + (i & 1) * .5, .02], cu);              // bolitas del estampado
+      for (let i = -3; i <= 3; i++) det(F.circ(.035), 0x7bc6ff, [i * .13 + .06, 1.4 + (i & 1) * .3, .02], cu);
+      for (let i = 0; i < 5; i++) { const n = pz(F.nube(.28), 0xffffff, [0, 0, .3], r, { tinta: .01, papel: .03 }); n.f = i / 5; n.x0 = -.35 + (i % 3) * .3; g.vap.push(n); } }
+    // tapete afelpado con flecos
+    g.tapete = group([TX, -.06, .22], g);
+    if (!o.sinTapete) { const tp = o.tapete ?? 0x7b5cff; pz(F.rect(TW, .2, .05), tp, [0, 0, 0], g.tapete, { tinta: .016, papel: .06 });
+      for (let i = 0; i < 18; i++) det(F.circ(.035), mez(tp, 0xffffff, .25), [-TW / 2 + .06 + i * (TW - .12) / 17, ((i * 7) % 3 - 1) * .04, .03], g.tapete);   // pelusa
+      for (const sx of [-1, 1]) for (let j = 0; j < 4; j++) det(F.rect(.06, .022, 0), osc(tp, .8), [sx * (TW / 2 + .03), -.075 + j * .05, .01], g.tapete); }   // flecos
+    g.update = (t, k = 1) => g.vap.forEach(n => { const q = (t * .25 + n.f) % 1; n.position.set(n.x0 + Math.sin(t + n.f * 9) * .08, .9 + q * 1.8, .3); n.scale.setScalar(Math.max(.001, Math.sin(q * Math.PI) * k)); });
+    g.update(0, 0); return g; }
+  // PM.descalzo(p, o): quita los tenis a un chibi y le pone PIES DESCALZOS de cartulina (con deditos). g.frio(k 0..1): los pies se ponen
+  //   azules y les salen CARÁMBANOS de hielo abajo (pisar algo helado). o: {piel}. Útil para baño, alberca, playa, piso frío, sueño.
+  function descalzo(p, o = {}) { const piel = o.piel ?? 0xe8b48c, AZ = 0x9cc4ff, ms = [], hs = [];
+    p.piernas.forEach((pi, i) => { const t = pi.children[pi.children.length - 1]; t.visible = false; const sx = i ? 1 : -1;
+      const f = group([sx * .05, -.46, .02], pi); const q = pz(F.elipse(.15, .08), piel, [sx * .02, 0, 0], f, { tinta: .014, papel: .04 }); const m = q.children[0]; m.material = m.material.clone(); ms.push(m);
+      for (let d = 0; d < 3; d++) det(F.circ(.022), osc(piel, .85), [sx * (.06 + d * .04), .03 - d * .012, .014], f);
+      const hi = group([sx * .02, -.06, .03], f); for (const x of [-.1, 0, .1]) pz(F.poly([[-.045, 0], [.045, 0], [0, -.24 + Math.abs(x) * .7]]), 0xc4ecff, [x, 0, 0], hi, { tinta: .012, papel: false }); hi.visible = false; hs.push(hi); });
+    const g = { frio(k) { k = Math.max(0, Math.min(1, k)); ms.forEach(m => m.material.color.setHex(mez(piel, AZ, k))); hs.forEach(h => { h.visible = k > .05; h.scale.set(1, Math.max(.001, k), 1); }); } };
+    g.frio(0); p.pies = g; return g; }
+  // PM.toallaCabeza(p, color): TOALLA enrollada en la cabeza de un chibi (turbante de "acabo de bañarme") con su doblez y rayitas.
+  function toallaCabeza(p, color = 0xff8fb1) { const g = group([0, 0, .05], p.head);
+    pz(blob([[-.56, .1], [-.54, .42], [-.36, .66], [-.06, .8], [.24, .86], [.5, .7], [.58, .4], [.56, .1], [.3, .2], [0, .24], [-.3, .2]]), color, [0, 0, 0], g, { tinta: .016, papel: .06 });
+    pz(blob([[.08, .62], [.34, .9], [.52, .96], [.5, .78], [.34, .64]]), osc(color, .88), [0, 0, .012], g, { tinta: .012, papel: .04 });
+    for (const [a, b] of [[[-.46, .3], [-.1, .58]], [[-.3, .2], [.1, .5]], [[-.04, .22], [.36, .5]]]) linea([a, b], .02, osc(color, .8), g, .014);
+    const ba = pz(blob([[-.6, .06], [-.58, .3], [-.3, .38], [0, .4], [.3, .38], [.58, .3], [.6, .06], [.3, .16], [0, .19], [-.3, .16]]), mez(color, 0xffffff, .35), [0, 0, .02], g, { tinta: .016, papel: .05 });   // borde enrollado
+    for (const y of [.2, .28]) linea([[-.54, y - .05], [-.27, y + .02], [0, y + .04], [.27, y + .02], [.54, y - .05]], .018, 0xffffff, ba, .014);
+    return g; }
+  // PM.flujoCalor(pos, o, padre): CORRIENTE DE CALOR = fila de flechitas rojas que viajan hacia +x local (rota el grupo para cambiar la
+  //   dirección) y se desvanecen al llegar; sirve para CONDUCCIÓN (piel → piso, mano → metal, olla → mango). g.update(t, vel, k, dens):
+  //   vel = rapidez (1 normal, 3 rapidísimo), k 0..1 aparece, dens 0..1 cuántas flechas se ven (pocas = casi no pasa calor).
+  //   o: {n 8, largo .9, color 0xff4d3d, s 1}
+  function flujoCalor(pos, o = {}, parent = null) { const g = group(pos, parent), n = o.n ?? 8, L = o.largo ?? .9, col = o.color ?? 0xff4d3d, s = o.s ?? 1;
+    const fs = []; for (let i = 0; i < n; i++) { const f = pz(flechaForma(), i % 2 ? col : mez(col, 0xffc83d, .35), [0, 0, .01 * (i % 3)], g, { tinta: .012, papel: .03 }); f.f = i / n; fs.push(f); }
+    g.update = (t, vel = 1, k = 1, dens = 1) => { const nv = Math.ceil(n * Math.max(0, Math.min(1, dens))); g.visible = k > .01;
+      fs.forEach((f, i) => { const q = (t * .45 * vel + f.f) % 1; f.visible = i < nv; f.position.x = q * L; f.position.y = Math.sin(q * 9 + i) * .03;
+        f.scale.setScalar(Math.max(.001, s * k * Math.min(1, Math.sin(q * Math.PI) * 1.6))); }); };
+    g.update(0, 1, 0); return g; }
+  return { bano, descalzo, toallaCabeza, flujoCalor, vagonMetro, pinoNavidad, estacionEspacial, asteroide, copoCrece, cerebroMitades, corteCapasPiel, calcetin, bolsaAguinaldo, ollaExpres, estomago, copoCristal, raspado, vela, espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }

@@ -2,7 +2,7 @@
  {
   "hora": "13:30",
   "slug": "piso-frio",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "normal",
   "tema": "¿Por qué el piso del baño está helado y el tapete no? (mito: no están más fríos; en el mismo cuarto la loseta y el tapete están a la misma temperatura; la loseta conduce el calor mucho mejor y se lo roba rápido a la piel del pie, mientras que la tela del tapete atrapa aire, que conduce muy poco; la piel no mide la temperatura sino qué tan rápido pierde calor; lo mismo pasa con el metal frente a la madera). Fuentes: Christopher Baird, West Texas A&M (Science Questions with Surprising Answers: tile floor vs bathroom mat), OpenStax College Physics 2e §14.5 Conduction",
   "fuentes": [
