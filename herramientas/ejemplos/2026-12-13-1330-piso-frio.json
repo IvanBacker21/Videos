@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-13-1330-piso-frio",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué el piso del baño está helado y el tapete no?"
+   ]
+  },
+  {
+   "tipo": "misma",
+   "titulo": "",
+   "frases": [
+    "Sorpresa: los dos están a la misma temperatura, la del cuarto."
+   ]
+  },
+  {
+   "tipo": "roba",
+   "titulo": "",
+   "frases": [
+    "Pero la loseta te roba el calor del pie rapidísimo; el tapete, lleno de aire, casi no."
+   ]
+  },
+  {
+   "tipo": "piel",
+   "titulo": "",
+   "frases": [
+    "Tu piel no mide grados: siente qué tan rápido se le escapa el calor."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú andas descalzo en la casa o con pantuflas?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

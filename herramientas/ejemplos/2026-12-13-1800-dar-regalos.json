@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-13-1800-dar-regalos",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Dar regalos te hace más feliz que recibirlos?"
+   ]
+  },
+  {
+   "tipo": "experimento",
+   "titulo": "",
+   "frases": [
+    "En un experimento, unos gastaron dinero en sí mismos y otros en alguien más."
+   ]
+  },
+  {
+   "tipo": "felices",
+   "titulo": "",
+   "frases": [
+    "Los que gastaron en otros acabaron el día más felices, fuera poco o mucho."
+   ]
+  },
+  {
+   "tipo": "bebes",
+   "titulo": "",
+   "frases": [
+    "¡Hasta bebés de menos de dos años sonríen más al regalar una galleta que al recibirla!"
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú ya tienes tus regalos o eres de último momento?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

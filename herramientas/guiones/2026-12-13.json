@@ -1,0 +1,84 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "piso-frio",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Por qué el piso del baño está helado y el tapete no? (mito: no están más fríos; en el mismo cuarto la loseta y el tapete están a la misma temperatura; la loseta conduce el calor mucho mejor y se lo roba rápido a la piel del pie, mientras que la tela del tapete atrapa aire, que conduce muy poco; la piel no mide la temperatura sino qué tan rápido pierde calor; lo mismo pasa con el metal frente a la madera). Fuentes: Christopher Baird, West Texas A&M (Science Questions with Surprising Answers: tile floor vs bathroom mat), OpenStax College Physics 2e §14.5 Conduction",
+  "fuentes": [
+   "https://wtamu.edu/~cbaird/sq/2012/12/16/when-i-step-out-of-the-shower-what-makes-the-tile-floor-so-much-colder-than-the-bathroom-mat/",
+   "https://openstax.org/books/college-physics-2e/pages/14-5-conduction"
+  ],
+  "tendencia": "Frente frío y heladas en CDMX (alertas por frío de hasta 1 °C esta semana); mañanas heladas al salir de bañarte",
+  "formato": "'¿por qué SIEMPRE…?' + mito (no está más frío)",
+  "categoria": "casa / física (calor)",
+  "disparadores": [
+   "eres tú (pisar la loseta al salir de bañarte)",
+   "sorpresa (misma temperatura)",
+   "¿ves? te dije (pantuflas)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-13-1330-piso-frio.json",
+  "visual": "Escenario: baño de cartulina (PM.cuarto() con azulejos celestes en el piso y un tapete afelpado; vapor de regadera).\n1) gancho: protagonista sale de bañarse en toalla, pisa la loseta y salta con cara de susto; carámbanos de papel en los dedos; luego pisa el tapete y sonríe.\n2) misma: dos termómetros de papel idénticos aparecen sobre la loseta y el tapete con la misma rayita; signo '=' con pop.\n3) roba: corte transversal del pie: flechitas rojas de calor salen rápido hacia la loseta (muchas, veloces) y casi nada hacia el tapete, donde se ven burbujitas de aire atrapadas entre las fibras.\n4) piel: la piel del pie como 'sensor' con un velocímetro de papel que marca 'rápido' en la loseta y 'lento' en el tapete.\n5) remate: letreros 'DESCALZO' y 'PANTUFLAS' con pop, gesto de duda. Pieza nueva reutilizable: PM.flechasCalor(dir, velocidad) en papel_pm.js.",
+  "titulo_yt": "¿Por qué el piso del baño está TAN helado? 🥶 #shorts",
+  "descripcion_yt": "¿Tú andas descalzo en la casa o con pantuflas?\nLa loseta y el tapete están a la misma temperatura, pero la loseta te roba el calor del pie mucho más rápido: tu piel siente qué tan rápido se escapa el calor, no los grados.\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #ciencia #fisica #frio",
+  "titulo_tt": "¿Por qué el piso del baño está tan helado? 🥶",
+  "texto_tt": "No está más frío que el tapete 🤯 Comenta: ¿tú andas descalzo en la casa o con pantuflas? #datoscuriosos #ciencia #frio #fisica #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "dar-regalos",
+  "estado": "listo",
+  "prueba": "normal",
+  "serie": "Navidad Cósmica",
+  "episodio": 15,
+  "tema": "Navidad Cósmica ep. 15: ¿Dar regalos te hace más feliz que recibirlos? (Dunn, Aknin y Norton, Science 2008: estudiantes que recibieron dinero y lo gastaron en otros terminaron el día más felices que quienes lo gastaron en sí mismos, sin importar la cantidad; antes, la mayoría creía que gastarlo en sí mismos los haría más felices; Aknin, Hamlin y Dunn, PLoS ONE 2012: niños de menos de dos años mostraron más felicidad al regalar galletitas a un títere que al recibirlas, y más aún al regalar de las suyas). Fuentes: PMC3375233 (PLoS ONE 2012), Wikipedia Elizabeth Dunn (Science 2008), PubMed 36070255 (réplica 2022)",
+  "fuentes": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3375233",
+   "https://en.wikipedia.org/wiki/Elizabeth_Dunn",
+   "https://pubmed.ncbi.nlm.nih.gov/36070255/"
+  ],
+  "tendencia": "Serie Navidad Cósmica (episodio 15, pedido de Iván); temporada de compras de regalos e intercambios",
+  "formato": "pregunta + experimento + sorpresa (bebés)",
+  "categoria": "Navidad / psicología",
+  "disparadores": [
+   "eres tú (el que deja los regalos al último)",
+   "sorpresa (bebés)",
+   "lo navideño (mándaselo a quien no ha comprado)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-13-1800-dar-regalos.json",
+  "visual": "Escenario: PM.cuarto() navideño (PM.navidad si existe: árbol, luces cálidas, PM.copos() por la ventana); rótulo dorado rotulo('Navidad Cósmica','episodio 15') en la esc. 1.\n1) gancho: protagonista con un regalo en cada mano (uno para dar, uno para recibir) que suben y bajan como balanza.\n2) experimento: dos chibis reciben un sobre con billetes de papel; uno se compra algo para él, el otro le compra un regalito a un amigo.\n3) felices: medidor de felicidad de papel (caritas) sube más al que regaló; los sobres cambian de tamaño chico/grande y el medidor no cambia.\n4) bebés: bebé chibi le da una galletita a un títere de calcetín y sonríe enorme con estrellitas.\n5) remate: letreros 'YA LOS TENGO' y 'ÚLTIMO MOMENTO' con pop, gesto de duda. Pieza nueva reutilizable: PM.medidorFelicidad(nivel).",
+  "titulo_yt": "¿Dar regalos te hace MÁS feliz que recibirlos? 🎄 #shorts",
+  "descripcion_yt": "¿Tú ya tienes tus regalos o eres de último momento?\n🎄 Serie Navidad Cósmica · episodio 15\nEn un experimento, quienes gastaron dinero en otros terminaron el día más felices que quienes lo gastaron en sí mismos, sin importar la cantidad. ¡Y hasta bebés de menos de dos años sonríen más al regalar una galleta que al recibirla! Mándaselo a quien todavía no compra regalos.\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #navidad #ciencia #NavidadCosmica",
+  "titulo_tt": "¿Dar regalos te hace más feliz que recibirlos? 🎄 Navidad Cósmica ep. 15",
+  "texto_tt": "Regalar sí te pone de buenas 🎁 Comenta: ¿tú ya tienes tus regalos o eres de último momento? #datoscuriosos #ciencia #navidad #regalos #aprendeentiktok",
+  "pedido": true
+ },
+ {
+  "hora": "21:30",
+  "slug": "perro-cohetes",
+  "estado": "listo",
+  "prueba": "largo-40s",
+  "tema": "¿Por qué tu perro se esconde temblando con los cohetes? (los perros oyen más del doble de frecuencias que nosotros y sonidos unas cuatro veces más lejos; no pueden ubicar de dónde viene cada estallido, así que el siguiente parece que puede caerles encima; en Reino Unido casi la mitad de los perros se ven afectados por los cohetes (Dogs Trust, 49 %); mito: consolarlo no refuerza el miedo porque el miedo es una emoción, no una conducta; truco: lugar tranquilo con música o ruido blanco, y cuando truene jugar y dar premios (contracondicionamiento: en el estudio de Riemer los perros terminaron con mucho menos miedo)). Fuentes: Smithsonian Magazine (Firework fear: why your dog does or doesn't react), Dogs Trust (Fireworks research), Discover Magazine (Why some dogs fear fireworks)",
+  "fuentes": [
+   "https://www.smithsonianmag.com/science-nature/firework-fear-why-your-dog-does-or-doesnt-react-and-how-you-should-180975182/",
+   "https://www.dogstrust.org.uk/about-us/research-expertise/fireworks-research",
+   "https://www.discovermagazine.com/why-some-dogs-fear-fireworks-and-what-to-do-43785"
+  ],
+  "tendencia": "Cohetes del 12 de diciembre y arranque de posadas (16-dic), Navidad y Año Nuevo: temporada de cohetes en México",
+  "formato": "'¿por qué SIEMPRE…?' + sorpresa a la mitad (no sabe de dónde viene) + segundo mito (consolarlo) + truco útil",
+  "categoria": "animales / mascotas (sonido)",
+  "disparadores": [
+   "eres tú (tu perro debajo de la cama)",
+   "truco útil (posadas y Año Nuevo)",
+   "¿ves? te dije (sí puedes consolarlo)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-13-2130-perro-cohetes.json",
+  "visual": "Escenario: sala de cartulina de noche con ventana (PM.cuarto() + PM.espacio() afuera) y cohetes de papel que estallan en el cielo. Acción nueva cada 4–6 s.\n1) gancho (0–5 s): un cohete estalla en la ventana; el perrito chibi (pieza nueva reutilizable PM.perro(estado) con orejas móviles y cola) corre a meterse bajo la cama temblando.\n2) oído (5–11 s): zoom a la oreja del perro: ondas de sonido de papel; regla que compara 'tú' vs 'perro' con la del perro cuatro veces más larga.\n3) dónde (11–16 s, sorpresa): estallidos aparecen alrededor del perro en distintos lados con signos '?' de papel; el perro voltea a todos lados.\n4) mitad (16–21 s): fila de perritos de papel de distintas razas; la mitad tiembla y se tapa las orejas; banderita de Reino Unido pequeña.\n5) mito (21–27 s): protagonista abraza al perro; aparece letrero 'LO VAS A CONSENTIR' tachado con pop.\n6) truco (27–35 s): rincón con cobija y una bocina con notas musicales; al tronar un cohete el protagonista le avienta una pelota y le da premio; el medidor de miedo baja.\n7) remate: protagonista con letreros 'SE ESCONDE' y 'NI SE INMUTA' con pop, gesto de duda.",
+  "titulo_yt": "¿Por qué tu perro le tiene TANTO miedo a los cohetes? 🐶 #shorts",
+  "descripcion_yt": "¿Tu perro se esconde con los cohetes o ni se inmuta?\nTu perro oye sonidos que tú ni notas y desde unas cuatro veces más lejos, y no sabe de dónde viene cada estallido. Casi la mitad de los perros se asustan con los cohetes. Consolarlo no lo hace más miedoso: dale un rincón tranquilo con música y, cuando truene, juega y dale premios. Ideal para las posadas.\n\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n\n#shorts #datoscuriosos #perros #ciencia #posadas",
+  "titulo_tt": "¿Por qué tu perro le tiene tanto miedo a los cohetes? 🐶",
+  "texto_tt": "Y sí puedes consolarlo 🐶 Comenta: ¿tu perro se esconde con los cohetes o ni se inmuta? #datoscuriosos #perros #ciencia #posadas #aprendeentiktok",
+  "pedido": false
+ }
+]

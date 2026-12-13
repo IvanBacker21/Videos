@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-13-2130-perro-cohetes",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué tu perro se esconde temblando cuando truenan los cohetes?"
+   ]
+  },
+  {
+   "tipo": "oido",
+   "titulo": "",
+   "frases": [
+    "Su oído es tremendo: oye sonidos que tú ni notas, y desde unas cuatro veces más lejos."
+   ]
+  },
+  {
+   "tipo": "donde",
+   "titulo": "",
+   "frases": [
+    "Y lo peor: no sabe de dónde viene cada estallido; el siguiente podría caerle encima."
+   ]
+  },
+  {
+   "tipo": "mitad",
+   "titulo": "",
+   "frases": [
+    "No es tu perro nada más: en Reino Unido, casi la mitad de los perros se asustan con los cohetes."
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "",
+   "frases": [
+    "Y no, consolarlo no lo hace más miedoso: el miedo es una emoción, no una mala maña."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Truco: dale un rincón tranquilo con música, y cuando truene, juega y dale premios: así el miedo baja muchísimo."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tu perro se esconde con los cohetes o ni se inmuta?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
