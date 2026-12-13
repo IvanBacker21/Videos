@@ -2125,5 +2125,23 @@
   "titulo": "¿Por qué el árbol de Navidad huele TAN rico? 🎄 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Buffer 6b1db643bc9ba00e328a65a1 18:20 (corrido por cupo de 24 h); TikTok: Buffer 6b1db644466ad54a078e20e0 18:00"
+ },
+ {
+  "fecha": "2026-12-12",
+  "hora": "21:30",
+  "tema": "¿Por qué en el metro lleno sudas aunque afuera haga frío? (un adulto en reposo suelta unos cien watts de calor, como un foco incandescente, y caminando el doble; además cada respiración y el sudor sueltan vapor de agua: con el aire muy húmedo el sudor ya no se evapora y el cuerpo no se enfría, por eso se siente bochorno; la Basílica espera unos trece millones de peregrinos en diciembre; el edificio Kungsbrohuset en Estocolmo, junto a la estación central de trenes, se calienta en parte con el calor de los viajeros). Fuentes: Big Think (human energy to heat buildings), ARH Foundation (why a room heats up with people), ACI Prensa (13 millones de peregrinos)",
+  "formato": "'¿por qué SIEMPRE…?' + sorpresa a la mitad (la culpa es de la humedad) + dato extra",
+  "categoria": "cuerpo / física (calor)",
+  "tendencia": "12 de diciembre: millones de peregrinos en la Basílica de Guadalupe; metro y calles llenos con frente frío",
+  "disparadores": [
+   "eres tú (el metro lleno)",
+   "lo mexicano (metro, Basílica)",
+   "sorpresa (edificio calentado con gente)"
+  ],
+  "duracion": "44.7 s (38.0 s de contenido)",
+  "mejora": "papel_pm.js: PM.vagonMetro (vagón del metro naranja: vista 'fuera' con puertas corredizas y ventanas; vista 'dentro' escenario con túnel, asientos, tubos, agarraderas y ventanas que se empañan)",
+  "archivo": "shorts/2026-12-12-2130-calor-multitud.mp4",
+  "titulo": "¿Por qué en el metro lleno SUDAS aunque haga frío? 🥵 #shorts",
+  "prueba": "largo-40s"
  }
 ]
