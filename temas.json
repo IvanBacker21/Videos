@@ -2163,5 +2163,23 @@
   "titulo": "¿Por qué el piso del baño está TAN helado? 🥶 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Buffer 6b1eceeecc218f1d97b89f02 13:30; TikTok: Buffer 6b1eceefbee0e9daaef1abd5 13:30"
+ },
+ {
+  "fecha": "2026-12-13",
+  "hora": "18:00",
+  "tema": "Navidad Cósmica ep. 15: ¿Dar regalos te hace más feliz que recibirlos? (Dunn, Aknin y Norton, Science 2008: estudiantes que recibieron dinero y lo gastaron en otros terminaron el día más felices que quienes lo gastaron en sí mismos, sin importar la cantidad; antes, la mayoría creía que gastarlo en sí mismos los haría más felices; Aknin, Hamlin y Dunn, PLoS ONE 2012: niños de menos de dos años mostraron más felicidad al regalar galletitas a un títere que al recibirlas, y más aún al regalar de las suyas). Fuentes: PMC3375233 (PLoS ONE 2012), Wikipedia Elizabeth Dunn (Science 2008), PubMed 36070255 (réplica 2022)",
+  "formato": "pregunta + experimento + sorpresa (bebés)",
+  "categoria": "Navidad / psicología",
+  "tendencia": "Serie Navidad Cósmica (episodio 15, pedido de Iván); temporada de compras de regalos e intercambios",
+  "disparadores": [
+   "eres tú (el que deja los regalos al último)",
+   "sorpresa (bebés)",
+   "lo navideño (mándaselo a quien no ha comprado)"
+  ],
+  "duracion": "27.5 s (20.9 s de contenido)",
+  "mejora": "papel_pm.js: PM.medidorFelicidad (medidor de felicidad de cartulina con caritas, barra que sube y cambia de color, flechita y estrellitas)",
+  "archivo": "shorts/2026-12-13-1800-dar-regalos.mp4",
+  "titulo": "¿Dar regalos te hace MÁS feliz que recibirlos? 🎄 #shorts",
+  "prueba": "normal"
  }
 ]
