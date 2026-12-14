@@ -2219,5 +2219,25 @@
   "titulo": "¿Con tarjeta gastas MÁS? 💳 #shorts",
   "prueba": "normal",
   "publicacion": "Buffer: YouTube 13:35 (corrido 5 min por el cupo de 24 h, post 6b2022c43a214aa96fd4eb68); TikTok 13:30 (post 6b2022c5d18d03972509b839)"
+ },
+ {
+  "fecha": "2026-12-14",
+  "hora": "18:00",
+  "tema": "Navidad Cósmica ep. 16: ¿Por qué las luces de Navidad te ponen de buenas? (no hay evidencia sólida de que los focos en sí te alegren; Hougaard y otros, BMJ 2015, edición navideña: estudio pequeño (20 personas) y medio en broma en Copenhague: al ver imágenes navideñas, a quienes celebran la Navidad con buenos recuerdos se les activaron más zonas del cerebro que a quienes no la celebran; los autores piden cautela; la pista más sólida es la nostalgia: recordar momentos significativos con seres queridos sube el ánimo y la sensación de cercanía (Wildschut, Sedikides y otros 2006)). Fuentes: PMC4681765 (BMJ 2015), Neuroscience News, The Psychologist BPS (Nostalgia), Universidad de Southampton (Wildschut et al. 2006)",
+  "serie": "Navidad Cósmica",
+  "episodio": 16,
+  "formato": "pregunta + estudio curioso (con honestidad: chiquito y en broma) + explicación",
+  "categoria": "Navidad / psicología",
+  "tendencia": "Serie Navidad Cósmica (episodio 16, pedido de Iván); casas y calles ya iluminadas, a dos días de las posadas",
+  "disparadores": [
+   "eres tú (el que pone las luces desde noviembre)",
+   "sorpresa (escanearon cerebros por la Navidad)",
+   "lo navideño"
+  ],
+  "duracion": "26.0 s (19.4 s de contenido)",
+  "mejora": "papel_pm.js: PM.escaner (resonancia de cartulina con camilla, pantallita y foquitos) y PM.zonasCerebro (zonas doradas que se encienden en PM.cerebro / velo gris de cerebro apagado)",
+  "archivo": "shorts/2026-12-14-1800-luces-navidad.mp4",
+  "titulo": "¿Por qué las LUCES navideñas te alegran? 🎄 #shorts",
+  "prueba": "normal"
  }
 ]
