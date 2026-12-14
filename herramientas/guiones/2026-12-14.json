@@ -2,7 +2,7 @@
  {
   "hora": "13:30",
   "slug": "tarjeta-efectivo",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "normal",
   "tema": "¿Por qué con tarjeta SIEMPRE gastas más que en efectivo? (Prelec y Simester, MIT, 2001: en una subasta de boletos de los Celtics, quienes pagarían con tarjeta ofrecieron en promedio casi el doble que quienes pagarían en efectivo; el 'dolor de pagar' es menor con tarjeta; estudio exploratorio de MIT con resonancia (Banker, Prelec y otros, 28 personas): al poder pagar con tarjeta se activan zonas de recompensa del cerebro; truco: apartar el aguinaldo de los regalos en efectivo). Fuentes: Michigan State University Extension (Beware: the credit card premium), MIT Sloan (Ideas Made to Matter: credit cards and the brain)",
   "fuentes": [

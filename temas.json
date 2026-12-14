@@ -2200,5 +2200,23 @@
   "archivo": "shorts/2026-12-13-2130-perro-cohetes.mp4",
   "titulo": "¿Por qué tu perro le tiene TANTO miedo a los cohetes? 🐶 #shorts",
   "prueba": "largo-40s"
+ },
+ {
+  "fecha": "2026-12-14",
+  "hora": "13:30",
+  "tema": "¿Por qué con tarjeta SIEMPRE gastas más que en efectivo? (Prelec y Simester, MIT, 2001: en una subasta de boletos de los Celtics, quienes pagarían con tarjeta ofrecieron en promedio casi el doble que quienes pagarían en efectivo; el 'dolor de pagar' es menor con tarjeta; estudio exploratorio de MIT con resonancia (Banker, Prelec y otros, 28 personas): al poder pagar con tarjeta se activan zonas de recompensa del cerebro; truco: apartar el aguinaldo de los regalos en efectivo). Fuentes: Michigan State University Extension (Beware: the credit card premium), MIT Sloan (Ideas Made to Matter: credit cards and the brain)",
+  "formato": "'¿por qué SIEMPRE…?' + experimento + truco útil",
+  "categoria": "dinero / psicología",
+  "tendencia": "Pago del aguinaldo (fecha límite 20 de diciembre) y compras de regalos navideños",
+  "disparadores": [
+   "eres tú (el que pasa la tarjeta sin pensar)",
+   "truco útil (aguinaldo en efectivo)",
+   "sorpresa (casi el doble)"
+  ],
+  "duracion": "28.5 s (19.2 s de contenido)",
+  "mejora": "papel_pm.js: PM.tarjeta (tarjeta bancaria con chip y destello de 'bip') y PM.billetes (fajo de billetes en abanico que se suelta volando)",
+  "archivo": "shorts/2026-12-14-1330-tarjeta-efectivo.mp4",
+  "titulo": "¿Con tarjeta gastas MÁS? 💳 #shorts",
+  "prueba": "normal"
  }
 ]
