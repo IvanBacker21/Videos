@@ -1,0 +1,85 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "tarjeta-efectivo",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Por qué con tarjeta SIEMPRE gastas más que en efectivo? (Prelec y Simester, MIT, 2001: en una subasta de boletos de los Celtics, quienes pagarían con tarjeta ofrecieron en promedio casi el doble que quienes pagarían en efectivo; el 'dolor de pagar' es menor con tarjeta; estudio exploratorio de MIT con resonancia (Banker, Prelec y otros, 28 personas): al poder pagar con tarjeta se activan zonas de recompensa del cerebro; truco: apartar el aguinaldo de los regalos en efectivo). Fuentes: Michigan State University Extension (Beware: the credit card premium), MIT Sloan (Ideas Made to Matter: credit cards and the brain)",
+  "fuentes": [
+   "https://www.canr.msu.edu/news/beware_the_credit_card_premium",
+   "https://mitsloan.mit.edu/node/28155"
+  ],
+  "tendencia": "Pago del aguinaldo (fecha límite 20 de diciembre) y compras de regalos navideños",
+  "formato": "'¿por qué SIEMPRE…?' + experimento + truco útil",
+  "categoria": "dinero / psicología",
+  "disparadores": [
+   "eres tú (el que pasa la tarjeta sin pensar)",
+   "truco útil (aguinaldo en efectivo)",
+   "sorpresa (casi el doble)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-14-1330-tarjeta-efectivo.json",
+  "visual": "Escenario: tienda/centro comercial de cartulina con adornos navideños y bolsas de regalo.\n1) gancho: protagonista en la caja pasando una tarjeta de papel con un 'bip' alegre mientras la pila de bolsas crece sola detrás de él.\n2) experimento: dos filas de chibis con paletas de subasta frente a un boleto gigante de basquetbol; una fila con tarjetas, otra con billetes.\n3) doble: las paletas de los de tarjeta suben al doble de altura (barra de papel que crece 'CASI EL DOBLE'); un chibi suelta billetes con cara de dolor (gotita de sudor) y otro pasa la tarjeta feliz con chispitas en la cabeza.\n4) truco: protagonista mete billetes de papel en un sobre rotulado 'REGALOS' y cierra la cartera.\n5) remate A o B: letreros de papel 'TARJETA 💳' y 'EFECTIVO 💵' con pop. Pieza nueva reutilizable: PM.tarjeta(color) y PM.billetes(n) en papel_pm.js.",
+  "titulo_yt": "¿Con tarjeta gastas MÁS? 💳 #shorts",
+  "descripcion_yt": "Y tú: ¿eres más de tarjeta o de efectivo?\nEn un experimento, quienes pagaban con tarjeta ofrecieron casi el doble que en efectivo: pagar así 'no duele'. 💳\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #dinero #aguinaldo #shorts",
+  "titulo_tt": "¿Por qué con tarjeta gastas más? 💳",
+  "texto_tt": "Con tarjeta ofrecemos casi el doble 😳 Comenta: ¿eres más de tarjeta o de efectivo? #datoscuriosos #ciencia #dinero #aguinaldo #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "luces-navidad",
+  "estado": "listo",
+  "prueba": "normal",
+  "serie": "Navidad Cósmica",
+  "episodio": 16,
+  "tema": "Navidad Cósmica ep. 16: ¿Por qué las luces de Navidad te ponen de buenas? (no hay evidencia sólida de que los focos en sí te alegren; Hougaard y otros, BMJ 2015, edición navideña: estudio pequeño (20 personas) y medio en broma en Copenhague: al ver imágenes navideñas, a quienes celebran la Navidad con buenos recuerdos se les activaron más zonas del cerebro que a quienes no la celebran; los autores piden cautela; la pista más sólida es la nostalgia: recordar momentos significativos con seres queridos sube el ánimo y la sensación de cercanía (Wildschut, Sedikides y otros 2006)). Fuentes: PMC4681765 (BMJ 2015), Neuroscience News, The Psychologist BPS (Nostalgia), Universidad de Southampton (Wildschut et al. 2006)",
+  "fuentes": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4681765",
+   "https://neurosciencenews.com/christmas-spirit-neuroimaging-3284/",
+   "https://bps.org.uk/psychologist/nostalgia-cowbells-meaning-life",
+   "https://eprints.soton.ac.uk/40445/"
+  ],
+  "tendencia": "Serie Navidad Cósmica (episodio 16, pedido de Iván); casas y calles ya iluminadas, a dos días de las posadas",
+  "formato": "pregunta + estudio curioso (con honestidad: chiquito y en broma) + explicación",
+  "categoria": "Navidad / psicología",
+  "disparadores": [
+   "eres tú (el que pone las luces desde noviembre)",
+   "sorpresa (escanearon cerebros por la Navidad)",
+   "lo navideño"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-14-1800-luces-navidad.json",
+  "visual": "Escenario: PM.cuarto() navideño de noche con series de luces cálidas parpadeando y árbol; rótulo dorado rotulo('Navidad Cósmica','episodio 16') en la primera escena.\n1) gancho: protagonista conecta la serie, se prenden las luces y le sale una sonrisa enorme con corazoncitos.\n2) cerebro: chibi acostado en un escáner de cartulina (tubo blanco) viendo una pantalla con un arbolito; al lado, un cerebro de papel con zonas que se encienden en dorado; banderita de Dinamarca pequeña.\n3) broma: otro chibi en el escáner con cerebro gris sin luces; letrero 'ESTUDIO CHIQUITO 🤏' con guiño.\n4) recuerdos: burbuja de pensamiento con un álbum: familia de cartulina en una posada, ponche, piñata; el protagonista se abraza a sí mismo calientito.\n5) remate A o B: letreros 'NOVIEMBRE 🎄' y 'DICIEMBRE 📅' con pop. Pieza nueva reutilizable: PM.escaner() y PM.cerebro(zonasEncendidas) en papel_pm.js.",
+  "titulo_yt": "¿Por qué las LUCES navideñas te alegran? 🎄 #shorts",
+  "descripcion_yt": "¿Tú pones las luces desde noviembre o hasta diciembre?\nNavidad Cósmica, episodio 16: lo que dice la ciencia (con cuidado) de por qué las luces te ponen de buenas. 🎄\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #navidad #navidadcosmica #shorts",
+  "titulo_tt": "¿Por qué las luces navideñas te alegran? 🎄",
+  "texto_tt": "Escanearon cerebros por la Navidad 🎄🧠 Comenta: ¿pones las luces desde noviembre o hasta diciembre? #datoscuriosos #ciencia #navidad #navidadcosmica #aprendeentiktok",
+  "pedido": true
+ },
+ {
+  "hora": "21:30",
+  "slug": "hielo-resbala",
+  "estado": "listo",
+  "prueba": "largo-40s",
+  "tema": "¿Por qué el hielo resbala tanto si es sólido? (mito de la escuela: no es que tu peso lo derrita; para bajar así el punto de fusión tendrías que pesar miles de kilos (Bowden y Hughes); Weber, Bonn y otros, 2018 (Universidad de Ámsterdam / Max Planck): en la superficie hay moléculas de agua con solo dos enlaces que ruedan como balines; la fricción es mínima a unos siete grados bajo cero, la temperatura de las pistas de patinaje de velocidad; entre siete bajo cero y cero el hielo se ablanda y el objeto se hunde; a temperaturas mucho más bajas (-40 °C) las moléculas ya no se mueven y el hielo raspa como lija). Fuentes: Universidad de Ámsterdam IoP (The slipperiness of ice explained, 2018), Live Science (Why is ice slippery?), Quanta Magazine (Why is ice slippery?, dic 2025)",
+  "fuentes": [
+   "https://iop.uva.nl/content/news/2018/05/the-slipperiness-of-ice-explained.html",
+   "https://www.livescience.com/62621-why-is-ice-slippery.html",
+   "https://www.quantamagazine.org/why-is-ice-slippery-a-new-hypothesis-slides-into-the-chat-20251208/"
+  ],
+  "tendencia": "Pistas de hielo navideñas gratis en alcaldías de CDMX y Edomex; frente frío 14–15 con heladas en el norte",
+  "formato": "mito de la escuela + explicación + sorpresa a la mitad (más resbala a siete bajo cero) + segundo giro (con muchísimo frío raspa como lija)",
+  "categoria": "física / mito (hielo)",
+  "disparadores": [
+   "¿ves? te dije (mito de la escuela)",
+   "sorpresa (siete bajo cero; lija)",
+   "eres tú (el que va pegado al barandal)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-14-2130-hielo-resbala.json",
+  "visual": "Escenario: pista de hielo navideña de cartulina en una plaza (barandal, luces, árbol al fondo); acción nueva cada 4–6 s.\n1) gancho: protagonista entra a la pista y se resbala con piernas en remolino (sin caer feo), agarrándose del barandal.\n2) escuela: salón de cartulina, maestro chibi con pizarrón: monito sobre hielo con flechas de peso y gotitas de agua debajo.\n3) mito: sello rojo 'MITO' sobre el pizarrón; aparece una báscula de papel cuya aguja se dispara y un elefantito de cartulina encima ('MILES DE KILOS').\n4) canicas: zoom al zapato sobre el hielo: debajo, bolitas azules con carita rodando como balines; el zapato se desliza sobre ellas.\n5) sorpresa: termómetro de papel bajando a '-7 °C' con estrellita y un patinador de velocidad chibi pasando rapidísimo con estela.\n6) lija: termómetro baja muchísimo más, escarcha en todo, las bolitas se quedan dormidas (zzz) y el zapato frena con chispitas como sobre lija.\n7) remate A o B: protagonista con letreros 'PATINO ⛸️' y 'BARANDAL 🫣' con pop. Piezas nuevas reutilizables: PM.pistaHielo() y PM.termometro(valor) en papel_pm.js.",
+  "titulo_yt": "¿Por qué el HIELO resbala tanto? 🧊 #shorts",
+  "descripcion_yt": "¿En la pista de hielo tú patinas o vas pegado al barandal?\nNo es que tu peso derrita el hielo: es mito. La ciencia de por qué resbala (y cuándo deja de resbalar). 🧊⛸️\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #hielo #patinaje #mitos #shorts",
+  "titulo_tt": "¿Por qué el hielo resbala? 🧊",
+  "texto_tt": "Lo que te enseñaron en la escuela es mito 🧊⛸️ Comenta: ¿en la pista patinas o vas pegado al barandal? #datoscuriosos #ciencia #hielo #patinaje #aprendeentiktok",
+  "pedido": false
+ }
+]

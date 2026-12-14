@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-14-1330-tarjeta-efectivo",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué con tarjeta SIEMPRE gastas más que en efectivo?"
+   ]
+  },
+  {
+   "tipo": "experimento",
+   "titulo": "",
+   "frases": [
+    "En un experimento, unos pujaban por boletos de basquetbol con tarjeta y otros con efectivo."
+   ]
+  },
+  {
+   "tipo": "doble",
+   "titulo": "",
+   "frases": [
+    "¡Los de tarjeta ofrecieron casi el doble! Soltar billetes duele; pasar la tarjeta casi no se siente."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Truco: para los regalos, apártate el aguinaldo en efectivo."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "Y tú: ¿eres más de tarjeta o de efectivo?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

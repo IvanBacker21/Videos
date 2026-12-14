@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-14-1800-luces-navidad",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué las luces de Navidad te ponen de buenas?"
+   ]
+  },
+  {
+   "tipo": "cerebro",
+   "titulo": "",
+   "frases": [
+    "En Dinamarca, con fotos navideñas, a los fans de la Navidad se les prendieron más zonas del cerebro."
+   ]
+  },
+  {
+   "tipo": "broma",
+   "titulo": "",
+   "frases": [
+    "A los demás, no. Ojo: fue un estudio chiquito y medio en broma."
+   ]
+  },
+  {
+   "tipo": "recuerdos",
+   "titulo": "",
+   "frases": [
+    "La clave son los recuerdos: la nostalgia te sube el ánimo."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú pones las luces desde noviembre o hasta diciembre?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

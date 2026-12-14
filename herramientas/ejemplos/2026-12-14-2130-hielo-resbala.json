@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-14-2130-hielo-resbala",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué el hielo resbala tanto, si es sólido?"
+   ]
+  },
+  {
+   "tipo": "escuela",
+   "titulo": "",
+   "frases": [
+    "En la escuela te dijeron que tu peso derrite el hielo y patinas sobre agua."
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "",
+   "frases": [
+    "¡Mito! Para derretirlo así, tendrías que pesar miles de kilos."
+   ]
+  },
+  {
+   "tipo": "canicas",
+   "titulo": "",
+   "frases": [
+    "Lo que pasa: en la superficie hay moléculas de agua medio sueltas que ruedan como canicas debajo de tu zapato."
+   ]
+  },
+  {
+   "tipo": "sorpresa",
+   "titulo": "",
+   "frases": [
+    "Y la sorpresa: resbala más a unos siete grados bajo cero; por eso las pistas de patinaje de velocidad se mantienen así."
+   ]
+  },
+  {
+   "tipo": "lija",
+   "titulo": "",
+   "frases": [
+    "Pero si hace muchísimo más frío, esas canicas se quedan quietas y el hielo raspa como lija."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿En la pista de hielo tú patinas o vas pegado al barandal?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
