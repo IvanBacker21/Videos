@@ -2182,5 +2182,23 @@
   "titulo": "¿Dar regalos te hace MÁS feliz que recibirlos? 🎄 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool 466713463 18:00 (Buffer sin cupo); TikTok: Buffer 6b1f079dcc218f1d97ca2d12 18:00"
+ },
+ {
+  "fecha": "2026-12-13",
+  "hora": "21:30",
+  "tema": "¿Por qué tu perro se esconde temblando con los cohetes? (los perros oyen más del doble de frecuencias que nosotros y sonidos unas cuatro veces más lejos; no pueden ubicar de dónde viene cada estallido, así que el siguiente parece que puede caerles encima; en Reino Unido casi la mitad de los perros se ven afectados por los cohetes (Dogs Trust, 49 %); mito: consolarlo no refuerza el miedo porque el miedo es una emoción, no una conducta; truco: lugar tranquilo con música o ruido blanco, y cuando truene jugar y dar premios (contracondicionamiento: en el estudio de Riemer los perros terminaron con mucho menos miedo)). Fuentes: Smithsonian Magazine (Firework fear: why your dog does or doesn't react), Dogs Trust (Fireworks research), Discover Magazine (Why some dogs fear fireworks)",
+  "formato": "'¿por qué SIEMPRE…?' + sorpresa a la mitad (no sabe de dónde viene) + segundo mito (consolarlo) + truco útil",
+  "categoria": "animales / mascotas (sonido)",
+  "tendencia": "Cohetes del 12 de diciembre y arranque de posadas (16-dic), Navidad y Año Nuevo: temporada de cohetes en México",
+  "disparadores": [
+   "eres tú (tu perro debajo de la cama)",
+   "truco útil (posadas y Año Nuevo)",
+   "¿ves? te dije (sí puedes consolarlo)"
+  ],
+  "duracion": "44.0 s (37.4 s de contenido)",
+  "mejora": "papel_pm.js: PM.perroSusto (expresión de susto para PM.perroPM de frente: cejas preocupadas, boquita temblorosa, gotita de sudor, orejas atrás, cola metida y cabeza que tirita)",
+  "archivo": "shorts/2026-12-13-2130-perro-cohetes.mp4",
+  "titulo": "¿Por qué tu perro le tiene TANTO miedo a los cohetes? 🐶 #shorts",
+  "prueba": "largo-40s"
  }
 ]
