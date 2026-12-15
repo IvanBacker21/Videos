@@ -29,7 +29,7 @@
  {
   "hora": "18:00",
   "slug": "oscurece-temprano",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "normal",
   "serie": "Navidad Cósmica",
   "episodio": 17,
@@ -50,9 +50,9 @@
   ],
   "guion": "herramientas/ejemplos/2026-12-15-1800-oscurece-temprano.json",
   "visual": "Escenario: calle navideña de cartulina al atardecer que se oscurece; rótulo dorado rotulo('Navidad Cósmica','episodio 17') en la primera escena.\n1) gancho: protagonista sale con su mochila, un reloj de papel marca las 6 y el cielo se pone azul oscuro de golpe; se prenden las luces navideñas.\n2) trompo: escena cósmica 3D: la Tierra como trompo chueco girando inclinada junto al Sol (flecha del eje inclinado).\n3) ladito: la Tierra en posición de diciembre con la mitad norte (México marcado con un pin) apuntando lejos del Sol; rayos de luz llegan de ladito y una franja de noche más ancha cubre México.\n4) mito: la Tierra avanza en su órbita ovalada y se acerca al Sol con un letrero 'ENERO: MÁS CERCA'; el protagonista con cara de sorpresa.\n5) remate: protagonista con dos letreros: 'FLOJERA' (con cobija) y 'NAVIDEÑO' (con gorro), gesto de duda. Pieza reutilizable: Tierra-trompo inclinada con eje (sirve para el solsticio del 21).",
-  "titulo_yt": "¿Por qué en diciembre OSCURECE tan temprano? 🌇 #shorts",
-  "descripcion_yt": "¿A ti oscurecer tan temprano te da flojera o te pone navideño?\nNavidad Cósmica, episodio 17: la inclinación de la Tierra y por qué diciembre tiene menos horas de luz. 🌍\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #navidad #navidadcosmica #espacio #shorts",
-  "titulo_tt": "¿Por qué en diciembre oscurece tan temprano? 🌇",
+  "titulo_yt": "¿Por qué en diciembre OSCURECE tan temprano? 🎄 #shorts",
+  "descripcion_yt": "¿A ti oscurecer tan temprano te da flojera o te pone navideño?\n🎄 Serie Navidad Cósmica · episodio 17: la inclinación de la Tierra y por qué diciembre tiene menos horas de luz. 🌍\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #navidad #navidadcosmica #espacio #shorts",
+  "titulo_tt": "¿Por qué en diciembre oscurece tan temprano? 🎄",
   "texto_tt": "Y no, no es porque estemos lejos del Sol 🌍☀️ Comenta: ¿oscurecer tan temprano te da flojera o te pone navideño? #datoscuriosos #ciencia #navidad #navidadcosmica #espacio #aprendeentiktok",
   "pedido": true
  },

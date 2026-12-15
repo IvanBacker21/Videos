@@ -2277,6 +2277,26 @@
   "archivo": "shorts/2026-12-15-1330-lentes-polarizados.mp4",
   "titulo": "¿Por qué tu CELULAR se ve negro con lentes? 🕶️ #shorts",
   "prueba": "normal",
-  "publicacion": "Buffer: YouTube 13:40 (corrido por cupo de 24 h, id 6b2173d6f6b535b60798ff0b), TikTok 13:30 (id 6b2173d7f6b8e583fcc2343c)"
+  "publicacion": "YouTube: Buffer 13:40 FALLÓ (daily posting limit) → rescatado en Metricool 470145048 a las 15:30; TikTok: Buffer 6b2173d7f6b8e583fcc2343c 13:30"
+ },
+ {
+  "fecha": "2026-12-15",
+  "hora": "18:00",
+  "tema": "Navidad Cósmica ep. 17: ¿Por qué en diciembre oscurece tan temprano? (el eje de la Tierra está inclinado unos veintitrés grados y medio; en diciembre el hemisferio norte apunta lejos del Sol: la luz llega más de lado y el Sol pasa menos horas sobre el horizonte; en CDMX el 21 de diciembre amanece a las 7:05 y se oculta a las 18:03 (casi once horas de luz y unas trece de noche); solsticio 21-dic-2026 a las 14:50 hora del centro; mito: no es por la distancia: a principios de enero (perihelio) la Tierra está en su punto más cercano al Sol). Fuentes: UnoTV (la noche más larga de 2026), OpenStax Astronomy §4.2 The Seasons, Popular Science (closer to the sun in January), EarthSky (Earth closest to sun in early January)",
+  "formato": "pregunta cotidiana + explicación cósmica + mito ('¿ves? te dije': no es la distancia)",
+  "categoria": "Navidad / espacio",
+  "tendencia": "Serie Navidad Cósmica (episodio 17, pedido de Iván); a seis días del solsticio (21-dic), noches más largas del año",
+  "disparadores": [
+   "¿ves? te dije (no es por la distancia)",
+   "eres tú (sales del trabajo y ya es de noche)",
+   "sorpresa (en enero estamos más cerca del Sol)"
+  ],
+  "duracion": "26.4 s (19.8 s de contenido)",
+  "mejora": "papel_pm.js: PM.tierraEje (Tierra-trompo inclinada con eje, continentes que giran, mitad de noche y paralelo de México día/noche)",
+  "archivo": "shorts/2026-12-15-1800-oscurece-temprano.mp4",
+  "titulo": "¿Por qué en diciembre OSCURECE tan temprano? 🎄 #shorts",
+  "serie": "Navidad Cósmica",
+  "episodio": 17,
+  "prueba": "normal"
  }
 ]
