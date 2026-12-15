@@ -2,7 +2,7 @@
  {
   "hora": "13:30",
   "slug": "lentes-polarizados",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "normal",
   "tema": "¿Por qué con lentes de sol polarizados la pantalla del celular se ve negra? (los lentes polarizados tienen un filtro que solo deja pasar la luz que vibra en una dirección —por lo general bloquean la horizontal—, así quitan el brillo/reflejo del sol en agua, nieve y pavimento; muchas pantallas (sobre todo LCD) también sacan luz polarizada en una sola dirección; si los dos filtros quedan cruzados casi no pasa luz y la pantalla se ve oscura, morada o negra; truco: girar el celular noventa grados alinea los filtros y la pantalla reaparece; algunos equipos nuevos ya compensan el efecto). Fuentes: All About Vision (Polarized sunglasses and LCD screens), Popular Science (Seeing your phone's screen while wearing sunglasses), Huawei soporte",
   "fuentes": [

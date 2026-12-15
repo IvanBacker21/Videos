@@ -4178,5 +4178,42 @@ export function kitPM(P, THREE, group) {
     det(F.elipse(.05, .03), 0xff8fa8, [.1, -.08, .05], h); det(F.arco(.04, .016, Math.PI * 1.2, Math.PI * 1.8), 0x7a1f30, [.13, -.07, .052], h);
     g.anda = (t, k = 1) => g.patas.forEach((q, i) => q.rotation.z = Math.sin(t * 10 + (i % 2) * Math.PI) * .3 * k);
     return g; }
-  return { pistaHielo, bascula, elefante, escaner, zonasCerebro, tarjeta, billetes, perroSusto, medidorFelicidad, bano, descalzo, toallaCabeza, flujoCalor, vagonMetro, pinoNavidad, estacionEspacial, asteroide, copoCrece, cerebroMitades, corteCapasPiel, calcetin, bolsaAguinaldo, ollaExpres, estomago, copoCristal, raspado, vela, espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // PM.lentesSol(p, o) (15-dic 13:30, lentes polarizados): LENTES DE SOL de cartulina sobre la cara de un chibi: micas oscuras redondeadas
+  //   (semitransparentes: se adivinan los ojos y su parpadeo), barra de armazón arriba, puente y brillo diagonal. g.rejita(k 0..1) dibuja
+  //   rayitas VERTICALES claras en las micas (la "rejita" polarizadora vista de cerca). o: {color (mica 0x1f2433), armazon (0x2b2f4a)}
+  function lentesSol(p, o = {}) { const h = p.head, g = group([0, 0, 0], h), col = o.color ?? 0x1f2433, arm = o.armazon ?? 0x2b2f4a;
+    const mM = M(col).clone(); mM.transparent = true; mM.opacity = o.opacidad ?? .84; mM.depthWrite = false;
+    const mR = new THREE.MeshBasicMaterial({ color: 0xbfe3f5, transparent: true, opacity: 0, depthWrite: false }); g.rayas = [];
+    for (const sx of [-1, 1]) { const c = group([sx * .19, -.02, 0], g);
+      const v = new THREE.Mesh(geo(F.rect(.27, .2, .08), .002), mM); v.position.z = .036; c.add(v);
+      for (let i = -2; i <= 2; i++) { const r = new THREE.Mesh(geo(F.rect(.016, .17, .006), .002), mR); r.position.set(i * .05, 0, .038); c.add(r); g.rayas.push(r); }
+      det(F.poly([[-.07, .08], [-.02, .08], [-.1, -.07], [-.13, -.04]]), 0xffffff, [0, 0, .04], c);         // brillo
+      linea([[sx * .135, .06], [sx * .24, .07]], .024, arm, c, .042); }                                    // patita
+    linea([[-.33, .08], [-.06, .085], [.06, .085], [.33, .08]], .03, arm, g, .042);                       // barra de arriba + puente
+    g.rejita = k => { mR.opacity = .9 * Math.max(0, Math.min(1, k)); };
+    g.rejita(0); return g; }
+  // PM.rejita(pos, o, padre) (15-dic 13:30): FILTRO POLARIZADOR de caricatura = mica oscura (lente) con REJITA de barrotes VERTICALES.
+  //   Centro en pos; o: {w 1.0, h .8, n 6 barrotes, color (mica 0x3b4152), marco (0x2b2f4a), barras (0xdfe9f2)}. Gíralo con rotation.z
+  //   para un filtro acostado. g.golpe(t, k 0..1): temblorcito cuando algo rebota en ella. g.W, g.H.
+  // PM.luzVibra(pos, o, padre): "RAYITO DE LUZ" de caricatura = bolita amarilla brillante con FLECHA DOBLE que marca hacia dónde vibra.
+  //   o: {dir 'v' (arriba-abajo) | 'h' (acostada), s 1, color 0xffd23d}. g.update(t, f): la bolita va y viene sobre su flecha.
+  //   g.dir(d) la cambia. Para que "viaje" mueve g.position tú mismo (pasa la rejita si dir y barrotes coinciden; si no, rebota).
+  function rejita(pos, o = {}, parent = null) { const g = group(pos, parent), W = g.W = o.w ?? 1.0, H = g.H = o.h ?? .8, n = o.n ?? 6;
+    const in_ = group([0, 0, 0], g);
+    pz(F.rect(W, H, Math.min(W, H) * .32), o.marco ?? 0x2b2f4a, [0, 0, 0], in_, { tinta: .016, papel: .05 });
+    pz(F.rect(W * .88, H * .86, Math.min(W, H) * .27), o.color ?? 0x3b4152, [0, 0, .016], in_, { tinta: false, papel: .03 });
+    for (let i = 0; i < n; i++) { const x = (i - (n - 1) / 2) * W * .8 / n; det(F.rect(W * .045, H * .74, .01), o.barras ?? 0xdfe9f2, [x, 0, .03], in_); }
+    det(F.poly([[-W * .36, H * .3], [-W * .26, H * .3], [-W * .38, -H * .2], [-W * .44, -H * .1]]), 0xffffff, [0, 0, .036], in_);
+    g.golpe = (t, k) => { const v = Math.max(0, k); in_.position.x = Math.sin(t * 40) * .025 * v; in_.scale.setScalar(1 + .04 * v); };
+    return g; }
+  function luzVibra(pos, o = {}, parent = null) { const g = group(pos, parent), col = o.color ?? 0xffd23d; g.scale.setScalar(o.s ?? 1);
+    const eje = group([0, 0, 0], g), ar = osc(col, .72);
+    det(F.rect(.035, .34, .015), ar, [0, 0, 0], eje);
+    for (const sy of [-1, 1]) det(F.poly([[-.07, sy * .15], [.07, sy * .15], [0, sy * .24]]), ar, [0, 0, .002], eje);
+    const b = group([0, 0, .01], eje); pz(F.circ(.075), col, [0, 0, 0], b, { tinta: .01, papel: .03 }); det(F.circ(.025), 0xffffff, [-.02, .025, .012], b);
+    const hal = det(F.estrella(6, .13, .07), mez(col, 0xffffff, .5), [0, 0, -.006], b);
+    g.dir = d => { eje.rotation.z = d === 'h' ? Math.PI / 2 : 0; g.d = d; }; g.dir(o.dir ?? 'v');
+    g.update = (t, f = 0) => { b.position.y = .1 * Math.sin(t * 13 + f); hal.rotation.z = t * 2 + f; };
+    g.update(0); return g; }
+  return { lentesSol, rejita, luzVibra, pistaHielo, bascula, elefante, escaner, zonasCerebro, tarjeta, billetes, perroSusto, medidorFelicidad, bano, descalzo, toallaCabeza, flujoCalor, vagonMetro, pinoNavidad, estacionEspacial, asteroide, copoCrece, cerebroMitades, corteCapasPiel, calcetin, bolsaAguinaldo, ollaExpres, estomago, copoCristal, raspado, vela, espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }

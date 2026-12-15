@@ -2259,5 +2259,23 @@
   "titulo": "¿Por qué el HIELO resbala tanto? 🧊 #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube por Buffer 21:35 (sin cupo exacto a las 21:30; id 6b2087c548a3319c5508dd53); TikTok por Buffer 21:30 (id 6b2087c6f00666398b97b47e)"
+ },
+ {
+  "fecha": "2026-12-15",
+  "hora": "13:30",
+  "tema": "¿Por qué con lentes de sol polarizados la pantalla del celular se ve negra? (los lentes polarizados tienen un filtro que solo deja pasar la luz que vibra en una dirección —por lo general bloquean la horizontal—, así quitan el brillo/reflejo del sol en agua, nieve y pavimento; muchas pantallas (sobre todo LCD) también sacan luz polarizada en una sola dirección; si los dos filtros quedan cruzados casi no pasa luz y la pantalla se ve oscura, morada o negra; truco: girar el celular noventa grados alinea los filtros y la pantalla reaparece; algunos equipos nuevos ya compensan el efecto). Fuentes: All About Vision (Polarized sunglasses and LCD screens), Popular Science (Seeing your phone's screen while wearing sunglasses), Huawei soporte",
+  "formato": "'¿por qué SIEMPRE…?' cotidiano + explicación con analogía (rejita) + truco útil",
+  "categoria": "tecnología / física (luz)",
+  "tendencia": "Vacaciones de diciembre y viajes en carretera; sol de invierno bajo que deslumbra al manejar (frente frío 15 con cielos despejados tras su paso)",
+  "disparadores": [
+   "truco útil (gira el celular)",
+   "eres tú (el de lentes que no ve el celular)",
+   "sorpresa (la pantalla 'desaparece')"
+  ],
+  "duracion": "26.8 s (20.2 s de contenido)",
+  "mejora": "papel_pm.js: PM.lentesSol (lentes de sol con micas semitransparentes y rayitas de rejita), PM.rejita (filtro polarizador con barrotes) y PM.luzVibra (rayito de luz con flecha de vibración)",
+  "archivo": "shorts/2026-12-15-1330-lentes-polarizados.mp4",
+  "titulo": "¿Por qué tu CELULAR se ve negro con lentes? 🕶️ #shorts",
+  "prueba": "normal"
  }
 ]
