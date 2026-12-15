@@ -1,0 +1,89 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "lentes-polarizados",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Por qué con lentes de sol polarizados la pantalla del celular se ve negra? (los lentes polarizados tienen un filtro que solo deja pasar la luz que vibra en una dirección —por lo general bloquean la horizontal—, así quitan el brillo/reflejo del sol en agua, nieve y pavimento; muchas pantallas (sobre todo LCD) también sacan luz polarizada en una sola dirección; si los dos filtros quedan cruzados casi no pasa luz y la pantalla se ve oscura, morada o negra; truco: girar el celular noventa grados alinea los filtros y la pantalla reaparece; algunos equipos nuevos ya compensan el efecto). Fuentes: All About Vision (Polarized sunglasses and LCD screens), Popular Science (Seeing your phone's screen while wearing sunglasses), Huawei soporte",
+  "fuentes": [
+   "https://www.allaboutvision.com/sunglasses/polarized-lenses-and-lcd-screens/",
+   "https://www.popsci.com/see-phone-screen-with-sunglasses/",
+   "https://consumer.huawei.com/en/support/content/en-us00410310"
+  ],
+  "tendencia": "Vacaciones de diciembre y viajes en carretera; sol de invierno bajo que deslumbra al manejar (frente frío 15 con cielos despejados tras su paso)",
+  "formato": "'¿por qué SIEMPRE…?' cotidiano + explicación con analogía (rejita) + truco útil",
+  "categoria": "tecnología / física (luz)",
+  "disparadores": [
+   "truco útil (gira el celular)",
+   "eres tú (el de lentes que no ve el celular)",
+   "sorpresa (la pantalla 'desaparece')"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-15-1330-lentes-polarizados.json",
+  "visual": "Escenario: calle/carretera de cartulina a pleno sol con coche estacionado; protagonista con lentes oscuros grandes.\n1) gancho: el protagonista ve su celular de papel y la pantalla se pone NEGRA; gesto de '¿eh?'.\n2) rejita: zoom a un lente convertido en rejita de rayitas verticales; ondas de luz de papel (flechas onduladas) llegan: las verticales pasan, las acostadas rebotan con un 'boing'.\n3) brillo: reflejo deslumbrante en el pavimento (destello amarillo) que choca con la rejita y desaparece; el protagonista deja de entrecerrar los ojos.\n4) apagón: la pantalla saca rayitas acostadas que chocan con la rejita → se apaga; el protagonista gira el celular de lado con un giro animado y la pantalla se enciende con un pop.\n5) remate: protagonista con dos letreros de papel: 'POLARIZADOS' y 'DEL TIANGUIS', gesto de duda. Pieza nueva reutilizable: lentes de sol chibi + 'rejita' polarizadora (útil para futuros temas de luz).",
+  "titulo_yt": "¿Por qué tu CELULAR se ve negro con lentes? 🕶️ #shorts",
+  "descripcion_yt": "¿Tus lentes de sol son polarizados o del tianguis?\nPor qué la pantalla del celular se apaga con lentes polarizados y el truco para verla. 🕶️\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #celular #lentesdesol #shorts",
+  "titulo_tt": "¿Tu celular se ve negro con lentes? 🕶️",
+  "texto_tt": "Tus lentes tienen una 'rejita' para la luz 🕶️📱 Comenta: ¿tus lentes de sol son polarizados o del tianguis? #datoscuriosos #ciencia #celular #trucos #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "oscurece-temprano",
+  "estado": "listo",
+  "prueba": "normal",
+  "serie": "Navidad Cósmica",
+  "episodio": 17,
+  "tema": "Navidad Cósmica ep. 17: ¿Por qué en diciembre oscurece tan temprano? (el eje de la Tierra está inclinado unos veintitrés grados y medio; en diciembre el hemisferio norte apunta lejos del Sol: la luz llega más de lado y el Sol pasa menos horas sobre el horizonte; en CDMX el 21 de diciembre amanece a las 7:05 y se oculta a las 18:03 (casi once horas de luz y unas trece de noche); solsticio 21-dic-2026 a las 14:50 hora del centro; mito: no es por la distancia: a principios de enero (perihelio) la Tierra está en su punto más cercano al Sol). Fuentes: UnoTV (la noche más larga de 2026), OpenStax Astronomy §4.2 The Seasons, Popular Science (closer to the sun in January), EarthSky (Earth closest to sun in early January)",
+  "fuentes": [
+   "https://www.unotv.com/ciencia-y-tecnologia/la-noche-mas-larga-de-2026-esta-por-llegar-cuanto-durara-y-cuando-sera-el-solsticio-de-invierno-en-mexico/",
+   "https://openstax.org/books/astronomy/pages/4-2-the-seasons",
+   "https://www.popsci.com/perihelion-solstice-seasons/",
+   "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/"
+  ],
+  "tendencia": "Serie Navidad Cósmica (episodio 17, pedido de Iván); a seis días del solsticio (21-dic), noches más largas del año",
+  "formato": "pregunta cotidiana + explicación cósmica + mito ('¿ves? te dije': no es la distancia)",
+  "categoria": "Navidad / espacio",
+  "disparadores": [
+   "¿ves? te dije (no es por la distancia)",
+   "eres tú (sales del trabajo y ya es de noche)",
+   "sorpresa (en enero estamos más cerca del Sol)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-15-1800-oscurece-temprano.json",
+  "visual": "Escenario: calle navideña de cartulina al atardecer que se oscurece; rótulo dorado rotulo('Navidad Cósmica','episodio 17') en la primera escena.\n1) gancho: protagonista sale con su mochila, un reloj de papel marca las 6 y el cielo se pone azul oscuro de golpe; se prenden las luces navideñas.\n2) trompo: escena cósmica 3D: la Tierra como trompo chueco girando inclinada junto al Sol (flecha del eje inclinado).\n3) ladito: la Tierra en posición de diciembre con la mitad norte (México marcado con un pin) apuntando lejos del Sol; rayos de luz llegan de ladito y una franja de noche más ancha cubre México.\n4) mito: la Tierra avanza en su órbita ovalada y se acerca al Sol con un letrero 'ENERO: MÁS CERCA'; el protagonista con cara de sorpresa.\n5) remate: protagonista con dos letreros: 'FLOJERA' (con cobija) y 'NAVIDEÑO' (con gorro), gesto de duda. Pieza reutilizable: Tierra-trompo inclinada con eje (sirve para el solsticio del 21).",
+  "titulo_yt": "¿Por qué en diciembre OSCURECE tan temprano? 🌇 #shorts",
+  "descripcion_yt": "¿A ti oscurecer tan temprano te da flojera o te pone navideño?\nNavidad Cósmica, episodio 17: la inclinación de la Tierra y por qué diciembre tiene menos horas de luz. 🌍\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #navidad #navidadcosmica #espacio #shorts",
+  "titulo_tt": "¿Por qué en diciembre oscurece tan temprano? 🌇",
+  "texto_tt": "Y no, no es porque estemos lejos del Sol 🌍☀️ Comenta: ¿oscurecer tan temprano te da flojera o te pone navideño? #datoscuriosos #ciencia #navidad #navidadcosmica #espacio #aprendeentiktok",
+  "pedido": true
+ },
+ {
+  "hora": "21:30",
+  "slug": "globos-helio",
+  "estado": "listo",
+  "prueba": "largo-40s",
+  "tema": "¿Por qué el helio de los globos te pone voz de pato? (mito: no cambia el tono; las cuerdas vocales vibran casi a la misma frecuencia; cambia el timbre: la garganta y la boca resuenan como un tubo/flauta y en el helio el sonido viaja a unos 927 m/s contra 344 m/s en el aire (casi tres veces más rápido), así las resonancias (formantes) suben y la voz suena delgada y chillona; seguridad: inhalar helio desplaza el oxígeno y puede causar mareo o desmayo; el globo flota porque el helio es mucho menos denso que el aire; el helio, átomos sueltos y diminutos, se escapa por los poros del látex estirado (el globo de látex baja en uno o dos días) mientras que el metálico/mylar es casi hermético y dura una o dos semanas). Fuentes: Live Science (Why does helium affect your voice?), UNSW Physics (Speech and helium speech), Science Notes (Why do helium balloons deflate and sink?), Education.com (Do mylar balloons last longer than latex?), Healthline (Inhaling helium), Missouri Poison Center (Helium)",
+  "fuentes": [
+   "https://www.livescience.com/34163-helium-voice-squeaky.html",
+   "https://newt.phys.unsw.edu.au/jw/speechmodel.html",
+   "https://sciencenotes.org/why-do-helium-balloons-deflate-and-sink/",
+   "https://www.education.com/activity/article/do-mylar-balloons-last-longer-than-latex-balloons",
+   "https://www.healthline.com/health/inhaling-helium",
+   "https://missouripoisoncenter.org/is-this-a-poison/helium/"
+  ],
+  "tendencia": "Arranque de posadas (16-dic) y fiestas decembrinas con globos",
+  "formato": "mito + explicación con analogía (flauta) + sorpresa a la mitad (tres veces más rápido) + dato extra (por qué flota) + segundo giro (látex vs metálico)",
+  "categoria": "física / fiestas (sonido y gases)",
+  "disparadores": [
+   "¿ves? te dije (no cambia el tono)",
+   "eres tú (el de la voz de pato en la fiesta)",
+   "sorpresa (el helio se escapa por la goma)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-15-2130-globos-helio.json",
+  "visual": "Escenario: salón de fiesta/posada de cartulina con papel picado y racimo de globos; acción nueva cada 4–6 s.\n1) gancho: un amigo chibi habla junto a un globo y sale un bocadillo con letras chuecas y chillonas ('¡HOLA!') mientras todos se ríen.\n2) mito: zoom a la garganta (corte simple de papel) con dos cuerdas vocales vibrando igual; letrero 'MISMO TONO' con palomita.\n3) flauta: la garganta y la boca se convierten en una flauta de papel que sopla ondas.\n4) rápido (sorpresa a la mitad): carrera de dos ondas de sonido: la del aire camina, la del helio sale disparada ×3 con estela.\n5) chillona: la flauta se encoge a flautín y sale una nota aguda; aparece letrero rojo '¡OJO! NO LO RESPIRES' y el chibi se marea con estrellitas.\n6) flota: balanza de papel: globo de helio contra bolsa de aire; el globo sube y se va al techo.\n7) escapa: zoom a la goma del globo de látex con poritos; puntitos de helio se escapan y el globo se arruga y baja; al lado el globo metálico brillante sigue arriba sonriendo.\n8) remate: protagonista con dos letreros: 'LÁTEX' y 'METÁLICOS', gesto de duda. Pieza nueva reutilizable: globo de látex y globo metálico chibi (sirven para fiestas y cumpleaños).",
+  "titulo_yt": "¿Por qué el HELIO te pone voz de pato? 🎈 #shorts",
+  "descripcion_yt": "¿En tus fiestas los globos son de látex o metálicos?\nEl helio no cambia el tono de tu voz: cambia cómo resuena tu garganta. Y por qué el globo flota y se desinfla. Ojo: no respires helio, puede desmayarte. 🎈\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #helio #globos #fiestas #shorts",
+  "titulo_tt": "¿Por qué el helio te pone voz de pato? 🎈",
+  "texto_tt": "Mito: el helio NO te cambia el tono 🎈🦆 Comenta: ¿en tus fiestas los globos son de látex o metálicos? #datoscuriosos #ciencia #posadas #globos #aprendeentiktok",
+  "pedido": false
+ }
+]

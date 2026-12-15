@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-15-1330-lentes-polarizados",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué con lentes de sol tu celular se ve negro?"
+   ]
+  },
+  {
+   "tipo": "rejita",
+   "titulo": "",
+   "frases": [
+    "Los lentes polarizados son una rejita: solo dejan pasar luz que vibra en una dirección."
+   ]
+  },
+  {
+   "tipo": "brillo",
+   "titulo": "",
+   "frases": [
+    "Así borran el brillo del sol en el pavimento."
+   ]
+  },
+  {
+   "tipo": "apagon",
+   "titulo": "",
+   "frases": [
+    "Muchas pantallas sacan luz en la otra dirección y se apagan. Gira el celular ¡y regresa!"
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tus lentes de sol son polarizados o del tianguis?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

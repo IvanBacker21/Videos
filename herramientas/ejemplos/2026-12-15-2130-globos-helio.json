@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-15-2130-globos-helio",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué el helio de los globos te pone voz de pato?"
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "",
+   "frases": [
+    "Mito: no cambia tu tono; tus cuerdas vocales vibran casi igual."
+   ]
+  },
+  {
+   "tipo": "flauta",
+   "titulo": "",
+   "frases": [
+    "Tu garganta y tu boca son una flauta que le da forma a tu voz."
+   ]
+  },
+  {
+   "tipo": "rapido",
+   "titulo": "",
+   "frases": [
+    "Y en el helio, el sonido viaja casi tres veces más rápido que en el aire."
+   ]
+  },
+  {
+   "tipo": "chillona",
+   "titulo": "",
+   "frases": [
+    "Por eso esa flauta suena más aguda y tu voz sale chillona. Ojo: respirarlo puede desmayarte."
+   ]
+  },
+  {
+   "tipo": "flota",
+   "titulo": "",
+   "frases": [
+    "¿Y por qué flota? El helio pesa muchísimo menos que el aire."
+   ]
+  },
+  {
+   "tipo": "escapa",
+   "titulo": "",
+   "frases": [
+    "Pero es tan chiquito que se escapa por la goma: el de látex se cae pronto; el metálico aguanta mucho más."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿En tus fiestas los globos son de látex o metálicos?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

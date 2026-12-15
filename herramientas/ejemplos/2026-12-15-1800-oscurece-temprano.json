@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-15-1800-oscurece-temprano",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué en diciembre ya está oscuro a las seis de la tarde?"
+   ]
+  },
+  {
+   "tipo": "trompo",
+   "titulo": "",
+   "frases": [
+    "La Tierra está inclinada, como trompo chueco."
+   ]
+  },
+  {
+   "tipo": "ladito",
+   "titulo": "",
+   "frases": [
+    "En diciembre, nuestra mitad del mundo apunta lejos del Sol: hay menos horas de luz."
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "",
+   "frases": [
+    "Y no es por la distancia: ¡a principios de enero estamos más cerca del Sol!"
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿A ti oscurecer tan temprano te da flojera o te pone navideño?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
