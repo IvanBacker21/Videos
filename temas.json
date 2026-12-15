@@ -2240,5 +2240,23 @@
   "titulo": "¿Por qué las LUCES navideñas te alegran? 🎄 #shorts",
   "prueba": "normal",
   "publicacion": "Metricool: YouTube 18:00 (sin cupo en Buffer; post 468434412); Buffer: TikTok 18:00 (post 6b20598c93f8a271d9384b65)"
+ },
+ {
+  "fecha": "2026-12-14",
+  "hora": "21:30",
+  "tema": "¿Por qué el hielo resbala tanto si es sólido? (mito de la escuela: no es que tu peso lo derrita; para bajar así el punto de fusión tendrías que pesar miles de kilos (Bowden y Hughes); Weber, Bonn y otros, 2018 (Universidad de Ámsterdam / Max Planck): en la superficie hay moléculas de agua con solo dos enlaces que ruedan como balines; la fricción es mínima a unos siete grados bajo cero, la temperatura de las pistas de patinaje de velocidad; entre siete bajo cero y cero el hielo se ablanda y el objeto se hunde; a temperaturas mucho más bajas (-40 °C) las moléculas ya no se mueven y el hielo raspa como lija). Fuentes: Universidad de Ámsterdam IoP (The slipperiness of ice explained, 2018), Live Science (Why is ice slippery?), Quanta Magazine (Why is ice slippery?, dic 2025)",
+  "formato": "mito de la escuela + explicación + sorpresa a la mitad (más resbala a siete bajo cero) + segundo giro (con muchísimo frío raspa como lija)",
+  "categoria": "física / mito (hielo)",
+  "tendencia": "Pistas de hielo navideñas gratis en alcaldías de CDMX y Edomex; frente frío 14–15 con heladas en el norte",
+  "disparadores": [
+   "¿ves? te dije (mito de la escuela)",
+   "sorpresa (siete bajo cero; lija)",
+   "eres tú (el que va pegado al barandal)"
+  ],
+  "duracion": "43.4 s (36.7 s de contenido)",
+  "mejora": "papel_pm.js: PM.pistaHielo (escenario de pista de hielo navideña de noche, piso sin sombras fantasma), PM.bascula y PM.elefante",
+  "archivo": "shorts/2026-12-14-2130-hielo-resbala.mp4",
+  "titulo": "¿Por qué el HIELO resbala tanto? 🧊 #shorts",
+  "prueba": "largo-40s"
  }
 ]

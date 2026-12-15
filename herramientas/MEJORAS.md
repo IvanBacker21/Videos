@@ -170,6 +170,8 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 - 2026-12-14 13:30 (tarjeta-efectivo) · `PM.tarjeta(pos, o, padre)` TARJETA BANCARIA de cartulina (chip dorado, franja, números y logo de dos círculos) con `g.brilla(t, k)` (destello + chispitas para el "bip") y `PM.billetes(pos, o, padre)` FAJO DE BILLETES con `g.abanico(k)` y `g.suelta(t, k)` (salen volando uno a uno). Sirven para cualquier tema de dinero, compras, aguinaldo o propinas.
 - 2026-12-14 18:00 (luces-navidad) · `PM.escaner(pos, o, padre)` ESCÁNER DE RESONANCIA de cartulina visto de lado (aro con hueco oscuro, cuerpo del aparato en frente que tapa los pies, foquitos y rayitas de zumbido con `g.update(t, on)`, camilla con `g.topY` para `PM.acuesta`, y `g.pantalla` colgante para lo que ve el paciente) y `PM.zonasCerebro(cer, o)` ZONAS DORADAS que se encienden una tras otra sobre `PM.cerebro` (`g.enciende(k, t)`) o velo gris translúcido de cerebro "apagado" (`g.apaga(k)`); sirven para cualquier estudio de cerebro, hospital o resonancia.
 
+- 2026-12-14 21:30 (hielo-resbala) · `PM.pistaHielo(o)` ESCENARIO de pista de hielo navideña de noche (edificios con ventanas, pino, foquitos, barandal blanco con riel en `g.rielY` y piso de hielo con brillos y rayones; el piso NO recibe sombras de los personajes) + `PM.bascula(pos, o, padre)` (aguja `g.aguja(k)`, `g.loca(t, k)` para algo pesadísimo) + `PM.elefante(pos, o, padre)` elefantito chibi de perfil (`g.trompa`, `g.anda`).
+
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).
 0bd. (PAPEL PM) `PM.empana(obj, k)`: vidrio/lentes/espejo que se empañan con gotitas (usa `PM.vapor`) para shorts de frío y baño.
