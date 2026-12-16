@@ -2337,5 +2337,23 @@
   "titulo": "¿Por qué le echan una MONEDA a los tamales? 🫔 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool 471514065 13:30 (directo a Metricool: ayer Buffer falló por límite pese a 'cupo'); TikTok: Buffer 6b22c610382a1f27729a5e26 13:30"
+ },
+ {
+  "fecha": "2026-12-16",
+  "hora": "18:00",
+  "tema": "Navidad Cósmica ep. 18: ¿Por qué la piñata de las posadas tiene siete picos? (lo documentado: los frailes agustinos de Acolman, en el siglo dieciséis (1586), la usaron en las misas de aguinaldo para evangelizar; los siete picos representan los siete pecados capitales, romperla con el palo es vencerlos y los dulces y la fruta son la recompensa; la venda simboliza la fe ciega; ciencia: sin la vista perdemos la orientación: en el estudio de Souman (Max Planck, 2009) personas vendadas a las que se les pidió caminar derecho terminaron caminando en círculos, algunos de menos de veinte metros, por pequeños errores de los sentidos que se acumulan). Fuentes: UNAM Global (La piñata, otro recurso de la evangelización), México Desconocido (Piñata de 7 picos), Max Planck (Walking in circles, 2009), Scientific American (Do people really walk in circles?)",
+  "formato": "pregunta de tradición + origen verificado + dato científico (orientación sin vista)",
+  "categoria": "Navidad / cultura + cerebro",
+  "tendencia": "Serie Navidad Cósmica (episodio 18, pedido de Iván); hoy 16-dic arrancan las posadas",
+  "disparadores": [
+   "lo mexicano (posadas y Acolman)",
+   "eres tú (fallarle a la piñata vendado)",
+   "sorpresa (vendado caminas en círculos)"
+  ],
+  "duracion": "27.1 s (20.5 s de contenido)",
+  "mejora": "papel_pm.js: PM.pinata (piñata de estrella de siete picos que se mece, brilla por pico y revienta soltando dulces, naranjas y cañas)",
+  "archivo": "shorts/2026-12-16-1800-pinata-picos.mp4",
+  "titulo": "¿Por qué la PIÑATA tiene siete picos? 🎄 #shorts",
+  "prueba": "normal"
  }
 ]
