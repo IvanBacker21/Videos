@@ -59,7 +59,7 @@
  {
   "hora": "21:30",
   "slug": "globos-helio",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "largo-40s",
   "tema": "¿Por qué el helio de los globos te pone voz de pato? (mito: no cambia el tono; las cuerdas vocales vibran casi a la misma frecuencia; cambia el timbre: la garganta y la boca resuenan como un tubo/flauta y en el helio el sonido viaja a unos 927 m/s contra 344 m/s en el aire (casi tres veces más rápido), así las resonancias (formantes) suben y la voz suena delgada y chillona; seguridad: inhalar helio desplaza el oxígeno y puede causar mareo o desmayo; el globo flota porque el helio es mucho menos denso que el aire; el helio, átomos sueltos y diminutos, se escapa por los poros del látex estirado (el globo de látex baja en uno o dos días) mientras que el metálico/mylar es casi hermético y dura una o dos semanas). Fuentes: Live Science (Why does helium affect your voice?), UNSW Physics (Speech and helium speech), Science Notes (Why do helium balloons deflate and sink?), Education.com (Do mylar balloons last longer than latex?), Healthline (Inhaling helium), Missouri Poison Center (Helium)",
   "fuentes": [

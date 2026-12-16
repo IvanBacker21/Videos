@@ -2299,5 +2299,23 @@
   "episodio": 17,
   "prueba": "normal",
   "publicacion": "YouTube: Metricool 470180137 18:00 (Buffer falló hoy a las 13:40 por límite diario aunque decía que había cupo); TikTok: Buffer 6b21adb389adba12af68ebe3 18:00"
+ },
+ {
+  "fecha": "2026-12-15",
+  "hora": "21:30",
+  "tema": "¿Por qué el helio de los globos te pone voz de pato? (mito: no cambia el tono; las cuerdas vocales vibran casi a la misma frecuencia; cambia el timbre: la garganta y la boca resuenan como un tubo/flauta y en el helio el sonido viaja a unos 927 m/s contra 344 m/s en el aire (casi tres veces más rápido), así las resonancias (formantes) suben y la voz suena delgada y chillona; seguridad: inhalar helio desplaza el oxígeno y puede causar mareo o desmayo; el globo flota porque el helio es mucho menos denso que el aire; el helio, átomos sueltos y diminutos, se escapa por los poros del látex estirado (el globo de látex baja en uno o dos días) mientras que el metálico/mylar es casi hermético y dura una o dos semanas). Fuentes: Live Science (Why does helium affect your voice?), UNSW Physics (Speech and helium speech), Science Notes (Why do helium balloons deflate and sink?), Education.com (Do mylar balloons last longer than latex?), Healthline (Inhaling helium), Missouri Poison Center (Helium)",
+  "formato": "mito + explicación con analogía (flauta) + sorpresa a la mitad (tres veces más rápido) + dato extra (por qué flota) + segundo giro (látex vs metálico)",
+  "categoria": "física / fiestas (sonido y gases)",
+  "tendencia": "Arranque de posadas (16-dic) y fiestas decembrinas con globos",
+  "disparadores": [
+   "¿ves? te dije (no cambia el tono)",
+   "eres tú (el de la voz de pato en la fiesta)",
+   "sorpresa (el helio se escapa por la goma)"
+  ],
+  "duracion": "43.4 s (36.7 s de contenido)",
+  "mejora": "papel_pm.js: PM.globo (globo de látex y metálico con carita, mece, desinfla, cae y destello)",
+  "archivo": "shorts/2026-12-15-2130-globos-helio.mp4",
+  "titulo": "¿Por qué el HELIO te pone voz de pato? 🎈 #shorts",
+  "prueba": "largo-40s"
  }
 ]

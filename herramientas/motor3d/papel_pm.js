@@ -4252,5 +4252,50 @@ export function kitPM(P, THREE, group) {
     g.update = (t, vel = 1) => { for (const c of cs) { const ph = c.lon + t * vel, co = Math.cos(ph); c.visible = co > .05; c.position.x = Math.sin(ph) * c.A; c.scale.x = Math.max(.001, co); }
       const ph = g.pin.lon + t * vel, co = Math.cos(ph); g.pin.position.x = Math.sin(ph) * g.pin.A; g.pin.visible = o.pin !== false && co > .15; g.pin.scale.x = Math.max(.3, co); };
     g.inclina(o.incl ?? 23.5 * Math.PI / 180); g.noche(o.noche ?? 0); g.paralelo(0); g.update(0); return g; }
-  return { tierraEje, lentesSol, rejita, luzVibra, pistaHielo, bascula, elefante, escaner, zonasCerebro, tarjeta, billetes, perroSusto, medidorFelicidad, bano, descalzo, toallaCabeza, flujoCalor, vagonMetro, pinoNavidad, estacionEspacial, asteroide, copoCrece, cerebroMitades, corteCapasPiel, calcetin, bolsaAguinaldo, ollaExpres, estomago, copoCristal, raspado, vela, espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // PM.globo(pos, o, padre) (15-dic 21:30): GLOBO DE FIESTA de cartulina. El ORIGEN es la punta de abajo del hilo (donde se agarra
+  //   o se amarra); el nudito queda en y = o.hilo y el globo arriba. o: {tipo 'latex' (óvalo de color con brillo y nudito) | 'metalico'
+  //   (redondo plateado o de color con aro brillante, reflejos en diagonal y boquilla), color, r (.32), hilo (.9; 0 = sin hilo: el
+  //   origen es el nudito y el globo queda parado encima), cara (true: carita con ojos y boca)}.
+  //   g.mece(t, amp): se balancea sobre la punta del hilo. g.desinfla(k 0..1): se encoge, se achata, salen arrugas y el brillo se apaga.
+//   g.cae(k 0..1): el globo baja hacia la punta del hilo (el hilo se encoge): globo desinflado que se cae al piso. o.colHilo.
+  //   g.cara(e 'feliz'|'triste'|'abierta'), g.head.ojos (A.parpadea), g.brilla(t): destellito que recorre el metálico. g.arriba = altura
+  //   del tope del globo (para ponerle algo encima).
+  function globo(pos, o = {}, parent = null) { const g = group(pos, parent), R = o.r ?? .32, L = o.hilo ?? .9, met = o.tipo === 'metalico';
+    const col = o.color ?? (met ? 0xcfd6e2 : 0xff4f6d), RY = met ? R : R * 1.2, cy = L + (met ? R + .05 : RY + .04);
+    const top = g.top = group([0, 0, 0], g);
+    g.hilo = L > 0 ? det(tubo([[0, L], [.035, L * .75], [-.03, L * .5], [.03, L * .25], [0, 0]], .014, .014), o.colHilo ?? 0x9a8a6a, [0, 0, -.02], top) : null;
+    const b = g.cuerpo = group([0, cy, 0], top); const piel = group([0, 0, 0], b);
+    if (met) { pz(F.circ(R), col, [0, 0, 0], piel, { tinta: .018, papel: .06 });
+      det(F.arco(R * .9, R * .1, 0, Math.PI * 2), mez(col, 0xffffff, .55), [0, 0, .014], piel);
+      for (const [x, w, a] of [[-.32, .14, .7], [-.05, .07, .7], [.25, .05, .7]]) det(F.rect(w * R * 2.2, R * 1.3, .02), mez(col, 0xffffff, .7), [x * R * 2, .05 * R, .016], piel, a);
+      det(F.circ(R * .16), 0xffffff, [-R * .45, R * .45, .02], piel);
+      pz(F.rect(R * .28, R * .2, .02), osc(col, .8), [0, -R - .04, -.01], b, { tinta: .01, papel: .03 }); }
+    else { pz(F.elipse(R, RY), col, [0, 0, 0], piel, { tinta: .018, papel: .06 });
+      det(F.elipse(R * .78, RY * .8), mez(col, 0xffffff, .12), [-R * .08, RY * .08, .012], piel);
+      det(F.elipse(R * .17, RY * .3), 0xffffff, [-R * .5, RY * .38, .018], piel, .45); det(F.circ(R * .07), 0xffffff, [-R * .3, RY * .7, .018], piel);
+      pz(F.poly([[-R * .16, -RY - .07], [R * .16, -RY - .07], [0, -RY + .02]]), osc(col, .85), [0, 0, -.01], b, { tinta: .01, papel: .03 }); }
+    g.brillos = piel.children.slice(1);
+    // arrugas (se ven al desinflarse)
+    g.arr = group([0, 0, .03], b); for (const [x, y, a] of [[-.4, .2, .9], [.35, .35, -.7], [.1, -.35, .3], [-.2, -.5, -.4], [.45, -.1, 1.2]])
+      det(tubo([[-.12 * R * 2, 0], [-.04 * R * 2, .05 * R * 2], [.04 * R * 2, -.04 * R * 2], [.12 * R * 2, .02 * R * 2]], .012, .012), osc(col, .6), [x * R, y * RY, 0], g.arr, a);
+    g.arr.visible = false;
+    // carita
+    const h = g.head = group([0, met ? 0 : -RY * .05, .03], b); h.ojos = [-1, 1].map(sx => { const e = group([sx * R * .32, R * .12, 0], h);
+      det(F.elipse(R * .1, R * .15), INK, [0, 0, 0], e); det(F.circ(R * .04), 0xffffff, [R * .03, R * .05, .004], e); return e; });
+    h.bocas = { feliz: det(F.arco(R * .2, R * .07, Math.PI * 1.15, Math.PI * 1.85), 0x7a1f30, [0, -R * .08, 0], h),
+      triste: det(F.arco(R * .18, R * .07, Math.PI * .2, Math.PI * .8), 0x7a1f30, [0, -R * .38, 0], h),
+      abierta: det(F.elipse(R * .13, R * .16), 0x7a1f30, [0, -R * .2, 0], h) };
+    g.cara = (e = 'feliz') => { for (const k in h.bocas) h.bocas[k].visible = k === e; }; g.cara('feliz'); h.visible = !!o.cara;
+    g.chapas = [-1, 1].map(sx => det(F.elipse(R * .1, R * .06), mez(col, 0xff6f86, .6), [sx * R * .52, -R * .1, 0], h));
+    g.arriba = cy + RY;
+    g.mece = (t, amp = .06, f = 0) => { top.rotation.z = Math.sin(t * 2.2 + f) * amp; };
+    let kD = 0, kC = 0; const sitio = () => { b.position.y = L * (1 - .85 * kC) + (cy - L) * (1 - .45 * kD); if (g.hilo) g.hilo.scale.y = Math.max(.05, 1 - .85 * kC); };
+    g.cae = k => { kC = Math.min(1, Math.max(0, k)); sitio(); };
+    g.desinfla = k => { k = kD = Math.min(1, Math.max(0, k)); piel.scale.set(1 - .3 * k, 1 - .45 * k, 1); sitio();
+      g.arr.visible = k > .15; g.arr.scale.set(1 - .3 * k, 1 - .45 * k, 1); g.brillos.forEach(x => x.visible = k < .6); h.scale.setScalar(1 - .25 * k); };
+    g.destello = met ? pz(F.estrella(4, R * .3, R * .08), 0xffffff, [0, 0, .05], b, { tinta: false, papel: false }) : null;
+    g.brilla = t => { if (!g.destello) return; const q = (t * .5) % 1; g.destello.visible = q < .5; g.destello.position.set(-R * .7 + q * R * 2.4, R * .6 - q * R * 1.6, .05);
+      g.destello.scale.setScalar(Math.max(.001, Math.sin(q * 2 * Math.PI))); g.destello.rotation.z = t * 3; };
+    if (g.destello) g.brilla(0); g.s = o.s ?? 1; g.scale.setScalar(g.s); return g; }
+  return { globo, tierraEje, lentesSol, rejita, luzVibra, pistaHielo, bascula, elefante, escaner, zonasCerebro, tarjeta, billetes, perroSusto, medidorFelicidad, bano, descalzo, toallaCabeza, flujoCalor, vagonMetro, pinoNavidad, estacionEspacial, asteroide, copoCrece, cerebroMitades, corteCapasPiel, calcetin, bolsaAguinaldo, ollaExpres, estomago, copoCristal, raspado, vela, espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }
