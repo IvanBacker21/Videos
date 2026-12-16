@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-16-1330-moneda-tamalera",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué tu abuelita le echa una moneda a los tamales?"
+   ]
+  },
+  {
+   "tipo": "suena",
+   "titulo": "",
+   "frases": [
+    "Al hervir el agua, la moneda brinca y suena: tin, tin, tin."
+   ]
+  },
+  {
+   "tipo": "silencio",
+   "titulo": "",
+   "frases": [
+    "Si se calla, ya casi no hay agua: échale más."
+   ]
+  },
+  {
+   "tipo": "vapor",
+   "titulo": "",
+   "frases": [
+    "Y no la destapes a cada rato: se escapa el vapor que los cuece."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿En tu casa le ponen moneda a la tamalera o no?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

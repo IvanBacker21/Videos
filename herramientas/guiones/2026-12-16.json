@@ -1,0 +1,88 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "moneda-tamalera",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Por qué le echan una moneda a la olla de los tamales? (truco: al hervir el agua, las burbujas hacen brincar la moneda y suena; si deja de sonar es que el agua se está acabando y hay que agregar más para que no se quemen; tapar bien y no destapar a cada rato porque se escapa el vapor que los cuece; creencias como 'si te enojas no se cuecen' no tienen evidencia). Fuentes: Directo al Paladar (chef Dany Orsan, truco de la moneda), El Imparcial (por qué se pone una moneda en la olla de tamales, 2026), Food Republic (no destapar, se pierde el vapor), Chilango (8 mitos de los tamales)",
+  "fuentes": [
+   "https://www.directoalpaladar.com/cultura-gastronomica/chef-dany-orsan-demuestra-como-funciona-truco-moneda-olla-tamales-para-saber-cuando-necesita-agua-queden-perfectos",
+   "https://www.elimparcial.com/estilos/2026/01/23/por-que-se-pone-una-moneda-en-la-olla-al-preparar-tamales-te-explicacion-la-razon-de-esta-practica/",
+   "https://www.foodrepublic.com/1661657/water-amount-making-tamales/",
+   "https://www.chilango.com/agenda/otros/8-mitos-relacionados-con-la-preparacion-de-los-tamales/"
+  ],
+  "tendencia": "Arranque de posadas (16-dic): temporada de tamales para posadas y Navidad",
+  "formato": "'¿por qué tu abuelita…?' + explicación física sencilla + truco útil",
+  "categoria": "comida / casa (truco de cocina)",
+  "disparadores": [
+   "lo mexicano (la tamalera de la abuelita)",
+   "truco útil (la moneda avisa que falta agua)",
+   "eres tú (todos han visto la olla de tamales)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-16-1330-moneda-tamalera.json",
+  "visual": "Escenario: cocina mexicana de cartulina con tamalera grande humeando; abuelita chibi y protagonista.\n1) gancho: la abuelita deja caer una moneda brillante en la olla (clin) y el protagonista pone cara de '¿y eso?'.\n2) suena: corte de la olla en sección: burbujas suben y la moneda brinca con onomatopeyas 'TIN TIN TIN' que aparecen con pop.\n3) silencio: el nivel del agua baja, las burbujas se acaban, la moneda se queda quieta y aparece letrero '¡SILENCIO!'; la abuelita vierte agua con una jarra.\n4) vapor: alguien levanta la tapa y se escapa una nube de vapor con carita triste; la abuelita le da un manotazo a la mano y tapa la olla.\n5) remate: protagonista con dos letreros: 'CON MONEDA' y 'SIN MONEDA', gesto de duda. Pieza nueva reutilizable: tamalera en corte (sirve para vapor, hervir y cocina navideña).",
+  "titulo_yt": "¿Por qué le echan una MONEDA a los tamales? 🫔 #shorts",
+  "descripcion_yt": "¿En tu casa le ponen moneda a la tamalera o no?\nEl truco de la abuelita: la moneda avisa cuando se está acabando el agua. Y por qué no hay que destapar la olla. 🫔\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #tamales #cocinamexicana #navidad #shorts",
+  "titulo_tt": "¿Por qué le echan una moneda a los tamales? 🫔",
+  "texto_tt": "El truco de la abuelita tiene ciencia 🫔🪙 Comenta: ¿en tu casa le ponen moneda a la tamalera o no? #datoscuriosos #ciencia #tamales #posadas #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "pinata-picos",
+  "estado": "listo",
+  "prueba": "normal",
+  "serie": "Navidad Cósmica",
+  "episodio": 18,
+  "tema": "Navidad Cósmica ep. 18: ¿Por qué la piñata de las posadas tiene siete picos? (lo documentado: los frailes agustinos de Acolman, en el siglo dieciséis (1586), la usaron en las misas de aguinaldo para evangelizar; los siete picos representan los siete pecados capitales, romperla con el palo es vencerlos y los dulces y la fruta son la recompensa; la venda simboliza la fe ciega; ciencia: sin la vista perdemos la orientación: en el estudio de Souman (Max Planck, 2009) personas vendadas a las que se les pidió caminar derecho terminaron caminando en círculos, algunos de menos de veinte metros, por pequeños errores de los sentidos que se acumulan). Fuentes: UNAM Global (La piñata, otro recurso de la evangelización), México Desconocido (Piñata de 7 picos), Max Planck (Walking in circles, 2009), Scientific American (Do people really walk in circles?)",
+  "fuentes": [
+   "https://unamglobal.unam.mx/global_revista/la-pinata-otro-recurso-de-la-evangelizacion/",
+   "https://www.mexicodesconocido.com.mx/pinata-de-7-picos-historia-significado-e-instrucciones-para-hacerla.html",
+   "https://www.mpg.de/596269/pressrelease200908171",
+   "https://www.scientificamerican.com/blog/news-blog/do-people-really-walk-in-circles-2009-08-20/"
+  ],
+  "tendencia": "Serie Navidad Cósmica (episodio 18, pedido de Iván); hoy 16-dic arrancan las posadas",
+  "formato": "pregunta de tradición + origen verificado + dato científico (orientación sin vista)",
+  "categoria": "Navidad / cultura + cerebro",
+  "disparadores": [
+   "lo mexicano (posadas y Acolman)",
+   "eres tú (fallarle a la piñata vendado)",
+   "sorpresa (vendado caminas en círculos)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-16-1800-pinata-picos.json",
+  "visual": "Escenario: patio de posada de cartulina con papel picado, faroles y una piñata de siete picos colgando; rótulo dorado rotulo('Navidad Cósmica','episodio 18') en la primera escena.\n1) gancho: la piñata de picos se mece y cada pico brilla uno por uno (siete destellos).\n2) acolman: transición a un convento de papel (Acolman) con un fraile chibi señalando la piñata; en cada pico aparece una etiqueta-icono sencilla (sin texto largo).\n3) premio: el palo golpea, la piñata revienta en confeti y caen dulces, naranjas y cañas; letrero 'PREMIO'.\n4) vendado: protagonista con venda da vueltas; vista desde arriba: sus huellas dibujan un círculo mientras la piñata está en otro lado; signos de interrogación sobre la cabeza.\n5) remate: protagonista con dos letreros: 'DE PICOS' (piñata de estrella) y 'DE PERSONAJE' (piñata redonda genérica, sin personajes reales), gesto de duda. Pieza nueva reutilizable: piñata de siete picos que se rompe (sirve para posadas y cumpleaños).",
+  "titulo_yt": "¿Por qué la PIÑATA tiene siete picos? 🎄 #shorts",
+  "descripcion_yt": "¿En tu posada la piñata es de picos o de personaje?\n🎄 Serie Navidad Cósmica · episodio 18: el origen de la piñata en Acolman y por qué fallas tanto con los ojos vendados. 🪅\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #navidad #navidadcosmica #posadas #shorts",
+  "titulo_tt": "¿Por qué la piñata tiene siete picos? 🪅",
+  "texto_tt": "Y por qué vendado le pegas al aire 🪅🎄 Comenta: ¿en tu posada la piñata es de picos o de personaje? #datoscuriosos #ciencia #navidad #navidadcosmica #posadas #aprendeentiktok",
+  "pedido": true
+ },
+ {
+  "hora": "21:30",
+  "slug": "ponerse-rojo",
+  "estado": "listo",
+  "prueba": "largo-40s",
+  "tema": "¿Por qué te pones rojo cuando te da pena? (sonrojo: la pena activa el sistema nervioso simpático y libera adrenalina, que dilata las venitas de la cara y llega más sangre; es involuntario; pasa en personas de todos los colores de piel aunque se nota más en piel clara; Darwin lo llamó 'la más peculiar y humana de todas las expresiones'; Nikolić y otros, Universidad de Ámsterdam, 2024: 40 participantes se vieron cantando karaoke y sus cachetes se calentaron más al verse a sí mismos que al ver a otros; Dijk, de Jong y Peters, Emotion 2009 (130 estudiantes de Groningen): las caras sonrojadas fueron calificadas como más agradables y confiables). Fuentes: Mental Floss (Why do people blush?), Scientific American (Why we blush), BPS Research Digest (What's behind a blush?), Universidad de Ámsterdam (Using karaoke to examine blushing, 2024)",
+  "fuentes": [
+   "https://www.mentalfloss.com/article/51299/why-do-people-blush",
+   "https://www.scientificamerican.com/blog/bering-in-mind/why-we-blush-the-social-purpose-of-showing-embarrassment/",
+   "https://www.bps.org.uk/research-digest/whats-behind-blush",
+   "https://www.uva.nl/en/news/2024/using-karaoke-to-examine-blushing"
+  ],
+  "tendencia": "Posadas, convivios e intercambios de regalos de diciembre (todos te miran al abrir tu regalo)",
+  "formato": "pregunta cotidiana + explicación del cuerpo + sorpresa a la mitad (estudio de karaoke) + dato extra (Darwin) + giro final (ponerte rojo te hace caer mejor)",
+  "categoria": "cuerpo / psicología (emociones)",
+  "disparadores": [
+   "eres tú (te pones rojo en el intercambio)",
+   "sorpresa (sonrojarte te hace parecer más confiable)",
+   "¿ves? te dije (no lo puedes controlar)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-16-2130-ponerse-rojo.json",
+  "visual": "Escenario: convivio/intercambio navideño de cartulina con árbol y regalos; acción nueva cada 4–6 s.\n1) gancho: el protagonista abre su regalo frente a todos y su cara se va poniendo roja como jitomate (un jitomate chibi aparece al lado con pop).\n2) adrenalina: ojos de papel lo miran desde todos lados; dentro del cuerpo (corte simple) una gotita 'ADRENALINA' sale disparada hacia arriba.\n3) venas: zoom a la mejilla: venitas de papel se ensanchan, fluyen puntitos rojos y los cachetes se encienden con brillo.\n4) automático: el protagonista intenta bajar un interruptor 'APAGAR' en su cara y no funciona; el rojo sigue.\n5) karaoke (sorpresa a la mitad): micrófono y pantalla de karaoke; termómetro junto a los cachetes que sube más cuando se ve a sí mismo en la pantalla que cuando ve a otro.\n6) darwin: retrato de papel de un naturalista barbado genérico con medalla 'LA MÁS HUMANA'.\n7) favor: dos caritas, una sonrojada; a la sonrojada le llueven corazones y una palomita de 'CONFIABLE'.\n8) remate: protagonista con dos letreros: 'CON NADA' (cara roja) y 'CASI NUNCA' (cara tranquila), gesto de duda. Pieza nueva reutilizable: cara con sonrojo animable (intensidad 0–1) para emociones.",
+  "titulo_yt": "¿Por qué te pones ROJO cuando te da pena? 😳 #shorts",
+  "descripcion_yt": "¿Tú te pones rojo con nada o casi nunca te pasa?\nLa adrenalina, las venitas de la cara y por qué ponerte rojo hasta te hace caer mejor. 😳\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #cuerpohumano #posadas #shorts",
+  "titulo_tt": "¿Por qué te pones rojo cuando te da pena? 😳",
+  "texto_tt": "Y ponerte rojo hasta te hace caer mejor 😳❤️ Comenta: ¿tú te pones rojo con nada o casi nunca te pasa? #datoscuriosos #ciencia #cuerpohumano #posadas #aprendeentiktok",
+  "pedido": false
+ }
+]

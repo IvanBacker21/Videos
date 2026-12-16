@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-16-2130-ponerse-rojo",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué te pones rojo como jitomate cuando te da pena?"
+   ]
+  },
+  {
+   "tipo": "adrenalina",
+   "titulo": "",
+   "frases": [
+    "En el intercambio, cuando todos te miran, tu cuerpo suelta adrenalina, la misma del susto."
+   ]
+  },
+  {
+   "tipo": "venas",
+   "titulo": "",
+   "frases": [
+    "Las venitas de la cara se abren, llega más sangre… ¡y se encienden los cachetes!"
+   ]
+  },
+  {
+   "tipo": "automatico",
+   "titulo": "",
+   "frases": [
+    "Es automático: ni queriendo lo apagas."
+   ]
+  },
+  {
+   "tipo": "karaoke",
+   "titulo": "",
+   "frases": [
+    "En Ámsterdam pusieron a gente a verse cantando karaoke: sus cachetes se calentaron más al verse a sí mismos que a otros."
+   ]
+  },
+  {
+   "tipo": "darwin",
+   "titulo": "",
+   "frases": [
+    "Darwin lo llamó la expresión más humana de todas."
+   ]
+  },
+  {
+   "tipo": "favor",
+   "titulo": "",
+   "frases": [
+    "Y lo mejor: en un estudio, las caras sonrojadas cayeron mejor y parecieron más confiables."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú te pones rojo con nada o casi nunca te pasa?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

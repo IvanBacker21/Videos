@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-16-1800-pinata-picos",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué la piñata de las posadas tiene siete picos?"
+   ]
+  },
+  {
+   "tipo": "acolman",
+   "titulo": "",
+   "frases": [
+    "Los frailes de Acolman la usaban para enseñar: cada pico, un pecado."
+   ]
+  },
+  {
+   "tipo": "premio",
+   "titulo": "",
+   "frases": [
+    "Romperla era vencerlos; los dulces, el premio."
+   ]
+  },
+  {
+   "tipo": "vendado",
+   "titulo": "",
+   "frases": [
+    "¿Y por qué fallas tanto vendado? Sin ver, tu cerebro pierde el rumbo: hay gente que vendada camina en círculos."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿En tu posada la piñata es de picos o de personaje?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
