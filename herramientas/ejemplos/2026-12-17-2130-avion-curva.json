@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-17-2130-avion-curva",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué el avión no vuela en línea recta? En la pantallita, la ruta sale curveada."
+   ]
+  },
+  {
+   "tipo": "mapa",
+   "titulo": "",
+   "frases": [
+    "Culpa del mapa: la Tierra es una pelota, y al aplanarla todo se estira."
+   ]
+  },
+  {
+   "tipo": "hilo",
+   "titulo": "",
+   "frases": [
+    "Pon un hilo tenso en un globo terráqueo entre dos ciudades lejanas: se curva al norte. Es la ruta más corta."
+   ]
+  },
+  {
+   "tipo": "groenlandia",
+   "titulo": "",
+   "frases": [
+    "Por eso, de Los Ángeles a Estambul, ¡puedes ver Groenlandia por la ventanilla!"
+   ]
+  },
+  {
+   "tipo": "viento",
+   "titulo": "",
+   "frases": [
+    "Y otro secreto: allá arriba soplan corrientes en chorro, vientos rapidísimos hacia el este."
+   ]
+  },
+  {
+   "tipo": "regreso",
+   "titulo": "",
+   "frases": [
+    "Los vuelos al este se suben a ese viento y los de regreso lo esquivan: la vuelta puede tardar una hora más."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú en el avión te la pasas viendo el mapita o dormido?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

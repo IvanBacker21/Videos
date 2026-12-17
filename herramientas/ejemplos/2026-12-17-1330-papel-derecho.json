@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-17-1330-papel-derecho",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué el papel a veces se rompe derechito y a veces chueco?"
+   ]
+  },
+  {
+   "tipo": "fabrica",
+   "titulo": "",
+   "frases": [
+    "En la fábrica, casi todas sus fibras quedan acomodadas hacia el mismo lado."
+   ]
+  },
+  {
+   "tipo": "veta",
+   "titulo": "",
+   "frases": [
+    "A favor de las fibras se rompe recto; en contra, todo mordido."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Truco: rasga una esquinita de prueba antes de romper la hoja."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú cortas el papel de regalo con tijeras o lo rompes?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

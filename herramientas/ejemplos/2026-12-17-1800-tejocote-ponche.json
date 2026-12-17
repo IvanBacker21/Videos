@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-17-1800-tejocote-ponche",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "Esa bolita de tu ponche es mexicanísima: el tejocote."
+   ]
+  },
+  {
+   "tipo": "origen",
+   "titulo": "",
+   "frases": [
+    "Crece en México desde tiempos prehispánicos; en náhuatl, su nombre significa fruta de piedra."
+   ]
+  },
+  {
+   "tipo": "pectina",
+   "titulo": "",
+   "frases": [
+    "Está lleno de pectina, una fibra que al hervir espesa el líquido."
+   ]
+  },
+  {
+   "tipo": "dulces",
+   "titulo": "",
+   "frases": [
+    "Por eso tu ponche queda espesito, y con él se hacen ates."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú te comes el tejocote del ponche o lo dejas en el vaso?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
