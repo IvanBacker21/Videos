@@ -2393,6 +2393,24 @@
   "archivo": "shorts/2026-12-17-1330-papel-derecho.mp4",
   "titulo": "¿Por qué el PAPEL se rompe chueco? 🎁 #shorts",
   "prueba": "normal",
-  "publicacion": "YouTube: Buffer 6b24172d6bf7ea72c23a9966 13:30; TikTok: Buffer 6b24172f6941deaf20fd5d55 13:30"
+  "publicacion": "YouTube: Buffer falló (límite diario) → Metricool 473488744 15:30; TikTok: Buffer 6b24172f6941deaf20fd5d55 13:30"
+ },
+ {
+  "fecha": "2026-12-17",
+  "hora": "18:00",
+  "tema": "Navidad Cósmica ep. 19: El tejocote del ponche es mexicano (Crataegus mexicana, nativo de las montañas de México y parte de Guatemala, silvestre desde tiempos prehispánicos; nombre del náhuatl texócotl, 'fruta de piedra' (dura como piedra); alto contenido de pectina natural, que espesa jarabes, mermeladas y el ponche; se usa en ates, dulces enchilados y tejocotes en almíbar; Puebla produce alrededor del 90 % del tejocote nacional). Fuentes: México Desconocido (Calpan, Puebla: el pueblo donde nacen los tejocotes), Wikipedia (Crataegus mexicana), El Universal (Tejocote relegado al fondo del vaso)",
+  "formato": "orgullo mexicano + dato de comida (pectina)",
+  "categoria": "Navidad / comida",
+  "tendencia": "Serie Navidad Cósmica (episodio 19, pedido de Iván); temporada de posadas y ponche",
+  "disparadores": [
+   "lo mexicano (fruta nativa, nombre náhuatl)",
+   "eres tú (dejar el tejocote en el vaso)",
+   "sorpresa (fruta de piedra)"
+  ],
+  "duracion": "27.0 s (20.3 s de contenido)",
+  "mejora": "papel_pm.js: PM.tejocote (frutita naranja que se parte en mitades con pulpa y tres huesitos, brillo y carita opcional)",
+  "archivo": "shorts/2026-12-17-1800-tejocote-ponche.mp4",
+  "titulo": "¿De dónde es el TEJOCOTE del ponche? 🎄 #shorts",
+  "prueba": "normal"
  }
 ]
