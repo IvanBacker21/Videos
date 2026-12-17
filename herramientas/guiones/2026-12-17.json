@@ -2,7 +2,7 @@
  {
   "hora": "13:30",
   "slug": "papel-derecho",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "normal",
   "tema": "¿Por qué el papel a veces se rompe derechito y a veces chueco? (veta o 'grano' del papel: en la máquina de papel la pulpa corre sobre una banda y la mayoría de las fibras se alinean con el flujo (dirección de máquina); rasgar a favor de la veta da un corte recto y limpio, en contra sale irregular/mordido; doblar a favor de la veta da un doblez más liso; truco: rasgar una esquinita de prueba para hallar la veta). Fuentes: CreativePro (Paper Tips: Going Against the Grain), British Letterpress (Machine or Grain Direction in Paper)",
   "fuentes": [
