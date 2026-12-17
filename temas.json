@@ -2356,5 +2356,23 @@
   "titulo": "¿Por qué la PIÑATA tiene siete picos? 🎄 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool 471855110 18:00 (directo a Metricool por el límite de Buffer); TikTok: Buffer 6b22fe6c749bf374db6167bf 18:00"
+ },
+ {
+  "fecha": "2026-12-16",
+  "hora": "21:30",
+  "tema": "¿Por qué te pones rojo cuando te da pena? (sonrojo: la pena activa el sistema nervioso simpático y libera adrenalina, que dilata las venitas de la cara y llega más sangre; es involuntario; pasa en personas de todos los colores de piel aunque se nota más en piel clara; Darwin lo llamó 'la más peculiar y humana de todas las expresiones'; Nikolić y otros, Universidad de Ámsterdam, 2024: 40 participantes se vieron cantando karaoke y sus cachetes se calentaron más al verse a sí mismos que al ver a otros; Dijk, de Jong y Peters, Emotion 2009 (130 estudiantes de Groningen): las caras sonrojadas fueron calificadas como más agradables y confiables). Fuentes: Mental Floss (Why do people blush?), Scientific American (Why we blush), BPS Research Digest (What's behind a blush?), Universidad de Ámsterdam (Using karaoke to examine blushing, 2024)",
+  "formato": "pregunta cotidiana + explicación del cuerpo + sorpresa a la mitad (estudio de karaoke) + dato extra (Darwin) + giro final (ponerte rojo te hace caer mejor)",
+  "categoria": "cuerpo / psicología (emociones)",
+  "tendencia": "Posadas, convivios e intercambios de regalos de diciembre (todos te miran al abrir tu regalo)",
+  "disparadores": [
+   "eres tú (te pones rojo en el intercambio)",
+   "sorpresa (sonrojarte te hace parecer más confiable)",
+   "¿ves? te dije (no lo puedes controlar)"
+  ],
+  "duracion": "45.6 s (38.9 s de contenido)",
+  "mejora": "papel_pm.js: PM.sonrojo (sonrojo animable para cualquier chibi: velo rojo, cachetes con rayitas, orejas rojas y vaporcito)",
+  "archivo": "shorts/2026-12-16-2130-ponerse-rojo.mp4",
+  "titulo": "¿Por qué te pones ROJO cuando te da pena? 😳 #shorts",
+  "prueba": "largo-40s"
  }
 ]

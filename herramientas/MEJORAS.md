@@ -177,6 +177,7 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 
 - 2026-12-16 13:30 (moneda-tamalera) · `PM.tamalera(pos, o, padre)` TAMALERA EN CORTE de cartulina (paredes plateadas, agua con `g.nivel(k)`, MONEDA que brinca con `g.moneda(t, k)` → true al tocar el fondo para el "tin", burbujas `g.hierve`, rejilla, tamales parados con ojitos y `tamales[i].triste(k)`, vapor adentro `g.vaporIn`, nubes que escapan `g.escapa`, tapa `g.tapa(k)` / `g.tapaG` y hornilla). Sirve para vaporera, hervir y cocina navideña.
 - 2026-12-16 18:00 (pinata-picos) · `PM.pinata(pos, o, padre)` PIÑATA DE ESTRELLA de cartulina colgada de un mecate (olla en dos mitades + n picos con flecos): `g.mece(t, k)`, `g.brilla(i, k)` destello en la punta de cada pico, `g.punta(i, extra)` para poner etiquetas, `g.rompe(t, t0)` REVIENTA: picos y mitades salen volando y caen dulces, naranjas y cañas que se quedan en el piso (`o.piso`). Sirve para posadas, cumpleaños y "romper para ganar".
+- 2026-12-16 21:30 (ponerse-rojo) · `PM.sonrojo(p, o)` sonrojo animable para cualquier chibi (velo rojo semitransparente, cachetes grandes con rayitas de pena, orejas rojas y vaporcito con k > .75); `g.set(k, t)`. Sirve para pena, calor, esfuerzo, enojo o enamorado.
 
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).
