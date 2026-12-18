@@ -2432,5 +2432,23 @@
   "titulo": "¿Por qué el AVIÓN no vuela en línea recta? ✈️ #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube: Metricool 473731569 21:30 (Buffer YT dio 'daily limit' hoy a las 13:30; se usó Metricool para no arriesgar); TikTok: Buffer 6b247a42fe56bf747cd72662 21:30"
+ },
+ {
+  "fecha": "2026-12-18",
+  "hora": "13:30",
+  "tema": "¿Por qué la cortina del baño se te pega cuando te bañas? (efecto cortina de baño: no es solo el aire caliente que sube, porque también pasa con agua fría; David Schmidt (UMass Amherst) simuló la regadera por computadora en 2001 y vio que el chorro de gotitas arma un remolino de aire horizontal, 'como un remolino de polvo acostado', con baja presión en el centro que jala la cortina; le dieron el Ig Nobel de Física 2001; las fuerzas son débiles y afectan sobre todo a cortinas delgadas y ligeras). Fuentes: Scientific American (Why does the shower curtain move toward the water?), Popular Science (Why do shower curtains billow inward?), Wikipedia (Shower-curtain effect)",
+  "formato": "¿por qué SIEMPRE…? cotidiano + mito + explicación",
+  "categoria": "casa / física (aire)",
+  "tendencia": "Frentes fríos de diciembre: regaderazos largos y calientitos",
+  "disparadores": [
+   "eres tú (la cortina que te persigue)",
+   "¿ves? te dije (no es el agua caliente)",
+   "sorpresa (un remolino acostado en tu regadera)"
+  ],
+  "duracion": "25.9 s",
+  "mejora": "PM.cortinaTela (cortina/tela colgante en corte que se panza y ondea) + PM.remolino (vórtice de flechitas con centro de baja presión)",
+  "archivo": "shorts/2026-12-18-1330-cortina-regadera.mp4",
+  "titulo": "¿Por qué la CORTINA del baño se te pega? 🚿 #shorts",
+  "prueba": "normal"
  }
 ]
