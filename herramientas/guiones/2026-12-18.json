@@ -2,7 +2,7 @@
  {
   "hora": "13:30",
   "slug": "cortina-regadera",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "normal",
   "tema": "¿Por qué la cortina del baño se te pega cuando te bañas? (efecto cortina de baño: no es solo el aire caliente que sube, porque también pasa con agua fría; David Schmidt (UMass Amherst) simuló la regadera por computadora en 2001 y vio que el chorro de gotitas arma un remolino de aire horizontal, 'como un remolino de polvo acostado', con baja presión en el centro que jala la cortina; le dieron el Ig Nobel de Física 2001; las fuerzas son débiles y afectan sobre todo a cortinas delgadas y ligeras). Fuentes: Scientific American (Why does the shower curtain move toward the water?), Popular Science (Why do shower curtains billow inward?), Wikipedia (Shower-curtain effect)",
   "fuentes": [
