@@ -57,7 +57,7 @@
  {
   "hora": "21:30",
   "slug": "avion-curva",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "largo-40s",
   "tema": "¿Por qué el avión no vuela en línea recta? (la ruta curvada en la pantallita/mapa: la Tierra es esférica y la línea más corta es un arco de círculo máximo; al aplanar el globo en un mapa (Mercator) todo se deforma, sobre todo cerca de los polos, y la ruta más corta se ve curva hacia el norte; ejemplo: un vuelo de Los Ángeles a Estambul pasa cerca de Groenlandia y se puede ver por la ventanilla; corrientes en chorro: vientos de unos 160 a 320 km/h a 9–12 km de altura que soplan de oeste a este, más fuertes en invierno; los vuelos hacia el este los aprovechan y los de regreso los esquivan: Nueva York–Londres tarda unas 6.5–7 h y Londres–Nueva York unas 7.5–8 h, una hora o más). Fuentes: Sciencing (Why planes don't fly in a straight line on a map), Flightradar24 (Flight paths and great circles), AeroCorner (Transatlantic jet stream routes)",
   "fuentes": [
