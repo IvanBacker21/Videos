@@ -1,0 +1,87 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "cortina-regadera",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Por qué la cortina del baño se te pega cuando te bañas? (efecto cortina de baño: no es solo el aire caliente que sube, porque también pasa con agua fría; David Schmidt (UMass Amherst) simuló la regadera por computadora en 2001 y vio que el chorro de gotitas arma un remolino de aire horizontal, 'como un remolino de polvo acostado', con baja presión en el centro que jala la cortina; le dieron el Ig Nobel de Física 2001; las fuerzas son débiles y afectan sobre todo a cortinas delgadas y ligeras). Fuentes: Scientific American (Why does the shower curtain move toward the water?), Popular Science (Why do shower curtains billow inward?), Wikipedia (Shower-curtain effect)",
+  "fuentes": [
+   "https://www.scientificamerican.com/article/why-does-the-shower-curta/",
+   "https://www.popsci.com/why-do-shower-curtains-billow-inward-0/",
+   "https://en.wikipedia.org/wiki/Shower-curtain_effect"
+  ],
+  "tendencia": "Frentes fríos de diciembre: regaderazos largos y calientitos",
+  "formato": "¿por qué SIEMPRE…? cotidiano + mito + explicación",
+  "categoria": "casa / física (aire)",
+  "disparadores": [
+   "eres tú (la cortina que te persigue)",
+   "¿ves? te dije (no es el agua caliente)",
+   "sorpresa (un remolino acostado en tu regadera)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-18-1330-cortina-regadera.json",
+  "visual": "Escenario: baño de cartulina con azulejos, regadera con chorro de gotitas y cortina de tela ondulante; protagonista chibi con gorro de baño y espuma en la cabeza.\n1) gancho: la cortina se infla hacia dentro y se le pega al protagonista; cara de fastidio.\n2) mito: perilla de la regadera gira de rojo a azul (caliente→fría) y la cortina se sigue pegando; tache sobre un letrero 'agua caliente'.\n3) remolino: corte transversal de la regadera: las gotitas arrastran aire y aparece un remolino de flechas dando vueltas acostado (de lado), con una computadora de papel y '2001'.\n4) succión: el centro del remolino se pinta azul con 'baja presión' y la cortina es jalada hacia dentro con flechas.\n5) remate: protagonista con dos letreros 'CORTINA' y 'CANCEL', gesto de duda. Pieza nueva reutilizable: cortina de tela animable (ondula/se infla) + remolino de flechas de aire.",
+  "titulo_yt": "¿Por qué la CORTINA del baño se te pega? 🚿 #shorts",
+  "descripcion_yt": "¿Tú te bañas con cortina o con cancel de vidrio?\n🚿 No es por el agua caliente: la regadera arma un remolino de aire que jala la cortina hacia ti.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #fisica #baño #curiosidades #shorts",
+  "titulo_tt": "Por qué la cortina del baño te persigue 🚿",
+  "texto_tt": "No es el agua caliente: es un remolino escondido en tu regadera 🌀 Comenta: ¿tú te bañas con cortina o con cancel de vidrio? #datoscuriosos #ciencia #fisica #curiosidades #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "villancicos-nostalgia",
+  "estado": "listo",
+  "prueba": "normal",
+  "serie": "Navidad Cósmica",
+  "episodio": 20,
+  "tema": "Navidad Cósmica ep. 20: ¿Por qué los villancicos nos ponen nostálgicos? (la música activa la corteza prefrontal medial, detrás de la frente, que une la música con los recuerdos de tu propia vida: Janata, Cerebral Cortex 2009, 13 estudiantes, en promedio cerca del cuarenta y dos por ciento de las canciones despertó un recuerdo personal y más emoción; USC (Habibi y Hennessy): la música nostálgica activa redes de memoria, recompensa y del 'yo' (red neuronal por defecto) y diez segundos bastan para traer un recuerdo vivo; los villancicos se oyen cada diciembre en familia, así se pegan a la posada, la cena y la gente querida). Fuentes: Janata 2009 (PMC2758676), USC Today (Does music unlock memory?)",
+  "fuentes": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2758676",
+   "https://today.usc.edu/does-music-unlock-memory/",
+   "https://www.psypost.org/2024/05/in-fascinating-study-neuroscientists-reveal-the-unique-impact-of-nostalgic-music-on-the-brain-75695"
+  ],
+  "tendencia": "Serie Navidad Cósmica (episodio 20, pedido de Iván); semana de posadas",
+  "formato": "emotivo + cerebro + recuerdo familiar",
+  "categoria": "Navidad / cerebro (música y memoria)",
+  "disparadores": [
+   "eres tú (el villancico que te regresa a la infancia)",
+   "lo mexicano (posadas y cena en familia)",
+   "sorpresa (una zona del cerebro une música y recuerdos)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-18-1800-villancicos-nostalgia.json",
+  "visual": "Escenario: sala de cartulina de noche con árbol, luces cálidas y nieve ligera PM.copos(); rótulo dorado rotulo('Navidad Cósmica','episodio 20') en la primera escena. Tono emotivo y suave.\n1) gancho: protagonista adulto oye notas musicales que salen de una radio vieja de papel; al tocarlo, se 'encoge' en una versión niño con pijama (transición de destello).\n2) cerebro: cabeza de perfil de cartulina; las notas entran y se ilumina una zona detrás de la frente; de ella salen fotos-polaroid de recuerdos flotando.\n3) infancia: las polaroids se agrandan: posada con piñata, mesa de cena familiar con abuela y velas (sin marcas), todos sonriendo.\n4) remate: protagonista con dos letreros 'VILLANCICO' y 'OLOR A PONCHE' (con jarrito humeante), gesto de duda. Solo notas musicales, NO cantar ni mostrar letra de villancicos. Pieza nueva reutilizable: marco polaroid de recuerdo flotante + transición adulto→niño.",
+  "titulo_yt": "¿Por qué los VILLANCICOS dan nostalgia? 🎄 #shorts",
+  "descripcion_yt": "¿Qué te regresa más a la infancia: un villancico o el olor a ponche?\n🎄 Serie Navidad Cósmica · episodio 20: la música prende una zona del cerebro que guarda los recuerdos de tu vida.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #navidad #navidadcosmica #villancicos #posadas #shorts",
+  "titulo_tt": "Por qué un villancico te regresa a tu infancia 🎄",
+  "texto_tt": "Tu cerebro guarda la música pegada a tus recuerdos 🎶🎄 Comenta: ¿qué te regresa más a la infancia: un villancico o el olor a ponche? #datoscuriosos #ciencia #navidad #navidadcosmica #villancicos #aprendeentiktok",
+  "pedido": true
+ },
+ {
+  "hora": "21:30",
+  "slug": "chispitas-no-queman",
+  "estado": "listo",
+  "prueba": "largo-40s",
+  "tema": "¿Por qué las chispitas (luces de bengala) no te queman si arden a más de mil grados? (la punta arde entre mil y mil seiscientos grados; las chispas son pedacitos de hierro/acero o aluminio en polvo que se prenden y salen volando; cada chispa tiene muy poca masa, así que lleva muy poca energía térmica y se enfría al instante: temperatura no es lo mismo que calor; las chispas ramificadas ('estrellitas') salen porque las partículas de hierro y acero se fragmentan mientras se oxidan; el alambre sigue muy caliente aunque ya se apagó; truco: echarlas en una cubeta con agua o arena; en EU las bengalas causan una parte importante de las lesiones por pirotecnia en niños pequeños). Fuentes: Wired (The awesome physics in a simple sparkler, Rhett Allain), Scholastic Science World (The science of sparklers), Science Notes (How sparklers work), Wikipedia (Sparkler), Maine State Fire Marshal (Sparkler safety)",
+  "fuentes": [
+   "https://wirednews.pages.dev/2014/07/the-awesome-physics-in-a-simple-sparkler",
+   "https://scienceworld.scholastic.com/issues/2019-20/051120/the-science-of-sparklers.html",
+   "https://sciencenotes.org/how-sparklers-work/",
+   "https://en.wikipedia.org/wiki/Sparkler",
+   "https://www.maine.gov/dps/fmo/sites/maine.gov.dps.fmo/files/inline-files/sparkler_safety.pdf"
+  ],
+  "tendencia": "Posadas (16–24 dic): chispitas en todas las fiestas",
+  "formato": "pregunta sorprendente + explicación + sorpresa a la mitad + truco de seguridad (largo)",
+  "categoria": "fiestas / física (calor y temperatura)",
+  "disparadores": [
+   "eres tú (todos agarramos chispitas en las posadas)",
+   "sorpresa (más de mil grados y no queman)",
+   "truco útil (el alambre sí quema: cubeta con agua)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-18-2130-chispitas-no-queman.json",
+  "visual": "Escenario: patio de posada de noche con papel picado, faroles y piñata al fondo; protagonista chibi con una chispita encendida. Una acción nueva cada 4–6 s.\n1) gancho (0–5 s): la chispita escupe chispas doradas; un termómetro de papel se dispara a '+1000°'; las chispas caen sobre la mano y rebotan, cara de sorpresa.\n2) hierro (5–10 s): zoom a una chispa: es un granito gris (hierro) que se prende y sale volando con estela.\n3) diminuta (10–15 s): la chispa junto a una regla diminuta; se apaga en el aire y se vuelve gris al instante (copito de humo).\n4) gotita (15–20 s, sorpresa): pantalla dividida: una gotita hirviendo cae en la mano (pff, nada) vs una olla entera humeante con señal de peligro; letreros 'temperatura' = 'calor' con un tache en el '='.\n5) estrellitas (20–26 s): cámara lenta: una chispa se rompe en ramitas en forma de estrella.\n6) alambre (26–31 s): la chispita se apaga pero el alambre sigue rojo-naranja; mano que se acerca y se detiene con signo de alto.\n7) cubeta (31–36 s): el protagonista mete el alambre en una cubeta con agua: ¡fsss! y vapor.\n8) remate: protagonista con dos letreros 'SIN MIEDO' y 'BRAZO ESTIRADO', gesto de duda. Pieza nueva reutilizable: chispita de bengala con emisor de chispas doradas (con opción de ramificación) + cubeta con agua.",
+  "titulo_yt": "¿Por qué las CHISPITAS no te queman? ✨ #shorts",
+  "descripcion_yt": "¿Tú agarras la chispita sin miedo o con el brazo bien estirado?\n✨ Arden a más de mil grados, pero cada chispa es tan diminuta que casi no lleva calor. Ojo: el alambre sí quema.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #posadas #navidad #fisica #shorts",
+  "titulo_tt": "Las chispitas arden a más de mil grados ✨",
+  "texto_tt": "¿Entonces por qué no te queman? Y ojo con el alambre 🔥 Comenta: ¿tú agarras la chispita sin miedo o con el brazo bien estirado? #datoscuriosos #ciencia #posadas #navidad #fisica #aprendeentiktok",
+  "pedido": false
+ }
+]

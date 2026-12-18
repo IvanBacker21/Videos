@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-18-1330-cortina-regadera",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué la cortina del baño siempre se te pega al bañarte?"
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "",
+   "frases": [
+    "No es el agua caliente: pasa también con fría."
+   ]
+  },
+  {
+   "tipo": "remolino",
+   "titulo": "",
+   "frases": [
+    "En dos mil uno, un ingeniero lo simuló: el chorro arma un remolino de aire acostado."
+   ]
+  },
+  {
+   "tipo": "succion",
+   "titulo": "",
+   "frases": [
+    "En el centro del remolino la presión baja y jala la cortina hacia ti."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú te bañas con cortina o con cancel de vidrio?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

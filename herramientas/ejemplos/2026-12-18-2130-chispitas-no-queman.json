@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-18-2130-chispitas-no-queman",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "Las chispitas de las posadas arden a más de mil grados. ¿Por qué no te queman?"
+   ]
+  },
+  {
+   "tipo": "hierro",
+   "titulo": "",
+   "frases": [
+    "Cada chispa es un pedacito de hierro en polvo que se prende y sale volando."
+   ]
+  },
+  {
+   "tipo": "diminuta",
+   "titulo": "",
+   "frases": [
+    "Está calientísima, pero es tan diminuta que casi no lleva calor y se enfría al instante."
+   ]
+  },
+  {
+   "tipo": "gotita",
+   "titulo": "",
+   "frases": [
+    "Como una gotita hirviendo contra una olla entera: misma temperatura, mucho menos calor."
+   ]
+  },
+  {
+   "tipo": "estrellitas",
+   "titulo": "",
+   "frases": [
+    "¿Y las estrellitas? Son pedacitos de hierro que se rompen mientras se queman."
+   ]
+  },
+  {
+   "tipo": "alambre",
+   "titulo": "",
+   "frases": [
+    "Pero el alambre sí quema: sigue calientísimo aunque ya no chispee."
+   ]
+  },
+  {
+   "tipo": "cubeta",
+   "titulo": "",
+   "frases": [
+    "Al terminar, échalo en una cubeta con agua, nunca al piso."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú agarras la chispita sin miedo o con el brazo bien estirado?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

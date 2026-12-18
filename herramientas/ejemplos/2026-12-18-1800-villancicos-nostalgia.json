@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-18-1800-villancicos-nostalgia",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué un villancico te regresa de golpe a tu infancia?"
+   ]
+  },
+  {
+   "tipo": "cerebro",
+   "titulo": "",
+   "frases": [
+    "La música prende una zona detrás de la frente que guarda los recuerdos de tu propia vida."
+   ]
+  },
+  {
+   "tipo": "infancia",
+   "titulo": "",
+   "frases": [
+    "Y los villancicos los oíste cada diciembre, en familia: llegan pegados a la posada y la cena."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Qué te regresa más a la infancia: un villancico o el olor a ponche?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
