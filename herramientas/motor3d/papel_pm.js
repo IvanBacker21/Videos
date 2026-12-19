@@ -4615,5 +4615,73 @@ export function kitPM(P, THREE, group) {
       g.va.forEach(c => { const q = (t * .9 + c.f) % 1; c.visible = k > .02; c.position.set(c.dx + Math.sin(t * 2 + c.f * 9) * .05, H + .1 + q * .9, c.position.z); c.scale.setScalar(Math.max(.001, k * (.5 + q * .9) * (q > .8 ? (1 - q) / .2 : 1))); }); };
     g.ola = (t, k) => { g.ag.position.y = H - .03 + Math.sin(t * 14) * .015 * k; g.ag.rotation.z = Math.sin(t * 11) * .06 * k; };
     g.fsss(0, 0); return g; }
-  return { chispita, cubetaAgua, polaroid, cortinaTela, remolino, mapaRuta, tejocote, hojaRasga, sonrojo, pinata, tamalera, globo, tierraEje, lentesSol, rejita, luzVibra, pistaHielo, bascula, elefante, escaner, zonasCerebro, tarjeta, billetes, perroSusto, medidorFelicidad, bano, descalzo, toallaCabeza, flujoCalor, vagonMetro, pinoNavidad, estacionEspacial, asteroide, copoCrece, cerebroMitades, corteCapasPiel, calcetin, bolsaAguinaldo, ollaExpres, estomago, copoCristal, raspado, vela, espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // PM.serieFila(pos, o, padre) (19-dic 13:30, foquito-serie): SERIE DE FOQUITOS GRANDES en fila para explicar circuitos en serie: cable verde
+  //   que cuelga entre foco y foco, n focos (pera de vidrio de color sobre socket verde) que apuntan hacia arriba, cada uno con estado propio.
+  //   o: {n 6, largo 2.4, curva .1, colores, s, clavija:true (clavija a la izquierda)}. g.on(i, k 0..1) prende/apaga el foco i (vidrio
+  //   brillante + halo) · g.todos(k) · g.flojo(i, k): el foco se sale de su socket (sube y se ladea) · g.corriente(t, hasta 0..1, k):
+  //   chispitas amarillas que corren por el cable desde la izquierda y desaparecen pasando "hasta" · g.u[i] = posición 0..1 del foco i en
+  //   el cable · g.focos[i].x · g.update(t): titileo suave de los prendidos.
+  function serieFila(pos, o = {}, parent = null) {
+    const g = group(pos, parent); g.scale.setScalar(o.s ?? 1); const n = o.n ?? 6, L = o.largo ?? 2.4, cv = o.curva ?? .1, VE = 0x2f7d32, paso = L / n;
+    const COL = o.colores ?? [0xff4b5c, 0xffd23d, 0x3dd6ff, 0x5ce06b, 0xff7ad9, 0xff9b3d], x0 = -L / 2 - .18, x1 = L / 2 + .12;
+    const yc = x => -cv * Math.sin(Math.PI * ((x + L / 2) / paso - .5)) ** 2;
+    const pts = []; for (let i = 0; i <= 140; i++) { const x = x0 + (x1 - x0) * i / 140; pts.push([x, yc(x)]); }
+    det(tubo(pts, .05, .05, true), INK, [0, 0, 0], g); det(tubo(pts, .032, .032, true), VE, [0, 0, .002], g); det(tubo(pts, .12, .12, true), PAPEL, [0, 0, -.3], g);
+    g.en = u => { const x = x0 + (x1 - x0) * u; return [x, yc(x)]; };
+    if (o.clavija !== false) { const cl2 = group([x0 - .06, yc(x0), .02], g); pz(F.rect(.16, .11, .025), 0x3b3f55, [0, 0, 0], cl2, { tinta: .01, papel: .035 });
+      for (const y of [-.028, .028]) pz(F.rect(.09, .02, .005), 0xc9cdd6, [-.11, y, -.004], cl2, { tinta: .006, papel: false }); g.clavija = cl2; }
+    g.focos = []; g.u = [];
+    for (let i = 0; i < n; i++) { const x = -L / 2 + (i + .5) * paso, c = COL[i % COL.length], f = group([x, 0, .03], g); f.x = x; g.u.push((x - x0) / (x1 - x0));
+      pz(F.rect(.13, .15, .03), osc(VE, .85), [0, .07, 0], f, { tinta: .01, papel: .035 }); det(F.rect(.13, .02, 0), osc(VE, .6), [0, .1, .016], f);
+      const b = f.b = group([0, .14, -.005], f); b.scale.x = .78;
+      pz(F.gota(.42), mez(c, 0x3a3a4a, .7), [0, .2, 0], b, { tinta: .012, papel: .04 });
+      f.luz = group([0, .2, .016], b); det(F.gota(.42), c, [0, 0, 0], f.luz); det(F.elipse(.03, .07), 0xffffff, [-.045, .06, .004], f.luz);
+      f.halo = det(F.circ(.27), mez(c, 0xffffff, .55), [0, .02, -.2], f.luz); f.k = 0; f.i = i; g.focos.push(f); }
+    g.on = (i, k) => { const f = g.focos[i]; f.k = k; f.luz.visible = k > .02; f.luz.scale.setScalar(Math.max(.001, .85 + .15 * k)); };
+    g.todos = k => g.focos.forEach((f, i) => g.on(i, k));
+    g.flojo = (i, k) => { const b = g.focos[i].b; b.position.y = .14 + k * .14; b.rotation.z = k * .32; };
+    g.ch = Array.from({ length: 10 }, (_, j) => { const s = group([0, 0, .07], g); det(F.estrella(6, .07, .032), 0xffd23a, [0, 0, 0], s); det(F.circ(.028), 0xffffff, [0, 0, .003], s); s.f = j / 10; return s; });
+    g.corriente = (t, hasta = 1, k = 1) => g.ch.forEach(s => { const u = (t * .32 + s.f) % 1, [x, y] = g.en(u); s.visible = k > .02 && u < hasta;
+      s.position.set(x, y, .07); s.rotation.z = t * 4 + s.f * 6; s.scale.setScalar(Math.max(.001, k * (.8 + .25 * Math.sin(t * 12 + s.f * 9)))); });
+    g.update = t => g.focos.forEach(f => { if (f.k > .02) f.halo.scale.setScalar(.9 + .12 * Math.sin(t * 5 + f.i * 1.7)); });
+    g.todos(0); g.corriente(0, 0, 0); return g; }
+  // PM.focoCorte(pos, o, padre) (19-dic 13:30): ACERCAMIENTO de UN foquito navideño "transparente" (base en pos, alto ≈ 2·s): vidrio azulito,
+  //   socket verde con cable a los lados, dos patitas de alambre, FILAMENTO en espiral arriba y SHUNT (alambrito enrollado con recubrimiento
+  //   gris) abajo, entre las patitas. g.prende(t, k) brillo del filamento · g.funde(k 0..1) el filamento se rompe a la mitad y sus mitades
+  //   caen · g.chispazo(k) destello blanco del corto · g.puente(t, k) se quema el recubrimiento y el alambrito brilla amarillo ·
+  //   g.corriente(t, ruta 0 filamento | 1 shunt, k): chispitas que suben por la patita izquierda, cruzan y bajan por la derecha.
+  //   g.cable(x) → y del cable en x (local) para colgar más focos a los lados.
+  function focoCorte(pos, o = {}, parent = null) {
+    const g = group(pos, parent); g.scale.setScalar(o.s ?? 1); const VE = 0x2f7d32, AL = 0x8a8f9c, AM = 0xffd23a, px = .21, yF = 1.5, yS = 1.0, yB = .5;
+    const cab = [[-3, .12], [-1.2, .14], [-.4, .16], [0, .18]], cab2 = cab.map(([x, y]) => [-x, y]).reverse();
+    for (const c of [cab, cab2]) { det(tubo(c, .07, .07, true), INK, [0, 0, -.02], g); det(tubo(c, .05, .05, true), VE, [0, 0, -.018], g); }
+    g.cable = x => .12 + .06 * (1 - Math.min(1, Math.abs(x) / 3));
+    pz(F.gota(1.55), 0xc4e8fb, [0, yB + .74, -.04], g, { tinta: .02, papel: .07 }); det(F.gota(1.3), 0xe2f5ff, [0, yB + .76, -.03], g); det(F.elipse(.05, .24), 0xffffff, [-.3, yB + 1.05, -.02], g, -.25);
+    pz(F.rect(.62, .52, .06), VE, [0, .26, 0], g, { tinta: .014, papel: .05 }); for (const y of [.18, .34]) det(F.rect(.6, .035, 0), osc(VE, .7), [0, y, .016], g);
+    for (const sx of [-1, 1]) { linea([[sx * px, yB], [sx * px, yF]], .036, INK, g, .0); linea([[sx * px, yB], [sx * px, yF]], .022, AL, g, .002); }
+    // filamento: dos mitades con pivote en cada patita
+    const coil = (sx) => { const p = []; for (let i = 0; i <= 40; i++) { const u = i / 40; p.push([-sx * u * px, .06 * Math.sin(u * Math.PI * 7) + .07 * Math.sin(u * Math.PI / 2)]); } return p; };
+    g.fil = [-1, 1].map(sx => { const h = group([sx * px, yF, .02], g); const p = coil(sx);
+      linea(p, .04, INK, h, 0); h.os = linea(p, .024, 0x6a5040, h, .002); h.br = linea(p, .036, 0xffe94d, h, .004); h.sx = sx; return h; });
+    g.halo = det(F.circ(.4), 0xfff3a0, [0, yF + .05, -.015], g);
+    g.flash = group([0, yF + .06, .06], g); det(F.estrella(10, .32, .12), 0xffffff, [0, 0, 0], g.flash); det(F.estrella(8, .2, .08), AM, [0, 0, .003], g.flash);
+    // shunt: alambrito enrollado + recubrimiento gris
+    const sp = []; for (let i = 0; i <= 50; i++) { const u = i / 50; sp.push([-px + 2 * px * u, yS + .045 * Math.sin(u * Math.PI * 11)]); }
+    linea(sp, .026, INK, g, .01); g.shOs = linea(sp, .016, 0xb87333, g, .012); g.shBr = linea(sp, .026, AM, g, .014);
+    g.recub = pz(F.rect(.44, .14, .06), 0x8c8c9c, [0, yS, .03], g, { tinta: .01, papel: false });
+    g.shHalo = det(F.circ(.2), 0xfff3a0, [0, yS, -.015], g);
+    g.prende = (t, k) => { const on = k > .02; g.fil.forEach(h => { h.br.visible = on; }); g.halo.visible = on; g.halo.scale.setScalar(Math.max(.001, k * (.9 + .1 * Math.sin(t * 9)))); };
+    g.funde = k => g.fil.forEach(h => { h.rotation.z = h.sx * k * .9; });
+    g.chispazo = k => { g.flash.visible = k > .02; g.flash.scale.setScalar(Math.max(.001, k)); g.flash.rotation.z = k * .5; };
+    g.puente = (t, k) => { g.recub.visible = k < .98; g.recub.scale.set(Math.max(.001, 1 - k * .4), Math.max(.001, 1 - k), 1); g.shBr.visible = k > .5; g.shHalo.visible = k > .5;
+      g.shHalo.scale.setScalar(Math.max(.001, (k - .5) * 2 * (.9 + .1 * Math.sin(t * 9)))); };
+    const rutas = [[[-px, yB - .1], [-px, yF], [px, yF], [px, yB - .1]], [[-px, yB - .1], [-px, yS], [px, yS], [px, yB - .1]]].map(r => { const d = [0];
+      for (let i = 1; i < r.length; i++) d.push(d[i - 1] + Math.hypot(r[i][0] - r[i - 1][0], r[i][1] - r[i - 1][1])); return { r, d }; });
+    const enR = (R, u) => { const D = u * R.d[R.d.length - 1]; let i = 1; while (i < R.d.length - 1 && R.d[i] < D) i++; const q = (D - R.d[i - 1]) / (R.d[i] - R.d[i - 1]);
+      return [R.r[i - 1][0] + (R.r[i][0] - R.r[i - 1][0]) * q, R.r[i - 1][1] + (R.r[i][1] - R.r[i - 1][1]) * q]; };
+    g.ch = Array.from({ length: 7 }, (_, j) => { const s = group([0, 0, .08], g); det(F.estrella(6, .075, .034), AM, [0, 0, 0], s); det(F.circ(.03), 0xffffff, [0, 0, .003], s); s.f = j / 7; return s; });
+    g.corriente = (t, ruta = 0, k = 1, hasta = 1) => g.ch.forEach(s => { const u = (t * .45 + s.f) % 1, [x, y] = enR(rutas[ruta], u); s.visible = k > .02 && u < hasta;
+      s.position.set(x, y, .08); s.rotation.z = t * 4 + s.f * 5; s.scale.setScalar(Math.max(.001, k)); });
+    g.prende(0, 0); g.funde(0); g.chispazo(0); g.puente(0, 0); g.corriente(0, 0, 0); return g; }
+  return { serieFila, focoCorte, chispita, cubetaAgua, polaroid, cortinaTela, remolino, mapaRuta, tejocote, hojaRasga, sonrojo, pinata, tamalera, globo, tierraEje, lentesSol, rejita, luzVibra, pistaHielo, bascula, elefante, escaner, zonasCerebro, tarjeta, billetes, perroSusto, medidorFelicidad, bano, descalzo, toallaCabeza, flujoCalor, vagonMetro, pinoNavidad, estacionEspacial, asteroide, copoCrece, cerebroMitades, corteCapasPiel, calcetin, bolsaAguinaldo, ollaExpres, estomago, copoCristal, raspado, vela, espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }

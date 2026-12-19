@@ -2491,5 +2491,23 @@
   "titulo": "¿Por qué las CHISPITAS no te queman? ✨ #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube: Metricool 475322413 21:30 (directo a Metricool como en los anteriores); TikTok: Buffer 6b25cdaf0f5247b3d59f7912 21:30"
+ },
+ {
+  "fecha": "2026-12-19",
+  "hora": "13:30",
+  "tema": "¿Por qué se apaga toda la serie de luces por un solo foquito? (las mini luces van en serie, unas cincuenta por tramo: la corriente pasa por un foco para llegar al siguiente; cada foco incandescente moderno trae un 'shunt', un alambrito con recubrimiento debajo del filamento: si el filamento se funde, el calor quema el recubrimiento y el alambrito hace puente y el resto sigue prendido; los focos viejos sin shunt sí apagaban todo; el culpable más común es un foco flojo o que se salió del socket: ahí se abre el circuito y se apaga el tramo completo; en LED, al fallar el diodo normalmente queda en corto y hace el mismo papel). Fuentes: HowStuffWorks (How Christmas Lights Work), Departamento de Energía de EU (How do holiday lights work?)",
+  "formato": "¿por qué siempre…? + mito (no es el foco fundido, es el flojo) + truco",
+  "categoria": "casa / tecnología (electricidad)",
+  "tendencia": "Temporada navideña: todos están poniendo el árbol y las series a una semana de Navidad",
+  "disparadores": [
+   "eres tú (la serie que no prende cada diciembre)",
+   "truco útil (revisa el foco flojo)",
+   "sorpresa (cada foco trae un puente escondido)"
+  ],
+  "duracion": "27.5 s",
+  "mejora": "PM.serieFila (serie de focos grandes con estado por foco, foco flojo y corriente) + PM.focoCorte (foco por dentro con filamento que se funde y shunt que hace puente)",
+  "archivo": "shorts/2026-12-19-1330-foquito-serie.mp4",
+  "titulo": "¿Por qué se apaga TODA la serie por un foquito? 🎄 #shorts",
+  "prueba": "normal"
  }
 ]

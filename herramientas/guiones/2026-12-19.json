@@ -2,7 +2,7 @@
  {
   "hora": "13:30",
   "slug": "foquito-serie",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "normal",
   "tema": "¿Por qué se apaga toda la serie de luces por un solo foquito? (las mini luces van en serie, unas cincuenta por tramo: la corriente pasa por un foco para llegar al siguiente; cada foco incandescente moderno trae un 'shunt', un alambrito con recubrimiento debajo del filamento: si el filamento se funde, el calor quema el recubrimiento y el alambrito hace puente y el resto sigue prendido; los focos viejos sin shunt sí apagaban todo; el culpable más común es un foco flojo o que se salió del socket: ahí se abre el circuito y se apaga el tramo completo; en LED, al fallar el diodo normalmente queda en corto y hace el mismo papel). Fuentes: HowStuffWorks (How Christmas Lights Work), Departamento de Energía de EU (How do holiday lights work?)",
   "fuentes": [
