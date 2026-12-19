@@ -2472,5 +2472,23 @@
   "serie": "Navidad Cósmica",
   "episodio": 20,
   "publicacion": "YouTube: Metricool 475135073 18:00 (directo a Metricool como en los anteriores); TikTok: Buffer 6b25a096025ce1998cb86437 18:00"
+ },
+ {
+  "fecha": "2026-12-18",
+  "hora": "21:30",
+  "tema": "¿Por qué las chispitas (luces de bengala) no te queman si arden a más de mil grados? (la punta arde entre mil y mil seiscientos grados; las chispas son pedacitos de hierro/acero o aluminio en polvo que se prenden y salen volando; cada chispa tiene muy poca masa, así que lleva muy poca energía térmica y se enfría al instante: temperatura no es lo mismo que calor; las chispas ramificadas ('estrellitas') salen porque las partículas de hierro y acero se fragmentan mientras se oxidan; el alambre sigue muy caliente aunque ya se apagó; truco: echarlas en una cubeta con agua o arena; en EU las bengalas causan una parte importante de las lesiones por pirotecnia en niños pequeños). Fuentes: Wired (The awesome physics in a simple sparkler, Rhett Allain), Scholastic Science World (The science of sparklers), Science Notes (How sparklers work), Wikipedia (Sparkler), Maine State Fire Marshal (Sparkler safety)",
+  "formato": "pregunta sorprendente + explicación + sorpresa a la mitad + truco de seguridad (largo)",
+  "categoria": "fiestas / física (calor y temperatura)",
+  "tendencia": "Posadas (16–24 dic): chispitas en todas las fiestas",
+  "disparadores": [
+   "eres tú (todos agarramos chispitas en las posadas)",
+   "sorpresa (más de mil grados y no queman)",
+   "truco útil (el alambre sí quema: cubeta con agua)"
+  ],
+  "duracion": "43.0 s (contenido 36.3 s + cierre)",
+  "mejora": "PM.chispita (luz de bengala con emisor de chispas, estrellitas y alambre al rojo vivo) + PM.cubetaAgua (fsss y vapor); PM.letrero acepta dos renglones con \\n",
+  "archivo": "shorts/2026-12-18-2130-chispitas-no-queman.mp4",
+  "titulo": "¿Por qué las CHISPITAS no te queman? ✨ #shorts",
+  "prueba": "largo-40s"
  }
 ]

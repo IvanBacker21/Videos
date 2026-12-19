@@ -281,8 +281,9 @@ export function kitPM(P, THREE, group) {
     pz(F.rect(w - .09, hh - .09, .04), o.color ?? 0xfff6e0, [0, 0, .016], g, { tinta: false, papel: false });
     const cv = document.createElement('canvas'); cv.width = 1024; cv.height = Math.round(1024 * (hh - .09) / (w - .09)); const x = cv.getContext('2d');
     x.fillStyle = '#' + (o.color ?? 0xfff6e0).toString(16).padStart(6, '0'); x.fillRect(0, 0, cv.width, cv.height);
-    let fs = cv.height * .62; x.font = `900 ${fs}px Poppins, "Arial Black", sans-serif`; while (x.measureText(texto).width > cv.width * .9 && fs > 10) { fs -= 4; x.font = `900 ${fs}px Poppins, "Arial Black", sans-serif`; }
-    x.fillStyle = o.tinta ?? '#1f1b2e'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(texto, cv.width / 2, cv.height * .54);
+    const lin = String(texto).split('\n'), nl = lin.length, anc = () => Math.max(...lin.map(l => x.measureText(l).width));   // '\n' = dos renglones (18-dic)
+    let fs = cv.height * (nl > 1 ? .8 / nl : .62); x.font = `900 ${fs}px Poppins, "Arial Black", sans-serif`; while (anc() > cv.width * .9 && fs > 10) { fs -= 4; x.font = `900 ${fs}px Poppins, "Arial Black", sans-serif`; }
+    x.fillStyle = o.tinta ?? '#1f1b2e'; x.textAlign = 'center'; x.textBaseline = 'middle'; lin.forEach((l, i) => x.fillText(l, cv.width / 2, cv.height * .54 + (i - (nl - 1) / 2) * fs * 1.05));
     const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 4;
     const m = new THREE.Mesh(new THREE.PlaneGeometry(w - .09, hh - .09), new THREE.MeshStandardMaterial({ map: tx, roughness: 1, metalness: 0 })); m.position.z = .036; m.receiveShadow = true; g.add(m);
     g.columpia = (t, amp = .05) => g.rotation.z = Math.sin(t * 2.6) * amp; return g; }
@@ -4567,5 +4568,52 @@ export function kitPM(P, THREE, group) {
     g.flota = (t, k = 1) => { c.position.y = Math.sin(t * 1.8 + W * 7) * .04 * k; c.rotation.z = inc + (g.giro ?? 0) + Math.sin(t * 1.3 + H * 5) * .05 * k; };
     g.brillo = (t, k) => { g.bri.visible = k > .02; g.bri.scale.setScalar(Math.max(.001, k * (.7 + .3 * Math.abs(Math.sin(t * 4))))); g.bri.rotation.z = t * .8; };
     g.brillo(0, 0); return g; }
-  return { polaroid, cortinaTela, remolino, mapaRuta, tejocote, hojaRasga, sonrojo, pinata, tamalera, globo, tierraEje, lentesSol, rejita, luzVibra, pistaHielo, bascula, elefante, escaner, zonasCerebro, tarjeta, billetes, perroSusto, medidorFelicidad, bano, descalzo, toallaCabeza, flujoCalor, vagonMetro, pinoNavidad, estacionEspacial, asteroide, copoCrece, cerebroMitades, corteCapasPiel, calcetin, bolsaAguinaldo, ollaExpres, estomago, copoCristal, raspado, vela, espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // PM.chispita(pos, o, padre) (18-dic 21:30, chispitas): CHISPITA / LUZ DE BENGALA de cartulina: alambre gris, recubrimiento gris granuloso
+  //   arriba que se va consumiendo, punta que ARDE (estrella blanca con halo amarillo) y EMISOR DE CHISPAS doradas (rayitas que salen disparadas
+  //   en todas direcciones, frenan y caen un poco). Base (donde se agarra) en pos; apunta hacia +y local (inclínala con g.rotation.z).
+  //   g.update(t, {on 0..1 chispea (cuántas chispas), quema 0..1 recubrimiento consumido (la punta baja), rama 0..1 cada chispa se rompe en
+  //   ESTRELLITA al final, rojo 0..1 la parte quemada del alambre al rojo vivo}). Para cámara lenta pasa t * .3. g.punta() → [x, y] local.
+  //   o: {largo 1.1, n 36, alcance .7, s 1}. Sin bordes de papel en las chispas (ligeras).
+  function chispita(pos, o = {}, parent = null) {
+    const g = group(pos, parent); g.scale.setScalar(o.s ?? 1); const L = o.largo ?? 1.1, N = o.n ?? 36, R = o.alcance ?? .7, C0 = L * .32;
+    pz(F.rect(.034, L, .008), 0x9aa1ae, [0, L / 2, 0], g, { tinta: .01, papel: .035 });
+    g.ro = group([0, L, .012], g); det(F.rect(.056, 1, 0), 0xff2a00, [0, -.5, 0], g.ro); det(F.rect(.012, 1, 0), 0xffa040, [0, -.5, .002], g.ro);
+    g.cu = group([0, C0, .014], g); pz(F.rect(.085, 1, .02), 0x6d6863, [0, .5, 0], g.cu, { tinta: .01, papel: .03 });
+    for (let k = 0; k < 7; k++) det(F.circ(.012), 0x8e8984, [(k % 2 ? .018 : -.016), .1 + k * .13, .014], g.cu);
+    g.pt = group([0, L, .04], g); g.halo2 = det(F.circ(.26), 0xffb83d, [0, 0, -.004], g.pt); g.halo = det(F.circ(.17), 0xfff0a0, [0, 0, 0], g.pt); g.nu = det(F.estrella(8, .16, .05), 0xffffff, [0, 0, .004], g.pt);
+    const h = (a, b) => { const x = Math.sin(a * 127.1 + b * 311.7) * 43758.5453; return x - Math.floor(x); };
+    g.ch = []; for (let i = 0; i < N; i++) { const s = group([0, 0, .01 + i * .0004], g.pt);
+      det(F.rect(.2, .034, .017), i % 3 ? 0xffd23a : 0xfff3b0, [-.085, 0, 0], s); det(F.circ(.032), 0xffffff, [0, 0, .002], s);
+      s.br = group([0, 0, 0], s); for (const a of [-.75, 0, .75]) { const r = group([0, 0, 0], s.br); r.rotation.z = a; det(F.rect(.13, .022, .011), 0xffe27a, [.065, 0, .001], r); det(F.circ(.022), 0xffffff, [.13, 0, .002], r); }
+      s.f = i * .6180339 % 1; s.i = i; g.ch.push(s); }
+    g.punta = () => [g.pt.position.x, g.pt.position.y];
+    g.update = (t, q = {}) => { const on = q.on ?? 1, qm = Math.min(1, Math.max(0, q.quema ?? 0)), rama = q.rama ?? 0, rojo = q.rojo ?? 0;
+      const top = L - (L - C0) * qm; g.cu.scale.y = Math.max(.001, top - C0); g.cu.visible = top - C0 > .005; g.pt.position.y = top;
+      const kr = Math.max(rojo, on > .02 ? .8 : 0) * (L - top > .01 ? 1 : 0); g.ro.visible = kr > .02; g.ro.scale.set(Math.max(.001, kr), Math.max(.001, L - top), 1);
+      g.pt.visible = on > .02; const lat = 1 + .18 * Math.sin(t * 31) + .1 * Math.sin(t * 17); g.halo.scale.setScalar(Math.max(.001, on * lat)); g.halo2.scale.setScalar(Math.max(.001, on * (.85 + .3 * Math.sin(t * 13)))); g.nu.scale.setScalar(Math.max(.001, on * (2 - lat))); g.nu.rotation.z = t * 9;
+      const T = .5; g.ch.forEach(s => { const u = t / T + s.f, a = u % 1, cy = Math.floor(u), on2 = h(s.i, 7) < on;
+        s.visible = on2 && a < .97; if (!s.visible) return;
+        const th = h(s.i, cy) * Math.PI * 2, v = R * (.55 + .45 * h(cy, s.i + 3)), e = 1 - (1 - a) * (1 - a);
+        const x = Math.cos(th) * v * e, y = Math.sin(th) * v * e - .22 * a * a;
+        s.position.set(x, y, s.position.z); s.rotation.z = Math.atan2(Math.sin(th) * v * 2 * (1 - a) - .44 * a, Math.cos(th) * v * 2 * (1 - a));
+        const kb = rama * Math.max(0, (a - .5) / .5); s.br.visible = kb > .02; s.br.scale.setScalar(Math.max(.001, kb * 1.3)); s.br.rotation.z = h(s.i, cy + 9) - .5;
+        s.scale.setScalar(Math.max(.001, (1 - a * .55) * (a < .08 ? a / .08 : 1))); }); };
+    g.update(0, { on: 0 }); return g; }
+  // PM.cubetaAgua(pos, o, padre) (18-dic 21:30, chispitas): CUBETA de lámina de cartulina con agua (franjas, asa de alambre, brillo) vista de
+  //   frente; base en pos, boca en y = g.H. Mete objetos "dentro" con z un poco menor que pos.z (el frente los tapa). g.fsss(t, k 0..1): el agua
+  //   burbujea y suben nubes de VAPOR (para "¡fsss!" al apagar algo caliente). g.ola(t, k): el agua se agita. o: {w .7, h .6, color 0x9fb3c8, agua 0x5ab4ff}
+  function cubetaAgua(pos, o = {}, parent = null) {
+    const g = group(pos, parent), W = o.w ?? .7, H = o.h ?? .6, col = o.color ?? 0x9fb3c8; g.H = H;
+    g.ag = group([0, H - .03, -.04], g); pz(F.elipse(W / 2 - .02, .07), o.agua ?? 0x5ab4ff, [0, 0, 0], g.ag, { tinta: .012, papel: false }); det(F.elipse(W / 2 - .12, .03), 0xbfe6ff, [-.04, .01, .006], g.ag);
+    pz(F.poly([[-W / 2, H], [W / 2, H], [W * .38, 0], [-W * .38, 0]]), col, [0, 0, .06], g, { tinta: .016, papel: .05 });
+    det(F.rect(W * .96, .045, .01), osc(col, .8), [0, H - .03, .075], g); for (const y of [.18, .4]) det(F.rect(W * (.78 + y * .35), .03, .01), osc(col, .86), [0, y, .075], g);
+    det(F.rect(.05, H * .7, .02), 0xe8f0f8, [-W * .26, H * .5, .076], g, .12);
+    linea([[-W / 2 + .02, H - .02], [-W * .3, H + .3], [0, H + .38], [W * .3, H + .3], [W / 2 - .02, H - .02]], .018, 0x6c7684, g, -.06);
+    g.bu = [0, 1, 2, 3, 4].map(i => { const b = det(F.circ(.035), 0xdff4ff, [(i - 2) * W * .17, H + .02, .02], g); b.f = i * .37; return b; });
+    g.va = [0, 1, 2, 3].map(i => { const c = pz(F.nube(.22), 0xffffff, [0, 0, .1 + i * .01], g, { tinta: .01, papel: .03 }); c.f = i * .25; c.dx = (i - 1.5) * .14; return c; });
+    g.fsss = (t, k) => { g.bu.forEach(b => { const q = (t * 3 + b.f) % 1; b.visible = k > .02; b.position.y = H + .02 + q * .1; b.scale.setScalar(Math.max(.001, k * (1 - q) * 1.2)); });
+      g.va.forEach(c => { const q = (t * .9 + c.f) % 1; c.visible = k > .02; c.position.set(c.dx + Math.sin(t * 2 + c.f * 9) * .05, H + .1 + q * .9, c.position.z); c.scale.setScalar(Math.max(.001, k * (.5 + q * .9) * (q > .8 ? (1 - q) / .2 : 1))); }); };
+    g.ola = (t, k) => { g.ag.position.y = H - .03 + Math.sin(t * 14) * .015 * k; g.ag.rotation.z = Math.sin(t * 11) * .06 * k; };
+    g.fsss(0, 0); return g; }
+  return { chispita, cubetaAgua, polaroid, cortinaTela, remolino, mapaRuta, tejocote, hojaRasga, sonrojo, pinata, tamalera, globo, tierraEje, lentesSol, rejita, luzVibra, pistaHielo, bascula, elefante, escaner, zonasCerebro, tarjeta, billetes, perroSusto, medidorFelicidad, bano, descalzo, toallaCabeza, flujoCalor, vagonMetro, pinoNavidad, estacionEspacial, asteroide, copoCrece, cerebroMitades, corteCapasPiel, calcetin, bolsaAguinaldo, ollaExpres, estomago, copoCristal, raspado, vela, espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }

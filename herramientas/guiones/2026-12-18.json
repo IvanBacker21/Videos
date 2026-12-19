@@ -58,7 +58,7 @@
  {
   "hora": "21:30",
   "slug": "chispitas-no-queman",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "largo-40s",
   "tema": "¿Por qué las chispitas (luces de bengala) no te queman si arden a más de mil grados? (la punta arde entre mil y mil seiscientos grados; las chispas son pedacitos de hierro/acero o aluminio en polvo que se prenden y salen volando; cada chispa tiene muy poca masa, así que lleva muy poca energía térmica y se enfría al instante: temperatura no es lo mismo que calor; las chispas ramificadas ('estrellitas') salen porque las partículas de hierro y acero se fragmentan mientras se oxidan; el alambre sigue muy caliente aunque ya se apagó; truco: echarlas en una cubeta con agua o arena; en EU las bengalas causan una parte importante de las lesiones por pirotecnia en niños pequeños). Fuentes: Wired (The awesome physics in a simple sparkler, Rhett Allain), Scholastic Science World (The science of sparklers), Science Notes (How sparklers work), Wikipedia (Sparkler), Maine State Fire Marshal (Sparkler safety)",
   "fuentes": [
