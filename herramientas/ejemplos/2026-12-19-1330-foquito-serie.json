@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-19-1330-foquito-serie",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué se apaga toda la serie por un solo foquito?"
+   ]
+  },
+  {
+   "tipo": "fila",
+   "titulo": "",
+   "frases": [
+    "Los focos van en fila: la corriente pasa por uno para llegar al siguiente."
+   ]
+  },
+  {
+   "tipo": "puente",
+   "titulo": "",
+   "frases": [
+    "Si uno se funde, un alambrito escondido adentro le hace puente."
+   ]
+  },
+  {
+   "tipo": "flojo",
+   "titulo": "",
+   "frases": [
+    "El culpable casi siempre es un foco flojo o que se salió: ahí se corta todo."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú revisas foco por foco o mejor compras otra serie?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

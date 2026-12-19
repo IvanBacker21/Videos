@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-19-2130-agua-caliente-congela",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿El agua caliente se congela más rápido que la fría? Muchos lo juran."
+   ]
+  },
+  {
+   "tipo": "helado",
+   "titulo": "",
+   "frases": [
+    "Un estudiante de Tanzania, Erasto Mpemba, vio que su helado caliente se congelaba antes que el frío."
+   ]
+  },
+  {
+   "tipo": "aristoteles",
+   "titulo": "",
+   "frases": [
+    "Y no fue el primero: Aristóteles ya contaba algo parecido."
+   ]
+  },
+  {
+   "tipo": "sorpresa",
+   "titulo": "",
+   "frases": [
+    "Pero en dos mil dieciséis, dos científicos lo midieron con mucho cuidado… y no encontraron el efecto."
+   ]
+  },
+  {
+   "tipo": "evapora",
+   "titulo": "",
+   "frases": [
+    "Una pista: el agua caliente se evapora, y al quedar menos agua, parece que gana."
+   ]
+  },
+  {
+   "tipo": "debate",
+   "titulo": "",
+   "frases": [
+    "Hoy los científicos siguen discutiendo: es de los misterios más tercos del agua."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Si quieres hielos rápido: agua fría y en un recipiente bajito."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú metes la gelatina caliente al refri o esperas a que se enfríe?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

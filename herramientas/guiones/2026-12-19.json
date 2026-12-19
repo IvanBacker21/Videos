@@ -1,0 +1,84 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "foquito-serie",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Por qué se apaga toda la serie de luces por un solo foquito? (las mini luces van en serie, unas cincuenta por tramo: la corriente pasa por un foco para llegar al siguiente; cada foco incandescente moderno trae un 'shunt', un alambrito con recubrimiento debajo del filamento: si el filamento se funde, el calor quema el recubrimiento y el alambrito hace puente y el resto sigue prendido; los focos viejos sin shunt sí apagaban todo; el culpable más común es un foco flojo o que se salió del socket: ahí se abre el circuito y se apaga el tramo completo; en LED, al fallar el diodo normalmente queda en corto y hace el mismo papel). Fuentes: HowStuffWorks (How Christmas Lights Work), Departamento de Energía de EU (How do holiday lights work?)",
+  "fuentes": [
+   "https://people.howstuffworks.com/culture-traditions/holidays-christmas/christmas-lights1.htm",
+   "https://www.energy.gov/node/997476",
+   "https://makezine.com/article/home/why-do-christmas-lights-all-go-out/"
+  ],
+  "tendencia": "Temporada navideña: todos están poniendo el árbol y las series a una semana de Navidad",
+  "formato": "¿por qué siempre…? + mito (no es el foco fundido, es el flojo) + truco",
+  "categoria": "casa / tecnología (electricidad)",
+  "disparadores": [
+   "eres tú (la serie que no prende cada diciembre)",
+   "truco útil (revisa el foco flojo)",
+   "sorpresa (cada foco trae un puente escondido)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-19-1330-foquito-serie.json",
+  "visual": "Escenario: sala de cartulina con árbol de Navidad a medio adornar y una serie de foquitos de colores enredada en el piso; protagonista chibi en pijama.\n1) gancho: conecta la serie, todos los focos prenden y de golpe se apagan todos; cara de fastidio.\n2) fila: vista de corte: una chispita/flecha amarilla de corriente viaja de foco en foco como en fila india.\n3) puente: zoom dentro de un foco transparente: el filamento se rompe (chispazo) y un alambrito debajo se ilumina y la flecha pasa por él; el resto sigue prendido.\n4) flojo: un foco se sale un poquito de su base; la flecha se detiene en el hueco y todo se apaga; el protagonista lo aprieta y ¡todo prende!\n5) remate: protagonista con dos letreros 'FOCO POR FOCO' (con lupa) y 'SERIE NUEVA' (con bolsa de tienda), gesto de duda. Pieza nueva reutilizable: serie de foquitos de colores con estados encendido/apagado por foco + flecha de corriente que recorre un cable.",
+  "titulo_yt": "¿Por qué se apaga TODA la serie por un foquito? 🎄 #shorts",
+  "descripcion_yt": "¿Tú revisas foco por foco o mejor compras otra serie?\nCasi nunca es el foco fundido: el culpable suele ser uno flojo.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #navidad #lucesnavideñas #trucos #shorts",
+  "titulo_tt": "Por qué tu serie de luces no prende 🎄",
+  "texto_tt": "No es el foco fundido, es el flojo 💡🎄 Comenta: ¿tú revisas foco por foco o mejor compras otra serie? #datoscuriosos #ciencia #navidad #lucesnavideñas #trucos #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "sueno-cena-navidad",
+  "estado": "listo",
+  "prueba": "normal",
+  "serie": "Navidad Cósmica",
+  "episodio": 21,
+  "tema": "Navidad Cósmica ep. 21: ¿Por qué después de la cena de Navidad te da tanto sueño? (mito del triptófano: una porción de pavo trae unos doscientos cincuenta miligramos, parecido al pollo o la carne de res, muy poco comparado con los suplementos para dormir (mil a tres mil mg); la síntesis de serotonina está muy regulada; Harvard Health lo llama 'mito médico'; el sueño viene de comer muchísimo (digestión), el alcohol y el cansancio/desvelo de la fiesta). Fuentes: Harvard Health (The turkey coma: fact or fiction?), Live Science (Thanksgiving myth: turkey makes you sleepy)",
+  "fuentes": [
+   "https://www.health.harvard.edu/diet-and-nutrition/the-turkey-coma-fact-or-fiction",
+   "https://www.livescience.com/4723-thankgiving-myth-turkey-sleepy.html",
+   "https://www.npr.org/2008/11/27/97449569/a-myth-examined-can-turkey-make-you-tired"
+  ],
+  "tendencia": "Serie Navidad Cósmica (episodio 21, pedido de Iván); semana de posadas y cenas",
+  "formato": "mito + ¿ves? te dije",
+  "categoria": "Navidad / cuerpo (digestión)",
+  "disparadores": [
+   "eres tú (el que se duerme en el sillón después de cenar)",
+   "¿ves? te dije (no es el pavo)",
+   "lo mexicano (cena navideña, recalentado)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-19-1800-sueno-cena-navidad.json",
+  "visual": "Escenario: comedor de cartulina de noche con mesa navideña (pavo, bacalao, romeritos, ponche), luces cálidas y nieve ligera PM.copos() en la ventana; rótulo dorado rotulo('Navidad Cósmica','episodio 21') en la primera escena.\n1) gancho: protagonista con la panza llena en la silla, cabeceando; aparecen 'Zzz' de papel.\n2) pavo: el pavo de cartulina con un letrero 'TRIPTÓFANO' y una lupa; al lado aparece un pollo con el mismo letrero y un signo '=' grande; tache rojo sobre 'culpable'.\n3) digestion: corte de la panza tipo caricatura con la comida moviéndose y una pila/batería del cuerpo que baja de verde a rojo.\n4) fiesta: reloj de pared marcando la madrugada, copas brindando, confeti; el protagonista bosteza enorme.\n5) remate: protagonista con dos letreros 'DOS PLATOS' (con plato servido) y 'RECALENTADO' (con tupper), gesto de duda. Pieza nueva reutilizable: indicador de 'batería del cuerpo' que baja + 'Zzz' flotantes.",
+  "titulo_yt": "¿Por qué la cena de Navidad da tanto SUEÑO? 🎄 #shorts",
+  "descripcion_yt": "¿Tú te sirves dos veces o te guardas para el recalentado?\n🎄 Serie Navidad Cósmica · episodio 21: no es culpa del pavo.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #navidad #navidadcosmica #cenadenavidad #mitos #shorts",
+  "titulo_tt": "No es el pavo: por qué te da sueño después de cenar 🎄",
+  "texto_tt": "¿Ves? No era el triptófano 🦃😴 Comenta: ¿tú te sirves dos veces o te guardas para el recalentado? #datoscuriosos #ciencia #navidad #navidadcosmica #cenadenavidad #aprendeentiktok",
+  "pedido": true
+ },
+ {
+  "hora": "21:30",
+  "slug": "agua-caliente-congela",
+  "estado": "listo",
+  "prueba": "largo-40s",
+  "tema": "¿El agua caliente se congela más rápido que la fría? (efecto Mpemba: Erasto Mpemba, estudiante de secundaria en Tanzania, en los años sesenta notó que su mezcla de helado caliente se congelaba antes que la fría; lo publicó en 1969 con el profesor Denis Osborne; Aristóteles (Meteorología) ya describía que en el Ponto echaban agua tibia para que se congelara más rápido; también lo mencionaron Bacon y Descartes; Burridge y Linden (Scientific Reports, 2016) hicieron experimentos controlados y revisaron otros estudios: no encontraron evidencia repetible del efecto; explicaciones propuestas: evaporación (el agua caliente pierde masa), gases disueltos, convección, sobreenfriamiento; después de 2017 otros estudios dicen haberlo visto en ciertas condiciones: sigue en debate; truco: para hielo rápido, agua fría en recipiente poco hondo). Fuentes: PBS NOVA (The ice cream that changed physics), Burridge y Linden 2016 (PMC5121640)",
+  "fuentes": [
+   "https://www.pbs.org/wgbh/nova/article/why-hot-water-freezes-faster",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5121640"
+  ],
+  "tendencia": "Temporada de frío y de posadas: hielos para el ponche/refrescos y gelatinas para las fiestas",
+  "formato": "mito + historia + sorpresa a la mitad + truco",
+  "categoria": "casa / física (agua y hielo)",
+  "disparadores": [
+   "¿ves? te dije (no está comprobado)",
+   "sorpresa (un estudiante con su helado puso a pensar a los científicos)",
+   "truco útil (hielos rápidos)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-19-2130-agua-caliente-congela.json",
+  "visual": "Escenario: cocina de cartulina con refri/congelador abierto que echa vaho; protagonista chibi con dos vasos (uno rojo humeante 'CALIENTE', uno azul 'FRÍA'). Una acción nueva cada 4–6 s.\n1) gancho (0–5 s): mete los dos vasos al congelador; aparece un cronómetro de papel y un letrero '¿CUÁL GANA?'.\n2) helado (5–11 s): flashback en tono sepia: salón escolar sencillo, un estudiante (personaje genérico, sin parecido real) con un tazón de mezcla de helado humeante; el congelador escolar y su tazón se congela primero, cara de asombro.\n3) aristoteles (11–15 s): pergamino de papel que se desenrolla con un busto griego genérico y un charco que se vuelve hielo.\n4) sorpresa (15–21 s): laboratorio de cartulina: dos científicos con termómetros y gráficas; un sello grande 'NO SE ENCONTRÓ' cae con pop.\n5) evapora (21–26 s): el vaso caliente suelta vapor y su nivel de agua baja visiblemente comparado con el frío.\n6) debate (26–31 s): globos de diálogo con '¡SÍ!' y '¡NO!' entre científicos, signo de interrogación gigante de hielo.\n7) truco (31–36 s): el protagonista sirve agua fría en una charola bajita y aparecen hielos con brillo.\n8) remate: protagonista con dos letreros 'GELATINA CALIENTE AL REFRI' y 'ESPERO QUE SE ENFRÍE', gesto de duda. Pieza nueva reutilizable: vaso/charola con nivel de agua animable y estado líquido→hielo + cronómetro de carrera.",
+  "titulo_yt": "¿El agua CALIENTE se congela más rápido? 🧊 #shorts",
+  "descripcion_yt": "¿Tú metes la gelatina caliente al refri o esperas a que se enfríe?\nEl efecto Mpemba: un misterio del agua que los científicos siguen discutiendo.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #agua #hielo #mitos #shorts",
+  "titulo_tt": "¿El agua caliente se congela más rápido? 🧊",
+  "texto_tt": "Un estudiante con su helado puso a pensar a los científicos 🍦🧊 Comenta: ¿tú metes la gelatina caliente al refri o esperas a que se enfríe? #datoscuriosos #ciencia #agua #hielo #mitos #aprendeentiktok",
+  "pedido": false
+ }
+]

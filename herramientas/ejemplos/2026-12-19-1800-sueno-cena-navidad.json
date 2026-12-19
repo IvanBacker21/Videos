@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-19-1800-sueno-cena-navidad",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué después de la cena de Navidad te da tanto sueño?"
+   ]
+  },
+  {
+   "tipo": "pavo",
+   "titulo": "",
+   "frases": [
+    "Dicen que es el triptófano del pavo, pero el pollo trae casi lo mismo."
+   ]
+  },
+  {
+   "tipo": "digestion",
+   "titulo": "",
+   "frases": [
+    "El verdadero culpable: comes muchísimo y tu cuerpo gasta energía en digerir."
+   ]
+  },
+  {
+   "tipo": "fiesta",
+   "titulo": "",
+   "frases": [
+    "Súmale la desvelada, el brindis y el cansancio de la fiesta."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú te sirves dos veces o te guardas para el recalentado?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
