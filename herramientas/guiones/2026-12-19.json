@@ -58,7 +58,7 @@
  {
   "hora": "21:30",
   "slug": "agua-caliente-congela",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "largo-40s",
   "tema": "¿El agua caliente se congela más rápido que la fría? (efecto Mpemba: Erasto Mpemba, estudiante de secundaria en Tanzania, en los años sesenta notó que su mezcla de helado caliente se congelaba antes que la fría; lo publicó en 1969 con el profesor Denis Osborne; Aristóteles (Meteorología) ya describía que en el Ponto echaban agua tibia para que se congelara más rápido; también lo mencionaron Bacon y Descartes; Burridge y Linden (Scientific Reports, 2016) hicieron experimentos controlados y revisaron otros estudios: no encontraron evidencia repetible del efecto; explicaciones propuestas: evaporación (el agua caliente pierde masa), gases disueltos, convección, sobreenfriamiento; después de 2017 otros estudios dicen haberlo visto en ciertas condiciones: sigue en debate; truco: para hielo rápido, agua fría en recipiente poco hondo). Fuentes: PBS NOVA (The ice cream that changed physics), Burridge y Linden 2016 (PMC5121640)",
   "fuentes": [
