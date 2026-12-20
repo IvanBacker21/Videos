@@ -1,0 +1,85 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "aluminio-lado-brillante",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Qué lado del papel aluminio va hacia la comida? (mito: da igual; en el último laminado pasan dos hojas juntas por los rodillos: el lado que toca el rodillo pulido sale brillante y el que toca la otra hoja sale opaco; los dos cocinan prácticamente igual; solo en el aluminio antiadherente el lado opaco va hacia la comida, según Reynolds). Fuentes: The Kitchn (Why aluminum foil is shiny on one side), Tom's Guide (Is there a right side of aluminum foil)",
+  "fuentes": [
+   "https://www.thekitchn.com/why-aluminum-foil-is-shiny-on-one-side-247053",
+   "https://www.tomsguide.com/home/is-there-a-right-side-of-aluminum-foil-to-cook-with-heres-the-answer",
+   "https://www.scienceabc.com/eyeopeners/why-is-one-side-of-the-aluminum-foil-shiny-while-the-other-is-dull"
+  ],
+  "tendencia": "Semana de cenas navideñas: pavo, pierna y recalentado envueltos en aluminio",
+  "formato": "mito + ¿ves? te dije",
+  "categoria": "casa / tecnología (materiales)",
+  "disparadores": [
+   "¿ves? te dije (da igual el lado)",
+   "eres tú (el que siempre voltea el aluminio)",
+   "lo mexicano (pierna/pavo de Navidad)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-20-1330-aluminio-lado-brillante.json",
+  "visual": "Escenario: PM.cocina() con una charola y una pierna/pavo de cartulina sobre la barra.\n1) gancho: protagonista sostiene una hoja de aluminio (plano plateado con brillo que cambia al girarla) y la voltea dudando; signos '?'.\n2) fabrica: transición a una mini fábrica de cartulina: rollo gigante de aluminio.\n3) rodillos: dos hojas juntas entran entre dos rodillos pulidos; al salir se separan: una cara con destellos (brillante) y la otra mate, con etiquetas 'BRILLANTE' y 'OPACO'.\n4) antiadherente: vuelta a la cocina, dos charolas iguales salen del horno con la misma palomita verde; un rollo con etiqueta 'ANTIADHERENTE' y flecha 'opaco → comida'.\n5) remate: protagonista con letreros 'BRILLANTE ADENTRO' y 'BRILLANTE AFUERA', gesto de duda. Pieza nueva reutilizable: hoja metálica de papel (material plateado con brillo animado) + par de rodillos que giran.",
+  "titulo_yt": "¿Qué lado del aluminio va hacia la COMIDA? 🍗 #shorts",
+  "descripcion_yt": "¿Y tú: lo brillante hacia la comida o hacia afuera?\nEl lado brillante y el opaco del papel aluminio salen así de la fábrica… y cocinan igual.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #cocina #navidad #mitos #shorts",
+  "titulo_tt": "¿Qué lado del aluminio va hacia la comida? 🍗",
+  "texto_tt": "La respuesta está en la fábrica 🏭✨ Comenta: ¿tú pones lo brillante hacia la comida o hacia afuera? #datoscuriosos #ciencia #cocina #navidad #mitos #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "santa-una-noche",
+  "estado": "listo",
+  "prueba": "normal",
+  "serie": "Navidad Cósmica",
+  "episodio": 22,
+  "tema": "Navidad Cósmica ep. 22: ¿Cómo haría Santa para repartir todos los regalos en una noche? (juego científico: viajando hacia el oeste y aprovechando las zonas horarias, la noche de Navidad le dura unas treinta y una/treinta y dos horas; aun así tendría que ir a cientos o miles de km por segundo, miles de veces la velocidad del sonido; a esa velocidad la fricción con el aire lo calentaría muchísimo, como un meteoro/estrella fugaz). Fuentes: NPR (The physics behind Santa Claus, 2022), Big Think (The physics of Santa Claus), Time (Scientific explanation of Santa)",
+  "fuentes": [
+   "https://www.npr.org/2022/12/18/1143929952/the-physics-behind-santa-claus",
+   "https://bigthink.com/starts-with-a-bang/the-physics-of-santa-claus/",
+   "https://time.com/4602172/scientific-explanation-santa"
+  ],
+  "tendencia": "Serie Navidad Cósmica (episodio 22, pedido de Iván); a 5 días de Navidad",
+  "formato": "juego científico ligero + sorpresa",
+  "categoria": "Navidad / física (velocidad y husos horarios)",
+  "disparadores": [
+   "sorpresa (la noche le dura más de treinta horas)",
+   "lo mexicano (abrir regalos a las doce vs. en la mañana)",
+   "eres tú (de niño querías ver a Santa)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-20-1800-santa-una-noche.json",
+  "visual": "Escenario: PM.espacio() con la Tierra de cartulina girando, nieve ligera PM.copos() y luces cálidas; rótulo dorado rotulo('Navidad Cósmica','episodio 22') en la primera escena.\n1) gancho: protagonista con gorro de Santa junto a una montaña de regalos enorme, se rasca la cabeza.\n2) husos: trineo de cartulina vuela alrededor de la Tierra hacia el oeste siguiendo la franja de noche (sombra) mientras un reloj gira y marca '30+ h'.\n3) velocidad: el trineo deja atrás un avión de papel y una onda de sonido; líneas de velocidad y renos con cara de susto.\n4) fugaz: el trineo se pone rojo-naranja brillante con estela, como estrella fugaz; un niño en la ventana pide un deseo.\n5) remate: protagonista con letreros 'A LAS DOCE' (reloj) y 'EN LA MAÑANA' (sol), gesto de duda. Pieza nueva reutilizable: trineo de cartulina con renos + franja de noche sobre la Tierra.",
+  "titulo_yt": "¿Cómo reparte Santa TODOS los regalos en una noche? 🎄 #shorts",
+  "descripcion_yt": "¿En tu casa abren los regalos a las doce o en la mañana?\n🎄 Serie Navidad Cósmica · episodio 22\nPersiguiendo la noche y a una velocidad de locos: la física (divertida) del viaje de Santa.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #navidad #santaclaus #fisica #shorts",
+  "titulo_tt": "¿Cómo reparte Santa todos los regalos en una noche? 🎄",
+  "texto_tt": "Su noche dura más de 30 horas 🎅🌍 Comenta: ¿en tu casa abren los regalos a las doce o en la mañana? #datoscuriosos #ciencia #navidad #santaclaus #fisica #aprendeentiktok",
+  "pedido": true
+ },
+ {
+  "hora": "21:30",
+  "slug": "mandarina-aceite",
+  "estado": "listo",
+  "prueba": "largo-40s",
+  "tema": "¿Por qué al pelar una mandarina te salpica algo que pica en los ojos? (los puntitos de la cáscara de los cítricos son glándulas de aceite esencial; al doblarla revientan y rocían gotitas; ese aceite es mayormente limoneno (alrededor del noventa por ciento en el de naranja), responsable del olor que queda en las manos; sorpresa: el limoneno es un solvente no polar que disuelve el hule/látex, por eso el jugo de la cáscara exprimido sobre un globo lo truena; por eso también se usa en limpiadores desengrasantes cítricos). Fuentes: ChemEdX (How does orange peel pop a balloon), Sciencing (orange peel on a balloon), PBS (Will this pop a balloon?)",
+  "fuentes": [
+   "https://www.chemedx.org/blog/how-does-orange-peel-pop-balloon-chemistry-course",
+   "https://www.sciencing.com/1930625/bizarre-thing-happens-orange-peel-balloon",
+   "https://www.pbs.org/video/will-this-pop-a-balloon-kcvti8"
+  ],
+  "tendencia": "Temporada de mandarinas: piñatas, colaciones y aguinaldos de las posadas",
+  "formato": "¿por qué siempre…? + sorpresa a la mitad (globo) + truco",
+  "categoria": "comida / química",
+  "disparadores": [
+   "eres tú (te ha salpicado en el ojo)",
+   "sorpresa (la cáscara truena un globo)",
+   "lo mexicano (mandarinas de la piñata y el aguinaldo)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-20-2130-mandarina-aceite.json",
+  "visual": "Escenario: diorama exterior de posada (PM.diorama()) con piñata y una canasta de mandarinas de cartulina; luces cálidas. Una acción nueva cada 4–6 s:\n1) gancho (0–4 s): protagonista pela una mandarina, sale un chisguete y cierra un ojo con cara de 'auch'.\n2) bolsitas (4–9 s): zoom a la cáscara: puntitos que se vuelven bolsitas amarillas llenas de aceite (lupa de papel).\n3) salpica (9–14 s): la cáscara se dobla, las bolsitas revientan con pops y sale una lluvia de gotitas brillantes. 4) limoneno (14–19 s): letrero 'LIMONENO'; olas de aroma de papel salen de las manos del protagonista y un perroPM lo olfatea.\n5) globo (19–24 s, SORPRESA): un niño exprime la cáscara sobre un globo rojo… ¡pum! confeti; protagonista sorprendido. 6) hule (24–29 s): corte del globo: gotitas que 'derriten' un hoyito en el hule. 7) limpiador (29–34 s): botella de limpiador naranja quita una mancha de grasa de un sartén con destello.\n8) remate: protagonista con letreros 'LE QUITO LOS HILITOS' y 'ME LOS COMO', gesto de duda. Piezas nuevas reutilizables: mandarina pelable (cáscara + gajos) y globo que revienta con confeti.",
+  "titulo_yt": "¿Por qué la cáscara de MANDARINA truena un globo? 🍊 #shorts",
+  "descripcion_yt": "¿Tú le quitas los hilitos blancos a la mandarina o te los comes?\nLos puntitos de la cáscara son bolsitas de aceite (limoneno): pica en los ojos, perfuma tus manos y hasta disuelve el hule de un globo.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #mandarina #navidad #quimica #shorts",
+  "titulo_tt": "¿Por qué la cáscara de mandarina truena un globo? 🍊🎈",
+  "texto_tt": "Lo que te salpica al pelarla es más poderoso de lo que crees 🍊💥 Comenta: ¿tú le quitas los hilitos blancos a la mandarina o te los comes? #datoscuriosos #ciencia #mandarina #navidad #quimica #aprendeentiktok",
+  "pedido": false
+ }
+]

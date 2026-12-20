@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-20-2130-mandarina-aceite",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué al pelar una mandarina te salpica algo que pica en los ojos?"
+   ]
+  },
+  {
+   "tipo": "bolsitas",
+   "titulo": "",
+   "frases": [
+    "Mira la cáscara de cerca: esos puntitos son miles de bolsitas llenas de aceite."
+   ]
+  },
+  {
+   "tipo": "salpica",
+   "titulo": "",
+   "frases": [
+    "Al doblarla, revientan y disparan una lluvia de gotitas casi invisibles."
+   ]
+  },
+  {
+   "tipo": "limoneno",
+   "titulo": "",
+   "frases": [
+    "Ese aceite es casi puro limoneno: por eso tus manos huelen a mandarina un buen rato."
+   ]
+  },
+  {
+   "tipo": "globo",
+   "titulo": "",
+   "frases": [
+    "Y aquí viene lo bueno: si exprimes la cáscara sobre un globo… ¡truena!"
+   ]
+  },
+  {
+   "tipo": "hule",
+   "titulo": "",
+   "frases": [
+    "El limoneno disuelve el hule del globo y le abre un hoyito."
+   ]
+  },
+  {
+   "tipo": "limpiador",
+   "titulo": "",
+   "frases": [
+    "Por eso hay limpiadores de naranja que quitan grasa: usan ese mismo aceite."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú le quitas los hilitos blancos a la mandarina o te los comes?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

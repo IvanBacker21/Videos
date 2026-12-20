@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-20-1800-santa-una-noche",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Cómo reparte Santa todos los regalos en una sola noche?"
+   ]
+  },
+  {
+   "tipo": "husos",
+   "titulo": "",
+   "frases": [
+    "Truco: volar hacia el oeste, persiguiendo la noche; así le dura más de treinta horas."
+   ]
+  },
+  {
+   "tipo": "velocidad",
+   "titulo": "",
+   "frases": [
+    "Aun así, iría miles de veces más rápido que el sonido."
+   ]
+  },
+  {
+   "tipo": "fugaz",
+   "titulo": "",
+   "frases": [
+    "¡Con tanto roce, el trineo brillaría como estrella fugaz!"
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿En tu casa abren los regalos a las doce o en la mañana?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

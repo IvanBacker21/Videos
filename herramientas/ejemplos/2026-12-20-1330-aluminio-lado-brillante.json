@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-20-1330-aluminio-lado-brillante",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿El papel aluminio va con lo brillante hacia la comida?"
+   ]
+  },
+  {
+   "tipo": "fabrica",
+   "titulo": "",
+   "frases": [
+    "Da igual: la diferencia nace en la fábrica."
+   ]
+  },
+  {
+   "tipo": "rodillos",
+   "titulo": "",
+   "frases": [
+    "Al final pasan dos hojas juntas por rodillos pulidos: el lado del rodillo sale brillante; el otro, opaco."
+   ]
+  },
+  {
+   "tipo": "antiadherente",
+   "titulo": "",
+   "frases": [
+    "Y cocinan igual; solo en el antiadherente el lado opaco va hacia la comida."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Y tú: lo brillante hacia la comida o hacia afuera?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
