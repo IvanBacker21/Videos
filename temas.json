@@ -2568,6 +2568,26 @@
   "archivo": "shorts/2026-12-20-1330-aluminio-lado-brillante.mp4",
   "titulo": "¿Qué lado del aluminio va hacia la COMIDA? 🍗 #shorts",
   "prueba": "normal",
-  "publicacion": "YouTube: Buffer 6b280a9a0a2e7b2b4281ae84 13:30; TikTok: Buffer 6b280a9acdca2b4c2a9bebf1 13:30"
+  "publicacion": "YouTube: Buffer 6b280a9a0a2e7b2b4281ae84 13:30 FALLÓ (daily posting limit) → reprogramado en Metricool 477482840 a las 15:45; TikTok: Buffer 6b280a9acdca2b4c2a9bebf1 13:30"
+ },
+ {
+  "fecha": "2026-12-20",
+  "hora": "18:00",
+  "tema": "Navidad Cósmica ep. 22: ¿Cómo haría Santa para repartir todos los regalos en una noche? (juego científico: viajando hacia el oeste y aprovechando las zonas horarias, la noche de Navidad le dura unas treinta y una/treinta y dos horas; aun así tendría que ir a cientos o miles de km por segundo, miles de veces la velocidad del sonido; a esa velocidad la fricción con el aire lo calentaría muchísimo, como un meteoro/estrella fugaz). Fuentes: NPR (The physics behind Santa Claus, 2022), Big Think (The physics of Santa Claus), Time (Scientific explanation of Santa)",
+  "formato": "juego científico ligero + sorpresa",
+  "categoria": "Navidad / física (velocidad y husos horarios)",
+  "tendencia": "Serie Navidad Cósmica (episodio 22, pedido de Iván); a 5 días de Navidad",
+  "disparadores": [
+   "sorpresa (la noche le dura más de treinta horas)",
+   "lo mexicano (abrir regalos a las doce vs. en la mañana)",
+   "eres tú (de niño querías ver a Santa)"
+  ],
+  "duracion": "25.9 s",
+  "mejora": "PM.trineo (trineo con renos, velocidad y modo estrella fugaz) + PM.tierraNoche (Tierra desde el polo con su mitad de noche y luces de ciudades) + PM.gorroSanta",
+  "archivo": "shorts/2026-12-20-1800-santa-una-noche.mp4",
+  "titulo": "¿Cómo reparte Santa TODOS los regalos en una noche? 🎄 #shorts",
+  "prueba": "normal",
+  "serie": "Navidad Cósmica",
+  "episodio": 22
  }
 ]
