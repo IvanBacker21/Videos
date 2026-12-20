@@ -189,6 +189,8 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 - 2026-12-19 18:00 (sueno-cena-navidad) · `PM.pavo(pos, o, padre)` PAVO ASADO en charola (piernitas con papel picado, lechuga y uvas; `g.vapor(t, k)`, `o.color` para hacerlo pollo), `PM.zzz(pos, o, padre)` tres Z de cartulina que suben flotando (`g.update(t, k)`, ideal pegado a `p.head`) y `PM.mesaCena(pos, o, padre)` mesa navideña con mantel rojo (chibi detrás = sentado; superficie en `g.top`).
 - 2026-12-19 21:30 (agua-caliente-congela) · `PM.vasoCongela(pos, o, padre)` RECIPIENTE CON AGUA QUE SE CONGELA con carita (formas 'vaso', 'charola' con cubitos y 'tazon'; `o.temp` fría/caliente; `g.nivel(k)` para evaporar o llenar, `g.congela(k)`, `g.brilla(t, k)`, `g.vapor(t, k)`, `g.cara(e)`, `g.parpa`) y `PM.cronometro(pos, o, padre)` cronómetro de carrera (`g.update(t, vel)` sin estado, `g.clic(k)`).
 
+- 20-dic 13:30 (aluminio): PM.hojaAluminio (hoja con cara brillante animada y cara opaca, se voltea), PM.rodillos (laminadora: dos hojas entran juntas y salen separadas, brillante por fuera y opaco por dentro), PM.rolloAlu (rollo gigante que se desenrolla).
+
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).
 0bd. (PAPEL PM) `PM.empana(obj, k)`: vidrio/lentes/espejo que se empañan con gotitas (usa `PM.vapor`) para shorts de frío y baño.

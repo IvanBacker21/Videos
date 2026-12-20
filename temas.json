@@ -2550,5 +2550,23 @@
   "titulo": "¿El agua CALIENTE se congela más rápido? 🧊 #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube: Metricool 476476753 21:30 (Buffer rechazó: LimitReachedError); TikTok: Buffer 6b271f17425e7504c46cbe72 21:30"
+ },
+ {
+  "fecha": "2026-12-20",
+  "hora": "13:30",
+  "tema": "¿Qué lado del papel aluminio va hacia la comida? (mito: da igual; en el último laminado pasan dos hojas juntas por los rodillos: el lado que toca el rodillo pulido sale brillante y el que toca la otra hoja sale opaco; los dos cocinan prácticamente igual; solo en el aluminio antiadherente el lado opaco va hacia la comida, según Reynolds). Fuentes: The Kitchn (Why aluminum foil is shiny on one side), Tom's Guide (Is there a right side of aluminum foil)",
+  "formato": "mito + ¿ves? te dije",
+  "categoria": "casa / tecnología (materiales)",
+  "tendencia": "Semana de cenas navideñas: pavo, pierna y recalentado envueltos en aluminio",
+  "disparadores": [
+   "¿ves? te dije (da igual el lado)",
+   "eres tú (el que siempre voltea el aluminio)",
+   "lo mexicano (pierna/pavo de Navidad)"
+  ],
+  "duracion": "27.2 s",
+  "mejora": "PM.hojaAluminio (hoja que se voltea: cara brillante animada / opaca) + PM.rodillos (laminadora: dos hojas entran juntas y salen separadas) + PM.rolloAlu (rollo gigante)",
+  "archivo": "shorts/2026-12-20-1330-aluminio-lado-brillante.mp4",
+  "titulo": "¿Qué lado del aluminio va hacia la COMIDA? 🍗 #shorts",
+  "prueba": "normal"
  }
 ]
