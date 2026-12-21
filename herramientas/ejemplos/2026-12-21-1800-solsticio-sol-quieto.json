@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-21-1800-solsticio-sol-quieto",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "Hoy es la noche más larga del año, y el Sol se detiene."
+   ]
+  },
+  {
+   "tipo": "sol-quieto",
+   "titulo": "",
+   "frases": [
+    "Solsticio significa 'sol quieto': hoy el Sol deja de irse al sur y regresa."
+   ]
+  },
+  {
+   "tipo": "alargan",
+   "titulo": "",
+   "frases": [
+    "Desde mañana, los días empiezan a alargarse."
+   ]
+  },
+  {
+   "tipo": "sorpresa",
+   "titulo": "",
+   "frases": [
+    "Lo raro: ya oscurece más tarde desde noviembre, pero seguirá amaneciendo más tarde hasta enero."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Qué te pesa más: despertar a oscuras o salir de noche?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

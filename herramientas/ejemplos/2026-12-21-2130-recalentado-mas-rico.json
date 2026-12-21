@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-21-2130-recalentado-mas-rico",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué el pozole, el mole y los tamales saben más ricos al día siguiente?"
+   ]
+  },
+  {
+   "tipo": "reacciones",
+   "titulo": "",
+   "frases": [
+    "Porque la cocina no se apaga con la estufa: en el refri siguen pasando reacciones químicas."
+   ]
+  },
+  {
+   "tipo": "cebolla",
+   "titulo": "",
+   "frases": [
+    "La cebolla y el ajo se suavizan, y la carne suelta más sabor."
+   ]
+  },
+  {
+   "tipo": "especias",
+   "titulo": "",
+   "frases": [
+    "Y las especias se disuelven en la grasa y se reparten por todo el guiso."
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "",
+   "frases": [
+    "Pero ojo: 'déjalo enfriar afuera antes de meterlo al refri' es un mito."
+   ]
+  },
+  {
+   "tipo": "bacterias",
+   "titulo": "",
+   "frases": [
+    "A temperatura ambiente las bacterias se multiplican rapidísimo: guárdalo antes de dos horas, aunque siga caliente."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Truco: sepáralo en trastes chiquitos y recaliéntalo hasta que hierva."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Qué sabe mejor recalentado: el pozole o el mole?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

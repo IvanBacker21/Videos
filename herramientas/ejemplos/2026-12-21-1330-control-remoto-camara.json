@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-21-1330-control-remoto-camara",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Tu control no le hace caso a la tele? Apúntalo a la cámara del celular."
+   ]
+  },
+  {
+   "tipo": "infrarrojo",
+   "titulo": "",
+   "frases": [
+    "Manda luz infrarroja: tus ojos no la ven, pero la cámara sí."
+   ]
+  },
+  {
+   "tipo": "clave",
+   "titulo": "",
+   "frases": [
+    "Parpadea en clave: cada botón tiene su propio código."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Si no ves el puntito ni con la cámara de selfie, cámbiale las pilas."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú le cambias las pilas o le das golpecitos?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

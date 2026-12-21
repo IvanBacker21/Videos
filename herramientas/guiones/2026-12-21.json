@@ -1,0 +1,91 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "control-remoto-camara",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Tu control no le hace caso a la tele? Apúntalo a la cámara del celular (el control manda luz infrarroja, invisible para el ojo, pero el sensor de la cámara del celular sí la capta como un puntito blanco o morado que parpadea; la luz va en pulsos que forman un código binario distinto para cada botón; truco: si no ves el puntito, prueba con la cámara frontal/de selfie —algunas traseras filtran el infrarrojo— y si tampoco, cámbiale las pilas). Fuentes: Sony Support (cómo revisar la señal infrarroja con la cámara), The Star (Test your remote control batteries using a smartphone camera), Make Tech Easier, The Conversation (How do remote controls work), HowStuffWorks (Infrared remote controls: the process)",
+  "fuentes": [
+   "https://www.sony.co.in/electronics/support/articles/00025283",
+   "https://www.thestar.com.my/tech/tech-news/2017/11/05/test-your-remote-control-batteries-using-a-smartphone-camera",
+   "https://maketecheasier.com/smartphones-camera-test-remote-controls-batteries/",
+   "https://theconversation.com/curious-kids-how-do-remote-controls-work-103840",
+   "https://electronics.howstuffworks.com/remote-control2.htm"
+  ],
+  "tendencia": "Vacaciones de diciembre: maratones de películas navideñas y la tele prendida todo el día; el control que ya no responde",
+  "formato": "truco útil + sorpresa (luz invisible)",
+  "categoria": "casa / tecnología (luz infrarroja)",
+  "disparadores": [
+   "truco útil (revisar el control con el celular)",
+   "eres tú (el que le da golpecitos al control)",
+   "sorpresa (tu celular ve una luz invisible)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-21-1330-control-remoto-camara.json",
+  "visual": "Escenario: sala de casa del kit con sillón y tele de cartulina mostrando una peli navideña; protagonista chibi con control en la mano.\n1) gancho: aprieta el botón, la tele no cambia; cara de fastidio; luego saca el celular y apunta el control a la cámara.\n2) infrarrojo: vista dividida: el ojo del protagonista no ve nada en la punta del control; en la pantalla del celular aparece un puntito morado brillante con pop.\n3) clave: zoom al puntito que parpadea en ritmo; encima flotan rayitas y puntos tipo código (——·—) que cambian al apretar otro botón.\n4) truco: el celular gira a la cámara de selfie; el puntito no sale; el protagonista abre el control y cambia dos pilas de papel; vuelve el parpadeo y palomita.\n5) remate: letreros 'CAMBIO LAS PILAS' (pila) y 'GOLPECITOS' (mano dando toques), gesto de duda. Pieza nueva reutilizable: PM.controlRemoto (control con botones y LED que emite puntito infrarrojo parpadeante) + PM.celularCamara (celular con visor que muestra lo que la cámara ve).",
+  "titulo_yt": "¿Tu CONTROL no le hace caso a la tele? 📺 #shorts",
+  "descripcion_yt": "¿Tú le cambias las pilas o le das golpecitos?\nTu celular ve una luz que tus ojos no pueden ver. 📱\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #tecnologia #trucos #shorts",
+  "titulo_tt": "¿Tu control no le hace caso a la tele? 📺",
+  "texto_tt": "Apúntalo a la cámara de tu celular 📱 Comenta: ¿tú le cambias las pilas o le das golpecitos? #datoscuriosos #ciencia #tecnologia #trucos #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "solsticio-sol-quieto",
+  "estado": "listo",
+  "prueba": "normal",
+  "serie": "Navidad Cósmica",
+  "episodio": 23,
+  "tema": "Navidad Cósmica ep. 23: Hoy es la noche más larga del año (solsticio de invierno: lunes 21-dic-2026 a las 14:50–14:53 hora del centro, 20:50 UTC; 'solsticio' viene del latín sol + sistere, 'sol quieto': cerca del solsticio el punto por donde sale el Sol casi no se mueve de un día a otro, deja de irse hacia el sur y regresa; desde mañana los días se alargan; sorpresa: el atardecer más temprano y el amanecer más tardío NO caen en el solsticio (ecuación del tiempo): en CDMX el 1-dic se pone el Sol a las 17:57 y el 21-dic a las 18:03 —ya oscurece más tarde desde finales de noviembre—, pero el amanecer sigue atrasándose: 7:06 el 21-dic y 7:10 el 31-dic, hasta enero; en latitudes bajas la diferencia con el solsticio es mayor (USNO). Ángulo distinto al ep. 17 (eje inclinado y perihelio), que no se repite). Fuentes: N+ (INAOE, hora del solsticio 2026), Star Walk (solsticio 2026 y etimología), UDEP Castellano Actual (etimología), timeanddate (Why isn't the earliest sunset on the winter solstice?), USNO (Sunrise and sunset times near the solstices), sunrise-sunset.org (CDMX diciembre 2026)",
+  "fuentes": [
+   "https://www.nmas.com.mx/sociedad/solsticio-invierno-2026-cuando-sera-noche-mas-larga-ano-mexico-y-por-que-ocurre-fenomeno/",
+   "https://starwalk.space/es/news/winter-solstice-shortest-day-of-the-year",
+   "https://www.udep.edu.pe/castellanoactual/un-viaje-a-traves-de-la-lengua-y-el-cosmos/",
+   "https://www.timeanddate.com/astronomy/earliest-sunset.html",
+   "https://aa.usno.navy.mil/faq/rs_solstices",
+   "https://sunrise-sunset.org/mx/mexico-city/2026/12"
+  ],
+  "tendencia": "Hoy 21 de diciembre: solsticio de invierno, noticia en todos los medios mexicanos; Serie Navidad Cósmica (episodio 23, pedido de Iván)",
+  "formato": "dato del día + sorpresa",
+  "categoria": "Navidad / espacio (cielo)",
+  "disparadores": [
+   "sorpresa (ya oscurece más tarde, pero amanece más tarde)",
+   "eres tú (despertar a oscuras en diciembre)",
+   "lo de hoy (el solsticio es hoy)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-21-1800-solsticio-sol-quieto.json",
+  "visual": "Escenario: PM.espacio()/cielo nocturno largo sobre una calle mexicana del kit con luna y estrellas; rótulo dorado rotulo('Navidad Cósmica','episodio 23') en la primera escena.\n1) gancho: reloj de papel con la noche estirándose (manecillas que giran mucho); el Sol de cartulina con carita frena en seco con rayitas de 'freno'.\n2) sol-quieto: horizonte con varios soles marcando por dónde sale cada día, cada vez más a la derecha (sur); el último se queda quieto, letrero 'SOL QUIETO' y una flechita que da la vuelta.\n3) alargan: barra de luz del día que empieza a crecer poquito, con brillitos.\n4) sorpresa: dos relojes lado a lado: 'ATARDECER' con manecilla que ya avanza (más tarde) y 'AMANECER' con manecilla que sigue atrasándose; protagonista confundido mirando uno y otro.\n5) remate: letreros 'DESPERTAR A OSCURAS' (cama y despertador en la noche) y 'SALIR DE NOCHE' (mochila y farola), gesto de duda. Pieza nueva reutilizable: PM.horizonteSoles (horizonte con marcas de salida del Sol que se mueven) + PM.relojDoble.",
+  "titulo_yt": "¿Por qué HOY el Sol se detiene? 🌙 #shorts",
+  "descripcion_yt": "¿Qué te pesa más: despertar a oscuras o salir de noche?\n🎄 Serie Navidad Cósmica · episodio 23\nSolsticio de invierno: la noche más larga del año y un detalle raro de los amaneceres.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #solsticio #invierno #astronomia #shorts",
+  "titulo_tt": "Hoy es la noche más larga del año 🌙",
+  "texto_tt": "Solsticio = 'sol quieto' ☀️ y ya oscurece más tarde… pero amanece más tarde 🤯 Comenta: ¿qué te pesa más, despertar a oscuras o salir de noche? #datoscuriosos #ciencia #solsticio #invierno #navidad #aprendeentiktok",
+  "pedido": true
+ },
+ {
+  "hora": "21:30",
+  "slug": "recalentado-mas-rico",
+  "estado": "listo",
+  "prueba": "largo-40s",
+  "tema": "¿Por qué el recalentado (pozole, mole, tamales) sabe más rico al día siguiente? (después de cocinar siguen las reacciones químicas: las proteínas de la carne sueltan aminoácidos y glutamato que dan sabor umami, los compuestos de azufre de la cebolla y el ajo se oxidan y se suavizan, los almidones sueltan azúcares, y las especias liposolubles se disuelven en la grasa y se reparten; al recalentar puede haber más reacción de Maillard (Guy Crosby, Institute of Food Technologists); MITO: dejar enfriar la olla afuera antes del refri: el USDA dice que la comida caliente puede ir directo al refrigerador, que hay que refrigerar en menos de dos horas, y que las bacterias crecen rápido entre 4 y 60 °C (40–140 °F); truco: dividir en trastes poco hondos para que se enfríe rápido y recalentar a 74 °C (165 °F), sopas y salsas hasta que hiervan). Fuentes: Irish Times (Why do leftovers taste so good?), Mental Floss (Why leftovers taste better the next day), USDA FSIS (Sobras y seguridad alimentaria), USDA (Leftovers: let's keep the best part safe)",
+  "fuentes": [
+   "https://www.irishtimes.com/life-and-style/food-and-drink/now-we-know-why-do-leftovers-taste-so-good-1.3688160",
+   "https://www.mentalfloss.com/food/why-leftovers-taste-better-next-day",
+   "https://www.fsis.usda.gov/es/node/3288",
+   "https://www.usda.gov/media/blog/2021/11/22/leftovers-lets-keep-best-part-thanksgiving-safe"
+  ],
+  "tendencia": "Semana de posadas y cenas navideñas: ollas de pozole, mole y tamales que sobran; se viene el recalentado del 25",
+  "formato": "¿por qué siempre…? + química + sorpresa a la mitad (mito de la olla) + truco (largo)",
+  "categoria": "comida / química",
+  "disparadores": [
+   "lo mexicano (el recalentado es sagrado)",
+   "¿ves? te dije (dejar enfriar la olla afuera es mito)",
+   "truco útil (trastes chiquitos, antes de dos horas)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-21-2130-recalentado-mas-rico.json",
+  "visual": "Escenario: cocina mexicana del kit de noche y luego de mañana; protagonista chibi y una olla de barro grande con carita. Acción nueva cada 4–6 s:\n1) gancho (0–5 s): mesa con pozole, mole y tamales; el protagonista prueba al día siguiente (sol en la ventana) y le salen estrellitas de '¡mmm!'.\n2) reacciones (5–10 s): la olla entra al refri y por dentro se ven burbujitas y chispitas de 'química' que siguen moviéndose; la estufa se apaga pero el refri 'trabaja'.\n3) cebolla (10–14 s): cebolla y ajo de cartulina pasan de cara enojada a cara tranquila; trocitos de carne sueltan nubecitas doradas de sabor.\n4) especias (14–19 s): bolitas de colores (chile, comino, orégano) se disuelven en una capa de grasa y nadan por todo el guiso.\n5) mito (19–24 s) SORPRESA: la tía deja la olla en la estufa toda la noche; sello rojo 'MITO' con pop.\n6) bacterias (24–30 s): bichitos chibi se multiplican en la olla tibia (1, 2, 4, 8…) junto a un reloj con '2 h'; el protagonista mete la olla caliente al refri y los bichitos se congelan.\n7) truco (30–35 s): el pozole se reparte en trastes chiquitos y poco hondos que se enfrían con brillito azul; luego un traste en la estufa hierve con burbujas.\n8) remate (35–40 s): letreros 'POZOLE' y 'MOLE', gesto de duda. Piezas nuevas reutilizables: PM.ollaBarro (olla con carita, vapor y tapa) + PM.bacterias (bichitos que se multiplican) + PM.trastes (tuppers que se llenan).",
+  "titulo_yt": "¿Por qué el RECALENTADO sabe más rico? 🍲 #shorts",
+  "descripcion_yt": "¿Qué sabe mejor recalentado: el pozole o el mole?\nLa química del recalentado y el mito de dejar enfriar la olla afuera. 🍲\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #comida #recalentado #navidad #shorts",
+  "titulo_tt": "¿Por qué el recalentado sabe más rico? 🍲",
+  "texto_tt": "Y dejar enfriar la olla afuera es MITO 😱 Comenta: ¿qué sabe mejor recalentado, el pozole o el mole? #datoscuriosos #ciencia #comida #recalentado #navidad #aprendeentiktok",
+  "pedido": false
+ }
+]
