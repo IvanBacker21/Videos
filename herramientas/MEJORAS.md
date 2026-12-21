@@ -195,6 +195,8 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 - 20-dic 21:30 (mandarina y globo): PM.mandarina (cítrico entero de frente con puntitos/glándulas de aceite; g.pela(k) levanta la tapa de cáscara y deja ver los gajos; g.salpica(t, t0, {dir, de, vel}) chisguete de gotitas de aceite con gravedad; g.puntos(k) resalta las glándulas; carita opcional; o.gota escala las gotas).
 - 21-dic 13:30 (control remoto y cámara): PM.controlRemoto (control de tele de cartulina: LED infrarrojo con g.luz(k) puntito morado, g.aprieta(i,k) hunde botones, g.abre(k) desliza la tapa y muestra dos pilas, g.pilas(k) rojas→verdes, g.pilasG para sacarlas volando) + PM.celularCamara (celular con la app de cámara: ve la punta del control y el puntito infrarrojo; g.update(t, luz, 'trasera'|'selfie'), g.voltea(k) cambiar de cámara, g.vacio()).
 
+- 21-dic 18:00 (solsticio, Navidad Cósmica ep. 23): PM.horizonteSoles (horizonte de cartulina con lomitas y n marcas de por dónde sale el Sol que se juntan hacia la derecha, Sol con carita y rayos que las recorre y "frena" solo; g.update(t, k, vuelta) con flecha curva de regreso; sirve para solsticios, equinoccios y movimiento aparente del Sol).
+
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).
 0bd. (PAPEL PM) `PM.empana(obj, k)`: vidrio/lentes/espejo que se empañan con gotitas (usa `PM.vapor`) para shorts de frío y baño.

@@ -2627,6 +2627,35 @@
   "archivo": "shorts/2026-12-21-1330-control-remoto-camara.mp4",
   "titulo": "¿Tu CONTROL no le hace caso a la tele? 📺 #shorts",
   "prueba": "normal",
-  "publicacion": "YouTube: Buffer 6b295b95187740d85a359f41 13:30; TikTok: Buffer 6b295b973b18dd54be56b808 13:30"
+  "publicacion": "YouTube: Buffer 6b295b95187740d85a359f41 13:30 FALLÓ (daily posting limit) → reprogramado en Metricool 479279732 a las 15:15; TikTok: Buffer 6b295b973b18dd54be56b808 13:30"
+ },
+ {
+  "fecha": "2026-12-21",
+  "hora": "18:00",
+  "tema": "Navidad Cósmica ep. 23: Hoy es la noche más larga del año (solsticio de invierno: lunes 21-dic-2026 a las 14:50–14:53 hora del centro, 20:50 UTC; 'solsticio' viene del latín sol + sistere, 'sol quieto': cerca del solsticio el punto por donde sale el Sol casi no se mueve de un día a otro, deja de irse hacia el sur y regresa; desde mañana los días se alargan; sorpresa: el atardecer más temprano y el amanecer más tardío NO caen en el solsticio (ecuación del tiempo): en CDMX el 1-dic se pone el Sol a las 17:57 y el 21-dic a las 18:03 —ya oscurece más tarde desde finales de noviembre—, pero el amanecer sigue atrasándose: 7:06 el 21-dic y 7:10 el 31-dic, hasta enero; en latitudes bajas la diferencia con el solsticio es mayor (USNO). Ángulo distinto al ep. 17 (eje inclinado y perihelio), que no se repite). Fuentes: N+ (INAOE, hora del solsticio 2026), Star Walk (solsticio 2026 y etimología), UDEP Castellano Actual (etimología), timeanddate (Why isn't the earliest sunset on the winter solstice?), USNO (Sunrise and sunset times near the solstices), sunrise-sunset.org (CDMX diciembre 2026)",
+  "fuentes": [
+   "https://www.nmas.com.mx/sociedad/solsticio-invierno-2026-cuando-sera-noche-mas-larga-ano-mexico-y-por-que-ocurre-fenomeno/",
+   "https://starwalk.space/es/news/winter-solstice-shortest-day-of-the-year",
+   "https://www.udep.edu.pe/castellanoactual/un-viaje-a-traves-de-la-lengua-y-el-cosmos/",
+   "https://www.timeanddate.com/astronomy/earliest-sunset.html",
+   "https://aa.usno.navy.mil/faq/rs_solstices",
+   "https://sunrise-sunset.org/mx/mexico-city/2026/12"
+  ],
+  "formato": "dato del día + sorpresa",
+  "categoria": "Navidad / espacio (cielo)",
+  "tendencia": "Hoy 21 de diciembre: solsticio de invierno, noticia en todos los medios mexicanos; Serie Navidad Cósmica (episodio 23, pedido de Iván)",
+  "disparadores": [
+   "sorpresa (ya oscurece más tarde, pero amanece más tarde)",
+   "eres tú (despertar a oscuras en diciembre)",
+   "lo de hoy (el solsticio es hoy)"
+  ],
+  "duracion": "27.1 s (contenido 20.5 s + cierre)",
+  "mejora": "PM.horizonteSoles (horizonte con marcas de salida del Sol que se juntan y Sol que frena y regresa)",
+  "archivo": "shorts/2026-12-21-1800-solsticio-sol-quieto.mp4",
+  "titulo": "¿Por qué HOY el Sol se detiene? 🌙 #shorts",
+  "serie": "Navidad Cósmica",
+  "episodio": 23,
+  "prueba": "normal",
+  "publicacion": "pendiente"
  }
 ]
