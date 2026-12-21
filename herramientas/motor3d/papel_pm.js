@@ -4952,5 +4952,84 @@ export function kitPM(P, THREE, group) {
     g.cara = (e = 'feliz') => { for (const k in h.bocas) h.bocas[k].visible = k === e; }; g.cara(o.expr ?? 'feliz'); h.visible = !!o.cara;
     g.pela(0); g.puntos(0); g.salpica(-9, 0); return g; }
 
-  return { mandarina, gorroSanta, trineo, tierraNoche, hojaAluminio, rodillos, rolloAlu, vasoCongela, cronometro, pavo, zzz, mesaCena, serieFila, focoCorte, chispita, cubetaAgua, polaroid, cortinaTela, remolino, mapaRuta, tejocote, hojaRasga, sonrojo, pinata, tamalera, globo, tierraEje, lentesSol, rejita, luzVibra, pistaHielo, bascula, elefante, escaner, zonasCerebro, tarjeta, billetes, perroSusto, medidorFelicidad, bano, descalzo, toallaCabeza, flujoCalor, vagonMetro, pinoNavidad, estacionEspacial, asteroide, copoCrece, cerebroMitades, corteCapasPiel, calcetin, bolsaAguinaldo, ollaExpres, estomago, copoCristal, raspado, vela, espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // PM.controlRemoto(pos, o, padre) (21-dic 13:30, control y cámara): CONTROL REMOTO de tele de cartulina parado (punta hacia +y, alto ≈ 1.0·s):
+  //   cuerpo gris oscuro, ventanita roja del LED infrarrojo en la punta, botón rojo de encendido, cruceta, teclado de números y fila de colores.
+  //   g.luz(k 0..1): PUNTITO morado-blanco brillante en el LED (lo que "ve" una cámara; con k = 0 no se ve nada, como a simple vista).
+  //   g.aprieta(i, k 0..1) hunde el botón i (0 = encendido, 1 = cruceta, 2..10 números, 11..14 colores). g.abre(k 0..1) desliza hacia abajo la
+  //   TAPA de abajo y deja ver el compartimento con DOS PILAS; g.pilas(k 0..1) pinta las pilas de rojas (gastadas) a verdes (nuevas);
+  //   g.pilasG = [pila0, pila1] (grupos, para sacarlas volando). g.punta = grupo en el LED (para rayos o estelas). o: {s, color}
+  function controlRemoto(pos, o = {}, parent = null) { const g = group(pos, parent), s = o.s ?? 1; g.scale.setScalar(s); g.es = s;
+    const col = o.color ?? 0x3a3f52, W = .34, H = 1.0;
+    pz(F.rect(W, H, .13), col, [0, 0, 0], g, { tinta: .016, papel: .05 });
+    det(F.rect(W * .5, .055, .02), 0x7a1428, [0, H * .47, .02], g); det(F.rect(W * .2, .016, .008), 0xd65a6e, [-W * .08, H * .477, .024], g);
+    g.punta = group([0, H * .5 + .01, .06], g);
+    const bot = [];
+    const boton = (shape, c, p, par = g) => { const b = group(p, par); pz(shape, c, [0, 0, 0], b, { tinta: .01, papel: false }); b.c0 = c; bot.push(b); return b; };
+    boton(F.circ(.042), 0xff3b4e, [-W * .26, H * .36, .03]);
+    det(F.rect(.1, .028, .01), 0x8a93a3, [W * .2, H * .36, .025], g);
+    const cr = boton(F.circ(.1), 0x8a93a3, [0, H * .17, .03]); det(F.circ(.045), 0xc9d0dc, [0, 0, .02], cr);
+    for (const a of [0, 1, 2, 3]) det(F.poly([[-.018, 0], [.018, 0], [0, .022]]), 0x3a3f52, [Math.cos(a * Math.PI / 2 + Math.PI / 2) * .072, Math.sin(a * Math.PI / 2 + Math.PI / 2) * .072, .02], cr, a * Math.PI / 2);
+    // compartimento de pilas (debajo de la tapa)
+    const comp = group([0, -H * .24, .02], g); det(F.rect(W * .8, H * .42, .03), 0x1c1f2c, [0, 0, 0], comp);
+    const pm = []; g.pilasG = [-1, 1].map(sx => { const p = group([sx * W * .19, 0, .01], comp);
+      const m = new THREE.MeshStandardMaterial({ color: 0xff5b5b, roughness: 1 }); pm.push(m);
+      const cu = new THREE.Mesh(geo(F.rect(W * .3, H * .36, .03), .004), m); p.add(cu);
+      det(F.rect(W * .3, H * .07, .02), 0x2b2f4a, [0, -H * .145, .003], p); det(F.rect(W * .12, .025, .01), 0xd8dde6, [0, H * .19, .002], p);
+      det(F.rect(.05, .012, 0), 0xffffff, [0, H * .08, .004], p); det(F.rect(.012, .05, 0), 0xffffff, [0, H * .08, .005], p); return p; });
+    const CR = new THREE.Color(0xff5b5b), CV = new THREE.Color(0x2ec4a6);
+    g.pilas = k => pm.forEach(m => m.color.copy(CR).lerp(CV, Math.max(0, Math.min(1, k))));
+    const tapa = group([0, -H * .24, .05], g); pz(F.rect(W * .96, H * .48, .1), col, [0, 0, 0], tapa, { tinta: .014, papel: false });
+    for (let r = 0; r < 3; r++) for (let q = 0; q < 3; q++) boton(F.rect(.07, .05, .02), 0xc9d0dc, [(q - 1) * W * .28, H * .14 - r * H * .09, .02], tapa);
+    [0xff5b5b, 0x2ec4a6, 0xffc83d, 0x5b8cff].forEach((c, i) => boton(F.rect(.055, .03, .012), c, [(i - 1.5) * W * .22, -H * .17, .02], tapa));
+    g.abre = k => { k = Math.max(0, Math.min(1, k)); tapa.position.y = -H * .24 - k * H * .62; tapa.rotation.z = k * .25; tapa.visible = k < .98; };
+    g.aprieta = (i, k) => { const b = bot[i]; if (b) b.scale.setScalar(1 - .3 * Math.max(0, Math.min(1, k))); };
+    // brillo infrarrojo (solo cuando "lo ve" una cámara)
+    const brillo = group([0, H * .5 + .01, .08], g), mk = (r, c, op) => { const m = new THREE.Mesh(new THREE.CircleGeometry(r, 32), new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: op, depthWrite: false, blending: THREE.AdditiveBlending })); brillo.add(m); return m; };
+    const halo = [mk(.2, 0x9b5cff, .35), mk(.11, 0xc9a6ff, .6), mk(.05, 0xffffff, 1)];
+    g.luz = k => { k = Math.max(0, Math.min(1, k)); brillo.visible = k > .01; brillo.scale.setScalar(.4 + .6 * k); halo.forEach((m, i) => m.material.opacity = [.35, .6, 1][i] * k); };
+    g.pilas(o.pilas ?? 0); g.abre(0); g.luz(0); return g; }
+  // PM.celularCamara(pos, o, padre) (21-dic 13:30): CELULAR de cartulina con la APP DE CÁMARA abierta (alto o.h, default 1.4): la pantalla
+  //   muestra lo que ve la cámara: cuarto en penumbra, la PUNTA de un control remoto apuntando y, encima, el PUNTITO infrarrojo (morado con
+  //   centro blanco) que la cámara sí capta. Marco de enfoque, botón de foto y botón de voltear cámara. g.update(t, luz 0..1, modo 'trasera'|
+  //   'selfie'): luz = brillo del puntito (para parpadear, pásale tu ritmo); 'selfie' pone la etiqueta SELFIE y resalta el botón de voltear.
+  //   g.voltea(k 0..1): giro de "cambiar de cámara" (se aplana a la mitad). g.vacio(true) quita el control de la imagen (solo cuarto). o: {h, color}
+  function celularCamara(pos, o = {}, parent = null) { const g = group(pos, parent), H = o.h ?? 1.4, W = H * .52; const cuerpo = group([0, 0, 0], g);
+    pz(F.rect(W, H, W * .15), o.color ?? 0x2b2f4a, [0, 0, 0], cuerpo, { tinta: .016, papel: .05 });
+    det(F.rect(W * .26, H * .022, .012), 0x101322, [0, H * .455, .02], cuerpo);
+    const cv = document.createElement('canvas'); cv.width = 256; cv.height = Math.round(256 * (H * .84) / (W * .86)); const x = cv.getContext('2d');
+    const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 4;
+    const scr = new THREE.Mesh(new THREE.PlaneGeometry(W * .86, H * .84), new THREE.MeshStandardMaterial({ map: tx, roughness: 1, metalness: 0, emissive: 0xffffff, emissiveMap: tx, emissiveIntensity: .45 }));
+    scr.position.set(0, -H * .01, .03); cuerpo.add(scr);
+    const cw = cv.width, ch = cv.height, dotY = ch * .36;
+    let st = { l: -1, m: '', v: null }, vacio = false;
+    const dibuja = (l, m) => {
+      const gr = x.createLinearGradient(0, 0, 0, ch); gr.addColorStop(0, '#3b4466'); gr.addColorStop(1, '#232840'); x.fillStyle = gr; x.fillRect(0, 0, cw, ch);
+      x.fillStyle = 'rgba(255,255,255,.05)'; x.fillRect(cw * .08, ch * .12, cw * .34, ch * .26); x.fillStyle = 'rgba(0,0,0,.18)'; x.fillRect(0, ch * .74, cw, ch * .26);
+      if (!vacio) { x.fillStyle = '#4c5470'; x.strokeStyle = '#151827'; x.lineWidth = cw * .02; x.beginPath(); x.roundRect(cw * .37, dotY - ch * .02, cw * .26, ch * .7, cw * .07); x.fill(); x.stroke();
+        x.fillStyle = '#5a1020'; x.beginPath(); x.roundRect(cw * .43, dotY - ch * .012, cw * .14, ch * .03, cw * .02); x.fill();
+        x.fillStyle = '#ff3b4e'; x.beginPath(); x.arc(cw * .43, dotY + ch * .08, cw * .03, 0, 7); x.fill();
+        x.fillStyle = '#8a93a3'; x.beginPath(); x.arc(cw * .5, dotY + ch * .2, cw * .07, 0, 7); x.fill(); }
+      if (l > .01 && !vacio) { const r = cw * (.08 + .16 * l), rg = x.createRadialGradient(cw * .5, dotY, 0, cw * .5, dotY, r);
+        rg.addColorStop(0, 'rgba(255,255,255,1)'); rg.addColorStop(.25, `rgba(236,214,255,${l})`); rg.addColorStop(.55, `rgba(170,110,255,${.75 * l})`); rg.addColorStop(1, 'rgba(120,60,255,0)');
+        x.fillStyle = rg; x.beginPath(); x.arc(cw * .5, dotY, r, 0, 7); x.fill(); }
+      x.strokeStyle = 'rgba(255,255,255,.85)'; x.lineWidth = cw * .018; const b = cw * .1, X0 = cw * .2, X1 = cw * .8, Y0 = dotY - cw * .3, Y1 = dotY + cw * .3;
+      for (const [a, c, dx, dy] of [[X0, Y0, 1, 1], [X1, Y0, -1, 1], [X0, Y1, 1, -1], [X1, Y1, -1, -1]]) { x.beginPath(); x.moveTo(a + dx * b, c); x.lineTo(a, c); x.lineTo(a, c + dy * b); x.stroke(); }
+      x.fillStyle = 'rgba(0,0,0,.45)'; x.fillRect(0, ch * .84, cw, ch * .16); x.fillRect(0, 0, cw, ch * .07);
+      x.fillStyle = '#ffffff'; x.beginPath(); x.arc(cw * .5, ch * .92, cw * .085, 0, 7); x.fill(); x.strokeStyle = '#1f1b2e'; x.lineWidth = cw * .012; x.beginPath(); x.arc(cw * .5, ch * .92, cw * .065, 0, 7); x.stroke();
+      x.fillStyle = m === 'selfie' ? '#ffc83d' : 'rgba(255,255,255,.8)'; x.beginPath(); x.arc(cw * .8, ch * .92, cw * .055, 0, 7); x.fill();
+      x.strokeStyle = '#1f1b2e'; x.lineWidth = cw * .014; x.beginPath(); x.arc(cw * .8, ch * .92, cw * .03, .3, 2.8); x.stroke(); x.beginPath(); x.arc(cw * .8, ch * .92, cw * .03, 3.4, 5.9); x.stroke();
+      x.fillStyle = '#ff5b5b'; x.beginPath(); x.arc(cw * .12, ch * .035, cw * .02, 0, 7); x.fill();
+      if (m === 'selfie') { x.fillStyle = '#ffc83d'; x.beginPath(); x.roundRect(cw * .3, ch * .09, cw * .4, ch * .055, cw * .03); x.fill();
+        x.fillStyle = '#1f1b2e'; x.font = `900 ${cw * .085}px Poppins, "Arial Black", sans-serif`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('SELFIE', cw * .5, ch * .12); }
+      tx.needsUpdate = true; };
+    // brillo extra encima de la pantalla (que "deslumbre")
+    const gl = new THREE.Mesh(new THREE.CircleGeometry(W * .2, 32), new THREE.MeshBasicMaterial({ color: 0xd9bfff, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending }));
+    gl.position.set(0, -H * .01 + H * .84 * (.5 - dotY / ch), .045); cuerpo.add(gl);
+    g.update = (t, luz = 0, modo = 'trasera') => { const l = Math.round(Math.max(0, Math.min(1, luz)) * 20) / 20;
+      if (l !== st.l || modo !== st.m || vacio !== st.v) { st = { l, m: modo, v: vacio }; dibuja(l, modo); }
+      gl.material.opacity = vacio ? 0 : .45 * l; gl.scale.setScalar(.6 + .5 * l + .05 * Math.sin(t * 20)); };
+    g.voltea = k => { cuerpo.scale.x = Math.max(.02, Math.abs(Math.cos(Math.max(0, Math.min(1, k)) * Math.PI))); };
+    g.vacio = v => { vacio = v; };
+    g.update(0, 0); return g; }
+  return { controlRemoto, celularCamara, mandarina, gorroSanta, trineo, tierraNoche, hojaAluminio, rodillos, rolloAlu, vasoCongela, cronometro, pavo, zzz, mesaCena, serieFila, focoCorte, chispita, cubetaAgua, polaroid, cortinaTela, remolino, mapaRuta, tejocote, hojaRasga, sonrojo, pinata, tamalera, globo, tierraEje, lentesSol, rejita, luzVibra, pistaHielo, bascula, elefante, escaner, zonasCerebro, tarjeta, billetes, perroSusto, medidorFelicidad, bano, descalzo, toallaCabeza, flujoCalor, vagonMetro, pinoNavidad, estacionEspacial, asteroide, copoCrece, cerebroMitades, corteCapasPiel, calcetin, bolsaAguinaldo, ollaExpres, estomago, copoCristal, raspado, vela, espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }

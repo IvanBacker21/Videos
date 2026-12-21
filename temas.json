@@ -2609,5 +2609,24 @@
   "titulo": "¿Por qué la cáscara de MANDARINA truena un globo? 🍊 #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube: Buffer rechazó (límite diario) → Metricool 477697630 a las 21:30; TikTok: Buffer 6b286f891ade8fa540d2f015 21:30"
+ },
+ {
+  "fecha": "2026-12-21",
+  "hora": "13:30",
+  "tema": "¿Tu control no le hace caso a la tele? Apúntalo a la cámara del celular (el control manda luz infrarroja, invisible para el ojo, pero el sensor de la cámara del celular sí la capta como un puntito blanco o morado que parpadea; la luz va en pulsos que forman un código binario distinto para cada botón; truco: si no ves el puntito, prueba con la cámara frontal/de selfie —algunas traseras filtran el infrarrojo— y si tampoco, cámbiale las pilas). Fuentes: Sony Support (cómo revisar la señal infrarroja con la cámara), The Star (Test your remote control batteries using a smartphone camera), Make Tech Easier, The Conversation (How do remote controls work), HowStuffWorks (Infrared remote controls: the process)",
+  "formato": "truco útil + sorpresa (luz invisible)",
+  "categoria": "casa / tecnología (luz infrarroja)",
+  "tendencia": "Vacaciones de diciembre: maratones de películas navideñas y la tele prendida todo el día; el control que ya no responde",
+  "disparadores": [
+   "truco útil (revisar el control con el celular)",
+   "eres tú (el que le da golpecitos al control)",
+   "sorpresa (tu celular ve una luz invisible)"
+  ],
+  "duracion": "25.3 s",
+  "mejora": "PM.controlRemoto (LED infrarrojo, botones, tapa y pilas) + PM.celularCamara (app de cámara que ve el puntito infrarrojo)",
+  "archivo": "shorts/2026-12-21-1330-control-remoto-camara.mp4",
+  "titulo": "¿Tu CONTROL no le hace caso a la tele? 📺 #shorts",
+  "prueba": "normal",
+  "publicacion": "pendiente"
  }
 ]
