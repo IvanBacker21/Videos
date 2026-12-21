@@ -58,7 +58,7 @@
  {
   "hora": "21:30",
   "slug": "mandarina-aceite",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "largo-40s",
   "tema": "¿Por qué al pelar una mandarina te salpica algo que pica en los ojos? (los puntitos de la cáscara de los cítricos son glándulas de aceite esencial; al doblarla revientan y rocían gotitas; ese aceite es mayormente limoneno (alrededor del noventa por ciento en el de naranja), responsable del olor que queda en las manos; sorpresa: el limoneno es un solvente no polar que disuelve el hule/látex, por eso el jugo de la cáscara exprimido sobre un globo lo truena; por eso también se usa en limpiadores desengrasantes cítricos). Fuentes: ChemEdX (How does orange peel pop a balloon), Sciencing (orange peel on a balloon), PBS (Will this pop a balloon?)",
   "fuentes": [
@@ -77,9 +77,9 @@
   "guion": "herramientas/ejemplos/2026-12-20-2130-mandarina-aceite.json",
   "visual": "Escenario: diorama exterior de posada (PM.diorama()) con piñata y una canasta de mandarinas de cartulina; luces cálidas. Una acción nueva cada 4–6 s:\n1) gancho (0–4 s): protagonista pela una mandarina, sale un chisguete y cierra un ojo con cara de 'auch'.\n2) bolsitas (4–9 s): zoom a la cáscara: puntitos que se vuelven bolsitas amarillas llenas de aceite (lupa de papel).\n3) salpica (9–14 s): la cáscara se dobla, las bolsitas revientan con pops y sale una lluvia de gotitas brillantes. 4) limoneno (14–19 s): letrero 'LIMONENO'; olas de aroma de papel salen de las manos del protagonista y un perroPM lo olfatea.\n5) globo (19–24 s, SORPRESA): un niño exprime la cáscara sobre un globo rojo… ¡pum! confeti; protagonista sorprendido. 6) hule (24–29 s): corte del globo: gotitas que 'derriten' un hoyito en el hule. 7) limpiador (29–34 s): botella de limpiador naranja quita una mancha de grasa de un sartén con destello.\n8) remate: protagonista con letreros 'LE QUITO LOS HILITOS' y 'ME LOS COMO', gesto de duda. Piezas nuevas reutilizables: mandarina pelable (cáscara + gajos) y globo que revienta con confeti.",
   "titulo_yt": "¿Por qué la cáscara de MANDARINA truena un globo? 🍊 #shorts",
-  "descripcion_yt": "¿Tú le quitas los hilitos blancos a la mandarina o te los comes?\nLos puntitos de la cáscara son bolsitas de aceite (limoneno): pica en los ojos, perfuma tus manos y hasta disuelve el hule de un globo.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #mandarina #navidad #quimica #shorts",
+  "descripcion_yt": "¿Tú te hueles las manos después de pelar una mandarina o te las lavas luego luego?\nLos puntitos de la cáscara son bolsitas de aceite (limoneno): pica en los ojos, perfuma tus manos y hasta disuelve el hule de un globo.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #mandarina #navidad #quimica #shorts",
   "titulo_tt": "¿Por qué la cáscara de mandarina truena un globo? 🍊🎈",
-  "texto_tt": "Lo que te salpica al pelarla es más poderoso de lo que crees 🍊💥 Comenta: ¿tú le quitas los hilitos blancos a la mandarina o te los comes? #datoscuriosos #ciencia #mandarina #navidad #quimica #aprendeentiktok",
+  "texto_tt": "Lo que te salpica al pelarla es más poderoso de lo que crees 🍊💥 Comenta: ¿te hueles las manos después o te las lavas luego luego? #datoscuriosos #ciencia #mandarina #navidad #quimica #aprendeentiktok",
   "pedido": false
  }
 ]

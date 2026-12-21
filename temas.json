@@ -2590,5 +2590,23 @@
   "serie": "Navidad Cósmica",
   "episodio": 22,
   "publicacion": "YouTube: Buffer 6b284227f2c012c1b77f8332 18:00; TikTok: Buffer 6b284228544619e1603a2208 18:00"
+ },
+ {
+  "fecha": "2026-12-20",
+  "hora": "21:30",
+  "tema": "¿Por qué al pelar una mandarina te salpica algo que pica en los ojos? (los puntitos de la cáscara son glándulas de aceite esencial; al doblarla revientan y rocían gotitas; ese aceite es casi puro limoneno, el olor de las manos; sorpresa: el limoneno disuelve el hule/látex y truena un globo; por eso hay limpiadores cítricos desengrasantes). Fuentes: ChemEdX (How does orange peel pop a balloon), Sciencing (orange peel on a balloon), PBS (Will this pop a balloon?)",
+  "formato": "¿por qué siempre…? + sorpresa a la mitad (globo) + truco",
+  "categoria": "comida / química",
+  "tendencia": "Temporada de mandarinas: piñatas, colaciones y aguinaldos de las posadas",
+  "disparadores": [
+   "eres tú (te ha salpicado en el ojo)",
+   "sorpresa (la cáscara truena un globo)",
+   "lo mexicano (mandarinas de la piñata y el aguinaldo)"
+  ],
+  "duracion": "43.9 s (37.2 s de contenido + cierre)",
+  "mejora": "PM.mandarina (cítrico que se pela, puntitos de aceite y chisguete de gotitas)",
+  "archivo": "shorts/2026-12-20-2130-mandarina-aceite.mp4",
+  "titulo": "¿Por qué la cáscara de MANDARINA truena un globo? 🍊 #shorts",
+  "prueba": "largo-40s"
  }
 ]

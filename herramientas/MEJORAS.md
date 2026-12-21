@@ -192,6 +192,7 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 - 20-dic 13:30 (aluminio): PM.hojaAluminio (hoja con cara brillante animada y cara opaca, se voltea), PM.rodillos (laminadora: dos hojas entran juntas y salen separadas, brillante por fuera y opaco por dentro), PM.rolloAlu (rollo gigante que se desenrolla).
 - 20-dic 18:00 (Santa en una noche, Navidad Cósmica ep. 22): PM.trineo (trineo de Santa con costal, asiento para chibi, renos que galopan, líneas de velocidad y modo al rojo vivo con fuego/estela tipo estrella fugaz), PM.tierraNoche (Tierra vista desde el polo norte con su mitad de noche fija, continentes que giran y lucecitas de ciudades solo del lado de noche), PM.gorroSanta (gorro de Santa para chibi con punta que se mece).
 
+- 20-dic 21:30 (mandarina y globo): PM.mandarina (cítrico entero de frente con puntitos/glándulas de aceite; g.pela(k) levanta la tapa de cáscara y deja ver los gajos; g.salpica(t, t0, {dir, de, vel}) chisguete de gotitas de aceite con gravedad; g.puntos(k) resalta las glándulas; carita opcional; o.gota escala las gotas).
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).
 0bd. (PAPEL PM) `PM.empana(obj, k)`: vidrio/lentes/espejo que se empañan con gotitas (usa `PM.vapor`) para shorts de frío y baño.
