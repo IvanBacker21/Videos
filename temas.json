@@ -2682,5 +2682,29 @@
   "titulo": "¿Por qué el RECALENTADO sabe más rico? 🍲 #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube: Buffer rechazó (límite diario) → Metricool 479568441 a las 21:30; TikTok: Buffer 6b29c1a4b3b57be55d05ddf5 21:30"
+ },
+ {
+  "fecha": "2026-12-22",
+  "hora": "13:30",
+  "tema": "¿Tronarte los dedos te da artritis? (mito: el truenito es cavitación: al estirar la articulación baja la presión del líquido sinovial y se forma una burbuja de gas; el MRI de Kawchuk (Universidad de Alberta, 2015) mostró que el sonido coincide con la formación de la cavidad; hay que esperar unos quince a veinte minutos a que el gas se disuelva para volver a tronarlo; el doctor Donald Unger se tronó solo los dedos de la mano izquierda por más de sesenta años (carta en Arthritis & Rheumatism, 1998; Ig Nobel de Medicina 2009) y ninguna mano tuvo artritis; los estudios no encuentran relación). Fuentes: Science News (Researchers pull fingers to solve why knuckles crack), Popular Science (Is cracking your knuckles bad?), The Conversation (Monday's medical myth)",
+  "fuentes": [
+   "https://www.sciencenews.org/article/researchers-pull-fingers-solve-why-knuckles-crack",
+   "https://www.popsci.com/health/is-cracking-knuckles-bad-arthritis/",
+   "https://theconversation.com/mondays-medical-myth-cracking-your-knuckles-causes-arthritis-2749"
+  ],
+  "formato": "mito + explicación + prueba sorprendente",
+  "categoria": "cuerpo / mito",
+  "tendencia": "Mito universal (todos tienen al que se truena los dedos en la cena navideña); da variedad frente a la serie navideña y al largo de la cinta",
+  "disparadores": [
+   "eres tú (te truenas los dedos)",
+   "¿ves? te dije (no da artritis)",
+   "sorpresa (el doctor de una sola mano)"
+  ],
+  "duracion": "27.3 s",
+  "mejora": "PM.nudilloCorte (corte del nudillo: huesitos con cartílago, bolsita de líquido y burbuja de gas con ojitos)",
+  "archivo": "shorts/2026-12-22-1330-tronar-dedos.mp4",
+  "titulo": "¿Tronarte los dedos da ARTRITIS? 🖐️ #shorts",
+  "prueba": "normal",
+  "publicacion": "pendiente"
  }
 ]

@@ -198,6 +198,7 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 - 21-dic 18:00 (solsticio, Navidad Cósmica ep. 23): PM.horizonteSoles (horizonte de cartulina con lomitas y n marcas de por dónde sale el Sol que se juntan hacia la derecha, Sol con carita y rayos que las recorre y "frena" solo; g.update(t, k, vuelta) con flecha curva de regreso; sirve para solsticios, equinoccios y movimiento aparente del Sol).
 
 - 21-dic 21:30 (recalentado más rico): PM.ollaBarro (olla de barro panzona con carita, banda de puntitos y caldo; g.humea vapor, g.quimica chispitas y burbujitas de colores "siguen las reacciones", g.tapa de barro, g.frio escarcha azulita; sirve para pozole, mole, frijoles, café de olla grande) + PM.bacterias (colonia de bastoncitos chibi que se multiplican con pop 1→n y se congelan con cubito de hielo; sirve para higiene, comida, refri, manos).
+- 22-dic 13:30 (tronar dedos): PM.nudilloCorte (corte de lado de un dedo en el nudillo: piel con ventana rosita, dos huesitos con cartílago azul, bolsita de líquido amarillito y burbuja de gas con ojitos; g.update(t, sep, burb) separa los huesitos y hace salir la burbuja; sirve para articulaciones, rodillas, crujidos, estiramientos).
 
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).
