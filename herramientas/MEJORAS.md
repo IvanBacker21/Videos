@@ -200,6 +200,7 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 - 21-dic 21:30 (recalentado más rico): PM.ollaBarro (olla de barro panzona con carita, banda de puntitos y caldo; g.humea vapor, g.quimica chispitas y burbujitas de colores "siguen las reacciones", g.tapa de barro, g.frio escarcha azulita; sirve para pozole, mole, frijoles, café de olla grande) + PM.bacterias (colonia de bastoncitos chibi que se multiplican con pop 1→n y se congelan con cubito de hielo; sirve para higiene, comida, refri, manos).
 - 22-dic 13:30 (tronar dedos): PM.nudilloCorte (corte de lado de un dedo en el nudillo: piel con ventana rosita, dos huesitos con cartílago azul, bolsita de líquido amarillito y burbuja de gas con ojitos; g.update(t, sep, burb) separa los huesitos y hace salir la burbuja; sirve para articulaciones, rodillas, crujidos, estiramientos).
 
+- 22-dic 18:00 (muérdago vividor, Navidad Cósmica ep. 24): PM.muerdago (ramito con carita, bayas blancas, moño para colgar; g.raices haustorios que se clavan, g.chupa gotitas que suben, g.lentes, g.sol destellos de fotosíntesis, g.come bayas) + PM.pajarito (de perfil: aletea, picotea, patitas).
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).
 0bd. (PAPEL PM) `PM.empana(obj, k)`: vidrio/lentes/espejo que se empañan con gotitas (usa `PM.vapor`) para shorts de frío y baño.
