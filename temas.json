@@ -2657,5 +2657,30 @@
   "episodio": 23,
   "prueba": "normal",
   "publicacion": "YouTube: Buffer 6b299397365ff227253c8891 18:00; TikTok: Buffer 6b299398ea0c81de37546bed 18:00"
+ },
+ {
+  "fecha": "2026-12-21",
+  "hora": "21:30",
+  "tema": "¿Por qué el recalentado (pozole, mole, tamales) sabe más rico al día siguiente? (después de cocinar siguen las reacciones químicas: las proteínas de la carne sueltan aminoácidos y glutamato que dan sabor umami, los compuestos de azufre de la cebolla y el ajo se oxidan y se suavizan, los almidones sueltan azúcares, y las especias liposolubles se disuelven en la grasa y se reparten; al recalentar puede haber más reacción de Maillard (Guy Crosby, Institute of Food Technologists); MITO: dejar enfriar la olla afuera antes del refri: el USDA dice que la comida caliente puede ir directo al refrigerador, que hay que refrigerar en menos de dos horas, y que las bacterias crecen rápido entre 4 y 60 °C (40–140 °F); truco: dividir en trastes poco hondos para que se enfríe rápido y recalentar a 74 °C (165 °F), sopas y salsas hasta que hiervan). Fuentes: Irish Times (Why do leftovers taste so good?), Mental Floss (Why leftovers taste better the next day), USDA FSIS (Sobras y seguridad alimentaria), USDA (Leftovers: let's keep the best part safe)",
+  "fuentes": [
+   "https://www.irishtimes.com/life-and-style/food-and-drink/now-we-know-why-do-leftovers-taste-so-good-1.3688160",
+   "https://www.mentalfloss.com/food/why-leftovers-taste-better-next-day",
+   "https://www.fsis.usda.gov/es/node/3288",
+   "https://www.usda.gov/media/blog/2021/11/22/leftovers-lets-keep-best-part-thanksgiving-safe"
+  ],
+  "formato": "¿por qué siempre…? + química + sorpresa a la mitad (mito de la olla) + truco (largo)",
+  "categoria": "comida / química",
+  "tendencia": "Semana de posadas y cenas navideñas: ollas de pozole, mole y tamales que sobran; se viene el recalentado del 25",
+  "disparadores": [
+   "lo mexicano (el recalentado es sagrado)",
+   "¿ves? te dije (dejar enfriar la olla afuera es mito)",
+   "truco útil (trastes chiquitos, antes de dos horas)"
+  ],
+  "duracion": "43.8 s (37.2 s de contenido + cierre)",
+  "mejora": "PM.ollaBarro + PM.bacterias; 8 escenas con cambio de acción cada 4–6 s",
+  "archivo": "shorts/2026-12-21-2130-recalentado-mas-rico.mp4",
+  "titulo": "¿Por qué el RECALENTADO sabe más rico? 🍲 #shorts",
+  "prueba": "largo-40s",
+  "publicacion": "pendiente"
  }
 ]
