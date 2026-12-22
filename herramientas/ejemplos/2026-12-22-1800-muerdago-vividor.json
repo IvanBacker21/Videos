@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-22-1800-muerdago-vividor",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "El muérdago de los besos navideños es una planta vividora."
+   ]
+  },
+  {
+   "tipo": "raices",
+   "titulo": "",
+   "frases": [
+    "Vive pegado a las ramas de un árbol y le mete raíces especiales para chuparle agua."
+   ]
+  },
+  {
+   "tipo": "gorron",
+   "titulo": "",
+   "frases": [
+    "Pero no es tan gorrón: con sus hojas verdes hace parte de su propia comida."
+   ]
+  },
+  {
+   "tipo": "pajaros",
+   "titulo": "",
+   "frases": [
+    "Y viaja en pájaros: se comen sus bolitas y siembran las semillas en otras ramas."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "Sabiendo que es vividora, ¿beso bajo el muérdago, sí o no?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

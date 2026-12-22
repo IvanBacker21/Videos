@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-22-1330-tronar-dedos",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Tronarte los dedos te da artritis?"
+   ]
+  },
+  {
+   "tipo": "burbuja",
+   "titulo": "",
+   "frases": [
+    "Ese truenito es gas: al estirar el dedo, se forma una burbujita en el líquido de la articulación."
+   ]
+  },
+  {
+   "tipo": "esperar",
+   "titulo": "",
+   "frases": [
+    "Por eso tienes que esperar unos veinte minutos para volver a tronarlo."
+   ]
+  },
+  {
+   "tipo": "doctor",
+   "titulo": "",
+   "frases": [
+    "Un doctor se tronó solo la mano izquierda más de sesenta años. ¿Artritis? En ninguna."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú te truenas los dedos o te da cosa oírlo?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

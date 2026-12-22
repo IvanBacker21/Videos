@@ -1,0 +1,86 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "tronar-dedos",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Tronarte los dedos te da artritis? (mito: el truenito es cavitación: al estirar la articulación baja la presión del líquido sinovial y se forma una burbuja de gas; el MRI de Kawchuk (Universidad de Alberta, 2015) mostró que el sonido coincide con la formación de la cavidad; hay que esperar unos quince a veinte minutos a que el gas se disuelva para volver a tronarlo; el doctor Donald Unger se tronó solo los dedos de la mano izquierda por más de sesenta años (carta en Arthritis & Rheumatism, 1998; Ig Nobel de Medicina 2009) y ninguna mano tuvo artritis; los estudios no encuentran relación). Fuentes: Science News (Researchers pull fingers to solve why knuckles crack), Popular Science (Is cracking your knuckles bad?), The Conversation (Monday's medical myth)",
+  "fuentes": [
+   "https://www.sciencenews.org/article/researchers-pull-fingers-solve-why-knuckles-crack",
+   "https://www.popsci.com/health/is-cracking-knuckles-bad-arthritis/",
+   "https://theconversation.com/mondays-medical-myth-cracking-your-knuckles-causes-arthritis-2749"
+  ],
+  "tendencia": "Mito universal (todos tienen al que se truena los dedos en la cena navideña); da variedad frente a la serie navideña y al largo de la cinta",
+  "formato": "mito + explicación + prueba sorprendente",
+  "categoria": "cuerpo / mito",
+  "disparadores": [
+   "eres tú (te truenas los dedos)",
+   "¿ves? te dije (no da artritis)",
+   "sorpresa (el doctor de una sola mano)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-22-1330-tronar-dedos.json",
+  "visual": "Escenario: sala/comedor mexicano del kit; protagonista chibi y la tía de cartulina que lo regaña.\n1) gancho: el protagonista entrelaza los dedos y los truena (onomatopeya '¡CRAC!'); la tía levanta el dedo con letrero '¿artritis?'.\n2) burbuja: zoom a un nudillo de cartulina en corte: dos huesitos que se separan y en el líquido aparece una burbujita con pop (PIEZA NUEVA reutilizable: articulación en corte con burbuja).\n3) esperar: reloj de papel con '20 min' que gira; el protagonista intenta tronar y no suena (signo de interrogación).\n4) doctor: doctor chibi con bata, mano izquierda con chispitas de '¡crac!' y calendario que pasa hojas rápido hasta '60 años'; ambas manos con palomita verde.\n5) remate: protagonista con dos letreros de papel ('Me los trueno' / 'Me da cosa') que aparecen con pop y gesto de duda.",
+  "titulo_yt": "¿Tronarte los dedos da ARTRITIS? 🖐️ #shorts",
+  "descripcion_yt": "¿Tú te truenas los dedos o te da cosa oírlo? Comenta.\nEse truenito es una burbujita de gas en el líquido de la articulación, y un doctor lo probó en su propia mano por más de sesenta años.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #cuerpohumano #mitos #shorts",
+  "titulo_tt": "¿Tronarte los dedos da artritis? 🖐️",
+  "texto_tt": "Un doctor se tronó una sola mano por más de sesenta años para comprobarlo 👀 Comenta: ¿Tú te truenas los dedos o te da cosa oírlo? #datoscuriosos #ciencia #mitos #cuerpohumano #fyp",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "muerdago-vividor",
+  "estado": "listo",
+  "prueba": "normal",
+  "serie": "Navidad Cósmica",
+  "episodio": 24,
+  "tema": "Navidad Cósmica ep. 24: El muérdago es una planta 'vividora' (hemiparásita: vive sobre las ramas de árboles y arbustos y con raíces especiales llamadas haustorios atraviesa la corteza para tomar agua y minerales de la savia del árbol; tiene clorofila y hojas verdes, así que hace parte de su propia comida (no es parásita total); mucho muérdago puede debilitar al árbol; en México le dicen injerto, matapalo o secapalo; los pájaros comen sus bayas pegajosas y dejan las semillas en otras ramas al limpiarse el pico o en sus excrementos; la costumbre de besarse bajo el muérdago es anglosajona; es tóxico si se come). Fuentes: N+ (El muérdago, la planta parásita…), Meteored (Símbolo de las fiestas: el muérdago)",
+  "fuentes": [
+   "https://www.nmas.com.mx/estilo-de-vida/el-muerdago-la-planta-parasita-que-no-es-tan-romantica-para-la-navidad/",
+   "https://www.meteored.com.ar/noticias/plantas/simbolo-de-las-fiestas-el-muerdago-su-insolita-forma-de-vivir-y-reproducirse-y-lo-que-hay-que-saber-para-cultivarlo.html"
+  ],
+  "tendencia": "Semana de Navidad; Serie Navidad Cósmica (episodio 24, pedido de Iván)",
+  "formato": "dato navideño + sorpresa simpática",
+  "categoria": "Navidad / plantas",
+  "disparadores": [
+   "sorpresa (la planta de los besos es vividora)",
+   "lo mexicano (le dicen injerto o matapalo)",
+   "eres tú (¿beso o no?)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-22-1800-muerdago-vividor.json",
+  "visual": "Escenario: PM.navidad() con PM.copos() cayendo; rótulo dorado rotulo('Navidad Cósmica','episodio 24') en la primera escena; tonos rojo/verde/dorado.\n1) gancho: ramito de muérdago con carita pícara colgado de un marco de puerta, dos chibis debajo a punto de besarse; letrero 'VIVIDORA' con pop.\n2) raíces: corte de una rama de árbol con carita: el muérdago mete raicitas que se clavan y suben gotitas azules de agua por un popotito (PIEZA NUEVA reutilizable: planta-parásita/muérdago con carita).\n3) gorrón: el muérdago se pone lentes de sol y sus hojas verdes absorben rayitos del sol; letrero 'no tan gorrón'.\n4) pájaros: pajarito de cartulina se come las bolitas blancas, vuela y deja semillitas en otra rama que brota.\n5) remate: protagonista bajo el muérdago con dos letreros ('Sí, beso' / 'Ni loco') que aparecen con pop y gesto de duda.",
+  "titulo_yt": "¿El muérdago es una planta VIVIDORA? 🎄 #shorts",
+  "descripcion_yt": "Sabiendo que es vividora, ¿beso bajo el muérdago, sí o no? Comenta.\n🎄 Serie Navidad Cósmica · episodio 24\nEl muérdago vive pegado a las ramas de los árboles y les toma agua, pero también hace parte de su comida con sus hojas verdes.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#navidad #datoscuriosos #ciencia #plantas #shorts",
+  "titulo_tt": "El muérdago es una planta vividora 🎄",
+  "texto_tt": "La planta de los besos navideños le chupa agua a los árboles 😅 Comenta: Sabiendo que es vividora, ¿beso bajo el muérdago, sí o no? #navidad #datoscuriosos #ciencia #plantas #fyp",
+  "pedido": true
+ },
+ {
+  "hora": "21:30",
+  "slug": "cinta-rayos-x",
+  "estado": "listo",
+  "prueba": "largo-40s",
+  "tema": "¿La cinta de los regalos puede soltar rayos X? (la cinta adhesiva es 'sensible a la presión': su pegamento es un líquido viscoelástico muy espeso que al apretarlo moja la superficie y se mete en su textura, y se sujeta por fuerzas de van der Waals y electrostáticas, sin enlace químico según 3M; la unión mejora con presión y tiempo; SORPRESA: al despegarla se separan cargas; Camara, Escobar, Hird y Putterman (UCLA, Nature, octubre de 2008) la desenrollaron en una cámara de vacío (~una millonésima de atmósfera) y salieron destellos de rayos X suficientes para radiografiar el dedo de un miembro del equipo (exposiciones de veinte segundos); a presión normal no salen rayos X. Truco: pasarle la uña para presionarla y que pegue mejor). Fuentes: Nature (Correlation between nanosecond X-ray flashes and stick–slip friction in peeling tape), NPR (Sticky tape gives off X-rays), Physics World, MIT Technology Review, Scientific American (What makes adhesive tape sticky?)",
+  "fuentes": [
+   "https://www.nature.com/articles/nature07378",
+   "https://www.npr.org/2008/10/25/96139621/sticky-tape-gives-off-x-rays",
+   "https://physicsworld.com/?p=22188",
+   "https://www.technologyreview.com/2008/10/23/217918/x-rays-made-with-scotch-tape/",
+   "https://scientificamerican.com/article/what-exactly-is-the-physi"
+  ],
+  "tendencia": "Antevíspera de Nochebuena: todo México envolviendo regalos con cinta (diurex)",
+  "formato": "gancho increíble + cómo funciona + sorpresa a la mitad (rayos X) + truco (largo)",
+  "categoria": "casa / física",
+  "disparadores": [
+   "sorpresa (rayos X con una cinta)",
+   "truco útil (pásale la uña)",
+   "eres tú (envolviendo regalos)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-22-2130-cinta-rayos-x.json",
+  "visual": "Escenario: mesa de comedor mexicana del kit de noche con papel de regalo, moños y un rollo de cinta con carita. Acción nueva cada 4–6 s:\n1) gancho (0–5 s): el protagonista envuelve un regalo; al jalar la cinta salen rayitos verdes con letrero 'RAYOS X' y él abre los ojos enormes.\n2) pegamento (5–9 s): zoom a la cinta: capa de pegamento como miel espesísima que escurre lentito.\n3) rayitas (9–14 s): lupa sobre el papel que muestra montañitas; el pegamento se mete entre ellas y aparecen manitas/imancitos chiquitos que se agarran (PIEZA NUEVA reutilizable: vista microscópica de superficie con 'montañitas').\n4) presión (14–18 s): tache sobre un matraz ('reacción química'); el dedo aprieta la cinta y un medidor de 'pega' sube.\n5) vacío (18–26 s) SORPRESA: laboratorio de cartulina con científicos chibi y una campana de vidrio sin aire; adentro un rollo que se desenrolla y suelta chispitas de cargas (+ y −).\n6) radiografía (26–30 s): placa negra con la silueta de huesitos de un dedo que aparece con brillo; científico con '¡wow!'.\n7) truco (30–36 s): de regreso a casa, aire normal con palomita 'seguro'; el protagonista pasa la uña sobre la cinta con brillito y el regalo queda bien cerrado.\n8) remate (36–41 s): protagonista con dos letreros ('Con cuidado' / 'Lo rompo') que aparecen con pop y gesto de duda.",
+  "titulo_yt": "¿La cinta de los regalos suelta RAYOS X? 🎁 #shorts",
+  "descripcion_yt": "¿Tú despegas la cinta con cuidado o rompes el papel sin piedad? Comenta.\nPor qué pega la cinta adhesiva y el experimento de dos mil ocho donde, despegándola en una cámara sin aire, sacaron una radiografía de un dedo.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #navidad #física #shorts",
+  "titulo_tt": "La cinta de los regalos puede soltar rayos X 🎁",
+  "texto_tt": "Unos científicos tomaron una radiografía con cinta adhesiva 🤯 y un truco para que tus regalos no se abran. Comenta: ¿Tú despegas la cinta con cuidado o rompes el papel sin piedad? #datoscuriosos #ciencia #navidad #regalos #fyp",
+  "pedido": false
+ }
+]

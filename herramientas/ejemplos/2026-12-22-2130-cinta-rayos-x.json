@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-22-2130-cinta-rayos-x",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "La cinta con la que envuelves los regalos puede soltar rayos X."
+   ]
+  },
+  {
+   "tipo": "pegamento",
+   "titulo": "",
+   "frases": [
+    "¿Por qué pega? Su pegamento es como un líquido espesísimo."
+   ]
+  },
+  {
+   "tipo": "rayitas",
+   "titulo": "",
+   "frases": [
+    "Al apretarla, se mete en rayitas diminutas y se agarra con fuerzas eléctricas pequeñitas."
+   ]
+  },
+  {
+   "tipo": "presion",
+   "titulo": "",
+   "frases": [
+    "No es una reacción química: por eso se llama cinta sensible a la presión."
+   ]
+  },
+  {
+   "tipo": "vacio",
+   "titulo": "",
+   "frases": [
+    "Al despegarla se separan cargas eléctricas. En dos mil ocho, unos científicos la despegaron dentro de una cámara sin aire…"
+   ]
+  },
+  {
+   "tipo": "radiografia",
+   "titulo": "",
+   "frases": [
+    "…y salió tanta energía que tomaron una radiografía de un dedo."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Tranquilo: con aire normal no pasa. Truco: pásale la uña encima; entre más la aprietas, mejor pega."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú despegas la cinta con cuidado o rompes el papel sin piedad?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
