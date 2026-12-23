@@ -57,7 +57,7 @@
  {
   "hora": "21:30",
   "slug": "cinta-rayos-x",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "largo-40s",
   "tema": "¿La cinta de los regalos puede soltar rayos X? (la cinta adhesiva es 'sensible a la presión': su pegamento es un líquido viscoelástico muy espeso que al apretarlo moja la superficie y se mete en su textura, y se sujeta por fuerzas de van der Waals y electrostáticas, sin enlace químico según 3M; la unión mejora con presión y tiempo; SORPRESA: al despegarla se separan cargas; Camara, Escobar, Hird y Putterman (UCLA, Nature, octubre de 2008) la desenrollaron en una cámara de vacío (~una millonésima de atmósfera) y salieron destellos de rayos X suficientes para radiografiar el dedo de un miembro del equipo (exposiciones de veinte segundos); a presión normal no salen rayos X. Truco: pasarle la uña para presionarla y que pegue mejor). Fuentes: Nature (Correlation between nanosecond X-ray flashes and stick–slip friction in peeling tape), NPR (Sticky tape gives off X-rays), Physics World, MIT Technology Review, Scientific American (What makes adhesive tape sticky?)",
   "fuentes": [

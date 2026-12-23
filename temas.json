@@ -2729,5 +2729,30 @@
   "titulo": "¿El muérdago es una planta VIVIDORA? 🎄 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Buffer 6b2ae744955a94e58bf2a363 18:00; TikTok: Buffer 6b2ae745e4cc67a486bd2790 18:00"
+ },
+ {
+  "fecha": "2026-12-22",
+  "hora": "21:30",
+  "tema": "¿La cinta de los regalos puede soltar rayos X? (la cinta adhesiva es 'sensible a la presión': su pegamento es un líquido viscoelástico muy espeso que al apretarlo moja la superficie y se mete en su textura, y se sujeta por fuerzas de van der Waals y electrostáticas, sin enlace químico según 3M; la unión mejora con presión y tiempo; SORPRESA: al despegarla se separan cargas; Camara, Escobar, Hird y Putterman (UCLA, Nature, octubre de 2008) la desenrollaron en una cámara de vacío (~una millonésima de atmósfera) y salieron destellos de rayos X suficientes para radiografiar el dedo de un miembro del equipo (exposiciones de veinte segundos); a presión normal no salen rayos X. Truco: pasarle la uña para presionarla y que pegue mejor). Fuentes: Nature (Correlation between nanosecond X-ray flashes and stick–slip friction in peeling tape), NPR (Sticky tape gives off X-rays), Physics World, MIT Technology Review, Scientific American (What makes adhesive tape sticky?)",
+  "fuentes": [
+   "https://www.nature.com/articles/nature07378",
+   "https://www.npr.org/2008/10/25/96139621/sticky-tape-gives-off-x-rays",
+   "https://physicsworld.com/?p=22188",
+   "https://www.technologyreview.com/2008/10/23/217918/x-rays-made-with-scotch-tape/",
+   "https://scientificamerican.com/article/what-exactly-is-the-physi"
+  ],
+  "formato": "gancho increíble + cómo funciona + sorpresa a la mitad (rayos X) + truco (largo)",
+  "categoria": "casa / física",
+  "tendencia": "Antevíspera de Nochebuena: todo México envolviendo regalos con cinta (diurex)",
+  "disparadores": [
+   "sorpresa (rayos X con una cinta)",
+   "truco útil (pásale la uña)",
+   "eres tú (envolviendo regalos)"
+  ],
+  "duracion": "46.0 s (39.4 s de contenido + cierre)",
+  "mejora": "PM.superficieMicro (vista microscópica con montañitas, pegamento que rellena los valles, imancitos de fuerzas y despegue con hilitos)",
+  "archivo": "shorts/2026-12-22-2130-cinta-rayos-x.mp4",
+  "titulo": "¿La cinta de los regalos suelta RAYOS X? 🎁 #shorts",
+  "prueba": "largo-40s"
  }
 ]
