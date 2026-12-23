@@ -1,0 +1,85 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "celular-frio",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Por qué el celular se apaga con el frío aunque tenga batería? (la batería de ion-litio funciona con reacciones químicas que el frío vuelve lentas: la energía sigue ahí pero no se entrega a tiempo y el teléfono se apaga; es temporal: al calentarse vuelve a funcionar e incluso muestra más porcentaje; Apple indica funcionamiento entre 0 y 35 °C; truco: llevarlo en un bolsillo interior y dejar que se temple antes de cargarlo). Fuentes: Apple Soporte (Si tu iPhone se calienta o se enfría demasiado), El Imparcial (Por qué tu celular pasa de 40% a apagarse cuando hace frío)",
+  "fuentes": [
+   "https://support.apple.com/es-lamr/118431",
+   "https://www.elimparcial.com/tecnologia/2026/08/06/por-que-tu-celular-pasa-de-40-de-bateria-a-apagarse-en-minutos-cuando-hace-frio/"
+  ],
+  "tendencia": "Mañanas heladas de diciembre y viajes de fin de año; todos han visto el cel apagarse con pila",
+  "formato": "¿por qué SIEMPRE…? + mito (no se descargó) + truco útil",
+  "categoria": "tecnología / química (batería)",
+  "disparadores": [
+   "eres tú (a todos se les ha apagado)",
+   "truco útil (bolsa interior de la chamarra)",
+   "sorpresa (la pila sigue ahí)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-23-1330-celular-frio.json",
+  "visual": "Escenario: PM.diorama() exterior invernal con PM.copos() ligeros; protagonista PM.chibi con chamarra y bufanda.\n1) gancho: el chibi mira su cel (pantalla con pila 40%) que de golpe se pone negro; cara de sorpresa.\n2) química: zoom a la batería con carita: bolitas (iones) que corren de un lado al otro y, al entrar un viento con copos, se mueven en cámara lenta y tiritan (PIEZA NUEVA reutilizable: batería de cartulina con carita y bolitas animadas).\n3) mito: la batería sigue llena de bolitas pero se atoran en una 'puerta' estrecha; letrero 'NO se descargó'.\n4) truco: el chibi mete el cel a la bolsa interior de la chamarra, sale un corazoncito de calor y la pantalla vuelve a prender.\n5) remate: chibi con dos letreros de papel ('Se me apaga' / 'Aguanta') que aparecen con pop y gesto de duda.",
+  "titulo_yt": "¿Por qué el frío APAGA tu celular? 🥶 #shorts",
+  "descripcion_yt": "¿Y a ti el cel se te apaga con el frío o aguanta? Comenta.\nCon el frío, la química de la batería se pone lenta: la energía sigue ahí, pero no sale a tiempo. Calientito vuelve a prender.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #celular #frio #shorts",
+  "titulo_tt": "Por qué el frío apaga tu celular 🥶",
+  "texto_tt": "Tenía pila y se apagó… no se descargó 😮 Comenta: ¿Y a ti el cel se te apaga con el frío o aguanta? #datoscuriosos #ciencia #celular #frio #fyp",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "esferas-soplado",
+  "estado": "listo",
+  "prueba": "normal",
+  "serie": "Navidad Cósmica",
+  "episodio": 25,
+  "tema": "Navidad Cósmica ep. 25: Las esferas del árbol vienen del vidrio soplado (según la tradición, en 1847 un vidriero pobre de Lauscha, Alemania, sin dinero para manzanas y nueces, hizo adornos de vidrio; el primer pedido documentado de 'Weihnachtskugeln' es de 1848; se soplan en vidrio caliente y por dentro se platean con nitrato de plata, técnica de los años 1850; en Chignahuapan, Puebla, José Rafael Méndez trajo el oficio desde Michoacán hacia 1970 y hoy uno de cada cinco habitantes es soplador de vidrio; producen decenas de millones de piezas al año (60–70 millones según la fuente) y tienen Indicación Geográfica del IMPI). Fuentes: Thüringen entdecken (Christmas in Lauscha), Wikipedia (Christmas ornament), Atlas Obscura (Chignahuapan glass village), México Desconocido (Esferas navideñas), N+ Puebla",
+  "fuentes": [
+   "https://www.thueringen-entdecken.de/w/christmas-lauscha",
+   "https://en.wikipedia.org/wiki/Christmas_ornament",
+   "https://www.atlasobscura.com/articles/chignahuapan-puebla-glass-village",
+   "https://www.mexicodesconocido.com.mx/esfera-navidena-artesania-mexicana.html",
+   "https://www.nmas.com.mx/puebla/como-se-elaboran-las-esferas-de-navidad-en-chignahuapan-puebla/"
+  ],
+  "tendencia": "Antevíspera de Navidad; Serie Navidad Cósmica (episodio 25, pedido de Iván)",
+  "formato": "dato navideño + orgullo mexicano",
+  "categoria": "Navidad / materiales (vidrio)",
+  "disparadores": [
+   "lo mexicano (Chignahuapan, Puebla)",
+   "sorpresa (nacieron de un soplido y por falta de manzanas)",
+   "eres tú (tu árbol: vidrio o plástico)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-23-1800-esferas-soplado.json",
+  "visual": "Escenario: PM.navidad() con PM.copos(); rótulo dorado rotulo('Navidad Cósmica','episodio 25') en la primera escena; tonos rojo/verde/dorado.\n1) gancho: árbol de cartulina; una esfera brillante se infla desde un tubito con un 'fuuu' y se cuelga sola en una rama.\n2) origen: casita alpina con letrero 'Alemania'; un vidriero chibi con bolsillos vacíos mira un árbol sin manzanas y luego cuelga manzanas de vidrio brillantes.\n3) soplado: artesano chibi sopla un tubo al rojo vivo frente a un fuego de papel; la burbuja crece como globo y un chorrito plateado la vuelve espejo (PIEZA NUEVA reutilizable: soplador de vidrio con tubo y burbuja que crece).\n4) Chignahuapan: letrero 'Chignahuapan, Puebla' y fila de cinco vecinos chibi; uno de ellos (resaltado) sopla vidrio; letrero '1 de cada 5'.\n5) remate: protagonista junto al árbol con dos letreros ('Vidrio' / 'Plástico') que aparecen con pop y gesto de duda.",
+  "titulo_yt": "¿Tus esferas nacieron de un SOPLIDO? 🎄 #shorts",
+  "descripcion_yt": "¿En tu árbol cuelgan esferas de vidrio o de plástico? Comenta.\n🎄 Serie Navidad Cósmica · episodio 25\nLas esferas de vidrio soplado nacieron en Alemania y hoy Chignahuapan, Puebla, es famoso por hacerlas: uno de cada cinco vecinos sopla vidrio.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#navidad #datoscuriosos #ciencia #puebla #shorts",
+  "titulo_tt": "Tus esferas nacieron de un soplido 🎄",
+  "texto_tt": "De Alemania a Chignahuapan, Puebla 🇲🇽 Comenta: ¿En tu árbol cuelgan esferas de vidrio o de plástico? #navidad #datoscuriosos #ciencia #puebla #fyp",
+  "pedido": true
+ },
+ {
+  "hora": "21:30",
+  "slug": "mareo-carro",
+  "estado": "listo",
+  "prueba": "largo-40s",
+  "tema": "¿Por qué te mareas en el carro si vas leyendo o en el celular? (cinetosis: el oído interno detecta el movimiento mientras los ojos, fijos en algo quieto, dicen que no te mueves; el cerebro recibe señales que no cuadran y responde con sudor frío, palidez, bostezos, náusea; el conductor casi nunca se marea porque su cerebro anticipa las curvas; los niños de 5 a 12 años son los más sensibles y es raro antes de los 2; trucos: ir adelante, mirar al horizonte, no leer, aire fresco en la cara). Fuentes: Motorpasión (El problema de la cinetosis), Consumer (Marearse en los viajes: ¿cómo evitarlo?)",
+  "fuentes": [
+   "https://www.motorpasion.com/seguridad/problema-cinetosis-coche-que-personas-marean-incluso-conduciendo-20210508",
+   "https://www.consumer.es/salud/marearse-en-los-viajes-como-evitarlo.html"
+  ],
+  "tendencia": "Viajes en carretera por Navidad y fin de año",
+  "formato": "¿por qué SIEMPRE…? + sorpresa (el chofer no se marea) + dos trucos",
+  "categoria": "cuerpo / sentidos (equilibrio)",
+  "disparadores": [
+   "eres tú (todos se han mareado o conocen a alguien)",
+   "truco útil (adelante, horizonte, ventana)",
+   "¿ves? te dije (por eso el que maneja no se marea)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-23-2130-mareo-carro.json",
+  "visual": "Escenario: PM.diorama() con una carretera de cartulina con curvas y montañitas; carro de papel (si no existe, PIEZA NUEVA reutilizable: carro chibi con ventanas, que se ladea en las curvas); acción nueva cada 4–6 s.\n1) gancho (0–4 s): protagonista en el asiento de atrás con el cel; el carro toma una curva y su cara se pone verde.\n2) oído (4–10 s): corte transversal de la cabeza: el oído interno (caracolito con agua) se bambolea con la curva mientras los ojos miran fijo la pantalla quieta; dos globitos 'me muevo' / 'estoy quieto'.\n3) cerebro (10–15 s): cerebro chibi con signos de interrogación que choca los dos globitos; gotitas de sudor frío y mano en la panza.\n4) chofer (15–21 s): SORPRESA: el conductor chibi sonríe y se ladea antes de la curva, con una flechita 'ya sé que viene'; letrero 'casi nunca se marea'.\n5) niños (21–26 s): en el asiento de atrás un niño chibi mareado y un bebé dormido tranquilo.\n6) truco (26–32 s): el protagonista se pasa adelante, mira las montañas al fondo; el oído y los ojos chocan las manos.\n7) ventana (32–36 s): baja la ventana, entra viento con hojitas y su cara vuelve a color normal.\n8) remate: protagonista con dos letreros ('Pegado al cel' / 'Viendo la ventana') que aparecen con pop y gesto de duda.",
+  "titulo_yt": "¿Por qué te MAREAS en el carro? 🚗 #shorts",
+  "descripcion_yt": "En carretera, ¿tú vas pegado al cel o viendo por la ventana? Comenta.\nTe mareas porque tu oído siente las curvas y tus ojos, en la pantalla, dicen que estás quieto. Truco: siéntate adelante, mira el horizonte y abre la ventana.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #viajes #carretera #shorts",
+  "titulo_tt": "Por qué te mareas en el carro 🚗",
+  "texto_tt": "Y por qué el que maneja casi nunca se marea 🤯 Comenta: En carretera, ¿tú vas pegado al cel o viendo por la ventana? #datoscuriosos #ciencia #viajes #carretera #fyp",
+  "pedido": false
+ }
+]

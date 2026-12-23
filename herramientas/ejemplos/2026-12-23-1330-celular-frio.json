@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-23-1330-celular-frio",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Tu cel tenía pila y con el frío se apagó?"
+   ]
+  },
+  {
+   "tipo": "quimica",
+   "titulo": "",
+   "frases": [
+    "Su batería funciona con química, y el frío la pone lentísima."
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "",
+   "frases": [
+    "No se descargó: la energía sigue ahí, pero no sale a tiempo."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Calientito vuelve a prender. Truco: guárdalo dentro de tu chamarra."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Y a ti el cel se te apaga con el frío o aguanta?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

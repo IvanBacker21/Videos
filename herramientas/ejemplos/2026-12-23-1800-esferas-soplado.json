@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-23-1800-esferas-soplado",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "Las esferas de tu árbol nacieron de un soplido."
+   ]
+  },
+  {
+   "tipo": "origen",
+   "titulo": "",
+   "frases": [
+    "Dicen que en Alemania, un vidriero sin dinero para manzanas hizo frutas de vidrio."
+   ]
+  },
+  {
+   "tipo": "soplado",
+   "titulo": "",
+   "frases": [
+    "Se calienta el vidrio, se sopla como globo y por dentro se platea."
+   ]
+  },
+  {
+   "tipo": "chignahuapan",
+   "titulo": "",
+   "frases": [
+    "Y en Chignahuapan, Puebla, uno de cada cinco vecinos sopla vidrio."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿En tu árbol cuelgan esferas de vidrio o de plástico?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
