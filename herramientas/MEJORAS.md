@@ -204,6 +204,7 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 - 22-dic 21:30 (cinta y rayos X): **PM.superficieMicro** — vista microscópica de una superficie con montañitas, cinta con pegamento que rellena los valles (g.moja), imancitos de fuerzas que agarran (g.agarra) y despegue con hilitos (g.despega). Sirve para pegamentos, fricción, rugosidad, pintura o cremas.
 
 - 23-dic 13:30: **PM.bacalao** (bacalao seco en salazón de cartulina: piel gris, lasquitas, cristales de sal `g.sal(k)`, gotitas de agua que salen `g.gotas(t,k)`, `g.remojo(k)` lo esponja y quita la sal, carita opcional). Sirve para cena navideña, salazón, ósmosis, comida seca.
+- 23-dic 18:00: **PM.sopladorVidrio** (caña de soplador con agarradera y burbuja en la punta: `g.update(t,{infla, calor (al rojo vivo, se enfría del borde al centro), platea (espejo plateado que sube), sopla (rayitas de aire por la caña), fuego (fogata de papel)})`, `g.bola`, `g.punta`, `g.tapa`). Sirve para esferas, focos, botellas, vidrio, artesanías.
 
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).

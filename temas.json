@@ -2780,5 +2780,33 @@
   "titulo": "¿Por qué el bacalao es tan SALADO? 🐟 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Buffer 6b2c0186dd84ee16c20bee14 13:30 FALLÓ (daily posting limit) → reprogramado en Metricool 483135760 a las 15:10; TikTok: Buffer 6b2c0186f2733292652acef7 13:30"
+ },
+ {
+  "fecha": "2026-12-23",
+  "hora": "18:00",
+  "serie": "Navidad Cósmica",
+  "episodio": 25,
+  "tema": "Navidad Cósmica ep. 25: Las esferas del árbol vienen del vidrio soplado (según la tradición, en 1847 un vidriero pobre de Lauscha, Alemania, sin dinero para manzanas y nueces, hizo adornos de vidrio; el primer pedido documentado de 'Weihnachtskugeln' es de 1848; se soplan en vidrio caliente y por dentro se platean con nitrato de plata, técnica de los años 1850; en Chignahuapan, Puebla, José Rafael Méndez trajo el oficio desde Michoacán hacia 1970 y hoy uno de cada cinco habitantes es soplador de vidrio; producen decenas de millones de piezas al año (60–70 millones según la fuente) y tienen Indicación Geográfica del IMPI). Fuentes: Thüringen entdecken (Christmas in Lauscha), Wikipedia (Christmas ornament), Atlas Obscura (Chignahuapan glass village), México Desconocido (Esferas navideñas), N+ Puebla",
+  "fuentes": [
+   "https://www.thueringen-entdecken.de/w/christmas-lauscha",
+   "https://en.wikipedia.org/wiki/Christmas_ornament",
+   "https://www.atlasobscura.com/articles/chignahuapan-puebla-glass-village",
+   "https://www.mexicodesconocido.com.mx/esfera-navidena-artesania-mexicana.html",
+   "https://www.nmas.com.mx/puebla/como-se-elaboran-las-esferas-de-navidad-en-chignahuapan-puebla/"
+  ],
+  "formato": "dato navideño + orgullo mexicano",
+  "categoria": "Navidad / materiales (vidrio)",
+  "tendencia": "Antevíspera de Navidad; Serie Navidad Cósmica (episodio 25, pedido de Iván)",
+  "disparadores": [
+   "lo mexicano (Chignahuapan, Puebla)",
+   "sorpresa (nacieron de un soplido y por falta de manzanas)",
+   "eres tú (tu árbol: vidrio o plástico)"
+  ],
+  "duracion": "26.4 s",
+  "mejora": "PM.sopladorVidrio (caña de soplador con burbuja que se calienta, se infla y se platea; fogata de papel)",
+  "archivo": "shorts/2026-12-23-1800-esferas-soplado.mp4",
+  "titulo": "¿Tus esferas nacieron de un SOPLIDO? 🎄 #shorts",
+  "prueba": "normal",
+  "pedido": true
  }
 ]
