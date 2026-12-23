@@ -2755,5 +2755,30 @@
   "titulo": "¿La cinta de los regalos suelta RAYOS X? 🎁 #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube: Buffer rechazó (límite diario) → Metricool 481518924 a las 21:30; TikTok: Buffer 6b2b1558a7f3c17585a48aab 21:30"
+ },
+ {
+  "fecha": "2026-12-23",
+  "hora": "13:30",
+  "tema": "¿Por qué el bacalao de Navidad viene tieso y saladísimo? (México no pesca bacalao comercialmente: casi todo llega de Noruega, 84 % de lo importado en 2025; se conserva en salazón: la sal le saca el agua y sin agua los microbios no crecen; truco: desalarlo en frío, en el refri, uno o dos días cambiando el agua cada doce horas). Fuentes: Expansión (¿Es bacalao de verdad? 18-dic-2026), FAO (Fish salting 101), Directo al Paladar (Cómo desalar el bacalao), Consumer (Bacalao fresco o salado)",
+  "fuentes": [
+   "https://expansion.mx/empresas/2026/12/18/es-bacalao-de-verdad-mexico-importa-navidad",
+   "https://www.fao.org/flw-in-fish-value-chains/resources/articles/Fish-salting-101-What-you-need-to-know/en",
+   "https://www.directoalpaladar.com/curso-de-cocina/como-desalar-bacalao",
+   "https://www.consumer.es/alimentacion/bacalao-fresco-o-salado.html"
+  ],
+  "formato": "¿por qué SIEMPRE…? + lo mexicano + truco útil",
+  "categoria": "comida / química (salazón)",
+  "tendencia": "Antevíspera de Navidad: todos están desalando el bacalao para la cena; nota de Expansión del 18-dic sobre el bacalao importado",
+  "disparadores": [
+   "lo mexicano (bacalao a la vizcaína de Nochebuena)",
+   "sorpresa (viene de Noruega)",
+   "truco útil (desalarlo en el refri cambiando el agua)"
+  ],
+  "duracion": 25.5,
+  "mejora": "PM.bacalao (pieza nueva); tema de la mañana (celular-frio) reemplazado por repetido del 15-nov",
+  "archivo": "shorts/2026-12-23-1330-bacalao-salado.mp4",
+  "titulo": "¿Por qué el bacalao es tan SALADO? 🐟 #shorts",
+  "prueba": "normal",
+  "publicacion": "pendiente"
  }
 ]

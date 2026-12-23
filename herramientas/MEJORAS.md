@@ -203,6 +203,8 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 - 22-dic 18:00 (muérdago vividor, Navidad Cósmica ep. 24): PM.muerdago (ramito con carita, bayas blancas, moño para colgar; g.raices haustorios que se clavan, g.chupa gotitas que suben, g.lentes, g.sol destellos de fotosíntesis, g.come bayas) + PM.pajarito (de perfil: aletea, picotea, patitas).
 - 22-dic 21:30 (cinta y rayos X): **PM.superficieMicro** — vista microscópica de una superficie con montañitas, cinta con pegamento que rellena los valles (g.moja), imancitos de fuerzas que agarran (g.agarra) y despegue con hilitos (g.despega). Sirve para pegamentos, fricción, rugosidad, pintura o cremas.
 
+- 23-dic 13:30: **PM.bacalao** (bacalao seco en salazón de cartulina: piel gris, lasquitas, cristales de sal `g.sal(k)`, gotitas de agua que salen `g.gotas(t,k)`, `g.remojo(k)` lo esponja y quita la sal, carita opcional). Sirve para cena navideña, salazón, ósmosis, comida seca.
+
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).
 0bd. (PAPEL PM) `PM.empana(obj, k)`: vidrio/lentes/espejo que se empañan con gotitas (usa `PM.vapor`) para shorts de frío y baño.

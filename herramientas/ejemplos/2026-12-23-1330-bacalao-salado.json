@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-23-1330-bacalao-salado",
+ "voz": {"modelo": "em_alex", "lang": "es-419", "speed": 1.0},
+ "escenas": [
+  {"tipo": "gancho", "titulo": "", "frases": ["¿Por qué el bacalao de Navidad viene tieso y saladísimo?"]},
+  {"tipo": "origen", "titulo": "", "frases": ["En México no se pesca: casi todo llega desde Noruega."]},
+  {"tipo": "sal", "titulo": "", "frases": ["Lo cubren de sal, que le saca el agua, y sin agua las bacterias no crecen."]},
+  {"tipo": "truco", "titulo": "", "frases": ["Truco: remójalo en el refri uno o dos días y cámbiale el agua seguido."]},
+  {"tipo": "remate", "titulo": "", "frases": ["¿En tu cena de Navidad hay bacalao o romeritos?"]},
+  {"tipo": "cierre", "titulo": "", "frases": ["¿Tienes algún dato curioso del que te gustaría que habláramos?", "Déjalo en los comentarios y síguenos para más datos."]}
+ ],
+ "resaltar": []
+}

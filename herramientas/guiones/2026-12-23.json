@@ -1,29 +1,32 @@
 [
  {
   "hora": "13:30",
-  "slug": "celular-frio",
+  "slug": "bacalao-salado",
   "estado": "listo",
   "prueba": "normal",
-  "tema": "¿Por qué el celular se apaga con el frío aunque tenga batería? (la batería de ion-litio funciona con reacciones químicas que el frío vuelve lentas: la energía sigue ahí pero no se entrega a tiempo y el teléfono se apaga; es temporal: al calentarse vuelve a funcionar e incluso muestra más porcentaje; Apple indica funcionamiento entre 0 y 35 °C; truco: llevarlo en un bolsillo interior y dejar que se temple antes de cargarlo). Fuentes: Apple Soporte (Si tu iPhone se calienta o se enfría demasiado), El Imparcial (Por qué tu celular pasa de 40% a apagarse cuando hace frío)",
+  "tema": "¿Por qué el bacalao de Navidad viene tieso y saladísimo? (México no pesca bacalao comercialmente: casi todo llega de Noruega, 84 % de lo importado en 2025; se conserva en salazón: la sal le saca el agua y sin agua los microbios no crecen; truco: desalarlo en frío, en el refri, uno o dos días cambiando el agua cada doce horas). Fuentes: Expansión (¿Es bacalao de verdad? 18-dic-2026), FAO (Fish salting 101), Directo al Paladar (Cómo desalar el bacalao), Consumer (Bacalao fresco o salado)",
   "fuentes": [
-   "https://support.apple.com/es-lamr/118431",
-   "https://www.elimparcial.com/tecnologia/2026/08/06/por-que-tu-celular-pasa-de-40-de-bateria-a-apagarse-en-minutos-cuando-hace-frio/"
+   "https://expansion.mx/empresas/2026/12/18/es-bacalao-de-verdad-mexico-importa-navidad",
+   "https://www.fao.org/flw-in-fish-value-chains/resources/articles/Fish-salting-101-What-you-need-to-know/en",
+   "https://www.directoalpaladar.com/curso-de-cocina/como-desalar-bacalao",
+   "https://www.consumer.es/alimentacion/bacalao-fresco-o-salado.html"
   ],
-  "tendencia": "Mañanas heladas de diciembre y viajes de fin de año; todos han visto el cel apagarse con pila",
-  "formato": "¿por qué SIEMPRE…? + mito (no se descargó) + truco útil",
-  "categoria": "tecnología / química (batería)",
+  "tendencia": "Antevíspera de Navidad: todos están desalando el bacalao para la cena; nota de Expansión del 18-dic sobre el bacalao importado",
+  "formato": "¿por qué SIEMPRE…? + lo mexicano + truco útil",
+  "categoria": "comida / química (salazón)",
   "disparadores": [
-   "eres tú (a todos se les ha apagado)",
-   "truco útil (bolsa interior de la chamarra)",
-   "sorpresa (la pila sigue ahí)"
+   "lo mexicano (bacalao a la vizcaína de Nochebuena)",
+   "sorpresa (viene de Noruega)",
+   "truco útil (desalarlo en el refri cambiando el agua)"
   ],
-  "guion": "herramientas/ejemplos/2026-12-23-1330-celular-frio.json",
-  "visual": "Escenario: PM.diorama() exterior invernal con PM.copos() ligeros; protagonista PM.chibi con chamarra y bufanda.\n1) gancho: el chibi mira su cel (pantalla con pila 40%) que de golpe se pone negro; cara de sorpresa.\n2) química: zoom a la batería con carita: bolitas (iones) que corren de un lado al otro y, al entrar un viento con copos, se mueven en cámara lenta y tiritan (PIEZA NUEVA reutilizable: batería de cartulina con carita y bolitas animadas).\n3) mito: la batería sigue llena de bolitas pero se atoran en una 'puerta' estrecha; letrero 'NO se descargó'.\n4) truco: el chibi mete el cel a la bolsa interior de la chamarra, sale un corazoncito de calor y la pantalla vuelve a prender.\n5) remate: chibi con dos letreros de papel ('Se me apaga' / 'Aguanta') que aparecen con pop y gesto de duda.",
-  "titulo_yt": "¿Por qué el frío APAGA tu celular? 🥶 #shorts",
-  "descripcion_yt": "¿Y a ti el cel se te apaga con el frío o aguanta? Comenta.\nCon el frío, la química de la batería se pone lenta: la energía sigue ahí, pero no sale a tiempo. Calientito vuelve a prender.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #celular #frio #shorts",
-  "titulo_tt": "Por qué el frío apaga tu celular 🥶",
-  "texto_tt": "Tenía pila y se apagó… no se descargó 😮 Comenta: ¿Y a ti el cel se te apaga con el frío o aguanta? #datoscuriosos #ciencia #celular #frio #fyp",
-  "pedido": false
+  "guion": "herramientas/ejemplos/2026-12-23-1330-bacalao-salado.json",
+  "visual": "Cocina (PM.cocina). 1) chibi sacude un bacalao tieso que no se dobla; letreros '¡TIESO!' y '¡SALADÍSIMO!'. 2) mapa con ruta Noruega→México y tache en México. 3) bacalao grande con carita: le cae sal, le salen gotitas de agua; bacterias quietas con tache y 'SIN AGUA' (PIEZA NUEVA PM.bacalao). 4) refri abierto con el bacalao remojando en una cubeta; calendario 1→2 días; 'CAMBIA EL AGUA'. 5) remate con letreros 'BACALAO' / 'ROMERITOS'.",
+  "titulo_yt": "¿Por qué el bacalao es tan SALADO? 🐟 #shorts",
+  "descripcion_yt": "¿En tu cena de Navidad hay bacalao o romeritos? Comenta.\nEl bacalao no se pesca en México: casi todo llega de Noruega. Viene cubierto de sal porque la sal le saca el agua, y sin agua las bacterias no crecen. Truco: remójalo en el refri uno o dos días y cámbiale el agua seguido.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #bacalao #navidad #shorts",
+  "titulo_tt": "Por qué el bacalao viene tan salado 🐟",
+  "texto_tt": "Tieso y saladísimo… y tiene su razón 😮 Comenta: ¿En tu cena de Navidad hay bacalao o romeritos? #datoscuriosos #ciencia #bacalao #navidad #fyp",
+  "pedido": false,
+  "nota": "Reemplaza al guion 'celular-frio' de la mañana: ese tema ya se hizo el 15-nov 21:30 (shorts/2026-11-15-2130-celular-frio.mp4)."
  },
  {
   "hora": "18:00",
