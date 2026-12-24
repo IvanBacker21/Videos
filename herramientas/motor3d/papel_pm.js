@@ -5284,6 +5284,60 @@ export function kitPM(P, THREE, group) {
       aires.forEach(d => { const q = (t * 1.6 + d.i / 3) % 1; d.visible = so > .05; d.position.x = .45 + q * (L - .5); d.scale.x = Math.max(.001, so * Math.sin(q * Math.PI)); });
       fuego.visible = fu > .02; fuego.scale.setScalar(Math.max(.001, fu)); llamas.forEach(l => { l.scale.set(1 + Math.sin(t * 11 + l.f) * .08, 1 + Math.sin(t * 13 + l.f) * .14, 1); }); };
     g.update(0); return g; }
+  // PM.piernaCorte(pos, o, padre) (23-dic 21:30, pies hinchados): CORTE de lado de una PIERNA chibi (rodilla arriba, pie con dedos hacia +x,
+  //   talón en x≈0, suela en y=0, rodilla en y≈2.1; ancho ≈ 1.45). Por dentro: VENA azul que sube del pie a la rodilla con 3 compuertas
+  //   amarillas, MÚSCULO de la pantorrilla chibi (carita) y corazoncito arriba (o.corazon) con flechita. g.bomba(t, k 0..1): el músculo se
+  //   APRIETA Y SUELTA (~1.4 veces/s) y aprieta los ojos; con k 0 se duerme (ojitos cerrados). g.sangre(t, k): bolitas rojas: k 1 suben por la
+  //   vena hasta el corazón; k 0 se quedan ESTANCADAS en el tobillo bamboleándose. g.liquido(t, k): gotitas azules que se salen de la vena
+  //   al tobillo. g.hincha(k): pie y tobillo se inflan y se ponen rosados. g.flex(a): el pie gira en el tobillo (a > 0 punta abajo, pedal).
+  //   Sirve para circulación, várices, viajes largos, estar parado o sentado mucho, ejercicio, calambres. o: {s 1, piel, corazon true}
+  function piernaCorte(pos, o = {}, parent = null) { const g = group(pos, parent), piel = o.piel ?? 0xe8b48c, CL = mez(piel, 0xffffff, .45), VE = 0x5b6bff, RO = 0xe8283f;
+    g.scale.setScalar(o.s ?? 1);
+    // pierna (rodilla → tobillo)
+    const leg = [[-.34, 2.12], [.26, 2.12], [.25, 1.6], [.2, 1.0], [.17, .5], [.14, .3], [-.24, .3], [-.27, .6], [-.4, 1.05], [-.46, 1.45], [-.4, 1.85]];
+    pz(blob(leg), piel, [0, 0, 0], g, { tinta: .018, papel: .05 });
+    det(blob(leg.map(([x, y]) => [x * .8 - .02, y * .96 + .05])), CL, [0, 0, .012], g);                        // "corte" claro por dentro
+    pz(F.rect(.72, .1, .03), osc(piel, .85), [-.04, 2.12, .02], g, { tinta: .012, papel: false });             // filo de la rodilla
+    // pie (gira en el tobillo)
+    const pv = g.pie = group([-.03, .34, .004], g), pf = group([0, 0, 0], pv);
+    const foot = [[-.24, .1], [-.26, -.12], [-.22, -.3], [-.05, -.35], [.5, -.35], [.86, -.3], [.94, -.2], [.88, -.1], [.6, -.04], [.3, .05], [.17, .12]];
+    const fp = pz(blob(foot), piel, [0, 0, 0], pf, { tinta: .018, papel: .05 }); const fm = fp.children[0]; fm.material = fm.material.clone();
+    const fc = det(blob(foot.map(([x, y]) => [x * .84 + .03, y * .8 - .02])), CL, [0, 0, .012], pf); const fcm = fc.children[0]; fcm.material = fcm.material.clone();
+    pz(F.elipse(.09, .08), piel, [.86, -.22, .014], pf, { tinta: .012, papel: false }); det(F.elipse(.04, .03), 0xfff0e8, [.9, -.2, .024], pf);
+    linea([[.7, -.22], [.35, -.2], [.1, -.12], [0, .05]], .035, VE, pf, .02);                                  // vena del pie
+    // vena de la pierna
+    const ruta = [[-.03, .34], [-.06, .8], [-.08, 1.3], [-.08, 1.8], [-.08, 2.15]]; linea(ruta, .07, VE, g, .02);
+    det(F.circ(.05), VE, [-.03, .34, .02], g);
+    const largo = []; { let s = 0; largo.push(0); for (let i = 1; i < ruta.length; i++) { s += Math.hypot(ruta[i][0] - ruta[i - 1][0], ruta[i][1] - ruta[i - 1][1]); largo.push(s); } }
+    const punto = u => { const s = u * largo[largo.length - 1]; let i = 1; while (i < largo.length - 1 && largo[i] < s) i++; const q = (s - largo[i - 1]) / (largo[i] - largo[i - 1]);
+      return [ruta[i - 1][0] + (ruta[i][0] - ruta[i - 1][0]) * q, ruta[i - 1][1] + (ruta[i][1] - ruta[i - 1][1]) * q]; };
+    for (const y of [.85, 1.35, 1.85]) for (const sx of [-1, 1]) det(F.rect(.025, .09, 0), 0xffd640, [-.08 + sx * .03, y, .04], g, sx * .6);   // compuertas
+    // músculo de la pantorrilla con carita
+    const mu = g.musculo = group([-.24, 1.32, .03], g), mc = group([0, 0, 0], mu);
+    pz(blob([[0, .42], [.13, .3], [.16, 0], [.12, -.3], [0, -.42], [-.12, -.3], [-.15, 0], [-.12, .3]]), 0xff7a8a, [0, 0, 0], mc, { tinta: .014, papel: .04 });
+    for (const x of [-.06, 0, .06]) linea([[x, .28], [x * 1.3, 0], [x, -.28]], .008, 0xe85a6e, mc, .012);
+    const mh = group([0, .06, .02], mc); const ojos = [-1, 1].map(sx => { const e = group([sx * .05, 0, 0], mh); det(F.elipse(.018, .028), INK, [0, 0, 0], e); return e; });
+    const dorm = [-1, 1].map(sx => det(F.rect(.04, .012, .006), INK, [sx * .05, 0, .002], mh)); const apr = [-1, 1].map(sx => det(tubo([[-.02, .012], [.015, 0], [-.02, -.012]].map(([x, y]) => [x * sx, y]), .009, .009), INK, [sx * .05, 0, .002], mh));
+    const bf = det(F.arco(.03, .01, Math.PI * 1.15, Math.PI * 1.85), 0x7a1f30, [0, -.05, .003], mh);
+    // corazón arriba
+    g.cor = group([-.08, 2.48, .03], g); pz(F.corazon(.42), 0xff3b5c, [0, 0, 0], g.cor, { tinta: .014, papel: .04 }); g.cor.visible = o.corazon ?? true;
+    det(F.poly([[-.06, 2.2], [.06, 2.2], [.06, 2.28], [.11, 2.28], [0, 2.38], [-.11, 2.28], [-.06, 2.28]]), RO, [0, 0, .03], g);
+    // bolitas de sangre
+    let sm = 21; const rnd = () => (sm = (sm * 16807) % 2147483647) / 2147483647;
+    const bol = Array.from({ length: 9 }, (_, i) => { const b = pz(F.circ(.045), RO, [0, 0, .05], g, { tinta: .008, papel: false }); b.f = i / 9; b.e = rnd(); return b; });
+    // gotitas de líquido
+    const gl = Array.from({ length: 7 }, (_, i) => { const d = pz(F.gota(.08), 0x8fd3ff, [0, 0, .045], g, { tinta: .008, papel: false }); d.a = -.9 + i * .5; d.f = i * .29; return d; });
+    let kb = 0, kh = 0;
+    g.bomba = (t, k) => { kb = k; const q = Math.max(0, Math.sin(t * 9)) * k; mc.scale.set(1 + .28 * q, 1 - .16 * q, 1);
+      ojos.forEach(e => e.visible = k > .05 && q < .35); apr.forEach(a => a.visible = k > .05 && q >= .35); dorm.forEach(d => d.visible = k <= .05); bf.visible = q < .35;
+      mu.position.x = -.24 + .03 * q; };
+    g.sangre = (t, k) => bol.forEach(b => { const uf = (b.f + t * .32) % 1, us = .02 + b.f * .16 + Math.sin(t * 3 + b.e * 6) * .012;
+      const u = us + (uf - us) * k; const [x, y] = punto(Math.min(1, u)); b.position.set(x + (1 - k) * (b.e - .5) * .12, y, .05); b.scale.setScalar(Math.max(.001, k > .5 ? Math.min(1, (1 - uf) * 8) : 1)); });
+    g.liquido = (t, k) => gl.forEach(d => { const q = (t * .45 + d.f) % 1, r = .06 + q * .22; d.visible = k > .02;
+      d.position.set(-.03 + Math.cos(d.a) * r * 1.2, .3 + Math.sin(d.a) * r * .6 - .02, .045); d.rotation.z = d.a - Math.PI / 2; d.scale.setScalar(Math.max(.001, k * Math.min(1, Math.sin(q * Math.PI) * 1.6))); });
+    g.hincha = k => { kh = Math.max(0, Math.min(1, k)); pf.scale.set(1 + .12 * kh, 1 + .32 * kh, 1); pf.position.y = -.03 * kh; const c = mez(piel, 0xff9a9a, .45 * kh); fm.material.color.setHex(c); fcm.material.color.setHex(mez(CL, 0xffc4c4, .5 * kh)); };
+    g.flex = a => { pv.rotation.z = -a; };
+    g.bomba(0, 0); g.sangre(0, 1); g.liquido(0, 0); g.hincha(0); return g; }
   // PM.bacalao(pos, o, padre) (23-dic 13:30, bacalao salado): BACALAO SECO EN SALAZÓN de cartulina (la "tabla" abierta, ancha arriba y
   //   angosta abajo con su colita, piel gris en las orillas, lasquitas y CRISTALES DE SAL blancos). Mide ≈ o.h de alto (1) y .78·h de ancho;
   //   origen = centro. g.sal(k 0..1): se ven los cristales de sal; g.gotas(t, k 0..1): gotitas de AGUA azul que salen de él hacia los lados
@@ -5322,5 +5376,5 @@ export function kitPM(P, THREE, group) {
     g.remojo = kk => { const e = 1 + .07 * kk; cuerpo.scale.set(e, 1 + .03 * kk, 1); rosa.visible = kk > .5; g.sal(1 - kk); };
     g.cara(o.cara ?? 'ninguna'); g.sal(1); return g; }
 
-  return { sopladorVidrio, bacalao, superficieMicro, muerdago, pajarito, nudilloCorte, ollaBarro, bacterias, horizonteSoles, controlRemoto, celularCamara, mandarina, gorroSanta, trineo, tierraNoche, hojaAluminio, rodillos, rolloAlu, vasoCongela, cronometro, pavo, zzz, mesaCena, serieFila, focoCorte, chispita, cubetaAgua, polaroid, cortinaTela, remolino, mapaRuta, tejocote, hojaRasga, sonrojo, pinata, tamalera, globo, tierraEje, lentesSol, rejita, luzVibra, pistaHielo, bascula, elefante, escaner, zonasCerebro, tarjeta, billetes, perroSusto, medidorFelicidad, bano, descalzo, toallaCabeza, flujoCalor, vagonMetro, pinoNavidad, estacionEspacial, asteroide, copoCrece, cerebroMitades, corteCapasPiel, calcetin, bolsaAguinaldo, ollaExpres, estomago, copoCristal, raspado, vela, espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  return { piernaCorte, sopladorVidrio, bacalao, superficieMicro, muerdago, pajarito, nudilloCorte, ollaBarro, bacterias, horizonteSoles, controlRemoto, celularCamara, mandarina, gorroSanta, trineo, tierraNoche, hojaAluminio, rodillos, rolloAlu, vasoCongela, cronometro, pavo, zzz, mesaCena, serieFila, focoCorte, chispita, cubetaAgua, polaroid, cortinaTela, remolino, mapaRuta, tejocote, hojaRasga, sonrojo, pinata, tamalera, globo, tierraEje, lentesSol, rejita, luzVibra, pistaHielo, bascula, elefante, escaner, zonasCerebro, tarjeta, billetes, perroSusto, medidorFelicidad, bano, descalzo, toallaCabeza, flujoCalor, vagonMetro, pinoNavidad, estacionEspacial, asteroide, copoCrece, cerebroMitades, corteCapasPiel, calcetin, bolsaAguinaldo, ollaExpres, estomago, copoCristal, raspado, vela, espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }

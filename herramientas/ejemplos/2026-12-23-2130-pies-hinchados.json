@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-23-2130-pies-hinchados",
+ "voz": {"modelo": "em_alex", "lang": "es-419", "speed": 1.0},
+ "escenas": [
+  {"tipo": "gancho", "titulo": "", "frases": ["¿Por qué después de un viaje largo ya no te entran los zapatos?"]},
+  {"tipo": "sentado", "titulo": "", "frases": ["En el camión o en el avión pasas horas sentado, sin mover las piernas."]},
+  {"tipo": "bomba", "titulo": "", "frases": ["Para subir de los pies al corazón, tu sangre necesita que las pantorrillas la empujen al caminar."]},
+  {"tipo": "estanca", "titulo": "", "frases": ["Sentado, esa bomba se apaga: la sangre se estanca y un poco de líquido se sale a los tobillos."]},
+  {"tipo": "altura", "titulo": "", "frases": ["Lo curioso: no es por la altura del avión; en carretera pasa igual, porque la culpa es estar quieto."]},
+  {"tipo": "truco", "titulo": "", "frases": ["Truco: mueve los tobillos como si pisaras el acelerador, y párate a caminar cada que puedas."]},
+  {"tipo": "medico", "titulo": "", "frases": ["Pero si solo se te hincha una pierna y te duele, ve al médico."]},
+  {"tipo": "remate", "titulo": "", "frases": ["En carretera, ¿tú te quitas los zapatos o te los dejas puestos?"]},
+  {"tipo": "cierre", "titulo": "", "frases": ["¿Tienes algún dato curioso del que te gustaría que habláramos?", "Déjalo en los comentarios y síguenos para más datos."]}
+ ],
+ "resaltar": []
+}

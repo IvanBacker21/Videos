@@ -2809,5 +2809,27 @@
   "prueba": "normal",
   "pedido": true,
   "publicacion": "YouTube: Buffer 6b2c374fee91708c6ed1189b 18:00; TikTok: Buffer 6b2c37500af4bcbb6262234c 18:00"
+ },
+ {
+  "fecha": "2026-12-23",
+  "hora": "21:30",
+  "tema": "¿Por qué después de un viaje largo ya no te entran los zapatos? (pies hinchados: sentado horas sin moverte, la sangre de las piernas regresa al corazón con ayuda de la bomba de las pantorrillas al caminar; quieto, se estanca y algo de líquido sale a pies y tobillos; la culpa principal es la inactividad, no la altura: pasa igual en camión o carretera; truco: mover los tobillos y caminar cada que se pueda; si se hincha una sola pierna y duele, al médico). Fuentes: Mayo Clinic (Pies hinchados durante viajes aéreos), UNAM Global (¿Por qué se hinchan los pies?)",
+  "fuentes": [
+   "https://www.mayoclinic.org/es-es/foot-swelling/expert-answers/faq-20057828",
+   "https://unamglobal.unam.mx/global_revista/por-que-se-hinchan-los-pies/"
+  ],
+  "formato": "¿por qué SIEMPRE…? + mito (no es la altura) + truco útil + aviso de salud",
+  "categoria": "cuerpo / circulación",
+  "tendencia": "Viajes de Navidad en camión, avión y carretera (23-dic, salida masiva por las fiestas)",
+  "disparadores": [
+   "eres tú (a todos se les hinchan los pies en el viaje)",
+   "truco útil (mover tobillos, caminar)",
+   "sorpresa (no es la altura del avión)"
+  ],
+  "duracion": 45.4,
+  "mejora": "PM.piernaCorte (pieza nueva); tema de la mañana (mareo-carro) reemplazado por repetido del 16-nov",
+  "archivo": "shorts/2026-12-23-2130-pies-hinchados.mp4",
+  "titulo": "¿Por qué se te HINCHAN los pies al viajar? 🦶 #shorts",
+  "prueba": "largo-40s"
  }
 ]

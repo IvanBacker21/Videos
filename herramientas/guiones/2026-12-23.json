@@ -61,28 +61,29 @@
  },
  {
   "hora": "21:30",
-  "slug": "mareo-carro",
+  "slug": "pies-hinchados",
   "estado": "listo",
   "prueba": "largo-40s",
-  "tema": "¿Por qué te mareas en el carro si vas leyendo o en el celular? (cinetosis: el oído interno detecta el movimiento mientras los ojos, fijos en algo quieto, dicen que no te mueves; el cerebro recibe señales que no cuadran y responde con sudor frío, palidez, bostezos, náusea; el conductor casi nunca se marea porque su cerebro anticipa las curvas; los niños de 5 a 12 años son los más sensibles y es raro antes de los 2; trucos: ir adelante, mirar al horizonte, no leer, aire fresco en la cara). Fuentes: Motorpasión (El problema de la cinetosis), Consumer (Marearse en los viajes: ¿cómo evitarlo?)",
+  "tema": "¿Por qué después de un viaje largo ya no te entran los zapatos? (pies hinchados: sentado horas sin moverte, la sangre de las piernas regresa al corazón con ayuda de la bomba de las pantorrillas al caminar; quieto, se estanca y algo de líquido sale a pies y tobillos; la culpa principal es la inactividad, no la altura: pasa igual en camión o carretera; truco: mover los tobillos y caminar cada que se pueda; si se hincha una sola pierna y duele, al médico). Fuentes: Mayo Clinic (Pies hinchados durante viajes aéreos), UNAM Global (¿Por qué se hinchan los pies?)",
   "fuentes": [
-   "https://www.motorpasion.com/seguridad/problema-cinetosis-coche-que-personas-marean-incluso-conduciendo-20210508",
-   "https://www.consumer.es/salud/marearse-en-los-viajes-como-evitarlo.html"
+   "https://www.mayoclinic.org/es-es/foot-swelling/expert-answers/faq-20057828",
+   "https://unamglobal.unam.mx/global_revista/por-que-se-hinchan-los-pies/"
   ],
-  "tendencia": "Viajes en carretera por Navidad y fin de año",
-  "formato": "¿por qué SIEMPRE…? + sorpresa (el chofer no se marea) + dos trucos",
-  "categoria": "cuerpo / sentidos (equilibrio)",
+  "tendencia": "Viajes de Navidad en camión, avión y carretera (23-dic, salida masiva por las fiestas)",
+  "formato": "¿por qué SIEMPRE…? + mito (no es la altura) + truco útil + aviso de salud",
+  "categoria": "cuerpo / circulación",
   "disparadores": [
-   "eres tú (todos se han mareado o conocen a alguien)",
-   "truco útil (adelante, horizonte, ventana)",
-   "¿ves? te dije (por eso el que maneja no se marea)"
+   "eres tú (a todos se les hinchan los pies en el viaje)",
+   "truco útil (mover tobillos, caminar)",
+   "sorpresa (no es la altura del avión)"
   ],
-  "guion": "herramientas/ejemplos/2026-12-23-2130-mareo-carro.json",
-  "visual": "Escenario: PM.diorama() con una carretera de cartulina con curvas y montañitas; carro de papel (si no existe, PIEZA NUEVA reutilizable: carro chibi con ventanas, que se ladea en las curvas); acción nueva cada 4–6 s.\n1) gancho (0–4 s): protagonista en el asiento de atrás con el cel; el carro toma una curva y su cara se pone verde.\n2) oído (4–10 s): corte transversal de la cabeza: el oído interno (caracolito con agua) se bambolea con la curva mientras los ojos miran fijo la pantalla quieta; dos globitos 'me muevo' / 'estoy quieto'.\n3) cerebro (10–15 s): cerebro chibi con signos de interrogación que choca los dos globitos; gotitas de sudor frío y mano en la panza.\n4) chofer (15–21 s): SORPRESA: el conductor chibi sonríe y se ladea antes de la curva, con una flechita 'ya sé que viene'; letrero 'casi nunca se marea'.\n5) niños (21–26 s): en el asiento de atrás un niño chibi mareado y un bebé dormido tranquilo.\n6) truco (26–32 s): el protagonista se pasa adelante, mira las montañas al fondo; el oído y los ojos chocan las manos.\n7) ventana (32–36 s): baja la ventana, entra viento con hojitas y su cara vuelve a color normal.\n8) remate: protagonista con dos letreros ('Pegado al cel' / 'Viendo la ventana') que aparecen con pop y gesto de duda.",
-  "titulo_yt": "¿Por qué te MAREAS en el carro? 🚗 #shorts",
-  "descripcion_yt": "En carretera, ¿tú vas pegado al cel o viendo por la ventana? Comenta.\nTe mareas porque tu oído siente las curvas y tus ojos, en la pantalla, dicen que estás quieto. Truco: siéntate adelante, mira el horizonte y abre la ventana.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #viajes #carretera #shorts",
-  "titulo_tt": "Por qué te mareas en el carro 🚗",
-  "texto_tt": "Y por qué el que maneja casi nunca se marea 🤯 Comenta: En carretera, ¿tú vas pegado al cel o viendo por la ventana? #datoscuriosos #ciencia #viajes #carretera #fyp",
-  "pedido": false
+  "guion": "herramientas/ejemplos/2026-12-23-2130-pies-hinchados.json",
+  "visual": "Diorama/cabina de avión. 1) chibi con pies inflados y el tenis no le entra. 2) sentado en el avión con cronómetro 'HORAS SENTADO'. 3) PIEZA NUEVA PM.piernaCorte: músculo-bomba aprieta y la sangre sube al corazón. 4) bomba apagada: la sangre se estanca, sale líquido, el pie se hincha. 5) avión con tache 'ALTURA' y carro en carretera: 'ESTAR QUIETO'. 6) tobillo de pedal 'ACELERADOR' y chibi caminando. 7) una sola pierna hinchada '¡AY!' → 'VE AL MÉDICO'. 8) letreros 'ME LOS QUITO' / 'ME LOS DEJO'.",
+  "titulo_yt": "¿Por qué se te HINCHAN los pies al viajar? 🦶 #shorts",
+  "descripcion_yt": "En carretera, ¿tú te quitas los zapatos o te los dejas puestos? Comenta.\nSentado horas sin moverte, tus pantorrillas dejan de bombear de regreso al corazón: la circulación se estanca y un poco de líquido se sale a los tobillos. No es la altura del avión: en camión pasa igual. Truco: mueve los tobillos y camina cada que puedas. Si se te hincha una sola pierna y te duele, ve al médico.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #viajes #navidad #shorts",
+  "titulo_tt": "Por qué se te hinchan los pies al viajar 🦶",
+  "texto_tt": "Y no es por la altura del avión 🤯 Comenta: En carretera, ¿tú te quitas los zapatos o te los dejas puestos? #datoscuriosos #ciencia #viajes #navidad #fyp",
+  "pedido": false,
+  "nota": "Reemplaza al guion 'mareo-carro' de la mañana: ese tema ya se hizo el 16-nov 13:30 (repetido.py dio ⚠️). También descartados por repetidos: pan duro, luces enredadas, mal del puerco."
  }
 ]
