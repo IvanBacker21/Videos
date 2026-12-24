@@ -207,6 +207,8 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 - 23-dic 18:00: **PM.sopladorVidrio** (caña de soplador con agarradera y burbuja en la punta: `g.update(t,{infla, calor (al rojo vivo, se enfría del borde al centro), platea (espejo plateado que sube), sopla (rayitas de aire por la caña), fuego (fogata de papel)})`, `g.bola`, `g.punta`, `g.tapa`). Sirve para esferas, focos, botellas, vidrio, artesanías.
 
 - 23-dic 21:30: **PM.piernaCorte** (corte de pierna chibi con vena azul, compuertas y músculo-bomba con carita: `g.bomba(t,k)` aprieta/duerme, `g.sangre(t,k)` sube al corazón o se estanca en el tobillo, `g.liquido(t,k)` gotitas que salen, `g.hincha(k)`, `g.flex(a)` pie de pedal, `g.cor`)
+- 24-dic 13:30: **PM.termometroPoste** (poste meteorológico de cartulina: casita blanca de persianas a `o.h` con pantallita `g.lectura('3 °C')`, flecha de altura doble `g.flecha(k)` del suelo a la casita, `g.mece(t)`, `g.caja`)
+
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).
 0bd. (PAPEL PM) `PM.empana(obj, k)`: vidrio/lentes/espejo que se empañan con gotitas (usa `PM.vapor`) para shorts de frío y baño.

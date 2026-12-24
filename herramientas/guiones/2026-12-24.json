@@ -2,7 +2,7 @@
  {
   "hora": "13:30",
   "slug": "escarcha-carro",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "normal",
   "tema": "¿Por qué tu carro amanece con hielo si no hizo cero grados? (la temperatura oficial se mide a 1.25–2 m del suelo; en noches despejadas y sin viento, superficies como el techo del carro pierden calor por radiación hacia el cielo y quedan más frías que el aire, bajo cero; el vapor del aire se deposita directo como hielo: escarcha; las nubes y el viento la evitan; no echar agua caliente al parabrisas). Fuentes: National Weather Service (Dew & Frost), Farmers' Almanac (Why does your windshield freeze when it's above 32°F?)",
   "fuentes": [

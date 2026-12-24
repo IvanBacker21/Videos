@@ -2832,5 +2832,28 @@
   "titulo": "¿Por qué se te HINCHAN los pies al viajar? 🦶 #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube: Buffer rechazó (LimitReachedError, límite diario) → Metricool 483425246 a las 21:30 (short público); TikTok: Buffer 6b2c64fdf4651c6202c3bbf2 21:30"
+ },
+ {
+  "fecha": "2026-12-24",
+  "hora": "13:30",
+  "tema": "¿Por qué tu carro amanece con hielo si no hizo cero grados? (la temperatura oficial se mide a 1.25–2 m del suelo; en noches despejadas y sin viento, superficies como el techo del carro pierden calor por radiación hacia el cielo y quedan más frías que el aire, bajo cero; el vapor del aire se deposita directo como hielo: escarcha; las nubes y el viento la evitan; no echar agua caliente al parabrisas). Fuentes: National Weather Service (Dew & Frost), Farmers' Almanac (Why does your windshield freeze when it's above 32°F?)",
+  "fuentes": [
+   "https://www.weather.gov/source/zhu/ZHU_Training_Page/fog_stuff/Dew_Frost/Dew_Frost.htm",
+   "https://www.farmersalmanac.com/windshield-frost-above-freezing"
+  ],
+  "formato": "¿por qué…? + mito (no hace falta que el aire llegue a cero) + algo que todos han visto",
+  "categoria": "clima / física (escarcha)",
+  "tendencia": "Nochebuena con frente frío, heladas y masa de aire polar en buena parte de México (TV Azteca, N+ y UnoTV, 24-dic-2026)",
+  "disparadores": [
+   "eres tú (el carro escarchado en la mañana)",
+   "sorpresa (el aire no estaba bajo cero)",
+   "¿ves? te dije (el pronóstico no miente: mide el aire, no el techo)"
+  ],
+  "duracion": 26.1,
+  "mejora": "PM.termometroPoste (pieza nueva)",
+  "archivo": "shorts/2026-12-24-1330-escarcha-carro.mp4",
+  "titulo": "¿Hielo en tu carro SIN cero grados? 🥶 #shorts",
+  "prueba": "normal",
+  "publicacion": "pendiente"
  }
 ]
