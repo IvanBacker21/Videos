@@ -1,0 +1,89 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "escarcha-carro",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Por qué tu carro amanece con hielo si no hizo cero grados? (la temperatura oficial se mide a 1.25–2 m del suelo; en noches despejadas y sin viento, superficies como el techo del carro pierden calor por radiación hacia el cielo y quedan más frías que el aire, bajo cero; el vapor del aire se deposita directo como hielo: escarcha; las nubes y el viento la evitan; no echar agua caliente al parabrisas). Fuentes: National Weather Service (Dew & Frost), Farmers' Almanac (Why does your windshield freeze when it's above 32°F?)",
+  "fuentes": [
+   "https://www.weather.gov/source/zhu/ZHU_Training_Page/fog_stuff/Dew_Frost/Dew_Frost.htm",
+   "https://www.farmersalmanac.com/windshield-frost-above-freezing"
+  ],
+  "tendencia": "Nochebuena con frente frío, heladas y masa de aire polar en buena parte de México (TV Azteca, N+ y UnoTV, 24-dic-2026)",
+  "formato": "¿por qué…? + mito (no hace falta que el aire llegue a cero) + algo que todos han visto",
+  "categoria": "clima / física (escarcha)",
+  "disparadores": [
+   "eres tú (el carro escarchado en la mañana)",
+   "sorpresa (el aire no estaba bajo cero)",
+   "¿ves? te dije (el pronóstico no miente: mide el aire, no el techo)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-24-1330-escarcha-carro.json",
+  "visual": "Diorama exterior de madrugada (PM.diorama con cielo azul oscuro y estrellas; luego amanecer). 1) chibi sale con su taza y encuentra su carro de cartulina con el techo blanco de hielo; cara de sorpresa; termómetro gigante de pared marca '3 °C'. 2) PIEZA NUEVA reutilizable PM.termometroPoste: poste con termómetro a 'más de un metro' (flecha de altura) junto al carro; el techo del carro marca un '-2 °C' en letrero aparte. 3) sin nubes: flechitas onduladas rojas salen del techo hacia el cielo estrellado (calor que se escapa); el techo se pone azul. 4) puntitos de vapor flotan, tocan el techo y se convierten en cristalitos blancos con pop (escarcha creciendo). 5) remate: chibi con dos letreros ('Raspo' con raspador / 'Espero el sol' con sol) que aparecen con pop y gesto de duda.",
+  "titulo_yt": "¿Hielo en tu carro SIN cero grados? 🥶 #shorts",
+  "descripcion_yt": "¿Tú raspas el hielo o esperas a que salga el sol? Comenta.\nEl termómetro mide el aire a más de un metro del suelo; en noches sin nubes el techo del carro suelta su calor al cielo y queda bajo cero: el vapor se vuelve escarcha.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #frio #nochebuena #shorts",
+  "titulo_tt": "Tu carro amaneció con hielo… sin cero grados 🥶",
+  "texto_tt": "El techo del carro se enfría más que el aire. Comenta: ¿Tú raspas el hielo o esperas a que salga el sol? #datoscuriosos #ciencia #frio #nochebuena #fyp",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "abrazo-nochebuena",
+  "estado": "listo",
+  "prueba": "normal",
+  "serie": "Navidad Cósmica",
+  "episodio": 26,
+  "tema": "Navidad Cósmica ep. 26 (Especial Nochebuena): ¿Por qué abrazar nos hace sentir tan bien? (el contacto afectuoso libera oxitocina, la 'hormona del cariño', que se asocia con menos cortisol, la hormona del estrés; Packheiser et al., PLOS One 2022: mujeres que recibieron un abrazo de su pareja antes de una prueba de estrés tuvieron menor respuesta de cortisol (en hombres no se detectó); Cohen et al., Psychological Science 2014, Carnegie Mellon: 404 adultos expuestos a un virus del resfriado: quienes recibían más abrazos tuvieron síntomas más leves y los abrazos explicaron cerca de un tercio de la protección del apoyo social). Fuentes: CNN en Español (estudio PLOS One, 23-may-2022), Carnegie Mellon University (Hugs protect, 17-dic-2014), PubMed 25526910",
+  "fuentes": [
+   "https://cnnespanol.cnn.com/2022/05/23/abrazos-mujeres-estres-cortisol-trax/",
+   "https://www.cmu.edu/news/stories/archives/2014/december/december17_hugsprotect.html",
+   "https://pubmed.ncbi.nlm.nih.gov/25526910/"
+  ],
+  "tendencia": "Nochebuena 24-dic: abrazos de medianoche en todas las casas; último episodio de la Serie Navidad Cósmica (pedido de Iván)",
+  "formato": "dato navideño cálido + estudios + remate para mandar",
+  "categoria": "Navidad / cuerpo (hormonas)",
+  "disparadores": [
+   "eres tú (el abrazo de las doce)",
+   "sorpresa (hasta gripas más leves)",
+   "mándaselo (a quien vas a abrazar esta noche)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-24-1800-abrazo-nochebuena.json",
+  "visual": "Escenario: PM.navidad() con PM.copos(); rótulo dorado rotulo('Navidad Cósmica','episodio 26') en la primera escena; tonos rojo/verde/dorado y luces cálidas. 1) gancho: dos chibis (protagonista con logo y su abuelita) se dan un abrazo junto al árbol; corazoncitos de papel salen con pop. 2) oxitocina: dentro de una silueta transparente sube un medidor 'OXITOCINA' (corazón) y baja otro 'CORTISOL' (rayito de estrés); PIEZA NUEVA reutilizable PM.medidorHormona(etiqueta, icono) con barra que sube/baja. 3) estudio: chibi nervioso frente a un letrero 'PRUEBA DIFÍCIL'; recibe un abrazo y su barra de cortisol baja; cara de alivio. 4) gripa: chibi con bufanda estornuda chiquito (no fuerte) mientras recibe abrazo; letrero 'gripa leve'. 5) remate: todos se abrazan bajo las luces, campanadas de medianoche (reloj marcando 12) y letrero '¡Feliz Navidad!' dorado que aparece con pop.",
+  "titulo_yt": "¿Por qué un ABRAZO se siente tan bien? 🎄 #shorts",
+  "descripcion_yt": "Mándaselo a quien vas a abrazar esta noche. ¡Feliz Navidad!\n🎄 Serie Navidad Cósmica · episodio 26\nAl abrazar, el cuerpo suelta oxitocina y baja el cortisol, la hormona del estrés. Hasta hay estudios donde quienes se abrazaban más tuvieron gripas más leves.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#navidad #nochebuena #datoscuriosos #ciencia #shorts",
+  "titulo_tt": "Por qué un abrazo se siente tan bien 🎄",
+  "texto_tt": "Oxitocina arriba, estrés abajo 🤗 Mándaselo a quien vas a abrazar esta noche. ¡Feliz Navidad! #navidad #nochebuena #datoscuriosos #ciencia #fyp",
+  "pedido": true
+ },
+ {
+  "hora": "21:30",
+  "slug": "romeritos-quelite",
+  "estado": "listo",
+  "prueba": "largo-40s",
+  "tema": "¿Los romeritos son romero? (mito: el romero es una hierba aromática del Mediterráneo; el romerito es un quelite mexicano del género Suaeda (S. torreyana, también S. pulvinata, familia Amaranthaceae), hojas carnosas y casi sin olor; le dicen romerillo o quelite salado porque crece en suelos alcalinos salinos y pantanosos, como las orillas del lago de Texcoco; los aztecas lo comían con ahuautles (huevecillos de un mosco acuático con sabor parecido al camarón) y en la Colonia se adaptó a tortitas de camarón; una explicación de por qué se come en Navidad: el 24 era día de vigilia, sin carne; la mayor producción está en San Andrés Mixquic, Tláhuac; se siembra a finales de octubre y se cosecha a inicios de diciembre). Fuentes: México Desconocido (Romeritos), El Universal (La historia detrás de los romeritos), Excélsior (Diferencias entre romero y romeritos), Wikipedia (Romeritos; Suaeda pulvinata), UNAM Global (Romeritos)",
+  "fuentes": [
+   "https://www.mexicodesconocido.com.mx/romeritos.html",
+   "https://www.eluniversal.com.mx/cultura/la-historia-detras-de-los-romeritos-que-comemos-en-navidad-y-ano-nuevo/",
+   "https://www.excelsior.com.mx/recetas/diferencias-entre-romero-y-romeritos-conoce-para-que-sirven/1756707",
+   "https://en.wikipedia.org/wiki/Romeritos",
+   "https://handwiki.org/wiki/Biology:Suaeda_pulvinata",
+   "https://unamglobal.unam.mx/global_revista/romeritos-cena-navidad/",
+   "https://www.publimetro.com.mx/noticias/2026/12/22/romeritos-en-navidad-el-sabor-que-nace-en-los-campos-de-tlahuac-y-llega-a-las-mesas-mexicanas/"
+  ],
+  "tendencia": "Cena de Nochebuena 24-dic: romeritos en mole en millones de mesas; nota de Publimetro (22-dic-2026) sobre los romeritos de Tláhuac",
+  "formato": "mito (no es romero) + sorpresa a la mitad (crece en suelo salado) + historia prehispánica + lo mexicano",
+  "categoria": "comida / plantas (quelites)",
+  "disparadores": [
+   "lo mexicano (quelite prehispánico de Mixquic)",
+   "sorpresa (no es romero y crece en suelo salado)",
+   "¿ves? te dije (no son parientes)",
+   "eres tú (los amas o los odias)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-24-2130-romeritos-quelite.json",
+  "visual": "Cocina (PM.cocina) de Nochebuena y luego diorama de lago; acción nueva cada 4–6 s. 1) gancho (0–3 s): chibi levanta con el tenedor romeritos con mole; aparece una ramita de romero con letrero '¿romero chiquito?' y una X roja con pop. 2) mito (3–9 s): balanza de cartulina: a un lado 'ROMERO · Europa' (ramita dura, ondas de olor), al otro 'ROMERITO · quelite mexicano' (hojitas gorditas, sin olor); chibi huele cada una. 3) sorpresa (9–15 s): transición a diorama de lago seco con suelo blanco de sal y charcos; matitas verdes brotan con pop; letrero 'quelite salado'; chibi prueba y hace cara de '¡salado!'. PIEZA NUEVA reutilizable PM.matitaQuelite (mata de hojas carnosas que crece). 4) aztecas (15–21 s): chibi con penacho de papel junto al lago; mosquitos de papel dejan huevecitos en un tule; letrero 'ahuautles = sabor a camarón'. 5) Colonia (21–25 s): los huevecitos se transforman (pop) en tortitas de camarón seco en un comal. 6) vigilia (25–30 s): calendario '24 DIC' con letrero 'vigilia' y un filete tachado. 7) Mixquic (30–36 s): chinampas con letrero 'Mixquic, Tláhuac'; chibi cosecha manojos y los sube a una canoa; calendario 'DIC'. 8) remate (36–40 s): chibi con dos letreros ('¡Me encantan!' / 'Se los dejo') que aparecen con pop y gesto de duda.",
+  "titulo_yt": "¿Los romeritos NO son romero? 🌿 #shorts",
+  "descripcion_yt": "¿A ti te gustan los romeritos o se los dejas a otros? Comenta.\nEl romerito no es romero chiquito: es un quelite mexicano que crece en suelos salados. Los aztecas lo comían con ahuautles y hoy casi todos vienen de Mixquic, Tláhuac.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#romeritos #nochebuena #datoscuriosos #ciencia #shorts",
+  "titulo_tt": "Los romeritos NO son romero 🌿🇲🇽",
+  "texto_tt": "Es un quelite que crece en suelo salado y los aztecas ya lo comían. Comenta: ¿A ti te gustan los romeritos o se los dejas a otros? #romeritos #nochebuena #datoscuriosos #ciencia #fyp",
+  "pedido": false
+ }
+]

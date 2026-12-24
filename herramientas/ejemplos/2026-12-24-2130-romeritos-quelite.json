@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-24-2130-romeritos-quelite",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "Los romeritos de esta noche no son romero chiquito."
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "",
+   "frases": [
+    "El romero es una hierba olorosa de Europa; el romerito es un quelite mexicano, carnoso y casi sin olor."
+   ]
+  },
+  {
+   "tipo": "salado",
+   "titulo": "",
+   "frases": [
+    "La sorpresa: crece en suelos salados y pantanosos, como el lago de Texcoco. Le dicen quelite salado."
+   ]
+  },
+  {
+   "tipo": "aztecas",
+   "titulo": "",
+   "frases": [
+    "Los aztecas ya lo comían con ahuautles: huevecitos de un mosco del lago que saben a camarón."
+   ]
+  },
+  {
+   "tipo": "colonia",
+   "titulo": "",
+   "frases": [
+    "En la Colonia los cambiaron por tortitas de camarón seco."
+   ]
+  },
+  {
+   "tipo": "vigilia",
+   "titulo": "",
+   "frases": [
+    "¿Y por qué en Navidad? Una explicación: el veinticuatro era día de vigilia, sin carne."
+   ]
+  },
+  {
+   "tipo": "mixquic",
+   "titulo": "",
+   "frases": [
+    "Hoy casi todos vienen de Mixquic, en Tláhuac, y se cosechan justo en diciembre."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿A ti te gustan los romeritos o se los dejas a otros?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

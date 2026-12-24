@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-24-1800-abrazo-nochebuena",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué un abrazo te hace sentir tan bien?"
+   ]
+  },
+  {
+   "tipo": "oxitocina",
+   "titulo": "",
+   "frases": [
+    "Al abrazar, tu cuerpo suelta oxitocina, la hormona del cariño, y baja el cortisol, la del estrés."
+   ]
+  },
+  {
+   "tipo": "estudio",
+   "titulo": "",
+   "frases": [
+    "En un estudio, quienes recibían un abrazo antes de una prueba difícil producían menos cortisol."
+   ]
+  },
+  {
+   "tipo": "gripa",
+   "titulo": "",
+   "frases": [
+    "Y en otro, quienes se abrazaban más tuvieron gripas más leves."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "Mándaselo a quien vas a abrazar esta noche. ¡Feliz Navidad!"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-24-1330-escarcha-carro",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué tu carro amanece con hielo si no hizo cero grados?"
+   ]
+  },
+  {
+   "tipo": "termometro",
+   "titulo": "",
+   "frases": [
+    "El termómetro del pronóstico mide el aire a más de un metro del suelo."
+   ]
+  },
+  {
+   "tipo": "cielo",
+   "titulo": "",
+   "frases": [
+    "Sin nubes, el techo del carro le suelta su calor al cielo y queda bajo cero."
+   ]
+  },
+  {
+   "tipo": "escarcha",
+   "titulo": "",
+   "frases": [
+    "Y el vapor del aire se vuelve hielo directo, sin ser agua: escarcha."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú raspas el hielo o esperas a que salga el sol?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
