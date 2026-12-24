@@ -28,7 +28,7 @@
  {
   "hora": "18:00",
   "slug": "abrazo-nochebuena",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "normal",
   "serie": "Navidad Cósmica",
   "episodio": 26,
@@ -49,10 +49,11 @@
   "guion": "herramientas/ejemplos/2026-12-24-1800-abrazo-nochebuena.json",
   "visual": "Escenario: PM.navidad() con PM.copos(); rótulo dorado rotulo('Navidad Cósmica','episodio 26') en la primera escena; tonos rojo/verde/dorado y luces cálidas. 1) gancho: dos chibis (protagonista con logo y su abuelita) se dan un abrazo junto al árbol; corazoncitos de papel salen con pop. 2) oxitocina: dentro de una silueta transparente sube un medidor 'OXITOCINA' (corazón) y baja otro 'CORTISOL' (rayito de estrés); PIEZA NUEVA reutilizable PM.medidorHormona(etiqueta, icono) con barra que sube/baja. 3) estudio: chibi nervioso frente a un letrero 'PRUEBA DIFÍCIL'; recibe un abrazo y su barra de cortisol baja; cara de alivio. 4) gripa: chibi con bufanda estornuda chiquito (no fuerte) mientras recibe abrazo; letrero 'gripa leve'. 5) remate: todos se abrazan bajo las luces, campanadas de medianoche (reloj marcando 12) y letrero '¡Feliz Navidad!' dorado que aparece con pop.",
   "titulo_yt": "¿Por qué un ABRAZO se siente tan bien? 🎄 #shorts",
-  "descripcion_yt": "Mándaselo a quien vas a abrazar esta noche. ¡Feliz Navidad!\n🎄 Serie Navidad Cósmica · episodio 26\nAl abrazar, el cuerpo suelta oxitocina y baja el cortisol, la hormona del estrés. Hasta hay estudios donde quienes se abrazaban más tuvieron gripas más leves.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#navidad #nochebuena #datoscuriosos #ciencia #shorts",
+  "descripcion_yt": "¿Tú eres de abrazo largo o de abrazo rapidito? Comenta.\nMándaselo a quien vas a abrazar esta noche. ¡Feliz Navidad!\n🎄 Serie Navidad Cósmica · episodio 26\nAl abrazar, el cuerpo suelta oxitocina y baja el cortisol, la hormona del estrés. Hasta hay estudios donde quienes se abrazaban más tuvieron gripas más leves.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#navidad #nochebuena #datoscuriosos #ciencia #shorts",
   "titulo_tt": "Por qué un abrazo se siente tan bien 🎄",
-  "texto_tt": "Oxitocina arriba, estrés abajo 🤗 Mándaselo a quien vas a abrazar esta noche. ¡Feliz Navidad! #navidad #nochebuena #datoscuriosos #ciencia #fyp",
-  "pedido": true
+  "texto_tt": "Oxitocina arriba, estrés abajo 🤗 Comenta: ¿abrazo largo o rapidito? Mándaselo a quien vas a abrazar esta noche. ¡Feliz Navidad! #navidad #nochebuena #datoscuriosos #ciencia #fyp",
+  "pedido": true,
+  "pregunta": "¿Tú eres de abrazo largo o de abrazo rapidito?"
  },
  {
   "hora": "21:30",

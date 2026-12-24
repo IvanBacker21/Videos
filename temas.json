@@ -2854,6 +2854,32 @@
   "archivo": "shorts/2026-12-24-1330-escarcha-carro.mp4",
   "titulo": "¿Hielo en tu carro SIN cero grados? 🥶 #shorts",
   "prueba": "normal",
-  "publicacion": "YouTube: Buffer 6b2d528a7d6a8c0c22808afc 13:30; TikTok: Buffer 6b2d528b9b795f9a8db278f4 13:30"
+  "publicacion": "YouTube: Buffer 6b2d528a7d6a8c0c22808afc 13:30; TikTok: Buffer 6b2d528b9b795f9a8db278f4 13:30 · YouTube Buffer FALLÓ (daily posting limit) → reprogramado en Metricool 484776592 a las 15:20"
+ },
+ {
+  "fecha": "2026-12-24",
+  "hora": "18:00",
+  "tema": "Navidad Cósmica ep. 26 (Especial Nochebuena): ¿Por qué abrazar nos hace sentir tan bien? (el contacto afectuoso libera oxitocina, la 'hormona del cariño', que se asocia con menos cortisol, la hormona del estrés; Packheiser et al., PLOS One 2022: mujeres que recibieron un abrazo de su pareja antes de una prueba de estrés tuvieron menor respuesta de cortisol (en hombres no se detectó); Cohen et al., Psychological Science 2014, Carnegie Mellon: 404 adultos expuestos a un virus del resfriado: quienes recibían más abrazos tuvieron síntomas más leves y los abrazos explicaron cerca de un tercio de la protección del apoyo social). Fuentes: CNN en Español (estudio PLOS One, 23-may-2022), Carnegie Mellon University (Hugs protect, 17-dic-2014), PubMed 25526910",
+  "fuentes": [
+   "https://cnnespanol.cnn.com/2022/05/23/abrazos-mujeres-estres-cortisol-trax/",
+   "https://www.cmu.edu/news/stories/archives/2014/december/december17_hugsprotect.html",
+   "https://pubmed.ncbi.nlm.nih.gov/25526910/"
+  ],
+  "formato": "dato navideño cálido + estudios + remate para mandar",
+  "categoria": "Navidad / cuerpo (hormonas)",
+  "tendencia": "Nochebuena 24-dic: abrazos de medianoche en todas las casas; último episodio de la Serie Navidad Cósmica (pedido de Iván)",
+  "disparadores": [
+   "eres tú (el abrazo de las doce)",
+   "sorpresa (hasta gripas más leves)",
+   "mándaselo (a quien vas a abrazar esta noche)"
+  ],
+  "duracion": 28.5,
+  "mejora": "PM.medidorHormona (pieza nueva); remate cambiado a pregunta A o B (¿abrazo largo o rapidito?)",
+  "archivo": "shorts/2026-12-24-1800-abrazo-nochebuena.mp4",
+  "titulo": "¿Por qué un ABRAZO se siente tan bien? 🎄 #shorts",
+  "serie": "Navidad Cósmica",
+  "episodio": 26,
+  "prueba": "normal",
+  "publicacion": "pendiente"
  }
 ]
