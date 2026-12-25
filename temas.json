@@ -2881,5 +2881,34 @@
   "episodio": 26,
   "prueba": "normal",
   "publicacion": "YouTube: Buffer 6b2d87fe61e424a9f8ba1e48 18:00; TikTok: Buffer 6b2d880061e424a9f8ba1eaa 18:00"
+ },
+ {
+  "fecha": "2026-12-24",
+  "hora": "21:30",
+  "tema": "¿Los romeritos son romero? (mito: el romero es una hierba aromática del Mediterráneo; el romerito es un quelite mexicano del género Suaeda (S. torreyana, también S. pulvinata, familia Amaranthaceae), hojas carnosas y casi sin olor; le dicen romerillo o quelite salado porque crece en suelos alcalinos salinos y pantanosos, como las orillas del lago de Texcoco; los aztecas lo comían con ahuautles (huevecillos de un mosco acuático con sabor parecido al camarón) y en la Colonia se adaptó a tortitas de camarón; una explicación de por qué se come en Navidad: el 24 era día de vigilia, sin carne; la mayor producción está en San Andrés Mixquic, Tláhuac; se siembra a finales de octubre y se cosecha a inicios de diciembre). Fuentes: México Desconocido (Romeritos), El Universal (La historia detrás de los romeritos), Excélsior (Diferencias entre romero y romeritos), Wikipedia (Romeritos; Suaeda pulvinata), UNAM Global (Romeritos)",
+  "fuentes": [
+   "https://www.mexicodesconocido.com.mx/romeritos.html",
+   "https://www.eluniversal.com.mx/cultura/la-historia-detras-de-los-romeritos-que-comemos-en-navidad-y-ano-nuevo/",
+   "https://www.excelsior.com.mx/recetas/diferencias-entre-romero-y-romeritos-conoce-para-que-sirven/1756707",
+   "https://en.wikipedia.org/wiki/Romeritos",
+   "https://handwiki.org/wiki/Biology:Suaeda_pulvinata",
+   "https://unamglobal.unam.mx/global_revista/romeritos-cena-navidad/",
+   "https://www.publimetro.com.mx/noticias/2026/12/22/romeritos-en-navidad-el-sabor-que-nace-en-los-campos-de-tlahuac-y-llega-a-las-mesas-mexicanas/"
+  ],
+  "formato": "mito (no es romero) + sorpresa a la mitad (crece en suelo salado) + historia prehispánica + lo mexicano",
+  "categoria": "comida / plantas (quelites)",
+  "tendencia": "Cena de Nochebuena 24-dic: romeritos en mole en millones de mesas; nota de Publimetro (22-dic-2026) sobre los romeritos de Tláhuac",
+  "disparadores": [
+   "lo mexicano (quelite prehispánico de Mixquic)",
+   "sorpresa (no es romero y crece en suelo salado)",
+   "¿ves? te dije (no son parientes)",
+   "eres tú (los amas o los odias)"
+  ],
+  "duracion": 44.8,
+  "mejora": "PM.matitaQuelite (pieza nueva: quelite de hojas carnosas / ramita de romero que brota); escenarios nuevos de orilla salada del lago de Texcoco y chinampas con canoa",
+  "archivo": "shorts/2026-12-24-2130-romeritos-quelite.mp4",
+  "titulo": "¿Los romeritos NO son romero? 🌿 #shorts",
+  "prueba": "largo-40s",
+  "publicacion": "pendiente"
  }
 ]
