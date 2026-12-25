@@ -210,6 +210,7 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 - 24-dic 13:30: **PM.termometroPoste** (poste meteorológico de cartulina: casita blanca de persianas a `o.h` con pantallita `g.lectura('3 °C')`, flecha de altura doble `g.flecha(k)` del suelo a la casita, `g.mece(t)`, `g.caja`)
 - 24-dic 18:00: **PM.medidorHormona** (tubo de cartulina con líquido que sube/baja `g.nivel(k)`, ícono `o.icono` 'corazon'|'rayo'|'gota', etiqueta `o.etiqueta`, flecha verde/roja `g.flecha(d, k)` a `o.lado`, `g.update(t)`; para oxitocina, cortisol, adrenalina, azúcar…)
 - 24-dic 21:30: **PM.matitaQuelite** (matita de cartulina con base en y = 0: `o.tipo` 'romerito' = quelite de hojas carnosas | 'romero' = ramita leñosa con hojas-aguja y florecitas lila; `g.crece(k)` brota tallo por tallo con rebote, `g.mece(t)`, `o.manojo` = manojo de mercado amarrado con listón). Sirve para quelites, verdolagas, hierbas de olor, huertos y chinampas.
+- 25-dic 13:30: **PM.papelRegalo** (hoja de papel de regalo que se arruga en bolita y se desarruga: `g.arruga(k)`, dobleces `g.arrugas(k)`, `o.brillo` = metálico con diamantina que titila `g.titila(t)` y capas en sándwich `g.capas(k)` color/metal/papel; para envolturas, basura, cartas hechas bolita) y **PM.boteReciclaje** (bote chibi azul con símbolo de reciclaje, tapa `g.abre(k)`, caras `g.cara('feliz'|'ok'|'bleh')`, `g.mira(dx)`, `g.boca`).
 
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).

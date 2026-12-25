@@ -2910,5 +2910,30 @@
   "titulo": "¿Los romeritos NO son romero? 🌿 #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube: Buffer rechazó (LimitReachedError, límite diario) → Metricool 484973124 a las 21:30 (short público); TikTok: Buffer 6b2db4e63b7750b7ea573c28 21:30"
+ },
+ {
+  "fecha": "2026-12-25",
+  "hora": "13:30",
+  "tema": "¿Por qué el papel de regalo brillante casi nunca se recicla? (el papel metálico, plastificado, con brillos o diamantina lleva plástico o aluminio que contamina el reciclaje de papel; prueba de la bolita ('scrunch test'): si al arrugarlo se queda hecho bolita es papel y se recicla; si se vuelve a abrir, tiene plástico; quitar cinta y moños; mejor guardarlo y reusarlo). Fuentes: Which? (Can you recycle Christmas wrapping paper), KQED Science (Can you recycle wrapping paper? Here's how to tell), Michigan EGLE (Gift wrap), RTÉ (scrunch test)",
+  "fuentes": [
+   "https://www.which.co.uk/news/article/can-you-recycle-christmas-wrapping-paper-apIfh4o6JcsZ",
+   "https://www.kqed.org/science/1951672/can-you-recycle-wrapping-paper-heres-how-to-tell",
+   "https://michigan.gov/egle/about/organization/materials-management/recycling/seasonal/giftwrap",
+   "https://www.rte.ie/lifestyle/living/2018/1213/1016924-is-wrapping-paper-recyclable-only-if-it-passes-the-scrunch-test"
+  ],
+  "formato": "mito ('todo el papel se recicla') + truco útil (prueba de la bolita)",
+  "categoria": "casa / medio ambiente (reciclaje)",
+  "tendencia": "25-dic: mañana de abrir regalos; montañas de papel de regalo en todas las casas de México",
+  "disparadores": [
+   "truco útil (prueba de la bolita)",
+   "eres tú (rompes o guardas el papel)",
+   "sorpresa (el brillante no es solo papel)"
+  ],
+  "duracion": 26.3,
+  "mejora": "PM.papelRegalo (hoja que se arruga/desarruga, capas en sándwich, diamantina) y PM.boteReciclaje (bote chibi con tapa y caras)",
+  "archivo": "shorts/2026-12-25-1330-papel-regalo.mp4",
+  "titulo": "¿Por qué tu papel de regalo NO se recicla? 🎁 #shorts",
+  "prueba": "normal",
+  "publicacion": "pendiente"
  }
 ]
