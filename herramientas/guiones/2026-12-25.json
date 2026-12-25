@@ -30,7 +30,7 @@
  {
   "hora": "18:00",
   "slug": "nata-chocolate",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "normal",
   "tema": "¿Por qué al chocolate caliente (y a la leche) siempre le sale nata? (al calentar la leche se evapora agua en la superficie; ahí se concentran proteínas (caseína y proteínas del suero, que el calor 'desdobla') y grasa, que se pegan entre sí y forman una película elástica; si se quita, se vuelve a formar; truco: tapar la olla, revolver o batir para hacer espuma —el molinillo mexicano— evita que se forme). Fuentes: Harold McGee, On Food and Cooking (ckbk: Cooking with milk), Cookist (Why does skin form on heated milk), Delighted Cooking, Science News Today",
   "fuentes": [
