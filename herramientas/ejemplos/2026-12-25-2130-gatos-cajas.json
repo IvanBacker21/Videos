@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-25-2130-gatos-cajas",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "Le compraste un regalo carísimo a tu gato… y prefiere la caja."
+   ]
+  },
+  {
+   "tipo": "seguro",
+   "titulo": "",
+   "frases": [
+    "No es grosería: en una caja se siente escondido y seguro."
+   ]
+  },
+  {
+   "tipo": "refugio",
+   "titulo": "",
+   "frases": [
+    "En un refugio, los gatos con caja se calmaron más rápido que los que no tenían."
+   ]
+  },
+  {
+   "tipo": "calor",
+   "titulo": "",
+   "frases": [
+    "Con este frío, la caja es su cobija: guarda el calor que tanto le gusta."
+   ]
+  },
+  {
+   "tipo": "cazador",
+   "titulo": "",
+   "frases": [
+    "Y es su escondite de cazador: espía sin que lo vean."
+   ]
+  },
+  {
+   "tipo": "ilusion",
+   "titulo": "",
+   "frases": [
+    "Lo más loco: en un experimento se sentaban dentro de un cuadrado que solo era una ilusión óptica."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Truco: si se pone nervioso con visitas, déjale una caja en un rincón."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Y tú: le guardas las cajas a tu gato o las tiras?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

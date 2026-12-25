@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-25-1330-papel-regalo",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "Ese papel de regalo brillante casi nunca se recicla."
+   ]
+  },
+  {
+   "tipo": "plastico",
+   "titulo": "",
+   "frases": [
+    "Trae plástico, metal o diamantina, y eso arruina el reciclaje del papel."
+   ]
+  },
+  {
+   "tipo": "bolita",
+   "titulo": "",
+   "frases": [
+    "Truco: hazlo bolita. Si se queda arrugado, es papel y sí se recicla."
+   ]
+  },
+  {
+   "tipo": "abre",
+   "titulo": "",
+   "frases": [
+    "Si se abre solito, tiene plástico: guárdalo y vuélvelo a usar."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Y tú: rompes el papel de regalo o lo guardas?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

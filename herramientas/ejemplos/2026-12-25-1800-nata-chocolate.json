@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-25-1800-nata-chocolate",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué al chocolate caliente siempre le sale telita?"
+   ]
+  },
+  {
+   "tipo": "evapora",
+   "titulo": "",
+   "frases": [
+    "Al calentar la leche, arriba se evapora agua y se juntan proteínas y grasa."
+   ]
+  },
+  {
+   "tipo": "nata",
+   "titulo": "",
+   "frases": [
+    "Con el calor, se pegan entre sí y forman una capita: la nata."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Truco: tápalo o bátelo con molinillo; la espuma no la deja formarse."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú te comes la nata o la quitas con la cuchara?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

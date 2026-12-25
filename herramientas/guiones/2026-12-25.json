@@ -1,0 +1,86 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "papel-regalo",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Por qué el papel de regalo brillante casi nunca se recicla? (el papel metálico, plastificado, con brillos o diamantina lleva plástico o aluminio que contamina el reciclaje de papel; prueba de la bolita ('scrunch test'): si al arrugarlo se queda hecho bolita es papel y se recicla; si se vuelve a abrir, tiene plástico; quitar cinta y moños; mejor guardarlo y reusarlo). Fuentes: Which? (Can you recycle Christmas wrapping paper), KQED Science (Can you recycle wrapping paper? Here's how to tell), Michigan EGLE (Gift wrap), RTÉ (scrunch test)",
+  "fuentes": [
+   "https://www.which.co.uk/news/article/can-you-recycle-christmas-wrapping-paper-apIfh4o6JcsZ",
+   "https://www.kqed.org/science/1951672/can-you-recycle-wrapping-paper-heres-how-to-tell",
+   "https://michigan.gov/egle/about/organization/materials-management/recycling/seasonal/giftwrap",
+   "https://www.rte.ie/lifestyle/living/2018/1213/1016924-is-wrapping-paper-recyclable-only-if-it-passes-the-scrunch-test"
+  ],
+  "tendencia": "25-dic: mañana de abrir regalos; montañas de papel de regalo en todas las casas de México",
+  "formato": "mito ('todo el papel se recicla') + truco útil (prueba de la bolita)",
+  "categoria": "casa / medio ambiente (reciclaje)",
+  "disparadores": [
+   "truco útil (prueba de la bolita)",
+   "eres tú (rompes o guardas el papel)",
+   "sorpresa (el brillante no es solo papel)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-25-1330-papel-regalo.json",
+  "visual": "Escenario: PM.cuarto() con arbolito y montaña de papel de regalo arrugado de colores en el piso; protagonista chibi con pijama/playera azul con logo.\n1) gancho: el chibi avienta papel brillante a un bote de reciclaje azul; el bote lo escupe con pop y letrero 'casi nunca'.\n2) plástico: zoom al papel: capa de papel + capa plateada + chispitas de diamantina que se separan como sándwich; letrero 'plástico / metal'.\n3) bolita: el chibi aprieta papel mate en bolita y se queda arrugado → palomita verde y entra al bote.\n4) se abre: aprieta papel brillante, se vuelve a abrir solito con un 'boing' → X roja; lo dobla y lo guarda en una caja 'para el otro año'.\n5) remate: dos letreros de papel '¡Lo rompo!' / 'Lo guardo' con pop y gesto de duda. Pieza nueva reutilizable: PM.papelRegalo(color, arrugado) (hoja que se arruga y se desarruga animable).",
+  "titulo_yt": "¿Por qué tu papel de regalo NO se recicla? 🎁 #shorts",
+  "descripcion_yt": "¿Y tú: rompes el papel de regalo o lo guardas? Comenta.\nEl papel brillante, metálico o con diamantina trae plástico y no se recicla. Truco: hazlo bolita; si se queda arrugado, sí es papel.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#navidad #reciclaje #datoscuriosos #ciencia #shorts",
+  "titulo_tt": "Tu papel de regalo casi nunca se recicla 🎁",
+  "texto_tt": "Haz la prueba de la bolita 🎁 Comenta: ¿Y tú: rompes el papel de regalo o lo guardas? #navidad #reciclaje #datoscuriosos #ciencia #fyp",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "nata-chocolate",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Por qué al chocolate caliente (y a la leche) siempre le sale nata? (al calentar la leche se evapora agua en la superficie; ahí se concentran proteínas (caseína y proteínas del suero, que el calor 'desdobla') y grasa, que se pegan entre sí y forman una película elástica; si se quita, se vuelve a formar; truco: tapar la olla, revolver o batir para hacer espuma —el molinillo mexicano— evita que se forme). Fuentes: Harold McGee, On Food and Cooking (ckbk: Cooking with milk), Cookist (Why does skin form on heated milk), Delighted Cooking, Science News Today",
+  "fuentes": [
+   "https://app.ckbk.com/reference/food00011c01s001e004se001se007/cooking-with-milk",
+   "https://cookist.com/why-does-skin-form-on-heated-milk",
+   "https://www.delightedcooking.com/why-does-milk-form-a-skin-when-it-is-heated.htm",
+   "https://www.sciencenewstoday.org/why-does-milk-separate-curdle-or-form-a-skin-when-heated"
+  ],
+  "tendencia": "Navidad con frío (frente frío 14, 19 estados bajo cero el 25-dic): chocolate caliente, atole y ponche en todas las casas",
+  "formato": "¿por qué SIEMPRE…? + truco útil + lo mexicano (molinillo)",
+  "categoria": "comida / química (leche)",
+  "disparadores": [
+   "eres tú (la telita que todos han visto)",
+   "truco útil (tapar o batir)",
+   "lo mexicano (molinillo y chocolate de mesa)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-25-1800-nata-chocolate.json",
+  "visual": "Escenario: PM.cocina() de mañana con frío; protagonista chibi con una taza de chocolate humeante.\n1) gancho: el chibi sopla la taza y saca con la cuchara una telita que cuelga; cara de asco/sorpresa.\n2) evapora: corte de la olla de leche en la estufa: vaporcitos que suben y bolitas de colores (proteínas = bolitas azules, grasa = gotas amarillas) que flotan hacia arriba.\n3) nata: las bolitas se toman de la mano (se enlazan) y forman una sábana de papel encima; letrero 'nata'.\n4) truco: el chibi tapa la olla con pop; luego gira un molinillo de madera entre las manos y sale espuma; palomita.\n5) remate: letreros '¡Me la como!' / 'La quito' con pop y gesto de duda. Pieza nueva reutilizable: PM.molinillo() (molinillo de madera girable) y PM.ollaCorte() para ver dentro de una olla.",
+  "titulo_yt": "¿Por qué le sale NATA al chocolate? ☕ #shorts",
+  "descripcion_yt": "¿Tú te comes la nata o la quitas con la cuchara? Comenta.\nAl calentar la leche, arriba se evapora agua y las proteínas se pegan en una capita: la nata. Truco: tápalo o bátelo con el molinillo.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#chocolatecaliente #navidad #datoscuriosos #ciencia #shorts",
+  "titulo_tt": "¿Por qué le sale nata al chocolate? ☕",
+  "texto_tt": "El truco del molinillo ☕ Comenta: ¿Tú te comes la nata o la quitas con la cuchara? #chocolatecaliente #navidad #datoscuriosos #ciencia #fyp",
+  "pedido": false
+ },
+ {
+  "hora": "21:30",
+  "slug": "gatos-cajas",
+  "estado": "listo",
+  "prueba": "largo-40s",
+  "tema": "¿Por qué los gatos prefieren la caja al regalo? (1) esconderse les da seguridad: en un refugio de Países Bajos (Vinke y col., Universidad de Utrecht, Applied Animal Behaviour Science 2014) los gatos recién llegados con caja para esconderse bajaron su estrés más rápido que los que no tenían; 2) calor: su zona de confort térmico es más alta que la nuestra (aprox. 30–36 °C) y una caja pequeña guarda el calor; 3) instinto de cazador de emboscada: espiar sin ser visto; 4) sorpresa: estudio de 2021 (Smith y col., Applied Animal Behaviour Science, ciencia ciudadana) encontró que los gatos se sientan dentro de un 'cuadrado de Kanizsa', un cuadrado ilusorio, casi tanto como en uno real; 5) truco: dar una caja o escondite ayuda a un gato estresado). Fuentes: Discover Magazine (Why do cats love boxes so much), Smithsonian (If I fits I sits experiment), NPR (Cats take 'if I fits I sits' seriously), Inverse",
+  "fuentes": [
+   "https://www.discovermagazine.com/why-do-cats-love-boxes-so-much-45376",
+   "https://www.smithsonianmag.com/smart-news/if-i-fits-i-sits-experiment-shows-felines-also-sit-illusory-boxes-180977681/",
+   "https://www.npr.org/2021/05/10/994262792/cats-take-if-i-fits-i-sits-seriously-even-if-the-space-is-just-an-illusion",
+   "https://www.inverse.com/article/38257-why-do-cats-like-boxe"
+  ],
+  "tendencia": "25-dic: cajas de regalos por toda la casa y el meme eterno del gato que ignora el regalo y se mete a la caja; frío navideño",
+  "formato": "¿por qué SIEMPRE…? + estudio + sorpresa a la mitad (cuadrado ilusorio) + truco útil",
+  "categoria": "animales (gatos)",
+  "disparadores": [
+   "eres tú / tu gato",
+   "sorpresa (se sientan en un cuadrado que no existe)",
+   "truco útil (caja para gato nervioso)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-25-2130-gatos-cajas.json",
+  "visual": "Escenario: PM.cuarto() con arbolito y regalos; PM.gatoPM + protagonista chibi; acción nueva cada 4–6 s.\n1) gancho (0–4 s): el chibi le da un juguete con moño al gato; el gato lo ignora y salta dentro de la caja vacía con pop; el chibi se queda con cara de '¿neta?'.\n2) seguro (4–8 s): solo se le ven las orejas y los ojos al gato desde la caja; escudo/corazoncito de papel arriba.\n3) refugio (8–14 s): dos jaulitas de cartulina con letrero 'refugio': un gato con caja se relaja (ojos cerrados, zzz) y otro sin caja con pelo erizado; barra de 'estrés' que baja en el de la caja.\n4) calor (14–19 s): copos/vaho de frío afuera; dentro de la caja ondas rojas de calor y el gato hecho bolita; termómetro de papel que sube.\n5) cazador (19–23 s): el gato asoma desde la caja y mueve la cola mirando una pelotita o el pie del chibi; salta.\n6) ilusión, SORPRESA (23–30 s): en el piso aparecen cuatro 'pacmans' de papel que forman un cuadrado ilusorio; el gato camina y se sienta justo en medio; letrero '¡no existe!' y el chibi boquiabierto. PIEZA NUEVA reutilizable: PM.cuadradoIlusion() (cuatro círculos con muesca) y PM.cajaCarton(abierta).\n7) truco (30–36 s): timbre de visitas, el gato se esconde nervioso; el chibi pone una caja en un rincón y el gato se mete tranquilo.\n8) remate (36–41 s): chibi con letreros 'Se las guardo' / 'Las tiro' con pop y gesto de duda; el gato asoma de la caja.",
+  "titulo_yt": "¿Por qué tu gato AMA las cajas? 📦 #shorts",
+  "descripcion_yt": "¿Y tú: le guardas las cajas a tu gato o las tiras? Comenta.\nPara un gato, la caja es escondite seguro, cobija y puesto de cazador. Hasta se sientan en cuadrados que solo son una ilusión óptica.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#gatos #navidad #datoscuriosos #ciencia #shorts",
+  "titulo_tt": "Tu gato prefiere la caja al regalo 📦🐱",
+  "texto_tt": "Hasta se sienta en cuadrados que no existen 📦 Comenta: ¿Y tú: le guardas las cajas a tu gato o las tiras? #gatos #navidad #datoscuriosos #ciencia #fyp",
+  "pedido": false
+ }
+]
