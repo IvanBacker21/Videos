@@ -2,7 +2,7 @@
  {
   "hora": "13:30",
   "slug": "celular-mitad-pila",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "normal",
   "tema": "¿Por qué tu celular nuevo SIEMPRE viene a la mitad de pila? (las baterías de iones de litio se desgastan más si pasan meses guardadas al cien por ciento, y si se descargan del todo pueden dañarse; por eso los fabricantes las envían con carga parcial, cerca de la mitad, que es también lo que Apple recomienda para guardar un equipo mucho tiempo; mito: 'cárgalo ocho horas / al cien antes de usarlo' venía de las baterías viejas de níquel con efecto memoria; las de litio no lo necesitan). Fuentes: BGR (Why the old 'first charge' battery rule doesn't apply to new phones), Apple (Why Lithium-ion?), New Electronics (Things you thought you knew about batteries)",
   "fuentes": [

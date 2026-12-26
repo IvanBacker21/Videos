@@ -2985,5 +2985,29 @@
   "titulo": "¿Por qué tu gato AMA las cajas? 📦 #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube: Metricool 486176374 a las 21:30 (short público; Metricool en vez de Buffer por el límite diario de YouTube); TikTok: Buffer 6b2f07259150bd720a759536 21:30"
+ },
+ {
+  "fecha": "2026-12-26",
+  "hora": "13:30",
+  "tema": "¿Por qué tu celular nuevo SIEMPRE viene a la mitad de pila? (las baterías de iones de litio se desgastan más si pasan meses guardadas al cien por ciento, y si se descargan del todo pueden dañarse; por eso los fabricantes las envían con carga parcial, cerca de la mitad, que es también lo que Apple recomienda para guardar un equipo mucho tiempo; mito: 'cárgalo ocho horas / al cien antes de usarlo' venía de las baterías viejas de níquel con efecto memoria; las de litio no lo necesitan). Fuentes: BGR (Why the old 'first charge' battery rule doesn't apply to new phones), Apple (Why Lithium-ion?), New Electronics (Things you thought you knew about batteries)",
+  "fuentes": [
+   "https://bgr.com/2135693/why-old-battery-rule-doesnt-apply-new-phones",
+   "https://www.apple.com/uk/batteries/why-lithium-ion/",
+   "https://newelectronics.co.uk/content/blogs/things-you-thought-you-knew-about-batteries"
+  ],
+  "formato": "¿por qué SIEMPRE…? + mito + truco",
+  "categoria": "tecnología (baterías)",
+  "tendencia": "26-dic: todos estrenando el celular, tablet o consola que les llegó de regalo de Navidad",
+  "disparadores": [
+   "eres tú (lo acabas de estrenar)",
+   "¿ves? te dije (mito de las ocho horas)",
+   "truco útil"
+  ],
+  "duracion": 25.8,
+  "mejora": "PM.pilaVieja (pieza nueva: pila vieja 'abuelita' con chongo, lentes y bastón); celular que sale de su caja y prende al 50%, calendario que cuenta meses, tres pilas (vacía con curitas / mitad feliz / al cien cansada)",
+  "archivo": "shorts/2026-12-26-1330-celular-mitad-pila.mp4",
+  "titulo": "¿Por qué tu celular nuevo viene a la MITAD? 🔋 #shorts",
+  "prueba": "normal",
+  "publicacion": "pendiente"
  }
 ]
