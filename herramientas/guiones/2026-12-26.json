@@ -1,0 +1,85 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "celular-mitad-pila",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Por qué tu celular nuevo SIEMPRE viene a la mitad de pila? (las baterías de iones de litio se desgastan más si pasan meses guardadas al cien por ciento, y si se descargan del todo pueden dañarse; por eso los fabricantes las envían con carga parcial, cerca de la mitad, que es también lo que Apple recomienda para guardar un equipo mucho tiempo; mito: 'cárgalo ocho horas / al cien antes de usarlo' venía de las baterías viejas de níquel con efecto memoria; las de litio no lo necesitan). Fuentes: BGR (Why the old 'first charge' battery rule doesn't apply to new phones), Apple (Why Lithium-ion?), New Electronics (Things you thought you knew about batteries)",
+  "fuentes": [
+   "https://bgr.com/2135693/why-old-battery-rule-doesnt-apply-new-phones",
+   "https://www.apple.com/uk/batteries/why-lithium-ion/",
+   "https://newelectronics.co.uk/content/blogs/things-you-thought-you-knew-about-batteries"
+  ],
+  "tendencia": "26-dic: todos estrenando el celular, tablet o consola que les llegó de regalo de Navidad",
+  "formato": "¿por qué SIEMPRE…? + mito + truco",
+  "categoria": "tecnología (baterías)",
+  "disparadores": [
+   "eres tú (lo acabas de estrenar)",
+   "¿ves? te dije (mito de las ocho horas)",
+   "truco útil"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-26-1330-celular-mitad-pila.json",
+  "visual": "Escenario: cuarto del kit con arbolito y papel de regalo roto en el piso; protagonista chibi abre una caja y saca un celular de cartulina.\n1) gancho: la pantalla prende con un ícono de pila a la mitad (50%) con pop; el chibi con cara de '¿neta?'.\n2) litio: almacén con cajas apiladas y calendario que pasa hojas; una pila al cien se pone 'cansada' (gotas de sudor, se arruga).\n3) mitad: pila vacía con curitas y cara triste a un lado, pila a la mitad sonriendo en medio con palomita.\n4) mito: reloj de papel girando ocho horas tachado con X roja; sale una pila vieja gris de las de antes con bastón (abuelita).\n5) remate: chibi con letreros 'A cada rato' / 'Hasta que se apaga' con pop y gesto de duda. PIEZA NUEVA reutilizable: PM.pilaIcono(nivel, cara) para ícono de batería con nivel animable.",
+  "titulo_yt": "¿Por qué tu celular nuevo viene a la MITAD? 🔋 #shorts",
+  "descripcion_yt": "¿Y tú: lo cargas a cada rato o hasta que se apaga? Comenta.\nLas baterías de litio se desgastan guardadas al cien y se dañan si se vacían del todo: por eso salen de fábrica cerca de la mitad. Y cargarlo ocho horas antes de usarlo es mito de las pilas viejas.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#celular #bateria #datoscuriosos #ciencia #shorts",
+  "titulo_tt": "Tu celular nuevo viene a la mitad por esto 🔋",
+  "texto_tt": "Y cargarlo ocho horas es mito 🔋 Comenta: ¿Y tú: lo cargas a cada rato o hasta que se apaga? #celular #navidad #datoscuriosos #ciencia #fyp",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "refresco-sin-gas",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Apachurrar la botella de refresco evita que se le vaya el gas? (mito: al apretarla y taparla queda menos espacio con aire, pero el dióxido de carbono disuelto sale del líquido hasta volver a llenar y presurizar ese espacio, y la botella se reinfla: ese gas ya no está en el refresco; lo que sí ayuda: cerrarla bien y guardarla fría, porque un líquido frío retiene más gas disuelto (ley de Henry); el refresco de la fiesta de Navidad que sobró). Fuentes: Chowhound (This viral hack to keep 2-liter soda fizzy doesn't really work), McGill Office for Science and Society, Mental Floss (Do carbonated drinks go flat quicker...)",
+  "fuentes": [
+   "https://www.chowhound.com/2079186/how-to-keep-two-liter-soda-fizzy",
+   "https://www.mcgill.ca/oss/node/2060",
+   "https://www.mentalfloss.com/science/physics/do-carbonated-drinks-go-flat-quicker-their-sides"
+  ],
+  "tendencia": "26-dic: sobran botellas de refresco de dos litros abiertas tras la cena de Navidad; recalentado",
+  "formato": "mito + truco útil",
+  "categoria": "casa / física (gases)",
+  "disparadores": [
+   "eres tú (todos apachurran la botella)",
+   "¿ves? te dije",
+   "truco útil"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-26-1800-refresco-sin-gas.json",
+  "visual": "Escenario: cocina del kit con mesa de sobras navideñas; protagonista chibi y una botella de refresco de cartulina con burbujitas.\n1) gancho: el chibi apachurra la botella con las dos manos (se aplana con squash) y la tapa con cara de orgullo.\n2) botella: burbujitas suben del líquido al hueco de arriba y la botella se reinfla poco a poco con pop; letrero 'no sirve' con X.\n3) perdido: corte tipo rayos X: burbujas saliendo del líquido con flechas hacia arriba; el líquido se pone triste/aplastado ('sin gas').\n4) refri: el chibi gira bien la tapa (flecha circular) y la mete al refri; copitos de frío y las burbujas se quedan abajo felices.\n5) remate: letreros 'Bien frío' (con hielos) / 'Al tiempo' (con solecito) con pop y gesto de duda. PIEZA NUEVA reutilizable: PM.botellaRefresco(apachurrada 0–1, burbujas) para reutilizar en temas de gas.",
+  "titulo_yt": "¿Apachurrar la botella NO sirve? 🥤 #shorts",
+  "descripcion_yt": "¿Y tú: el refresco bien frío o al tiempo? Comenta.\nApachurrar la botella no guarda el gas: el gas sale del refresco y la vuelve a inflar. Lo que sí sirve: ciérrala bien y guárdala en el refri, porque el líquido frío retiene más gas.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#refresco #truco #datoscuriosos #ciencia #shorts",
+  "titulo_tt": "Apachurrar la botella no le guarda el gas 🥤",
+  "texto_tt": "El truco que sí sirve 🥤 Comenta: ¿Y tú: el refresco bien frío o al tiempo? #refresco #truco #datoscuriosos #ciencia #fyp",
+  "pedido": false
+ },
+ {
+  "hora": "21:30",
+  "slug": "propositos-ano-nuevo",
+  "estado": "listo",
+  "prueba": "largo-40s",
+  "tema": "¿Por qué tus propósitos de Año Nuevo SIEMPRE se acaban en enero? (mito 1: los 21 días para formar un hábito vienen del libro de autoayuda 'Psycho-Cybernetics' de Maxwell Maltz, 1960, no de un experimento; estudio de Lally y col., University College London, European Journal of Social Psychology 2009: 96 personas, en promedio 66 días (rango 18–254) para que un hábito se volviera automático; saltarse un día no afectó de forma importante el proceso; segundo dato/truco: estudio de Oscarsson y col., Universidad de Estocolmo, PLOS ONE 2020, con más de mil personas: los propósitos de 'empezar algo' (acercamiento) se cumplieron más (58.9 %) que los de 'dejar algo' (evitación, 47.1 %)). Fuentes: UCL blog (Busting the 21 days habit formation myth), Scientific American (How long does it really take to form a habit?), PLOS ONE/PMC 7725288, Universidad de Estocolmo (How to succeed in keeping your New Year's resolution)",
+  "fuentes": [
+   "https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/",
+   "https://www.scientificamerican.com/article/how-long-does-it-really-take-to-form-a-habit/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288",
+   "https://www.su.se/english/news/articles/2022-02-07-how-to-succeed-in-keeping-your-new-years-resolution"
+  ],
+  "tendencia": "semana entre Navidad y Año Nuevo: todos empiezan a pensar sus propósitos (gym, dieta, dejar el celular)",
+  "formato": "¿por qué SIEMPRE…? + dos mitos + estudio + sorpresa a la mitad (más del triple) + dos trucos",
+  "categoria": "mente / hábitos",
+  "disparadores": [
+   "eres tú (propósitos que no duran)",
+   "¿ves? te dije (no son 21 días)",
+   "truco útil (empezar en vez de dejar)",
+   "sorpresa"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-26-2130-propositos-ano-nuevo.json",
+  "visual": "Escenario: cuarto del kit con calendario grande de pared en '1 de enero' y lista de propósitos de papel; protagonista chibi; acción nueva cada 4–6 s.\n1) gancho (0–5 s): el chibi pega la lista 'Propósitos' en la pared con brillo; las hojas del calendario vuelan rápido y la lista se despega y cae arrugada con plop.\n2) mito (5–9 s): letrero '21 días' grande con pop; el chibi asiente y luego aparece X roja con sonido de error.\n3) libro (9–13 s): un libro viejo de papel se abre y de él sale el '21' flotando; al lado un matraz/laboratorio vacío con telaraña ('sin experimento').\n4) estudio, SORPRESA (13–20 s): letrero 'Londres' con Big Ben de cartulina; barra de calendario que se estira de 21 a 66 días (tres veces más larga) con '¡más del triple!' y chibi boquiabierto.\n5) fallar (20–25 s): fila de palomitas en un calendario, un día con X, y las palomitas siguen después; el chibi se levanta y sigue caminando; luego un chibi tirado en el sillón con bandera blanca ('rendirte').\n6) empezar (25–31 s): dos letreros: 'empezar algo' (flecha verde hacia arriba, barra alta) y 'dejar algo' (flecha roja, barra más baja); balanza que se inclina a 'empezar'.\n7) ejemplo (31–35 s): chibi con tenis saliendo a caminar con palomita; al lado celular con cadena tachado con duda.\n8) remate (35–40 s): letreros 'Sí hago' / 'Ya ni me molesto' con pop y gesto de duda. PIEZA NUEVA reutilizable: PM.calendarioPared(dia, hojasVolando) y PM.barraDias(desde, hasta).",
+  "titulo_yt": "¿Por qué tus propósitos NO duran? 🎯 #shorts",
+  "descripcion_yt": "¿Y tú: sí haces propósitos o ya ni te molestas? Comenta.\nMito: un hábito no se forma en veintiún días; en un estudio de Londres tomó en promedio sesenta y seis. Fallar un día no arruina nada, y cumplen más quienes se proponen empezar algo que quienes se proponen dejar algo.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#añonuevo #propositos #datoscuriosos #ciencia #shorts",
+  "titulo_tt": "Tus propósitos no duran por esto 🎯",
+  "texto_tt": "No son veintiún días: es más del triple 🎯 Comenta: ¿Y tú: sí haces propósitos o ya ni te molestas? #añonuevo #propositos #datoscuriosos #ciencia #fyp",
+  "pedido": false
+ }
+]

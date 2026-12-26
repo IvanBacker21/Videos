@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-26-1800-refresco-sin-gas",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Apachurras la botella de refresco para que no se le vaya el gas?"
+   ]
+  },
+  {
+   "tipo": "botella",
+   "titulo": "",
+   "frases": [
+    "No sirve: el gas se sale del refresco y vuelve a inflar la botella."
+   ]
+  },
+  {
+   "tipo": "perdido",
+   "titulo": "",
+   "frases": [
+    "Cada vez que se infla, es gas que tu refresco ya perdió."
+   ]
+  },
+  {
+   "tipo": "refri",
+   "titulo": "",
+   "frases": [
+    "Lo que sí sirve: ciérrala bien y al refri; frío, guarda más gas."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Y tú: el refresco bien frío o al tiempo?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-26-2130-propositos-ano-nuevo",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué tus propósitos de Año Nuevo SIEMPRE se acaban en enero?"
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "",
+   "frases": [
+    "Te dijeron que un hábito se forma en veintiún días. Pues no."
+   ]
+  },
+  {
+   "tipo": "libro",
+   "titulo": "",
+   "frases": [
+    "Ese número salió de un libro de autoayuda, no de un experimento."
+   ]
+  },
+  {
+   "tipo": "estudio",
+   "titulo": "",
+   "frases": [
+    "En un estudio de Londres, a la gente le tomó en promedio sesenta y seis días. ¡Más del triple!"
+   ]
+  },
+  {
+   "tipo": "fallar",
+   "titulo": "",
+   "frases": [
+    "Buena noticia: fallar un día no arruina nada. Lo que te tumba es rendirte."
+   ]
+  },
+  {
+   "tipo": "empezar",
+   "titulo": "",
+   "frases": [
+    "Y otro truco: cumplen más los que se proponen empezar algo que los que se proponen dejar algo."
+   ]
+  },
+  {
+   "tipo": "ejemplo",
+   "titulo": "",
+   "frases": [
+    "Mejor salir a caminar que dejar el celular."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Y tú: sí haces propósitos o ya ni te molestas?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

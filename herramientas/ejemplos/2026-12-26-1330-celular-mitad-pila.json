@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-26-1330-celular-mitad-pila",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué tu celular nuevo SIEMPRE viene a la mitad de pila?"
+   ]
+  },
+  {
+   "tipo": "litio",
+   "titulo": "",
+   "frases": [
+    "No es tacañería: el litio se desgasta si pasa meses guardado al cien."
+   ]
+  },
+  {
+   "tipo": "mitad",
+   "titulo": "",
+   "frases": [
+    "Y vacías del todo se dañan; por eso vienen a la mitad."
+   ]
+  },
+  {
+   "tipo": "mito",
+   "titulo": "",
+   "frases": [
+    "¿Y cargarlo ocho horas antes de usarlo? Mito de las pilas viejas."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Y tú: lo cargas a cada rato o hasta que se apaga?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
