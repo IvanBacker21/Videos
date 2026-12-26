@@ -215,6 +215,7 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 - 25-dic 21:30: **PM.cajaCarton** (caja de cartón abierta de frente: fondo oscuro + frente en z + `o.prof`, así lo que va adentro queda tapado y solo asoma lo de arriba, p. ej. orejas y ojos de un gato; `g.solapas(k)` abre/cierra las solapas, `g.tiembla(t, k)`) y **PM.cuadradoIlusion** (cuadrado ilusorio de Kanizsa acostado en el piso: cuatro pacmans que saltan `g.aparece(k)`, borde fantasma punteado con velo `g.contorno(k)` y `g.brilla(t, k)`). Short de gatos y cajas.
 - 26-dic 13:30 (celular a la mitad de pila): PM.pilaVieja — pila vieja "abuelita" de cartulina (chongo blanco, lentes, bastón, g.camina) para tecnología de antes y mitos viejos.
 
+- 26-dic 18:00 (apachurrar el refresco): PM.botellaPET — botella de plástico de dos litros con carita: `g.apachurra(k)` (se aplasta con arrugas y sube el nivel), `g.gas(t,k)` burbujitas disueltas, `g.sube(t,k)` burbujas que suben al hueco, `g.gira(t,k)` tapa que se cierra con flechita, `g.manitas(k)` manos que aprietan.
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).
 0bd. (PAPEL PM) `PM.empana(obj, k)`: vidrio/lentes/espejo que se empañan con gotitas (usa `PM.vapor`) para shorts de frío y baño.

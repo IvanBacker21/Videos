@@ -3009,5 +3009,29 @@
   "titulo": "¿Por qué tu celular nuevo viene a la MITAD? 🔋 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Buffer 6b2ff76a6a8dfd2bf74feda6 a las 13:30 (había cupo); TikTok: Buffer 6b2ff76bb240e18b870923f3 13:30"
+ },
+ {
+  "fecha": "2026-12-26",
+  "hora": "18:00",
+  "tema": "¿Apachurrar la botella de refresco evita que se le vaya el gas? (mito: al apretarla y taparla queda menos espacio con aire, pero el dióxido de carbono disuelto sale del líquido hasta volver a llenar y presurizar ese espacio, y la botella se reinfla: ese gas ya no está en el refresco; lo que sí ayuda: cerrarla bien y guardarla fría, porque un líquido frío retiene más gas disuelto (ley de Henry); el refresco de la fiesta de Navidad que sobró). Fuentes: Chowhound (This viral hack to keep 2-liter soda fizzy doesn't really work), McGill Office for Science and Society, Mental Floss (Do carbonated drinks go flat quicker...)",
+  "fuentes": [
+   "https://www.chowhound.com/2079186/how-to-keep-two-liter-soda-fizzy",
+   "https://www.mcgill.ca/oss/node/2060",
+   "https://www.mentalfloss.com/science/physics/do-carbonated-drinks-go-flat-quicker-their-sides"
+  ],
+  "formato": "mito + truco útil",
+  "categoria": "casa / física (gases)",
+  "tendencia": "26-dic: sobran botellas de refresco de dos litros abiertas tras la cena de Navidad; recalentado",
+  "disparadores": [
+   "eres tú (todos apachurran la botella)",
+   "¿ves? te dije",
+   "truco útil"
+  ],
+  "duracion": 25.1,
+  "mejora": "PM.botellaPET (pieza nueva: botella de plástico de dos litros que se apachurra con manitas, burbujas que suben al hueco, tapa que gira, carita); rayos X de la botella con flechas de gas, botella que vuela al refri",
+  "archivo": "shorts/2026-12-26-1800-refresco-sin-gas.mp4",
+  "titulo": "¿Apachurrar la botella NO sirve? 🥤 #shorts",
+  "prueba": "normal",
+  "publicacion": "pendiente"
  }
 ]
