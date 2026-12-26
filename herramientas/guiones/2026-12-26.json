@@ -29,7 +29,7 @@
  {
   "hora": "18:00",
   "slug": "refresco-sin-gas",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "normal",
   "tema": "¿Apachurrar la botella de refresco evita que se le vaya el gas? (mito: al apretarla y taparla queda menos espacio con aire, pero el dióxido de carbono disuelto sale del líquido hasta volver a llenar y presurizar ese espacio, y la botella se reinfla: ese gas ya no está en el refresco; lo que sí ayuda: cerrarla bien y guardarla fría, porque un líquido frío retiene más gas disuelto (ley de Henry); el refresco de la fiesta de Navidad que sobró). Fuentes: Chowhound (This viral hack to keep 2-liter soda fizzy doesn't really work), McGill Office for Science and Society, Mental Floss (Do carbonated drinks go flat quicker...)",
   "fuentes": [
