@@ -2960,5 +2960,30 @@
   "titulo": "¿Por qué le sale NATA al chocolate? ☕ #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool 486010037 a las 18:00 (short público; Metricool en vez de Buffer para no rozar el límite diario de YouTube); TikTok: Buffer 6b2ed9fc1190b2fe84be72ac 18:00"
+ },
+ {
+  "fecha": "2026-12-25",
+  "hora": "21:30",
+  "tema": "¿Por qué los gatos prefieren la caja al regalo? (1) esconderse les da seguridad: en un refugio de Países Bajos (Vinke y col., Universidad de Utrecht, Applied Animal Behaviour Science 2014) los gatos recién llegados con caja para esconderse bajaron su estrés más rápido que los que no tenían; 2) calor: su zona de confort térmico es más alta que la nuestra (aprox. 30–36 °C) y una caja pequeña guarda el calor; 3) instinto de cazador de emboscada: espiar sin ser visto; 4) sorpresa: estudio de 2021 (Smith y col., Applied Animal Behaviour Science, ciencia ciudadana) encontró que los gatos se sientan dentro de un 'cuadrado de Kanizsa', un cuadrado ilusorio, casi tanto como en uno real; 5) truco: dar una caja o escondite ayuda a un gato estresado). Fuentes: Discover Magazine (Why do cats love boxes so much), Smithsonian (If I fits I sits experiment), NPR (Cats take 'if I fits I sits' seriously), Inverse",
+  "fuentes": [
+   "https://www.discovermagazine.com/why-do-cats-love-boxes-so-much-45376",
+   "https://www.smithsonianmag.com/smart-news/if-i-fits-i-sits-experiment-shows-felines-also-sit-illusory-boxes-180977681/",
+   "https://www.npr.org/2021/05/10/994262792/cats-take-if-i-fits-i-sits-seriously-even-if-the-space-is-just-an-illusion",
+   "https://www.inverse.com/article/38257-why-do-cats-like-boxe"
+  ],
+  "formato": "¿por qué SIEMPRE…? + estudio + sorpresa a la mitad (cuadrado ilusorio) + truco útil",
+  "categoria": "animales (gatos)",
+  "tendencia": "25-dic: cajas de regalos por toda la casa y el meme eterno del gato que ignora el regalo y se mete a la caja; frío navideño",
+  "disparadores": [
+   "eres tú / tu gato",
+   "sorpresa (se sientan en un cuadrado que no existe)",
+   "truco útil (caja para gato nervioso)"
+  ],
+  "duracion": 43.8,
+  "mejora": "PM.cajaCarton y PM.cuadradoIlusion (piezas nuevas); gato que salta a la caja, jaulitas de refugio con barra de estrés, cuadrado ilusorio de Kanizsa donde se sienta el gato",
+  "archivo": "shorts/2026-12-25-2130-gatos-cajas.mp4",
+  "titulo": "¿Por qué tu gato AMA las cajas? 📦 #shorts",
+  "prueba": "largo-40s",
+  "publicacion": "pendiente"
  }
 ]
