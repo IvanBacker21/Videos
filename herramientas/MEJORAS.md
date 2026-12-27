@@ -218,6 +218,7 @@ Cada short implementa al menos UNA mejora de esta lista (o una nueva) y la anota
 - 26-dic 18:00 (apachurrar el refresco): PM.botellaPET — botella de plástico de dos litros con carita: `g.apachurra(k)` (se aplasta con arrugas y sube el nivel), `g.gas(t,k)` burbujitas disueltas, `g.sube(t,k)` burbujas que suben al hueco, `g.gira(t,k)` tapa que se cierra con flechita, `g.manitas(k)` manos que aprietan.
 - 26-dic 21:30 (propósitos de Año Nuevo): PM.calendarioPared — calendario de pared de un mes (encabezado con el mes, cuadrícula numerada): `g.vuela(t,k)` el taco de hojas se arranca y sale volando, `g.marca(i,k,ok)` palomita/tache con pop en la casilla i, `g.celda(i)`. Para rachas, hábitos, fechas y "pasan los días".
 - 27-dic 13:30 (café y baño): PM.frasco — frasco de vidrio con etiqueta de texto (café soluble, mermelada, chiles…), contenido con granitos y nivel, tapa de rosca: `g.destapa(k)`, `g.aroma(t,k)`, `g.tiembla(t,k)`, carita opcional (`o.cara`, `g.cara(e)`, `g.head.ojos`).
+- 27-dic 18:00 (el año se pasó volando): PM.albumGordo — álbum de recuerdos CERRADO visto de lado: pila de hojas (de color con fotitos = recuerdos nuevos; grises = rutina) que entran deslizándose y suben la pasta: `g.llena(n)` lo hace delgadito o gordo, `g.tiembla(t,k)`, `g.etiqueta` (letrero en la pasta, pop). Sirve para "cuántos recuerdos/cosas se acumulan".
 
 ## Siguientes (toma la primera de las 3D)
 0bb. (PAPEL PM) `PM.cocina()` con estufa y fregadero integrados y opción de noche (la taza ya existe: `PM.taza`).
