@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-27-2130-doce-uvas",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Las doce uvas de Año Nuevo traen suerte? Su origen es una burla."
+   ]
+  },
+  {
+   "tipo": "ricos",
+   "titulo": "",
+   "frases": [
+    "Hace más de cien años, en Madrid, los ricos copiaban a los franceses y cenaban uvas con champaña."
+   ]
+  },
+  {
+   "tipo": "plaza",
+   "titulo": "",
+   "frases": [
+    "Y la gente común se fue a la plaza a comer uvas con las campanadas, para burlarse de ellos."
+   ]
+  },
+  {
+   "tipo": "sobra",
+   "titulo": "",
+   "frases": [
+    "Otra versión: un año sobró muchísima uva y los productores la vendieron como uvas de la suerte."
+   ]
+  },
+  {
+   "tipo": "reto",
+   "titulo": "",
+   "frases": [
+    "¿Y el reto? Las campanadas suenan cada tres segundos: comerse todas cuesta trabajo."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Truco: escógelas chiquitas y sin semilla; y a los niños, pártelas en cuatro."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú sí te acabas las doce uvas o te quedas a la mitad?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

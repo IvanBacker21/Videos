@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-27-1330-tronar-dedos",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Tronarte los dedos da artritis, como dice tu abuelita?"
+   ]
+  },
+  {
+   "tipo": "liquido",
+   "titulo": "",
+   "frases": [
+    "Ese crack no es el hueso: es un líquido que lubrica tus articulaciones."
+   ]
+  },
+  {
+   "tipo": "burbuja",
+   "titulo": "",
+   "frases": [
+    "Al jalar el dedo, se forma de golpe una burbujita de gas. Eso es lo que truena."
+   ]
+  },
+  {
+   "tipo": "doctor",
+   "titulo": "",
+   "frases": [
+    "Un doctor se tronó solo una mano por sesenta años: a ninguna le dio artritis."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú te truenas los dedos o te da cosa escucharlo?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

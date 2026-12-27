@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-27-1800-ano-volando",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Sientes que este año se pasó volando? No es tu imaginación."
+   ]
+  },
+  {
+   "tipo": "recuerdos",
+   "titulo": "",
+   "frases": [
+    "Tu cerebro mide el tiempo con recuerdos: lo nuevo deja muchos, la rutina casi ninguno."
+   ]
+  },
+  {
+   "tipo": "rutina",
+   "titulo": "",
+   "frases": [
+    "Por eso un año de pura rutina, al recordarlo, se siente cortito."
+   ]
+  },
+  {
+   "tipo": "vacaciones",
+   "titulo": "",
+   "frases": [
+    "Y unas vacaciones llenas de cosas nuevas, después, se sienten larguísimas."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Para ti este año se fue volando o se hizo eterno?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

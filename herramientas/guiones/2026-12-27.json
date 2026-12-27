@@ -1,0 +1,84 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "tronar-dedos",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Tronarte los dedos da artritis? (mito: el chasquido no es el hueso; las articulaciones tienen líquido sinovial que las lubrica; al separar la articulación baja la presión y se forma de golpe una cavidad/burbuja de gas (cavitación), visto en resonancia en tiempo real por Kawchuk y col., Universidad de Alberta, PLOS ONE 2015; el médico Donald Unger se tronó solo los nudillos de la mano izquierda unos sesenta años y ninguna mano tuvo artritis (Ig Nobel 2009); estudios no encuentran relación con artritis). Fuentes: Xataka (médico pasó 50+ años crujiéndose), Grupo Animal (¿Tronarse los dedos causa artritis?), Primera Hora (Lo que dice la ciencia)",
+  "fuentes": [
+   "https://www.xataka.com/medicina-y-salud/hay-quien-dice-que-crujirse-nudillos-provoca-artritis-medico-paso-50-anos-haciendolo-para-demostrar-que-hay-cierto",
+   "https://www.grupoanimal.mx/explicaciones/tronarse-dedos-causa-artritis-articulaciones-chasquido",
+   "https://www.primerahora.com/estilos-de-vida/ph-mas-saludable/notas/tronarse-los-dedos-puede-causar-artritis-lo-que-dice-la-ciencia/"
+  ],
+  "tendencia": "mito de casa ('te va a dar artritis'), algo que todos han hecho o escuchado",
+  "formato": "mito + explicación + prueba sorprendente + pregunta A o B",
+  "categoria": "cuerpo (articulaciones)",
+  "disparadores": [
+   "eres tú",
+   "¿ves? te dije",
+   "sorpresa"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-27-1330-tronar-dedos.json",
+  "visual": "Escenario: sala de casa del kit. Protagonista se truena los dedos y la abuelita lo regaña con el dedo levantado (gancho, onomatopeya CRACK).\nEsc. 2: zoom tipo rayos X a un nudillo: dos huesos con una bolsita de líquido azul entre ellos.\nEsc. 3: el dedo se estira, baja la presión y aparece de golpe una burbuja con pop + 'CRACK'. Pieza nueva reutilizable: 'articulación rayos X' (dos huesos + líquido + burbuja animable).\nEsc. 4: doctor con bata y calendario que pasa hojas rápido ('60 años'), una mano con estrellitas de crack y la otra quieta; ambas con palomita verde.\nEsc. 5: protagonista con letreros 'ME LOS TRUENO' / 'ME DA COSA', pop cada uno, gesto de duda.",
+  "titulo_yt": "¿Tronarte los dedos da ARTRITIS? 🖐️ #shorts",
+  "descripcion_yt": "¿Tú te truenas los dedos o te da cosa escucharlo?\nEse crack no es el hueso: es una burbujita de gas que se forma en el líquido de tus articulaciones. Y un doctor se tronó una sola mano por sesenta años: ninguna le dio artritis.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #cuerpohumano #mitos #shorts",
+  "titulo_tt": "¿Tronarte los dedos da artritis? 🖐️",
+  "texto_tt": "Lo que dice tu abuelita vs. lo que dice la ciencia 👀 Comenta: ¿te truenas los dedos o te da cosa escucharlo? #datoscuriosos #ciencia #mitos #cuerpohumano #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "ano-volando",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Por qué este año se pasó VOLANDO? (el cerebro juzga la duración de un periodo pasado por cuántos recuerdos nuevos dejó; la rutina deja pocos recuerdos y al mirar atrás el tiempo se 'comprime'; la novedad deja muchos y se siente más largo: 'paradoja de las vacaciones' de la psicóloga Claudia Hammond (Time Warped): unas vacaciones vuelan mientras pasan pero se sienten largas al recordarlas; de adultos hay más rutina y menos primeras veces). Fuentes: Scientific American (Why does time seem to speed up with age), The Marginalian (Time Warped, Claudia Hammond), The Conversation (Why is time going so fast and how do I slow it down)",
+  "fuentes": [
+   "https://www.scientificamerican.com/article/why-does-time-seem-to-speed-up-with-age/",
+   "https://www.themarginalian.org/2013/07/15/time-warped-claudia-hammond/",
+   "https://theconversation.com/why-is-time-going-so-fast-and-how-do-i-slow-it-down-268982"
+  ],
+  "tendencia": "fin de año: todos dicen 'este año se fue volando' en la última semana de diciembre",
+  "formato": "¿por qué SIEMPRE…? + explicación + contraste + pregunta A o B",
+  "categoria": "mente / tiempo",
+  "disparadores": [
+   "eres tú",
+   "sorpresa"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-27-1800-ano-volando.json",
+  "visual": "Escenario: sala con calendario de pared del kit. Gancho: las hojas del calendario 2026 salen volando como pájaros y el protagonista se queda boquiabierto.\nEsc. 2: cerebro caricatura con un álbum de fotos: cada cosa nueva agrega una foto de colores; la rutina agrega hojas grises iguales. Pieza nueva reutilizable: 'álbum de recuerdos' (álbum que se llena de fotos).\nEsc. 3: semana repetida (casa-trabajo-casa en bucle) y el álbum queda delgadito; una regla dice 'cortito'.\nEsc. 4: protagonista en la playa/viaje, el álbum se llena de fotos y se hace gordo; regla 'larguísimo'.\nEsc. 5: protagonista con letreros 'SE FUE VOLANDO' / 'SE HIZO ETERNO', pop cada uno, gesto de duda.",
+  "titulo_yt": "¿Por qué este año se pasó VOLANDO? ⏳ #shorts",
+  "descripcion_yt": "¿Para ti este año se fue volando o se hizo eterno?\nTu cerebro mide el tiempo con recuerdos: lo nuevo deja muchos y la rutina casi ninguno. Por eso un año de rutina se siente cortito al recordarlo.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #cerebro #añonuevo #shorts",
+  "titulo_tt": "¿Por qué el año se pasó volando? ⏳",
+  "texto_tt": "No es tu imaginación: tu cerebro mide el tiempo con recuerdos 🧠 Comenta: ¿este año se te fue volando o se hizo eterno? #datoscuriosos #ciencia #cerebro #añonuevo #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "21:30",
+  "slug": "doce-uvas",
+  "estado": "listo",
+  "prueba": "largo-40s",
+  "tema": "¿Por qué comemos DOCE uvas en Año Nuevo? (tradición española con origen discutido: versión 1, hacia 1882 en Madrid la burguesía imitaba la costumbre francesa de cenar uvas y champaña en Nochevieja y la gente común fue a la Puerta del Sol a comer uvas con las campanadas como burla; versión 2, en 1909 hubo excedente de uva en Alicante y los productores la popularizaron como 'uvas de la suerte'; una uva por campanada/mes; las campanadas del reloj de la Puerta del Sol suenan cada unos tres segundos, por eso cuesta terminarlas; la costumbre pasó a México y Latinoamérica; truco de seguridad: uvas pequeñas y sin semilla, y a niños pequeños cortarlas porque una uva entera es riesgo de atragantamiento). Fuentes: Wikipedia (Twelve Grapes), The Olive Press (How government scrooges in 1882 created Spain's 12 grapes), Directo al Paladar (La verdadera historia de las 12 uvas), Que.es (Hay dos versiones y una es una burla, 3-dic-2026), El Cronista (discutido origen)",
+  "fuentes": [
+   "https://www.wikipedia.com/wiki/Twelve_Grapes",
+   "https://www.theolivepress.es/spain-news/2022/12/31/how-government-scrooges-in-1882-accidentally-created-spains-obsession-with-gobbling-12-grapes-on-new-years-eve/",
+   "https://www.directoalpaladar.com/cultura-gastronomica/las-uvas-de-nochevieja-el-origen-de-la-tradicion",
+   "https://www.que.es/2026/12/03/nochevieja-uvas-origen-burla/",
+   "https://www.cronista.com/espana/actualidad-es/las-12-uvas-en-nochevieja-por-que-las-comemos-y-el-discutido-origen-de-esta-tradicion-centenaria"
+  ],
+  "tendencia": "cuenta regresiva a Año Nuevo (31 de diciembre): todos preparan sus doce uvas",
+  "formato": "LARGO: mito/origen sorpresa (burla) + segunda versión a la mitad + reto de las campanadas + truco + pregunta A o B",
+  "categoria": "tradiciones / historia (comida)",
+  "disparadores": [
+   "lo mexicano",
+   "sorpresa",
+   "truco útil"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-27-2130-doce-uvas.json",
+  "visual": "Acción nueva cada 4–6 s. Esc. 1 (gancho): mesa de Año Nuevo con copa de uvas; el protagonista va a comer y aparece un sello rojo 'BURLA'. Pieza nueva reutilizable: 'reloj de plaza con campanadas' (torre con reloj y ondas de sonido) y 'racimo de uvas' animable.\nEsc. 2: transición sepia 'hace más de cien años': señores ricos de sombrero de copa y bandera de Francia brindando con champaña y uvas.\nEsc. 3: plaza con el reloj; gente común comiendo uvas al ritmo de las campanadas, riéndose y señalando a los ricos.\nEsc. 4 (sorpresa a la mitad): letrero 'OTRA VERSIÓN'; montaña gigante de uvas en un campo y un vendedor pone etiqueta 'UVAS DE LA SUERTE'.\nEsc. 5: cronómetro 'tres segundos' y protagonista con cachetes inflados de uvas tratando de seguir las campanadas; contador 1…12.\nEsc. 6: truco: uvas chiquitas sin semilla con palomita; un cuchillo parte una uva en cuatro para un niño.\nEsc. 7: protagonista con letreros 'ME LAS ACABO' / 'ME QUEDO A LA MITAD', pop cada uno, gesto de duda.",
+  "titulo_yt": "¿Por qué comemos DOCE uvas en Año Nuevo? 🍇 #shorts",
+  "descripcion_yt": "¿Tú sí te acabas las doce uvas o te quedas a la mitad?\nLa tradición nació en España y tiene dos versiones: una burla a los ricos que copiaban a los franceses, o una cosecha que sobró. Y el reto es real: las campanadas suenan cada tres segundos. Truco: uvas chiquitas, sin semilla, y pártelas para los niños.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #añonuevo #doceruvas #tradiciones #shorts",
+  "titulo_tt": "¿Por qué comemos 12 uvas en Año Nuevo? 🍇",
+  "texto_tt": "Su origen fue una BURLA 😳 Comenta: ¿tú sí te acabas las doce uvas o te quedas a la mitad? #datoscuriosos #añonuevo #uvas #tradiciones #aprendeentiktok",
+  "pedido": false
+ }
+]
