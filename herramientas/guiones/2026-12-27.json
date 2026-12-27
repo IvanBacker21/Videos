@@ -1,30 +1,31 @@
 [
  {
   "hora": "13:30",
-  "slug": "tronar-dedos",
+  "slug": "cafe-bano",
   "estado": "listo",
   "prueba": "normal",
-  "tema": "¿Tronarte los dedos da artritis? (mito: el chasquido no es el hueso; las articulaciones tienen líquido sinovial que las lubrica; al separar la articulación baja la presión y se forma de golpe una cavidad/burbuja de gas (cavitación), visto en resonancia en tiempo real por Kawchuk y col., Universidad de Alberta, PLOS ONE 2015; el médico Donald Unger se tronó solo los nudillos de la mano izquierda unos sesenta años y ninguna mano tuvo artritis (Ig Nobel 2009); estudios no encuentran relación con artritis). Fuentes: Xataka (médico pasó 50+ años crujiéndose), Grupo Animal (¿Tronarse los dedos causa artritis?), Primera Hora (Lo que dice la ciencia)",
+  "tema": "¿Por qué el cafecito de la mañana te manda directo al baño? (el café estimula el colon, que empieza a contraerse como después de comer; en el estudio de Brown, Cann y Read (Gut, 1990) al 29 % de los voluntarios el café les daba ganas de ir al baño, en algunos a los pocos minutos; el descafeinado también estimula el colon (menos), así que no es solo la cafeína). Fuentes: PubMed 2338272 (Effect of coffee on distal colon function, Gut 1990), McGill Office for Science and Society (Why does coffee make you poop?), Cleveland Clinic (Why does coffee make you poop?)",
   "fuentes": [
-   "https://www.xataka.com/medicina-y-salud/hay-quien-dice-que-crujirse-nudillos-provoca-artritis-medico-paso-50-anos-haciendolo-para-demostrar-que-hay-cierto",
-   "https://www.grupoanimal.mx/explicaciones/tronarse-dedos-causa-artritis-articulaciones-chasquido",
-   "https://www.primerahora.com/estilos-de-vida/ph-mas-saludable/notas/tronarse-los-dedos-puede-causar-artritis-lo-que-dice-la-ciencia/"
+   "https://pubmed.ncbi.nlm.nih.gov/2338272/",
+   "https://mcgill.ca/oss/article/health-nutrition/why-does-coffee-make-you-poop",
+   "https://health.clevelandclinic.org/why-does-coffee-make-you-poop/"
   ],
-  "tendencia": "mito de casa ('te va a dar artritis'), algo que todos han hecho o escuchado",
-  "formato": "mito + explicación + prueba sorprendente + pregunta A o B",
-  "categoria": "cuerpo (articulaciones)",
+  "tendencia": "mañanas frías de fin de diciembre: cafecito / café de olla diario; le pasa a muchos",
+  "formato": "¿por qué SIEMPRE…? + dato de estudio + sorpresa (descafeinado) + pregunta A o B",
+  "categoria": "cuerpo (digestión)",
   "disparadores": [
    "eres tú",
-   "¿ves? te dije",
-   "sorpresa"
+   "sorpresa",
+   "¿ves? te dije"
   ],
-  "guion": "herramientas/ejemplos/2026-12-27-1330-tronar-dedos.json",
-  "visual": "Escenario: sala de casa del kit. Protagonista se truena los dedos y la abuelita lo regaña con el dedo levantado (gancho, onomatopeya CRACK).\nEsc. 2: zoom tipo rayos X a un nudillo: dos huesos con una bolsita de líquido azul entre ellos.\nEsc. 3: el dedo se estira, baja la presión y aparece de golpe una burbuja con pop + 'CRACK'. Pieza nueva reutilizable: 'articulación rayos X' (dos huesos + líquido + burbuja animable).\nEsc. 4: doctor con bata y calendario que pasa hojas rápido ('60 años'), una mano con estrellitas de crack y la otra quieta; ambas con palomita verde.\nEsc. 5: protagonista con letreros 'ME LOS TRUENO' / 'ME DA COSA', pop cada uno, gesto de duda.",
-  "titulo_yt": "¿Tronarte los dedos da ARTRITIS? 🖐️ #shorts",
-  "descripcion_yt": "¿Tú te truenas los dedos o te da cosa escucharlo?\nEse crack no es el hueso: es una burbujita de gas que se forma en el líquido de tus articulaciones. Y un doctor se tronó una sola mano por sesenta años: ninguna le dio artritis.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #cuerpohumano #mitos #shorts",
-  "titulo_tt": "¿Tronarte los dedos da artritis? 🖐️",
-  "texto_tt": "Lo que dice tu abuelita vs. lo que dice la ciencia 👀 Comenta: ¿te truenas los dedos o te da cosa escucharlo? #datoscuriosos #ciencia #mitos #cuerpohumano #aprendeentiktok",
-  "pedido": false
+  "guion": "herramientas/ejemplos/2026-12-27-1330-cafe-bano.json",
+  "visual": "Cocina con olla de café. Gancho: sorbo de café y cara de urgencia + letrero '¡AL BAÑO!'. Esc. 2: personitas, 3 de 10 se pintan de café. Esc. 3: rayos X de la panza, gota de café que baja y flechitas que aprietan el intestino ('¡A TRABAJAR!'). Esc. 4: 'CAFEÍNA' tachado y frasco 'DESCAFEINADO' con carita (pieza nueva PM.frasco) + '¡TAMBIÉN!'. Esc. 5: letreros '¡SÍ, DIRECTO!' / 'PARA NADA'.",
+  "titulo_yt": "¿Por qué el café te manda al BAÑO? ☕ #shorts",
+  "descripcion_yt": "¿Y a ti el cafecito sí te manda al baño o no?\nEl café despierta a tu intestino y lo pone a apretar como si ya hubieras comido. En un estudio le pasó a tres de cada diez personas… y hasta el descafeinado lo hace.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #cuerpohumano #cafe #shorts",
+  "titulo_tt": "¿Por qué el café te manda al baño? ☕",
+  "texto_tt": "Y no, no es solo la cafeína 👀 Comenta: ¿a ti el cafecito sí te manda al baño o no? #datoscuriosos #ciencia #cuerpohumano #cafe #aprendeentiktok",
+  "pedido": false,
+  "nota": "El tema original (tronar los dedos) ya se había hecho el 6-nov y el 22-dic (repetido.py ⚠️); se cambió en la producción por este."
  },
  {
   "hora": "18:00",

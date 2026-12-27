@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-27-1330-cafe-bano",
+ "voz": {"modelo": "em_alex", "lang": "es-419", "speed": 1.0},
+ "escenas": [
+  {"tipo": "gancho", "titulo": "", "frases": ["¿Por qué el cafecito de la mañana te manda directo al baño?"]},
+  {"tipo": "estudio", "titulo": "", "frases": ["No le pasa a todos: en un estudio, a tres de cada diez."]},
+  {"tipo": "intestino", "titulo": "", "frases": ["El café despierta a tu intestino y lo pone a apretar, como si ya hubieras comido."]},
+  {"tipo": "descafeinado", "titulo": "", "frases": ["Y no es solo la cafeína: hasta el descafeinado te puede mandar al baño."]},
+  {"tipo": "remate", "titulo": "", "frases": ["¿Y a ti el cafecito sí te manda al baño o no?"]},
+  {"tipo": "cierre", "titulo": "", "frases": ["¿Tienes algún dato curioso del que te gustaría que habláramos?", "Déjalo en los comentarios y síguenos para más datos."]}
+ ],
+ "resaltar": []
+}

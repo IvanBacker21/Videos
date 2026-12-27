@@ -3059,5 +3059,29 @@
   "titulo": "¿Por qué tus propósitos NO duran? 🎯 #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube: Metricool 487517795 a las 21:30 (Buffer sin cupo de YouTube: LimitReachedError); TikTok: Buffer 6b305a75b240e18b872de5c0 21:30"
+ },
+ {
+  "fecha": "2026-12-27",
+  "hora": "13:30",
+  "tema": "¿Por qué el cafecito de la mañana te manda directo al baño? (el café estimula el colon, que empieza a contraerse como después de comer; en el estudio de Brown, Cann y Read (Gut, 1990) al 29 % de los voluntarios el café les daba ganas de ir al baño, en algunos a los pocos minutos; el descafeinado también estimula el colon (menos), así que no es solo la cafeína). Fuentes: PubMed 2338272 (Effect of coffee on distal colon function, Gut 1990), McGill Office for Science and Society (Why does coffee make you poop?), Cleveland Clinic (Why does coffee make you poop?)",
+  "fuentes": [
+   "https://pubmed.ncbi.nlm.nih.gov/2338272/",
+   "https://mcgill.ca/oss/article/health-nutrition/why-does-coffee-make-you-poop",
+   "https://health.clevelandclinic.org/why-does-coffee-make-you-poop/"
+  ],
+  "formato": "¿por qué SIEMPRE…? + dato de estudio + sorpresa (descafeinado) + pregunta A o B",
+  "categoria": "cuerpo (digestión)",
+  "tendencia": "mañanas frías de fin de diciembre: cafecito / café de olla diario; le pasa a muchos",
+  "disparadores": [
+   "eres tú",
+   "sorpresa",
+   "¿ves? te dije"
+  ],
+  "duracion": 25.6,
+  "mejora": "PM.frasco (pieza nueva: frasco de vidrio con etiqueta de texto, granitos, tapa que se destapa, aroma y carita); rayos X con gota de café que baja y flechitas que aprietan el intestino; personitas 3 de 10. Tema original de la mañana (tronar dedos) era repetido y se cambió.",
+  "archivo": "shorts/2026-12-27-1330-cafe-bano.mp4",
+  "titulo": "¿Por qué el café te manda al BAÑO? ☕ #shorts",
+  "prueba": "normal",
+  "publicacion": "pendiente"
  }
 ]
