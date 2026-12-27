@@ -3033,5 +3033,31 @@
   "titulo": "¿Apachurrar la botella NO sirve? 🥤 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool 487317951 a las 18:00 (Buffer sin cupo de YouTube: LimitReachedError); TikTok: Buffer 6b302c712b0a871074702899 18:00"
+ },
+ {
+  "fecha": "2026-12-26",
+  "hora": "21:30",
+  "tema": "¿Por qué tus propósitos de Año Nuevo SIEMPRE se acaban en enero? (mito 1: los 21 días para formar un hábito vienen del libro de autoayuda 'Psycho-Cybernetics' de Maxwell Maltz, 1960, no de un experimento; estudio de Lally y col., University College London, European Journal of Social Psychology 2009: 96 personas, en promedio 66 días (rango 18–254) para que un hábito se volviera automático; saltarse un día no afectó de forma importante el proceso; segundo dato/truco: estudio de Oscarsson y col., Universidad de Estocolmo, PLOS ONE 2020, con más de mil personas: los propósitos de 'empezar algo' (acercamiento) se cumplieron más (58.9 %) que los de 'dejar algo' (evitación, 47.1 %)). Fuentes: UCL blog (Busting the 21 days habit formation myth), Scientific American (How long does it really take to form a habit?), PLOS ONE/PMC 7725288, Universidad de Estocolmo (How to succeed in keeping your New Year's resolution) Extra (Lally 2009): lo simple, como tomar un vaso de agua, se volvió automático antes que el ejercicio.",
+  "fuentes": [
+   "https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/",
+   "https://www.scientificamerican.com/article/how-long-does-it-really-take-to-form-a-habit/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288",
+   "https://www.su.se/english/news/articles/2022-02-07-how-to-succeed-in-keeping-your-new-years-resolution"
+  ],
+  "formato": "¿por qué SIEMPRE…? + dos mitos + estudio + sorpresa a la mitad (más del triple) + dos trucos",
+  "categoria": "mente / hábitos",
+  "tendencia": "semana entre Navidad y Año Nuevo: todos empiezan a pensar sus propósitos (gym, dieta, dejar el celular)",
+  "disparadores": [
+   "eres tú (propósitos que no duran)",
+   "¿ves? te dije (no son 21 días)",
+   "truco útil (empezar en vez de dejar)",
+   "sorpresa"
+  ],
+  "duracion": 45.5,
+  "mejora": "PM.calendarioPared (pieza nueva: calendario de mes con taco de hojas que salen volando y palomitas/taches por casilla); libro de autoayuda que se abre, matraz con telarañas, torre del reloj de Londres, barras 21 vs 66 días, sentadillas vs vaso de agua, bandera blanca, balanza empezar/dejar",
+  "archivo": "shorts/2026-12-26-2130-propositos-ano-nuevo.mp4",
+  "titulo": "¿Por qué tus propósitos NO duran? 🎯 #shorts",
+  "prueba": "largo-40s",
+  "publicacion": "pendiente"
  }
 ]

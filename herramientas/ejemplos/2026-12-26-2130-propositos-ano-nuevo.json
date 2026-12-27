@@ -35,6 +35,13 @@
    ]
   },
   {
+   "tipo": "facil",
+   "titulo": "",
+   "frases": [
+    "Y lo fácil, como tomar un vaso de agua, se vuelve costumbre más rápido que hacer ejercicio."
+   ]
+  },
+  {
    "tipo": "fallar",
    "titulo": "",
    "frases": [
@@ -45,13 +52,7 @@
    "tipo": "empezar",
    "titulo": "",
    "frases": [
-    "Y otro truco: cumplen más los que se proponen empezar algo que los que se proponen dejar algo."
-   ]
-  },
-  {
-   "tipo": "ejemplo",
-   "titulo": "",
-   "frases": [
+    "Y otro truco: cumplen más los que se proponen empezar algo que los que se proponen dejar algo.",
     "Mejor salir a caminar que dejar el celular."
    ]
   },
