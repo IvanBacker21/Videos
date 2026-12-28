@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-28-2130-ano-empieza-enero",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué el año empieza en enero? Antes empezaba en marzo."
+   ]
+  },
+  {
+   "tipo": "diez-meses",
+   "titulo": "",
+   "frases": [
+    "El primer calendario romano tenía solo diez meses y arrancaba en marzo."
+   ]
+  },
+  {
+   "tipo": "nombres",
+   "titulo": "",
+   "frases": [
+    "Por eso septiembre viene de siete, octubre de ocho y diciembre de diez."
+   ]
+  },
+  {
+   "tipo": "jano",
+   "titulo": "",
+   "frases": [
+    "Luego agregaron enero y febrero.",
+    "Enero viene de Jano, un dios con dos caras: una mira atrás y otra adelante."
+   ]
+  },
+  {
+   "tipo": "julio-cesar",
+   "titulo": "",
+   "frases": [
+    "Lo más loco: para arreglar el calendario, Julio César hizo un año de cuatrocientos cuarenta y cinco días."
+   ]
+  },
+  {
+   "tipo": "edad-media",
+   "titulo": "",
+   "frases": [
+    "En la Edad Media muchos países lo movieron a marzo o a Navidad.",
+    "El calendario que usamos hoy lo dejó en enero para siempre."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Para ti el año empieza en enero o hasta después de Reyes?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-28-1800-ojos-lloran-frio",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué con el aire frío te lloran los ojos?"
+   ]
+  },
+  {
+   "tipo": "viento",
+   "titulo": "",
+   "frases": [
+    "El viento frío y seco evapora la capa de lágrimas que protege tus ojos."
+   ]
+  },
+  {
+   "tipo": "emergencia",
+   "titulo": "",
+   "frases": [
+    "Tu ojo siente la resequedad y manda una inundación de lágrimas de emergencia."
+   ]
+  },
+  {
+   "tipo": "desague",
+   "titulo": "",
+   "frases": [
+    "Y con el frío, el drenaje del lagrimal trabaja más lento: se te desbordan."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿A ti el frío te saca lágrimas o mocos?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

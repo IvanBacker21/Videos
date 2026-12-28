@@ -1,0 +1,83 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "bromas-inocentes",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Por qué SIEMPRE caes en las bromas del Día de los Inocentes (28 de diciembre)? (teoría de la 'verdad por defecto' de Timothy Levine: por defecto asumimos que lo que nos dicen es verdad, porque si dudáramos de todo la comunicación sería imposible; en experimentos las personas detectan mentiras con una precisión de alrededor del 54 %, apenas mejor que el azar o un volado — metaanálisis de Bond y DePaulo, 2006). Fuentes: Wikipedia (Truth-default theory), Levine 2014 (Journal of Language and Social Psychology), PMC (comentario sobre detección de mentiras desde la teoría de la verdad por defecto)",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Truth-default_theory",
+   "https://Www.Gwern.net/doc/psychology/2014-levine.pdf",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8333997/"
+  ],
+  "tendencia": "hoy 28 de diciembre es Día de los Santos Inocentes en México: bromas e 'inocente palomita'",
+  "formato": "¿por qué SIEMPRE…? + sorpresa (no eres ingenuo, es tu cerebro) + pregunta A o B",
+  "categoria": "mente / tradiciones",
+  "disparadores": [
+   "eres tú",
+   "lo mexicano",
+   "sorpresa"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-28-1330-bromas-inocentes.json",
+  "visual": "Esc. 1: sala de casa; un amigo le da al protagonista una caja de regalo y al abrirla sale un resorte con letrero 'INOCENTE PALOMITA' y una palomita blanca volando. Pieza nueva reutilizable: 'palomita de papel' que aletea y 'caja sorpresa con resorte'.\nEsc. 2: zoom a la cabeza del protagonista: un cerebro chibi con un botón verde gigante 'CREER' que se presiona solo.\nEsc. 3: dos burbujas de plática entre dos personajes fluyendo; luego una lupa de 'DUDA' aparece en cada frase y la plática se traba con signos de interrogación por todos lados.\nEsc. 4: moneda gigante girando en el aire (volado) con 'VERDAD' / 'MENTIRA' en cada cara; el protagonista adivina con cara de no saber.\nEsc. 5: protagonista con dos letreros de papel 'ECHO BROMAS' / 'CAIGO', pop cada uno, gesto de duda.",
+  "titulo_yt": "¿Por qué SIEMPRE caes en las bromas de los Inocentes? 🤡 #shorts",
+  "descripcion_yt": "¿Tú eres de los que echan bromas o de los que caen?\nTu cerebro viene programado para creer lo que le dicen: se llama verdad por defecto. Y para cachar mentiras le atinamos casi como a un volado.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #diadelosinocentes #inocentepalomita #ciencia #shorts",
+  "titulo_tt": "¿Por qué siempre caes en las bromas de los Inocentes? 🤡",
+  "texto_tt": "No eres ingenuo, es tu cerebro 🧠 Comenta: ¿tú eres de los que echan bromas o de los que caen? #datoscuriosos #diadelosinocentes #inocentepalomita #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "ojos-lloran-frio",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Por qué con el aire frío te lloran los ojos? (el viento frío y seco evapora la película lagrimal; el ojo reseco e irritado dispara lagrimeo reflejo, una 'inundación' de lágrimas de la glándula lagrimal; además el frío hace que el drenaje de las lágrimas por los conductos lagrimales sea más lento, así que se desbordan por las mejillas; truco: lentes o gafas contra el viento). Fuentes: CU Anschutz Department of Ophthalmology (How cold winter weather affects the eyes), All About Vision (Why eyes water in cold weather), CBS News (Why does cold weather make our eyes water?)",
+  "fuentes": [
+   "https://news.cuanschutz.edu/ophthalmology/how-cold-winter-weather-affects-the-eyes",
+   "https://www.allaboutvision.com/conditions/symptoms/why-do-eyes-water-in-cold-weather/",
+   "https://www.cbsnews.com/minnesota/news/cold-weather-watering-eyes-explainer"
+  ],
+  "tendencia": "frentes fríos y masa de aire polar de fin de año en el centro y norte de México",
+  "formato": "¿por qué…? cotidiano + sorpresa (lloras por resequedad) + pregunta A o B",
+  "categoria": "cuerpo / frío",
+  "disparadores": [
+   "eres tú",
+   "sorpresa"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-28-1800-ojos-lloran-frio.json",
+  "visual": "Esc. 1: calle con viento (líneas de aire azules) y el protagonista con bufanda; le caen lagrimotas y él dice que no está triste (cara confundida).\nEsc. 2: acercamiento a un ojo chibi gigante con una capa brillante de lágrimas; el viento sopla y la capa se evapora en vapor que se va.\nEsc. 3: el ojo se pone rojito con grietitas de resequedad; arriba la glándula lagrimal como una llave de agua que se abre a todo y suelta una cascada. Pieza nueva reutilizable: 'ojo chibi grande con glándula-llave'.\nEsc. 4: corte del lagrimal como un desagüe que se congela poquito (cubitos de hielo); el agua se acumula y se derrama por la mejilla.\nEsc. 5: protagonista con dos letreros de papel 'LÁGRIMAS' / 'MOCOS', pop cada uno, gesto de duda.",
+  "titulo_yt": "¿Por qué con el frío te LLORAN los ojos? 🥶 #shorts",
+  "descripcion_yt": "¿A ti el frío te saca lágrimas o mocos?\nEl viento frío y seco evapora la capa de lágrimas del ojo; tu ojo se reseca y manda lágrimas de emergencia. Y con el frío el lagrimal drena más lento, así que se desbordan.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #frentefrio #frio #ciencia #shorts",
+  "titulo_tt": "¿Por qué con el frío te lloran los ojos? 🥶",
+  "texto_tt": "No es tristeza, es resequedad 👀 Comenta: ¿a ti el frío te saca lágrimas o mocos? #datoscuriosos #frentefrio #frio #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "21:30",
+  "slug": "ano-empieza-enero",
+  "estado": "listo",
+  "prueba": "largo-40s",
+  "tema": "¿Por qué el año empieza en ENERO? (el primer calendario romano, atribuido a Rómulo, tenía diez meses y empezaba en marzo; por eso septiembre (siete), octubre (ocho), noviembre (nueve) y diciembre (diez); el rey Numa agregó enero y febrero; enero (Ianuarius) por Jano, dios de las puertas y los comienzos con dos caras, una al pasado y otra al futuro; desde 153 a. C. los cónsules romanos asumían el 1 de enero; Julio César con el calendario juliano (46 a. C.) fijó el 1 de enero y para corregir el desfase el año 46 a. C. tuvo 445 días, el 'año de la confusión'; en la Edad Media varios países de Europa movieron el inicio al 25 de marzo o a Navidad; el calendario gregoriano (1582) dejó el 1 de enero). Fuentes: National Geographic (The new year once started in March), History.com (New Year March ancient Rome), Live Science (Why does the New Year start on January 1st), Time (Why we celebrate New Year's Day on January 1)",
+  "fuentes": [
+   "https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why",
+   "https://www.history.com/articles/new-year-march-ancient-rome",
+   "https://www.livescience.com/32913-why-does-the-new-year-start-on-january-1st.html",
+   "https://time.com/4161658/new-year-eve-day-january-history-celebrate"
+  ],
+  "tendencia": "cuenta regresiva a Año Nuevo (31 de diciembre - 1 de enero)",
+  "formato": "LARGO: mito/sorpresa (antes empezaba en marzo) + nombres de los meses + Jano + sorpresa a la mitad (año de cuatrocientos cuarenta y cinco días) + Edad Media + pregunta A o B",
+  "categoria": "historia / calendario",
+  "disparadores": [
+   "sorpresa",
+   "¿ves? te dije",
+   "lo mexicano"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-28-2130-ano-empieza-enero.json",
+  "visual": "Acción nueva cada 4–6 s. Pieza nueva reutilizable: 'calendario de pared chibi' con hojas que se arrancan y vuelan, y 'romano chibi' con toga y corona de laurel.\nEsc. 1 (gancho): fiesta de Año Nuevo con el calendario en 'ENERO'; de repente la hoja se voltea sola a 'MARZO' con sello rojo '¿ANTES?'.\nEsc. 2: columnas romanas; el romano chibi cuelga un calendario de solo diez hojas que empieza en MARZO; contador 'DIEZ MESES'.\nEsc. 3: las hojas SEPTIEMBRE, OCTUBRE y DICIEMBRE caen una a una y cada una se transforma en su número (siete, ocho, diez) con pop; el protagonista se lleva la mano a la cabeza.\nEsc. 4: entran dos hojas nuevas ENERO y FEBRERO al principio; aparece Jano, cabeza con dos caras, una mira a la izquierda (flecha 'ATRÁS') y otra a la derecha ('ADELANTE'), parado en una puerta.\nEsc. 5 (sorpresa a la mitad): Julio César chibi con un calendario larguísimo que se desenrolla fuera de la pantalla; letrero gigante '445 DÍAS' en palabras 'CUATROCIENTOS CUARENTA Y CINCO DÍAS' y protagonista bostezando de lo largo.\nEsc. 6: castillo medieval: un bufón mueve la flecha del calendario entre 'MARZO' y 'NAVIDAD'; luego llega una mano y la clava en 'ENERO' con un candado.\nEsc. 7: protagonista con dos letreros 'EN ENERO' / 'DESPUÉS DE REYES' (con rosca de reyes dibujada), pop cada uno, gesto de duda.",
+  "titulo_yt": "¿Por qué el año empieza en ENERO? 📅 #shorts",
+  "descripcion_yt": "¿Para ti el año empieza en enero o hasta después de Reyes?\nEl primer calendario romano tenía diez meses y empezaba en marzo: por eso septiembre viene de siete y diciembre de diez. Enero viene de Jano, el dios de dos caras. Y Julio César hizo un año de cuatrocientos cuarenta y cinco días para arreglar el calendario.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #añonuevo #calendario #historia #shorts",
+  "titulo_tt": "¿Por qué el año empieza en enero? 📅",
+  "texto_tt": "Antes empezaba en MARZO 😳 Comenta: ¿para ti el año empieza en enero o hasta después de Reyes? #datoscuriosos #añonuevo #calendario #historia #aprendeentiktok",
+  "pedido": false
+ }
+]

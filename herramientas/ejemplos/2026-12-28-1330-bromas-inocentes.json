@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-28-1330-bromas-inocentes",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué siempre caes en las bromas del Día de los Inocentes?"
+   ]
+  },
+  {
+   "tipo": "cerebro",
+   "titulo": "",
+   "frases": [
+    "No eres ingenuo: tu cerebro viene programado para creer."
+   ]
+  },
+  {
+   "tipo": "defecto",
+   "titulo": "",
+   "frases": [
+    "Se llama 'verdad por defecto': si dudáramos de todo, no podríamos ni platicar."
+   ]
+  },
+  {
+   "tipo": "volado",
+   "titulo": "",
+   "frases": [
+    "Y para cachar mentiras le atinamos casi como a un volado."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú eres de los que echan bromas o de los que caen?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
