@@ -3155,6 +3155,29 @@
   "archivo": "shorts/2026-12-28-1330-bromas-inocentes.mp4",
   "titulo": "¿Por qué SIEMPRE caes en las bromas de los Inocentes? 🤡 #shorts",
   "prueba": "normal",
-  "publicacion": "YouTube: Buffer 6b329997bea3262700ef9f0d 13:30; TikTok: Buffer 6b329999b3ada3398671a500 13:30"
+  "publicacion": "YouTube: Buffer 13:30 FALLÓ (límite diario) → rescatado en Metricool id 490811345 15:15; TikTok: Buffer 6b329999b3ada3398671a500 13:30"
+ },
+ {
+  "fecha": "2026-12-28",
+  "hora": "18:00",
+  "tema": "¿Por qué con el aire frío te lloran los ojos? (el viento frío y seco evapora la película lagrimal; el ojo reseco e irritado dispara lagrimeo reflejo, una 'inundación' de lágrimas de la glándula lagrimal; además el frío hace que el drenaje de las lágrimas por los conductos lagrimales sea más lento, así que se desbordan por las mejillas; truco: lentes o gafas contra el viento). Fuentes: CU Anschutz Department of Ophthalmology (How cold winter weather affects the eyes), All About Vision (Why eyes water in cold weather), CBS News (Why does cold weather make our eyes water?)",
+  "fuentes": [
+   "https://news.cuanschutz.edu/ophthalmology/how-cold-winter-weather-affects-the-eyes",
+   "https://www.allaboutvision.com/conditions/symptoms/why-do-eyes-water-in-cold-weather/",
+   "https://www.cbsnews.com/minnesota/news/cold-weather-watering-eyes-explainer"
+  ],
+  "formato": "¿por qué…? cotidiano + sorpresa (lloras por resequedad) + pregunta A o B",
+  "categoria": "cuerpo / frío",
+  "tendencia": "frentes fríos y masa de aire polar de fin de año en el centro y norte de México",
+  "disparadores": [
+   "eres tú",
+   "sorpresa"
+  ],
+  "duracion": 26.1,
+  "mejora": "PM.ojoLlave (pieza nueva: ojo gigante con capa de lágrimas que se evapora, glándula lagrimal con llave y chorro, lagrimal-desagüe con hielitos, charco y gotas que se desbordan); viento con flechitas detrás del protagonista; lágrimas que resbalan por la cara del chibi",
+  "archivo": "shorts/2026-12-28-1800-ojos-lloran-frio.mp4",
+  "titulo": "¿Por qué con el frío te LLORAN los ojos? 🥶 #shorts",
+  "prueba": "normal",
+  "publicacion": "pendiente"
  }
 ]
