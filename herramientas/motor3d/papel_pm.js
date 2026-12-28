@@ -5756,6 +5756,58 @@ export function kitPM(P, THREE, group) {
     g.aroma = (t, k = 1) => { ar.visible = k > .02; ar.children.forEach(v => { const q = (t * .8 + v.f) % 1; v.position.y = q * .35; v.scale.setScalar(Math.max(.001, k * Math.sin(q * Math.PI))); }); };
     g.tiembla = (t, k = 1) => { cu.position.x = Math.sin(t * 40) * .012 * k; cu.rotation.z = Math.sin(t * 31) * .03 * k; };
     g.destapa(0); g.aroma(0, 0); return g; }
+  // PM.racimoUvas(pos, o, padre) (27-dic 21:30, doce uvas): RACIMO DE UVAS de cartulina colgando de su rabito (el ORIGEN es la punta de
+  //   arriba del rabito; las uvas cuelgan hacia abajo). n uvas (12 por default: filas 4-3-3-2) con brillo, rabito café y hojita verde.
+  //   g.come(n): las primeras n uvas (de abajo hacia arriba; acepta fracción) se encogen y desaparecen. g.update(t, amp): se mece.
+  //   g.uvas = las uvas (grupos). o: {n 12, r .085, color 0x7b3fa0 (moradas; verdes: 0x9ccc3c), hoja:true, s}
+  function racimoUvas(pos, o = {}, parent = null) { const g = group(pos, parent), N = o.n ?? 12, R = o.r ?? .085, col = o.color ?? 0x7b3fa0;
+    g.scale.setScalar(o.s ?? 1); const cu = group([0, 0, 0], g);
+    pz(tubo([[0, 0], [.02, -.1], [0, -.2]], .03, .022), 0x7a5230, [0, 0, -.02], cu, { tinta: .01, papel: .03 });
+    if (o.hoja !== false) { const h = pz(blob([[0, 0], [.12, .06], [.24, .02], [.28, -.06], [.2, -.1], [.14, -.16], [.04, -.1]]), 0x4caf50, [.02, -.1, -.03], cu, { tinta: .012, papel: .04 });
+      det(tubo([[.02, -.02], [.22, -.05]], .008, .008), osc(0x4caf50, .7), [0, 0, .014], h); }
+    const filas = [], tot = N; let k = 0; const patron = [4, 3, 3, 2, 1, 1]; for (const f of patron) { if (k >= tot) break; const m = Math.min(f, tot - k); filas.push(m); k += m; }
+    const pos2 = []; filas.forEach((m, fi) => { for (let j = 0; j < m; j++) pos2.push([(j - (m - 1) / 2) * R * 1.75 + (fi % 2 ? R * .12 : 0), -.24 - fi * R * 1.55]); });
+    pos2.sort((a, b) => a[1] - b[1]);   // de abajo hacia arriba
+    g.uvas = pos2.map(([x, y], i) => { const u = group([x, y, .01 + (i % 3) * .004], cu);
+      pz(F.circ(R), i % 2 ? col : mez(col, 0x000000, .12), [0, 0, 0], u, { tinta: .012, papel: .03 });
+      det(F.elipse(R * .28, R * .18), mez(col, 0xffffff, .65), [-R * .38, R * .4, .016], u, -.6); return u; });
+    g.come = n => g.uvas.forEach((u, i) => { const q = Math.min(1, Math.max(0, n - i)); u.scale.setScalar(Math.max(.001, 1 - q)); u.visible = q < 1; });
+    g.update = (t, amp = .05) => { cu.rotation.z = Math.sin(t * 2.2) * amp; };
+    g.come(0); return g; }
+  // PM.relojPlaza(pos, o, padre) (27-dic 21:30, doce uvas): TORRE DEL RELOJ DE PLAZA de cartulina (base en y = 0, alto ≈ 2.6·s): cuerpo de
+  //   piedra con ventanitas en arco y puerta, carátula blanca con 12 rayitas y manecillas, arco del campanario con CAMPANA dorada y
+  //   cúpula con banderita. g.update(t, min): manecillas (min = minutos que faltan para las 12; 0 = las dos arriba).
+  //   g.campanadas(t, t0, cada, n): desde t0 suena n veces, una cada `cada` s: la campana se mece y salen ONDAS de sonido a los lados;
+  //   devuelve cuántas van (0..n). o: {s, color 0xe7c79a, techo 0xd8283c}
+  function relojPlaza(pos, o = {}, parent = null) { const g = group(pos, parent), col = o.color ?? 0xe7c79a, te = o.techo ?? 0xd8283c;
+    g.scale.setScalar(o.s ?? 1);
+    pz(F.rect(.8, 1.7, .04), col, [0, .85, 0], g, { tinta: .016, papel: .06 });
+    for (let i = 0; i < 6; i++) det(F.rect(.74, .012), osc(col, .85), [0, .18 + i * .26, .03], g);
+    pz(blob([[-.15, 0], [-.15, .26], [-.1, .34], [0, .37], [.1, .34], [.15, .26], [.15, 0]]), 0x7a5230, [0, .02, .03], g, { tinta: .012, papel: false });
+    for (const sx of [-1, 1]) pz(blob([[-.07, 0], [-.07, .14], [0, .2], [.07, .14], [.07, 0]]), 0x3a4a6b, [sx * .22, .62, .03], g, { tinta: .01, papel: false });
+    pz(F.rect(.9, .08, .04), osc(col, .8), [0, 1.72, .02], g, { tinta: .012, papel: .04 });
+    // carátula
+    pz(F.circ(.3), 0xffffff, [0, 1.3, .04], g, { tinta: .016, papel: .04 });
+    for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; det(F.rect(.02, i % 3 ? .04 : .07), 0x1f1b2e, [Math.sin(a) * .24, 1.3 + Math.cos(a) * .24, .06], g, -a); }
+    const mh = group([0, 1.3, .075], g); det(F.rect(.035, .15), 0x1f1b2e, [0, .07, 0], mh);
+    const mm = group([0, 1.3, .08], g); det(F.rect(.025, .22), 0x1f1b2e, [0, .1, 0], mm); det(F.circ(.03), 0xd8283c, [0, 1.3, .085], g);
+    // campanario
+    pz(blob([[-.38, 0], [-.38, .4], [-.3, .52], [0, .58], [.3, .52], [.38, .4], [.38, 0]]), col, [0, 1.76, -.02], g, { tinta: .016, papel: .05 });
+    pz(blob([[-.24, 0], [-.24, .3], [-.14, .42], [0, .45], [.14, .42], [.24, .3], [.24, 0]]), 0x2a2440, [0, 1.79, 0], g, { tinta: false, papel: false });
+    const cp = group([0, 2.2, .02], g);
+    pz(blob([[-.04, 0], [.04, 0], [.05, -.05], [.1, -.1], [.13, -.24], [.17, -.28], [-.17, -.28], [-.13, -.24], [-.1, -.1], [-.05, -.05]]), 0xffc83d, [0, 0, 0], cp, { tinta: .012, papel: .03 });
+    det(F.rect(.03, .14), 0xfff2b0, [-.06, -.17, .014], cp, .1); pz(F.circ(.035), 0xb07a1f, [0, -.3, -.01], cp, { tinta: .008, papel: false });
+    pz(F.poly([[-.46, 0], [.46, 0], [0, .5]]), te, [0, 2.32, .01], g, { tinta: .016, papel: .05 });
+    pz(F.rect(.02, .26, .01), 0x7a5230, [0, 2.92, 0], g, { tinta: .006, papel: false });
+    const bd = group([.01, 3.02, .01], g); pz(F.poly([[0, 0], [.2, -.04], [0, -.1]]), 0x2ec4a6, [0, 0, 0], bd, { tinta: .008, papel: .02 });
+    // ondas de sonido (3 arcos por lado)
+    const on = [-1, 1].map(sx => { const q = group([sx * .3, 2.05, .05], g); q.ar = [0, 1, 2].map(i => det(F.arco(.12 + i * .1, .03, -Math.PI * .28, Math.PI * .28), 0xffffff, [0, 0, 0], q)); q.rotation.z = sx > 0 ? 0 : Math.PI; return q; });
+    g.update = (t, min = 1) => { mm.rotation.z = -(60 - min) / 60 * Math.PI * 2; mh.rotation.z = -(11 + (60 - min) / 60) / 12 * Math.PI * 2; bd.rotation.z = Math.sin(t * 5) * .15; };
+    g.campanadas = (t, t0, cada = 1, n = 12) => { const dt = t - t0; let c = 0, f = 9; if (dt >= 0) { c = Math.min(n, Math.floor(dt / cada) + 1); f = dt - (c - 1) * cada; }
+      const k = Math.max(0, 1 - f / Math.min(.9, cada * .95)); cp.rotation.z = Math.sin(f * 14) * .35 * k;
+      on.forEach(q => q.ar.forEach((a, i) => { const e = Math.min(1, Math.max(0, f * 2.2 - i * .25)); a.scale.setScalar(Math.max(.001, .6 + e * .7)); a.visible = k > 0 && e > 0 && e < 1; }));
+      return c; };
+    g.update(0); g.campanadas(0, 99); return g; }
   // PM.albumGordo(pos, o, padre) (27-dic 18:00, el año se pasó volando): ÁLBUM DE RECUERDOS CERRADO visto de lado (acostado):
   //   pasta de abajo, PILA DE HOJAS y pasta de arriba con etiqueta (o.etiqueta). Cada hoja es una tira de color con fotitos asomándose
   //   (hoja de color = recuerdo nuevo; o.paginas = arreglo de colores, 0xb0b3bd gris = rutina, una sola fotito gris). g.llena(n): muestra n hojas (con fracción: la
@@ -5780,5 +5832,5 @@ export function kitPM(P, THREE, group) {
       tapa.position.y = pc + hj * n; };
     g.tiembla = (t, k) => { cu.rotation.z = Math.sin(t * 30) * .03 * k; cu.position.x = Math.sin(t * 41) * .015 * k; };
     g.llena(0); return g; }
-  return { albumGordo, frasco, calendarioPared, botellaPET, pilaVieja, cajaCarton, cuadradoIlusion, molinillo, cucharaNata, redNata, papelRegalo, boteReciclaje, matitaQuelite, medidorHormona, termometroPoste, piernaCorte, sopladorVidrio, bacalao, superficieMicro, muerdago, pajarito, nudilloCorte, ollaBarro, bacterias, horizonteSoles, controlRemoto, celularCamara, mandarina, gorroSanta, trineo, tierraNoche, hojaAluminio, rodillos, rolloAlu, vasoCongela, cronometro, pavo, zzz, mesaCena, serieFila, focoCorte, chispita, cubetaAgua, polaroid, cortinaTela, remolino, mapaRuta, tejocote, hojaRasga, sonrojo, pinata, tamalera, globo, tierraEje, lentesSol, rejita, luzVibra, pistaHielo, bascula, elefante, escaner, zonasCerebro, tarjeta, billetes, perroSusto, medidorFelicidad, bano, descalzo, toallaCabeza, flujoCalor, vagonMetro, pinoNavidad, estacionEspacial, asteroide, copoCrece, cerebroMitades, corteCapasPiel, calcetin, bolsaAguinaldo, ollaExpres, estomago, copoCristal, raspado, vela, espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  return { racimoUvas, relojPlaza, albumGordo, frasco, calendarioPared, botellaPET, pilaVieja, cajaCarton, cuadradoIlusion, molinillo, cucharaNata, redNata, papelRegalo, boteReciclaje, matitaQuelite, medidorHormona, termometroPoste, piernaCorte, sopladorVidrio, bacalao, superficieMicro, muerdago, pajarito, nudilloCorte, ollaBarro, bacterias, horizonteSoles, controlRemoto, celularCamara, mandarina, gorroSanta, trineo, tierraNoche, hojaAluminio, rodillos, rolloAlu, vasoCongela, cronometro, pavo, zzz, mesaCena, serieFila, focoCorte, chispita, cubetaAgua, polaroid, cortinaTela, remolino, mapaRuta, tejocote, hojaRasga, sonrojo, pinata, tamalera, globo, tierraEje, lentesSol, rejita, luzVibra, pistaHielo, bascula, elefante, escaner, zonasCerebro, tarjeta, billetes, perroSusto, medidorFelicidad, bano, descalzo, toallaCabeza, flujoCalor, vagonMetro, pinoNavidad, estacionEspacial, asteroide, copoCrece, cerebroMitades, corteCapasPiel, calcetin, bolsaAguinaldo, ollaExpres, estomago, copoCristal, raspado, vela, espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }

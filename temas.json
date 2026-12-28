@@ -3106,5 +3106,30 @@
   "titulo": "¿Por qué este año se pasó VOLANDO? ⏳ #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool 488830617 a las 18:00 (Buffer rechazó: límite diario de YouTube); TikTok: Buffer 6b317f63cd21efd262be63a8 18:00"
+ },
+ {
+  "fecha": "2026-12-27",
+  "hora": "21:30",
+  "tema": "¿Por qué comemos DOCE uvas en Año Nuevo? (tradición española con origen discutido: versión 1, hacia 1882 en Madrid la burguesía imitaba la costumbre francesa de cenar uvas y champaña en Nochevieja y la gente común fue a la Puerta del Sol a comer uvas con las campanadas como burla; versión 2, en 1909 hubo excedente de uva en Alicante y los productores la popularizaron como 'uvas de la suerte'; una uva por campanada/mes; las campanadas del reloj de la Puerta del Sol suenan cada unos tres segundos, por eso cuesta terminarlas; la costumbre pasó a México y Latinoamérica; truco de seguridad: uvas pequeñas y sin semilla, y a niños pequeños cortarlas porque una uva entera es riesgo de atragantamiento). Fuentes: Wikipedia (Twelve Grapes), The Olive Press (How government scrooges in 1882 created Spain's 12 grapes), Directo al Paladar (La verdadera historia de las 12 uvas), Que.es (Hay dos versiones y una es una burla, 3-dic-2026), El Cronista (discutido origen)",
+  "fuentes": [
+   "https://www.wikipedia.com/wiki/Twelve_Grapes",
+   "https://www.theolivepress.es/spain-news/2022/12/31/how-government-scrooges-in-1882-accidentally-created-spains-obsession-with-gobbling-12-grapes-on-new-years-eve/",
+   "https://www.directoalpaladar.com/cultura-gastronomica/las-uvas-de-nochevieja-el-origen-de-la-tradicion",
+   "https://www.que.es/2026/12/03/nochevieja-uvas-origen-burla/",
+   "https://www.cronista.com/espana/actualidad-es/las-12-uvas-en-nochevieja-por-que-las-comemos-y-el-discutido-origen-de-esta-tradicion-centenaria"
+  ],
+  "formato": "LARGO: mito/origen sorpresa (burla) + segunda versión a la mitad + reto de las campanadas + truco + pregunta A o B",
+  "categoria": "tradiciones / historia (comida)",
+  "tendencia": "cuenta regresiva a Año Nuevo (31 de diciembre): todos preparan sus doce uvas",
+  "disparadores": [
+   "lo mexicano",
+   "sorpresa",
+   "truco útil"
+  ],
+  "duracion": 37.6,
+  "mejora": "PM.racimoUvas (racimo de 12 uvas que se van comiendo) y PM.relojPlaza (torre del reloj con campana y ondas de sonido); sello BURLA; ricos de chistera brindando en sepia; plaza de noche con campanadas; montaña de uva 'UVAS DE LA SUERTE'; viaje España→México; cachetes inflados con contador 1–12; uva partida en cuatro.",
+  "archivo": "shorts/2026-12-27-2130-doce-uvas.mp4",
+  "titulo": "¿Por qué comemos DOCE uvas en Año Nuevo? 🍇 #shorts",
+  "prueba": "largo-40s"
  }
 ]
