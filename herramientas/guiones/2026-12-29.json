@@ -2,7 +2,7 @@
  {
   "hora": "13:30",
   "slug": "feliz-ano-enviando",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "normal",
   "tema": "¿Por qué a las doce tu 'feliz año' se queda en 'enviando'? (congestión de la red: a medianoche millones mandan mensajes, fotos y videollamadas al mismo tiempo en la misma zona; cada antena/torre tiene capacidad limitada y el tráfico se forma en fila, como la hora pico; las compañías instalan antenas temporales y capacidad extra donde hay festejos masivos; no es una falla por el cambio de año; truco: mandarlo antes de las doce o unos minutos después). Fuentes: Elite Daily (Verizon: 'heavy traffic can cause a momentary slow down'; equipo temporal en Times Square), CTV News (Wireless networks brace for frenzy of New Year's texts: aumento de 30–40 % de mensajes en Año Nuevo en Rogers)",
   "fuentes": [

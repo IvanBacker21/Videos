@@ -3204,5 +3204,28 @@
   "titulo": "¿Por qué el año empieza en ENERO? 📅 #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube: Metricool id 491126026 21:30 (Buffer sin cupo); TikTok: Buffer 6b32fbaf5a6ad1030a0a1030 21:30"
+ },
+ {
+  "fecha": "2026-12-29",
+  "hora": "13:30",
+  "tema": "¿Por qué a las doce tu 'feliz año' se queda en 'enviando'? (congestión de la red: a medianoche millones mandan mensajes, fotos y videollamadas al mismo tiempo en la misma zona; cada antena/torre tiene capacidad limitada y el tráfico se forma en fila, como la hora pico; las compañías instalan antenas temporales y capacidad extra donde hay festejos masivos; no es una falla por el cambio de año; truco: mandarlo antes de las doce o unos minutos después). Fuentes: Elite Daily (Verizon: 'heavy traffic can cause a momentary slow down'; equipo temporal en Times Square), CTV News (Wireless networks brace for frenzy of New Year's texts: aumento de 30–40 % de mensajes en Año Nuevo en Rogers)",
+  "fuentes": [
+   "https://www.elitedaily.com/p/do-texts-go-through-on-new-years-eve-at-midnight-heres-why-they-might-not-7677692",
+   "https://bc.ctvnews.ca/wireless-networks-brace-for-frenzy-of-new-year-s-texts-1.591159"
+  ],
+  "formato": "¿por qué SIEMPRE…? + truco útil + pregunta A o B",
+  "categoria": "tecnología (celular / redes)",
+  "tendencia": "cuenta regresiva a Año Nuevo (31 de diciembre): todos mandan el feliz año a las doce",
+  "disparadores": [
+   "eres tú",
+   "truco útil",
+   "sorpresa (no es tu celular)"
+  ],
+  "duracion": 27.1,
+  "mejora": "PM.celularChat (pieza nueva: celular con chat abierto y estado del envío enviando/enviado/error con ruedita que gira) + PM.burbujaMensaje (burbuja de chat chibi con ícono y ojitos); fila de mensajes ante la torre de antenas y embotellamiento de burbujas en hora pico",
+  "archivo": "shorts/2026-12-29-1330-feliz-ano-enviando.mp4",
+  "titulo": "¿Por qué tu feliz año NO sale a las doce? 📱 #shorts",
+  "prueba": "normal",
+  "publicacion": "pendiente"
  }
 ]
