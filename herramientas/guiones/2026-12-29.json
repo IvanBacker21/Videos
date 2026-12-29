@@ -1,0 +1,83 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "feliz-ano-enviando",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Por qué a las doce tu 'feliz año' se queda en 'enviando'? (congestión de la red: a medianoche millones mandan mensajes, fotos y videollamadas al mismo tiempo en la misma zona; cada antena/torre tiene capacidad limitada y el tráfico se forma en fila, como la hora pico; las compañías instalan antenas temporales y capacidad extra donde hay festejos masivos; no es una falla por el cambio de año; truco: mandarlo antes de las doce o unos minutos después). Fuentes: Elite Daily (Verizon: 'heavy traffic can cause a momentary slow down'; equipo temporal en Times Square), CTV News (Wireless networks brace for frenzy of New Year's texts: aumento de 30–40 % de mensajes en Año Nuevo en Rogers)",
+  "fuentes": [
+   "https://www.elitedaily.com/p/do-texts-go-through-on-new-years-eve-at-midnight-heres-why-they-might-not-7677692",
+   "https://bc.ctvnews.ca/wireless-networks-brace-for-frenzy-of-new-year-s-texts-1.591159"
+  ],
+  "tendencia": "cuenta regresiva a Año Nuevo (31 de diciembre): todos mandan el feliz año a las doce",
+  "formato": "¿por qué SIEMPRE…? + truco útil + pregunta A o B",
+  "categoria": "tecnología (celular / redes)",
+  "disparadores": [
+   "eres tú",
+   "truco útil",
+   "sorpresa (no es tu celular)"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-29-1330-feliz-ano-enviando.json",
+  "visual": "Escenario: sala de fiesta de Año Nuevo del kit (serpentinas, reloj marcando 12). Protagonista chibi con celular.\n1) gancho: el reloj da las doce, confeti; el protagonista manda 'FELIZ AÑO' y en su pantalla aparece 'enviando…' con un relojito girando; cara de desesperación.\n2) millones: zoom out a la ciudad de noche con muchas casitas; de cada ventana salen burbujitas de mensaje que suben al cielo.\n3) antena: una antena de papel con una ventanilla tipo taquilla; las burbujas hacen fila larga, algunas pasan con 'pop' y las demás esperan.\n4) tráfico: las burbujas se convierten en coches en embotellamiento; luego el protagonista manda el mensaje a las 11:55 y pasa directo con palomita verde.\n5) remate: protagonista con dos letreros 'A LAS DOCE' / 'AL OTRO DÍA' (pop cada uno), gesto de duda. Pieza nueva reutilizable: PM.antenaCelular() con ventanilla y PM.burbujaMensaje(texto).",
+  "titulo_yt": "¿Por qué tu feliz año NO sale a las doce? 📱 #shorts",
+  "descripcion_yt": "¿Tú mandas tu feliz año a las doce o hasta el otro día?\nA medianoche millones mandan mensajes y fotos al mismo tiempo y cada antena atiende a cierta gente a la vez: los demás hacen fila.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #añonuevo #celular #tecnologia #shorts",
+  "titulo_tt": "¿Por qué tu feliz año no sale a las doce? 📱",
+  "texto_tt": "No es tu celular 📱 Comenta: ¿tú mandas tu feliz año a las doce o hasta el otro día? #datoscuriosos #añonuevo #celular #tecnologia #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "globos-frio",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Por qué tus globos amanecen arrugados con el frío? (ley de Charles: al enfriarse, las moléculas del gas pierden energía, se mueven más lento y chocan menos con la pared del globo, así que ocupa menos espacio y el globo se encoge aunque tenga el mismo gas; al volver a un lugar tibio el gas se expande y el globo recupera su tamaño; en el experimento de Scientific American un globo en el congelador se encogió cerca de un diez por ciento y volvió a su tamaño al calentarse). Fuentes: Sciencing (Does cold air cause latex helium-filled balloons to deflate?), Scientific American (Size-changing science: how gases contract and expand), CU Boulder Physics Lab Demos (Shrinking balloon)",
+  "fuentes": [
+   "https://sciencing.com/cold-air-cause-latex-heliumfilled-balloons-deflate-13390",
+   "https://www.scientificamerican.com/article/size-changing-science-how-gases-contract-and-expand/",
+   "https://physicslabs.colorado.edu/demos/thermodynamics/gas-law/constant-pressure/shrinking-balloon/"
+  ],
+  "tendencia": "heladas y frío nocturno con tardes calurosas (Meteored, 28-dic al 3-ene); globos de las fiestas decembrinas",
+  "formato": "mito ('se ponchó') + truco útil + pregunta A o B",
+  "categoria": "casa / física (gases)",
+  "disparadores": [
+   "¿ves? te dije (no se ponchó)",
+   "truco útil",
+   "eres tú"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-29-1800-globos-frio.json",
+  "visual": "Escenario: patio o sala del kit de mañana con frío (vaho, ventana escarchada). Protagonista chibi y un racimo de globos de papel.\n1) gancho: el protagonista sale en pijama y encuentra los globos chiquitos y arrugados en el patio; cara triste; letrero tachado 'PONCHADO' con un '¿?'.\n2) gas: zoom dentro del globo: bolitas de gas que se mueven lentas y se juntan, con copitos de hielo alrededor y termómetro azul.\n3) encoge: el globo se encoge con efecto de 'aire que se encoge' mientras un contador de bolitas se queda igual (mismas bolitas).\n4) truco: lo lleva a la sala calientita (termómetro rojo, chimenea o calentador de papel); las bolitas se aceleran y el globo se infla solo con pop; protagonista feliz.\n5) remate: protagonista con dos letreros 'LOS TIRO' (bote de basura dibujado) / 'LOS REVIVO' (corazón), pop cada uno, gesto de duda. Pieza nueva reutilizable: PM.globo(color, tamaño) con animación de encoger/inflar y bolitas de gas internas.",
+  "titulo_yt": "¿Por qué tus globos se ARRUGAN con el frío? 🎈 #shorts",
+  "descripcion_yt": "¿Tú los globos arrugados los tiras o los revives?\nCon el frío el gas de adentro se junta y ocupa menos espacio: el globo se encoge aunque no se le haya salido nada. Llévalo a un cuarto calientito y se vuelve a inflar.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #ciencia #frio #globos #shorts",
+  "titulo_tt": "¿Por qué tus globos se arrugan con el frío? 🎈",
+  "texto_tt": "Muchas veces no se ponchan 🎈 Comenta: ¿tú los globos arrugados los tiras o los revives? #datoscuriosos #ciencia #frio #globos #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "21:30",
+  "slug": "ano-nuevo-primero",
+  "estado": "listo",
+  "prueba": "largo-40s",
+  "tema": "¿Quién recibe el Año Nuevo PRIMERO? (Kiritimati y otros atolones de Kiribati, en el Pacífico central, son de los primeros lugares en recibir el año; los últimos habitados son Niue y Samoa Americana (las islas deshabitadas Baker y Howland una hora después); en total pasan unas veinticinco horas para que todos los lugares habitados recorran el mismo día; Samoa se cambió al otro lado de la línea internacional de cambio de fecha para igualarse con Australia y Nueva Zelanda y se saltó el viernes 30 de diciembre de 2011: del jueves 29 pasó al sábado 31; México tiene cuatro husos horarios: Quintana Roo (Cancún) va una hora adelante del centro y Baja California (Tijuana) dos horas atrás en horario de invierno). Fuentes: National Geographic (New Year map: first and last places), EarthSky (Friday December 30, 2011 struck from Samoan calendar), UnoTV (los 4 husos horarios de México), DOF 28/10/2022 (Ley del Sistema de Horario)",
+  "fuentes": [
+   "https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line",
+   "https://earthsky.org/human-world/friday-december-30-2011-struck-from-samoan-calendar/",
+   "https://www.unotv.com/nacional/cuales-son-los-5-husos-horarios-que-dividiran-a-mexico-con-eliminacion-de-horario-de-verano/",
+   "https://dof.gob.mx/nota_detalle.php?codigo=5670045&fecha=28/10/2022"
+  ],
+  "tendencia": "cuenta regresiva a Año Nuevo: en redes se ven los primeros festejos del mundo el 31 de diciembre",
+  "formato": "LARGO: sorpresa (otros ya están en el año nuevo) + cómo gira la medianoche + sorpresa a la mitad (Samoa se saltó un día) + lo mexicano (Cancún y Tijuana) + pregunta A o B",
+  "categoria": "geografía / Tierra y tiempo",
+  "disparadores": [
+   "sorpresa",
+   "lo mexicano",
+   "eres tú"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-29-2130-ano-nuevo-primero.json",
+  "visual": "Acción nueva cada 4–6 s. Piezas nuevas reutilizables: 'globo terráqueo de papel' que gira con una franja de noche y un reloj que lo recorre, y 'isla chibi' (palmera, arena y gente chibi con gorritos de fiesta).\nEsc. 1 (gancho): protagonista en la cena del 31 con su copa de sidra y el reloj en 11:59; globo de diálogo con una isla donde ya amaneció el día 1 con letrero 'YA ES 1 DE ENERO'.\nEsc. 2: zoom a la isla chibi Kiritimati con fuegos artificiales y letrero 'KIRITIMATI – ¡DE LOS PRIMEROS!'.\nEsc. 3: globo terráqueo girando; una banda de 'medianoche' con un relojito de 12 se va moviendo y en cada país que toca estalla un confeti.\nEsc. 4: otra isla chibi casi vacía con una persona bostezando esperando, letrero 'SAMOA AMERICANA – DE LOS ÚLTIMOS'.\nEsc. 5 (sorpresa a la mitad): calendario de pared en 'JUEVES 29'; una mano arranca la hoja 'VIERNES 30' que sale volando y cae directo 'SÁBADO 31'; letrero 'SAMOA 2011' y protagonista con la boca abierta.\nEsc. 6: mapa de papel de México con tres relojes: Cancún (12 con confeti), capital (11) y Tijuana (10), y flechas 'UNA HORA ANTES' / 'DOS HORAS DESPUÉS'.\nEsc. 7: protagonista con dos letreros 'DE LOS PRIMEROS' (sol saliendo) / 'DE LOS ÚLTIMOS' (luna), pop cada uno, gesto de duda.",
+  "titulo_yt": "¿Quién recibe el año nuevo PRIMERO? 🌎 #shorts",
+  "descripcion_yt": "¿Tú quisieras recibir el año de los primeros o de los últimos?\nKiritimati, en el Pacífico, es de los primeros lugares en recibir el año y Samoa Americana de los últimos. Samoa se saltó un día entero en dos mil once. Y en México, Cancún recibe el año una hora antes que la capital y Tijuana dos horas después.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #añonuevo #geografia #ciencia #shorts",
+  "titulo_tt": "¿Quién recibe el año nuevo primero? 🌎",
+  "texto_tt": "Un país se saltó un día entero 😳 Comenta: ¿tú quisieras recibir el año de los primeros o de los últimos? #datoscuriosos #añonuevo #geografia #ciencia #aprendeentiktok",
+  "pedido": false
+ }
+]

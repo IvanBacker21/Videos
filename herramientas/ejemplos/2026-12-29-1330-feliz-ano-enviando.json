@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-29-1330-feliz-ano-enviando",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué a las doce tu feliz año se queda en enviando?"
+   ]
+  },
+  {
+   "tipo": "millones",
+   "titulo": "",
+   "frases": [
+    "No es tu celular: millones mandan mensajes y fotos al mismo tiempo."
+   ]
+  },
+  {
+   "tipo": "antena",
+   "titulo": "",
+   "frases": [
+    "Cada antena atiende a cierta gente a la vez, y los demás hacen fila."
+   ]
+  },
+  {
+   "tipo": "trafico",
+   "titulo": "",
+   "frases": [
+    "Es como el tráfico en hora pico. Truco: mándalo antes o espérate unos minutos."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú mandas tu feliz año a las doce o hasta el otro día?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

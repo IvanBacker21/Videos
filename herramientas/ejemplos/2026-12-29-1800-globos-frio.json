@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-29-1800-globos-frio",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Tus globos amanecieron arrugados con el frío? Muchas veces no se ponchan."
+   ]
+  },
+  {
+   "tipo": "gas",
+   "titulo": "",
+   "frases": [
+    "El frío hace que el gas de adentro se junte y ocupe menos espacio."
+   ]
+  },
+  {
+   "tipo": "encoge",
+   "titulo": "",
+   "frases": [
+    "Por eso el globo se encoge, aunque no se le haya salido nada."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Truco: llévalo a un cuarto calientito y en un rato se vuelve a inflar solito."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú los globos arrugados los tiras o los revives?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

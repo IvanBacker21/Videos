@@ -1,0 +1,69 @@
+{
+ "id": "2026-12-29-2130-ano-nuevo-primero",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "Cuando tú brindes a las doce, en una isla ya llevarán casi un día de año nuevo."
+   ]
+  },
+  {
+   "tipo": "kiritimati",
+   "titulo": "",
+   "frases": [
+    "Es Kiritimati, en el Pacífico: de los primeros lugares en recibir el año."
+   ]
+  },
+  {
+   "tipo": "vuelta",
+   "titulo": "",
+   "frases": [
+    "Mientras la Tierra gira, la medianoche le va dando la vuelta al mundo."
+   ]
+  },
+  {
+   "tipo": "ultimos",
+   "titulo": "",
+   "frases": [
+    "Y de los últimos en festejar es Samoa Americana."
+   ]
+  },
+  {
+   "tipo": "samoa",
+   "titulo": "",
+   "frases": [
+    "Lo más loco: su vecina Samoa cambió de lado del calendario.",
+    "En dos mil once se saltó un día entero: del jueves pasó directo al sábado."
+   ]
+  },
+  {
+   "tipo": "mexico",
+   "titulo": "",
+   "frases": [
+    "En México también: en Cancún el año llega una hora antes que en la capital, y en Tijuana, dos horas después."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú quisieras recibir el año de los primeros o de los últimos?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
