@@ -28,7 +28,7 @@
  {
   "hora": "18:00",
   "slug": "globos-frio",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "normal",
   "tema": "¿Por qué tus globos amanecen arrugados con el frío? (ley de Charles: al enfriarse, las moléculas del gas pierden energía, se mueven más lento y chocan menos con la pared del globo, así que ocupa menos espacio y el globo se encoge aunque tenga el mismo gas; al volver a un lugar tibio el gas se expande y el globo recupera su tamaño; en el experimento de Scientific American un globo en el congelador se encogió cerca de un diez por ciento y volvió a su tamaño al calentarse). Fuentes: Sciencing (Does cold air cause latex helium-filled balloons to deflate?), Scientific American (Size-changing science: how gases contract and expand), CU Boulder Physics Lab Demos (Shrinking balloon)",
   "fuentes": [
