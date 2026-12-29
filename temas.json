@@ -3179,5 +3179,30 @@
   "titulo": "¿Por qué con el frío te LLORAN los ojos? 🥶 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool id 490833372 18:00 (Buffer sin cupo); TikTok: Buffer 6b32ce22b3ada3398687ffbc 18:00"
+ },
+ {
+  "fecha": "2026-12-28",
+  "hora": "21:30",
+  "tema": "¿Por qué el año empieza en ENERO? (el primer calendario romano, atribuido a Rómulo, tenía diez meses y empezaba en marzo; por eso septiembre (siete), octubre (ocho), noviembre (nueve) y diciembre (diez); el rey Numa agregó enero y febrero; enero (Ianuarius) por Jano, dios de las puertas y los comienzos con dos caras, una al pasado y otra al futuro; desde 153 a. C. los cónsules romanos asumían el 1 de enero; Julio César con el calendario juliano (46 a. C.) fijó el 1 de enero y para corregir el desfase el año 46 a. C. tuvo 445 días, el 'año de la confusión'; en la Edad Media varios países de Europa movieron el inicio al 25 de marzo o a Navidad; el calendario gregoriano (1582) dejó el 1 de enero). Fuentes: National Geographic (The new year once started in March), History.com (New Year March ancient Rome), Live Science (Why does the New Year start on January 1st), Time (Why we celebrate New Year's Day on January 1)",
+  "fuentes": [
+   "https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why",
+   "https://www.history.com/articles/new-year-march-ancient-rome",
+   "https://www.livescience.com/32913-why-does-the-new-year-start-on-january-1st.html",
+   "https://time.com/4161658/new-year-eve-day-january-history-celebrate"
+  ],
+  "formato": "LARGO: mito/sorpresa (antes empezaba en marzo) + nombres de los meses + Jano + sorpresa a la mitad (año de cuatrocientos cuarenta y cinco días) + Edad Media + pregunta A o B",
+  "categoria": "historia / calendario",
+  "tendencia": "cuenta regresiva a Año Nuevo (31 de diciembre - 1 de enero)",
+  "disparadores": [
+   "sorpresa",
+   "¿ves? te dije",
+   "lo mexicano"
+  ],
+  "duracion": 43.7,
+  "mejora": "PM.romano (pieza nueva: romano chibi con toga, falda, sandalias, corona de laurel y capa opcional); Jano de dos perfiles, templo romano, castillo medieval con bufón, perilla con flecha y candado, rosca de reyes",
+  "archivo": "shorts/2026-12-28-2130-ano-empieza-enero.mp4",
+  "titulo": "¿Por qué el año empieza en ENERO? 📅 #shorts",
+  "prueba": "largo-40s",
+  "publicacion": "pendiente"
  }
 ]
