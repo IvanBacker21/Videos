@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-30-1330-oidos-zumban",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué después de la fiesta te zumban los oídos?"
+   ]
+  },
+  {
+   "tipo": "pelitos",
+   "titulo": "",
+   "frases": [
+    "Tu oído tiene células con pelitos que se mueven con el sonido."
+   ]
+  },
+  {
+   "tipo": "pitido",
+   "titulo": "",
+   "frases": [
+    "Con el ruido muy fuerte se cansan, y tu cerebro oye un pitido que no existe."
+   ]
+  },
+  {
+   "tipo": "suma",
+   "titulo": "",
+   "frases": [
+    "Se quita en uno o dos días, pero el daño se va sumando."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿A ti te zumban más por los cohetes o por la música?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

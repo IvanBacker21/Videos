@@ -1,0 +1,85 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "oidos-zumban",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Por qué después de la fiesta te ZUMBAN los oídos? (en el oído interno hay células ciliadas, con 'pelitos', que se mueven con el sonido; el ruido muy fuerte (conciertos de unos cien decibeles o más, cohetes) las daña o agota y el cerebro percibe un pitido (tinnitus) que no viene de afuera; casi siempre se quita en uno o dos días (16–48 h), pero el daño no es 'temporal': se acumula con cada exposición aunque la audición parezca volver a la normalidad; los cohetes pueden dañar el oído en un segundo; truco: alejarse de bocinas y cohetes, tapones; ir al médico si dura más de una semana). Fuentes: Healthline (Ears ringing after concert), Cleveland Clinic (Ears ringing from a loud concert: why that's not a good sign)",
+  "fuentes": [
+   "https://www.healthline.com/health/ears-ringing-after-concert",
+   "https://health.clevelandclinic.org/ears-ringing-from-a-loud-concert-why-thats-not-a-good-sign/"
+  ],
+  "tendencia": "fiestas de fin de año y cohetes del 31 de diciembre",
+  "formato": "¿por qué SIEMPRE…? + mito (si se quita, no pasó nada) + truco + pregunta A o B",
+  "categoria": "cuerpo / oído",
+  "disparadores": [
+   "eres tú",
+   "truco útil",
+   "lo mexicano"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-30-1330-oidos-zumban.json",
+  "visual": "Escenario: PM.cuarto() o diorama de noche con guirnaldas; protagonista chibi junto a una bocina grande de papel que vibra (pieza nueva reutilizable: 'bocina de papel' con ondas que salen en anillos).\nEsc. 1: fiesta terminando; el protagonista se toca las orejas con cara de 'piii' y unas rayitas de zumbido alrededor de la cabeza.\nEsc. 2: zoom de corte al oído: fila de células chibi con 'pelitos' (pieza nueva: 'células ciliadas', tipo pasto de papel) que se mecen con ondas suaves.\nEsc. 3: llega una onda gigante desde la bocina, los pelitos se doblan y se agachan cansados; globo de diálogo del cerebro con 'PIIII'.\nEsc. 4: calendario que pasa 1–2 días y el zumbido desaparece, pero en una alcancía/frasco 'DAÑO' cae una monedita (se va sumando); letreros 'ALÉJATE DE LA BOCINA' y tapones.\nEsc. 5 (remate): protagonista con dos letreros 'COHETES' (cohete) / 'MÚSICA' (bocina), pop cada uno, gesto de duda.",
+  "titulo_yt": "¿Por qué te ZUMBAN los oídos después de la fiesta? 🎶 #shorts",
+  "descripcion_yt": "¿A ti te zumban más por los cohetes o por la música?\nDentro del oído hay células con pelitos que se mueven con el sonido. Con el ruido muy fuerte se cansan y el cerebro oye un pitido que no existe. Se quita en uno o dos días, pero el daño se va sumando: aléjate de las bocinas y los cohetes.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #añonuevo #oido #ciencia #shorts",
+  "titulo_tt": "¿Por qué te zumban los oídos después de la fiesta? 🎶",
+  "texto_tt": "Ese pitido no viene de afuera 😳 Comenta: ¿a ti te zumban más por los cohetes o por la música? #datoscuriosos #añonuevo #oido #ciencia #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "cuadrantidas",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "Cuadrántidas: la primera lluvia de estrellas del año tiene nombre de constelación FANTASMA (se llaman así por Quadrans Muralis, 'Cuadrante Mural', constelación creada por Lalande en 1795 y que la Unión Astronómica Internacional dejó fuera de su lista oficial de 1922; el radiante hoy está en Boötes (Boyero), cerca del mango de la Osa Mayor; vienen del asteroide 2003 EH1, que podría ser un cometa extinto; activas del 28-dic-2026 al 12-ene-2027, máximo hacia las 03:25 UTC del 4-ene-2027 (21:25 del 3-ene en CDMX, incertidumbre ~2.5 h); pico de solo unas horas; hasta unos 80 meteoros por hora en condiciones ideales; Luna menguante delgada (~12 %), casi no estorba; mejor después de medianoche y antes del amanecer, lejos de las luces). Fuentes: El Independiente (Cuadrántidas: cuándo ver la primera lluvia de estrellas, 28-dic-2026), Star Walk (Cuadrántidas 2027)",
+  "fuentes": [
+   "https://www.elindependiente.com/futuro/astronomia/2026/12/28/cuadrantidas-cuando-ver-primera-lluvia-estrellas/",
+   "https://starwalk.space/es/news/20056067-5690-9270-BC92-E3218DE7E486"
+  ],
+  "tendencia": "Cuadrántidas 2027: primera lluvia de estrellas del año (noticias del 26–28 de diciembre)",
+  "formato": "sorpresa (constelación que ya no existe) + de dónde viene + cuándo verla + pregunta A o B",
+  "categoria": "espacio / cielo",
+  "disparadores": [
+   "sorpresa",
+   "truco útil",
+   "eres tú"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-30-1800-cuadrantidas.json",
+  "visual": "Escenario: PM.espacio() o diorama de noche con cielo estrellado; reutiliza la lluvia de meteoros de Gemínidas si existe.\nEsc. 1: protagonista acostado en un petate mirando el cielo; caen 2–3 estrellas fugaces; en el cielo aparece una constelación de puntitos con forma de cuadrante (escuadra con arco) que parpadea como fantasma (transparente) con letrero 'YA NO EXISTE'.\nEsc. 2: mapa del cielo de papel antiguo con la constelación 'CUADRANTE MURAL'; una goma gigante la borra; letrero 'BORRADA HACE UN SIGLO'.\nEsc. 3: roca espacial chibi con colita de polvo (pieza nueva reutilizable: 'cometa apagado', roca con cola tenue) dejando un caminito de polvito; la Tierra lo cruza y el polvito se vuelve chispas.\nEsc. 4: calendario '3 DE ENERO' + reloj pasada la medianoche; el protagonista se aleja de una ciudad con luces hacia un cerro oscuro con su cobija.\nEsc. 5 (remate): protagonista con dos letreros 'ME DESVELO' (estrella fugaz) / 'MEJOR DUERMO' (almohada), pop cada uno, gesto de duda.",
+  "titulo_yt": "La lluvia de estrellas con nombre FANTASMA 🌠 #shorts",
+  "descripcion_yt": "¿Tú te desvelas por estrellas fugaces o mejor duermes?\nLas Cuadrántidas, la primera lluvia de estrellas del año, se llaman así por el Cuadrante Mural, una constelación que borraron del cielo hace un siglo. Son polvito de una roca que quizás fue un cometa. Búscalas la noche del tres de enero, pasada la medianoche y lejos de las luces.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #lluviadeestrellas #cuadrantidas #astronomia #shorts",
+  "titulo_tt": "La lluvia de estrellas con nombre fantasma 🌠",
+  "texto_tt": "Su constelación ya no existe 👻 Comenta: ¿tú te desvelas por estrellas fugaces o mejor duermes? #datoscuriosos #lluviadeestrellas #cuadrantidas #astronomia #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "21:30",
+  "slug": "sidra-pum",
+  "estado": "listo",
+  "prueba": "largo-40s",
+  "tema": "¿Por qué la sidra hace ¡PUM! al destaparla? (el gas carbónico va disuelto a presión: en la champaña cerca de cinco bar a temperatura de servir, varias veces la presión de una llanta de coche; al quitar el corcho el CO2 sale tan rápido que forma ondas de choque supersónicas, como el escape de un cohete; al expandirse de golpe el gas se enfría unos 80–85 °C y condensa/congela vapor de agua y alcohol: la nubecita (gris o hasta azul si la botella está a 20 °C); MITO: la cuchara en el cuello de la botella no conserva el gas (Richard Zare, Stanford, catas a ciegas; Comité Champagne): lo que sirve es un tapón hermético y el frío; seguridad: nunca apuntar el corcho a nadie). Fuentes: Physics World (Six secrets of champagne), AIP Inside Science (blue fog after the cork pops), AIP Publishing / Physics of Fluids (supersonic shock waves), Live Science (champagne shockwaves), Decanter (cork speed, presión vs llanta), Maldita Ciencia (cucharilla), Directo al Paladar (Comité Champagne)",
+  "fuentes": [
+   "https://physicsworld.com/a/six-secrets-of-champagne/",
+   "https://www.aip.org/inside-science/brief-when-blue-fog-forms-after-the-champagne-cork-pops",
+   "https://publishing.aip.org/publications/latest-content/uncorking-champagne-bottle-produces-supersonic-shock-waves/",
+   "https://www.livescience.com/champagne-bottle-opening-creates-shockwaves.html",
+   "https://www.decanter.com/wine-news/german-scientist-logs-champagne-cork-speed-75173",
+   "https://maldita.es/malditaciencia/20191224/no-colocar-una-cucharilla-al-reves-en-la-botella-de-champan-no-evitara-que-pierda-el-gas-utiliza-un-tapon-hermetico/",
+   "https://www.directoalpaladar.com/ingredientes-y-alimentos/como-conservar-champan-cava-vez-abierto-para-no-despediciar-botella"
+  ],
+  "tendencia": "brindis de Año Nuevo (31 de diciembre): la sidra en la cena",
+  "formato": "LARGO: ¿por qué…? + presión + sorpresa a la mitad (supersónico, como cohete) + nube fría + mito de la cuchara + truco + pregunta A o B",
+  "categoria": "comida / física (gases)",
+  "disparadores": [
+   "sorpresa",
+   "truco útil",
+   "lo mexicano"
+  ],
+  "guion": "herramientas/ejemplos/2026-12-30-2130-sidra-pum.json",
+  "visual": "Acción nueva cada 4–6 s. Escenario: PM.cocina() o mesa de cena de Año Nuevo con mantel, uvas y gorritos (reutiliza PM.gorroFiesta). Pieza nueva reutilizable: 'botella de sidra de papel' con corcho que sale volando y burbujitas dentro.\nEsc. 1 (gancho): protagonista quita el alambrito, ¡PUM!, el corcho sale disparado y él brinca del susto.\nEsc. 2: corte a la botella con un manómetro chibi que marca alto, junto a una llanta de coche con manómetro más bajito; letrero 'MÁS PRESIÓN QUE UNA LLANTA'.\nEsc. 3: dentro de la botella, burbujitas chibi apretadas empujando el corcho.\nEsc. 4 (sorpresa a la mitad): el corcho sale y detrás un chorro con ondas en forma de diamante como escape de cohete; letrero 'MÁS RÁPIDO QUE EL SONIDO'; luego letrero rojo 'NUNCA APUNTES A NADIE' con el protagonista girando la botella hacia el techo.\nEsc. 5: nubecita azul-gris en la boca de la botella con copitos de hielo y termómetro que baja de golpe; letrero '¡-80 GRADOS!'.\nEsc. 6 (mito): botella con una cuchara en el cuello y las burbujas escapándose igual; tache rojo grande 'MITO'.\nEsc. 7 (truco): tapón hermético que entra 'clic' y la botella se mete al refri; palomita verde.\nEsc. 8 (remate): protagonista con dos letreros '¡PUM!' (corcho volando) / 'DESPACITO' (mano tapando el corcho), pop cada uno, gesto de duda.",
+  "titulo_yt": "¿Por qué la sidra hace PUM al destaparla? 🍾 #shorts",
+  "descripcion_yt": "¿En tu casa la sidra se abre con ¡pum! o despacito?\nLa sidra guarda gas con más presión que la llanta de un coche. Al quitar el corcho el gas sale más rápido que el sonido, como el escape de un cohete, y se enfría tanto que forma una nubecita. Mito: la cuchara en la botella no guarda las burbujas; lo que sí funciona es taparla bien y meterla al refri. Y nunca apuntes el corcho a nadie.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #añonuevo #sidra #ciencia #shorts",
+  "titulo_tt": "¿Por qué la sidra hace ¡pum! al destaparla? 🍾",
+  "texto_tt": "Sale más rápido que el sonido 😳 Comenta: ¿en tu casa la sidra se abre con ¡pum! o despacito? #datoscuriosos #añonuevo #sidra #ciencia #aprendeentiktok",
+  "pedido": false
+ }
+]

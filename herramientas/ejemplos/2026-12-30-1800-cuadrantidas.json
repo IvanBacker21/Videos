@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-30-1800-cuadrantidas",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "La primera lluvia de estrellas del año tiene nombre de constelación fantasma."
+   ]
+  },
+  {
+   "tipo": "nombre",
+   "titulo": "",
+   "frases": [
+    "Son las Cuadrántidas, por el Cuadrante Mural, una constelación que borraron del cielo hace un siglo."
+   ]
+  },
+  {
+   "tipo": "roca",
+   "titulo": "",
+   "frases": [
+    "Son polvito de una roca que quizás fue un cometa."
+   ]
+  },
+  {
+   "tipo": "cuando",
+   "titulo": "",
+   "frases": [
+    "Búscalas la noche del tres de enero, pasada la medianoche y lejos de las luces."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú te desvelas por estrellas fugaces o mejor duermes?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

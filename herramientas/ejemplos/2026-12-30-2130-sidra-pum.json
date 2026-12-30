@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-30-2130-sidra-pum",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué la sidra sale disparada con un ¡pum! al destaparla?"
+   ]
+  },
+  {
+   "tipo": "presion",
+   "titulo": "",
+   "frases": [
+    "La sidra guarda gas con más presión que la llanta de un coche."
+   ]
+  },
+  {
+   "tipo": "disuelto",
+   "titulo": "",
+   "frases": [
+    "Va disuelto en la bebida, apretadito, esperando salir."
+   ]
+  },
+  {
+   "tipo": "supersonico",
+   "titulo": "",
+   "frases": [
+    "Al quitar el corcho, ¡sale más rápido que el sonido, como el escape de un cohete!",
+    "Por eso nunca apuntes el corcho a nadie."
+   ]
+  },
+  {
+   "tipo": "nube",
+   "titulo": "",
+   "frases": [
+    "¿Y la nubecita? El gas se expande tan rápido que se enfría unos ochenta grados."
+   ]
+  },
+  {
+   "tipo": "cuchara",
+   "titulo": "",
+   "frases": [
+    "Mito: la cuchara en la botella no guarda las burbujas; en pruebas a ciegas nadie notó diferencia."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Lo que sí funciona: tápala bien y métela al refri."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿En tu casa la sidra se abre con ¡pum! o despacito?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
