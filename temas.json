@@ -3299,5 +3299,28 @@
   "titulo": "¿Por qué te ZUMBAN los oídos después de la fiesta? 🎶 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool id 494525066 13:30 (Buffer rechazó: publicación automática a YouTube no disponible en plan gratis); TikTok: Buffer 6b3539166fcef7f14c12025d 13:30"
+ },
+ {
+  "fecha": "2026-12-30",
+  "hora": "18:00",
+  "tema": "Cuadrántidas: la primera lluvia de estrellas del año tiene nombre de constelación FANTASMA (se llaman así por Quadrans Muralis, 'Cuadrante Mural', constelación creada por Lalande en 1795 y que la Unión Astronómica Internacional dejó fuera de su lista oficial de 1922; el radiante hoy está en Boötes (Boyero), cerca del mango de la Osa Mayor; vienen del asteroide 2003 EH1, que podría ser un cometa extinto; activas del 28-dic-2026 al 12-ene-2027, máximo hacia las 03:25 UTC del 4-ene-2027 (21:25 del 3-ene en CDMX, incertidumbre ~2.5 h); pico de solo unas horas; hasta unos 80 meteoros por hora en condiciones ideales; Luna menguante delgada (~12 %), casi no estorba; mejor después de medianoche y antes del amanecer, lejos de las luces). Fuentes: El Independiente (Cuadrántidas: cuándo ver la primera lluvia de estrellas, 28-dic-2026), Star Walk (Cuadrántidas 2027)",
+  "fuentes": [
+   "https://www.elindependiente.com/futuro/astronomia/2026/12/28/cuadrantidas-cuando-ver-primera-lluvia-estrellas/",
+   "https://starwalk.space/es/news/20056067-5690-9270-BC92-E3218DE7E486"
+  ],
+  "formato": "sorpresa (constelación que ya no existe) + de dónde viene + cuándo verla + pregunta A o B",
+  "categoria": "espacio / cielo",
+  "tendencia": "Cuadrántidas 2027: primera lluvia de estrellas del año (noticias del 26–28 de diciembre)",
+  "disparadores": [
+   "sorpresa",
+   "truco útil",
+   "eres tú"
+  ],
+  "duracion": 28.3,
+  "mejora": "PM.cartaCeleste (pieza nueva: carta celeste antigua con la constelación del Cuadrante Mural que una goma borra; versión sinPapel como constelación fantasma en el cielo); chibi acostado en la azotea viendo estrellas fugaces; asteroide soltando polvito que cruza la Tierra; calendario ENE 3 + reloj + farol que se apaga",
+  "archivo": "shorts/2026-12-30-1800-cuadrantidas.mp4",
+  "titulo": "¿Una lluvia de estrellas con nombre FANTASMA? 🌠 #shorts",
+  "prueba": "normal",
+  "publicacion": "pendiente"
  }
 ]

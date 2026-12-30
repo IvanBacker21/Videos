@@ -28,7 +28,7 @@
  {
   "hora": "18:00",
   "slug": "cuadrantidas",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "normal",
   "tema": "Cuadrántidas: la primera lluvia de estrellas del año tiene nombre de constelación FANTASMA (se llaman así por Quadrans Muralis, 'Cuadrante Mural', constelación creada por Lalande en 1795 y que la Unión Astronómica Internacional dejó fuera de su lista oficial de 1922; el radiante hoy está en Boötes (Boyero), cerca del mango de la Osa Mayor; vienen del asteroide 2003 EH1, que podría ser un cometa extinto; activas del 28-dic-2026 al 12-ene-2027, máximo hacia las 03:25 UTC del 4-ene-2027 (21:25 del 3-ene en CDMX, incertidumbre ~2.5 h); pico de solo unas horas; hasta unos 80 meteoros por hora en condiciones ideales; Luna menguante delgada (~12 %), casi no estorba; mejor después de medianoche y antes del amanecer, lejos de las luces). Fuentes: El Independiente (Cuadrántidas: cuándo ver la primera lluvia de estrellas, 28-dic-2026), Star Walk (Cuadrántidas 2027)",
   "fuentes": [
@@ -45,7 +45,7 @@
   ],
   "guion": "herramientas/ejemplos/2026-12-30-1800-cuadrantidas.json",
   "visual": "Escenario: PM.espacio() o diorama de noche con cielo estrellado; reutiliza la lluvia de meteoros de Gemínidas si existe.\nEsc. 1: protagonista acostado en un petate mirando el cielo; caen 2–3 estrellas fugaces; en el cielo aparece una constelación de puntitos con forma de cuadrante (escuadra con arco) que parpadea como fantasma (transparente) con letrero 'YA NO EXISTE'.\nEsc. 2: mapa del cielo de papel antiguo con la constelación 'CUADRANTE MURAL'; una goma gigante la borra; letrero 'BORRADA HACE UN SIGLO'.\nEsc. 3: roca espacial chibi con colita de polvo (pieza nueva reutilizable: 'cometa apagado', roca con cola tenue) dejando un caminito de polvito; la Tierra lo cruza y el polvito se vuelve chispas.\nEsc. 4: calendario '3 DE ENERO' + reloj pasada la medianoche; el protagonista se aleja de una ciudad con luces hacia un cerro oscuro con su cobija.\nEsc. 5 (remate): protagonista con dos letreros 'ME DESVELO' (estrella fugaz) / 'MEJOR DUERMO' (almohada), pop cada uno, gesto de duda.",
-  "titulo_yt": "La lluvia de estrellas con nombre FANTASMA 🌠 #shorts",
+  "titulo_yt": "¿Una lluvia de estrellas con nombre FANTASMA? 🌠 #shorts",
   "descripcion_yt": "¿Tú te desvelas por estrellas fugaces o mejor duermes?\nLas Cuadrántidas, la primera lluvia de estrellas del año, se llaman así por el Cuadrante Mural, una constelación que borraron del cielo hace un siglo. Son polvito de una roca que quizás fue un cometa. Búscalas la noche del tres de enero, pasada la medianoche y lejos de las luces.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #lluviadeestrellas #cuadrantidas #astronomia #shorts",
   "titulo_tt": "La lluvia de estrellas con nombre fantasma 🌠",
   "texto_tt": "Su constelación ya no existe 👻 Comenta: ¿tú te desvelas por estrellas fugaces o mejor duermes? #datoscuriosos #lluviadeestrellas #cuadrantidas #astronomia #aprendeentiktok",
