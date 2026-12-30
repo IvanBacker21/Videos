@@ -3251,5 +3251,30 @@
   "titulo": "¿Por qué tus globos se ARRUGAN con el frío? 🎈 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool id 492910039 18:00 (Buffer rechazó: publicación automática a YouTube no disponible en plan gratis); TikTok: Buffer 6b34203b8c7ad6599ff34da1 18:00"
+ },
+ {
+  "fecha": "2026-12-29",
+  "hora": "21:30",
+  "tema": "¿Quién recibe el Año Nuevo PRIMERO? (Kiritimati y otros atolones de Kiribati, en el Pacífico central, son de los primeros lugares en recibir el año; los últimos habitados son Niue y Samoa Americana (las islas deshabitadas Baker y Howland una hora después); unas veinticinco horas para que todos los lugares habitados recorran el mismo día; Samoa se cambió al otro lado de la línea internacional de cambio de fecha para igualarse con Australia y Nueva Zelanda y se saltó el viernes 30 de diciembre de 2011: del jueves 29 pasó al sábado 31; México tiene cuatro husos horarios: Quintana Roo (Cancún) va una hora adelante del centro y Baja California (Tijuana) dos horas atrás en horario de invierno). Fuentes: National Geographic (New Year map: first and last places), EarthSky (Friday December 30, 2011 struck from Samoan calendar), UnoTV (los 4 husos horarios de México), DOF 28/10/2022 (Ley del Sistema de Horario)",
+  "fuentes": [
+   "https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line",
+   "https://earthsky.org/human-world/friday-december-30-2011-struck-from-samoan-calendar/",
+   "https://www.unotv.com/nacional/cuales-son-los-5-husos-horarios-que-dividiran-a-mexico-con-eliminacion-de-horario-de-verano/",
+   "https://dof.gob.mx/nota_detalle.php?codigo=5670045&fecha=28/10/2022"
+  ],
+  "formato": "LARGO: sorpresa (otros ya están en el año nuevo) + cómo gira la medianoche + sorpresa a la mitad (Samoa se saltó un día) + lo mexicano (Cancún y Tijuana) + pregunta A o B",
+  "categoria": "geografía / Tierra y tiempo",
+  "tendencia": "cuenta regresiva a Año Nuevo: en redes se ven los primeros festejos del mundo el 31 de diciembre",
+  "disparadores": [
+   "sorpresa",
+   "lo mexicano",
+   "eres tú"
+  ],
+  "duracion": 44.6,
+  "mejora": "PM.isla (islita con palmera, arena y mar; g.suelo para parar chibis) y PM.gorroFiesta (gorrito de fiesta para chibis)",
+  "archivo": "shorts/2026-12-29-2130-ano-nuevo-primero.mp4",
+  "titulo": "¿Quién recibe el año nuevo PRIMERO? 🌎 #shorts",
+  "prueba": "largo-40s",
+  "publicacion": "pendiente"
  }
 ]
