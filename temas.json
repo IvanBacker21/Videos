@@ -3375,5 +3375,30 @@
   "titulo": "¿Por qué amaneces RONCO después de la fiesta? 🗣️ #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool id 496508324 13:30 (Buffer rechazó: publicación automática a YouTube no disponible en plan gratis); TikTok: Buffer 6b368c1fe2ea5b483666fcd9 13:30"
+ },
+ {
+  "fecha": "2026-12-31",
+  "hora": "18:00",
+  "tema": "¿Por qué el 1 de enero amanece con el aire más SUCIO? (la pirotecnia de Año Nuevo suelta PM2.5 y metales (bario, cobre, cromo, cloro, potasio); en la CDMX la Sedema registró que en Navidad y Año Nuevo las partículas PM10 y PM2.5 subieron hasta diez veces: a las 21:00 del 31-dic-2023 el aire era aceptable y a las 05:00 del 1-ene-2024 las partículas eran más de diez veces mayores (PM2.5 de 15–35 a más de 200 µg/m³); con frío, poco viento y sin lluvia el humo se estanca sobre el Valle de México; contingencias por PM2.5 el 1 de enero en 2018, 2019, 2021, 2023; recomendaciones: no hacer ejercicio al aire libre, ventanas cerradas). Fuentes: Excélsior (Sedema: pirotecnia eleva contaminación hasta 10 veces), Vanguardia (contingencia tras Año Nuevo 2023, recomendaciones), Infobae 29-dic-2026 (metales en PM2.5 de pirotecnia, estudio 2025), Ecoosfera (el día más contaminado del año)",
+  "fuentes": [
+   "https://www.excelsior.com.mx/comunidad/pirotecnia-eleva-contaminacion-hasta-10-veces/1628704",
+   "https://vanguardia.com.mx/noticias/activan-contingencia-ambiental-por-mala-calidad-del-aire-en-cdmx-tras-festejos-de-ano-nuevo-JK5873964",
+   "https://www.infobae.com/mexico/2026/12/29/mas-alla-de-la-celebracion-los-danos-ambientales-que-deja-la-pirotecnia-en-mexico/",
+   "https://ecoosfera.com/medio-ambiente/cual-es-el-dia-mas-contaminado-ano/"
+  ],
+  "formato": "¿por qué…? + cohetes + diez veces en una noche + humo atrapado + truco + pregunta A o B",
+  "categoria": "clima / aire (ciudad)",
+  "tendencia": "cohetes de Año Nuevo esta noche; contingencias por PM2.5 el 1 de enero en el Valle de México",
+  "disparadores": [
+   "lo mexicano",
+   "truco útil",
+   "sorpresa"
+  ],
+  "duracion": 27.4,
+  "mejora": "PM.particulasHumo (pieza nueva: bolitas de humo chibi con carita y motitas de metal que destellan, salen una por una, flotan atrapadas y se agitan); medidor de aire de 5 colores que sube de verde a morado; tapaCielo azul fría sobre la ciudad con el humo rebotando adentro",
+  "archivo": "shorts/2026-12-31-1800-aire-ano-nuevo.mp4",
+  "titulo": "¿Por qué el 1 de enero el aire está tan SUCIO? 🎆 #shorts",
+  "prueba": "normal",
+  "publicacion": "pendiente"
  }
 ]
