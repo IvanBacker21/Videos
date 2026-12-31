@@ -3322,5 +3322,33 @@
   "titulo": "¿Una lluvia de estrellas con nombre FANTASMA? 🌠 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool id 494956665 18:00 (Buffer rechazó: publicación automática a YouTube no disponible en plan gratis); TikTok: Buffer 6b35717b6fcef7f14c2d24d1 18:00"
+ },
+ {
+  "fecha": "2026-12-30",
+  "hora": "21:30",
+  "tema": "¿Por qué la sidra hace ¡PUM! al destaparla? (el gas carbónico va disuelto a presión: en la champaña cerca de cinco bar a temperatura de servir, varias veces la presión de una llanta de coche; al quitar el corcho el CO2 sale tan rápido que forma ondas de choque supersónicas, como el escape de un cohete; al expandirse de golpe el gas se enfría unos 80–85 °C y condensa/congela vapor de agua y alcohol: la nubecita (gris o hasta azul si la botella está a 20 °C); MITO: la cuchara en el cuello de la botella no conserva el gas (Richard Zare, Stanford, catas a ciegas; Comité Champagne): lo que sirve es un tapón hermético y el frío; seguridad: nunca apuntar el corcho a nadie). Fuentes: Physics World (Six secrets of champagne), AIP Inside Science (blue fog after the cork pops), AIP Publishing / Physics of Fluids (supersonic shock waves), Live Science (champagne shockwaves), Decanter (cork speed, presión vs llanta), Maldita Ciencia (cucharilla), Directo al Paladar (Comité Champagne)",
+  "fuentes": [
+   "https://physicsworld.com/a/six-secrets-of-champagne/",
+   "https://www.aip.org/inside-science/brief-when-blue-fog-forms-after-the-champagne-cork-pops",
+   "https://publishing.aip.org/publications/latest-content/uncorking-champagne-bottle-produces-supersonic-shock-waves/",
+   "https://www.livescience.com/champagne-bottle-opening-creates-shockwaves.html",
+   "https://www.decanter.com/wine-news/german-scientist-logs-champagne-cork-speed-75173",
+   "https://maldita.es/malditaciencia/20191224/no-colocar-una-cucharilla-al-reves-en-la-botella-de-champan-no-evitara-que-pierda-el-gas-utiliza-un-tapon-hermetico/",
+   "https://www.directoalpaladar.com/ingredientes-y-alimentos/como-conservar-champan-cava-vez-abierto-para-no-despediciar-botella"
+  ],
+  "formato": "LARGO: ¿por qué…? + presión + sorpresa a la mitad (supersónico, como cohete) + nube fría + mito de la cuchara + truco + pregunta A o B",
+  "categoria": "comida / física (gases)",
+  "tendencia": "brindis de Año Nuevo (31 de diciembre): la sidra en la cena",
+  "disparadores": [
+   "sorpresa",
+   "truco útil",
+   "lo mexicano"
+  ],
+  "duracion": 43.1,
+  "mejora": "PM.botellaSidra (pieza nueva: botella de sidra con corcho que sale volando, chorro supersónico con diamantes de choque, nubecita fría con copitos, cuchara y tapón hermético)",
+  "archivo": "shorts/2026-12-30-2130-sidra-pum.mp4",
+  "titulo": "¿Por qué la sidra hace PUM al destaparla? 🍾 #shorts",
+  "prueba": "largo-40s",
+  "publicacion": "pendiente"
  }
 ]

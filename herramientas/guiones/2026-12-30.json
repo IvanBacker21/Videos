@@ -54,7 +54,7 @@
  {
   "hora": "21:30",
   "slug": "sidra-pum",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "largo-40s",
   "tema": "¿Por qué la sidra hace ¡PUM! al destaparla? (el gas carbónico va disuelto a presión: en la champaña cerca de cinco bar a temperatura de servir, varias veces la presión de una llanta de coche; al quitar el corcho el CO2 sale tan rápido que forma ondas de choque supersónicas, como el escape de un cohete; al expandirse de golpe el gas se enfría unos 80–85 °C y condensa/congela vapor de agua y alcohol: la nubecita (gris o hasta azul si la botella está a 20 °C); MITO: la cuchara en el cuello de la botella no conserva el gas (Richard Zare, Stanford, catas a ciegas; Comité Champagne): lo que sirve es un tapón hermético y el frío; seguridad: nunca apuntar el corcho a nadie). Fuentes: Physics World (Six secrets of champagne), AIP Inside Science (blue fog after the cork pops), AIP Publishing / Physics of Fluids (supersonic shock waves), Live Science (champagne shockwaves), Decanter (cork speed, presión vs llanta), Maldita Ciencia (cucharilla), Directo al Paladar (Comité Champagne)",
   "fuentes": [
