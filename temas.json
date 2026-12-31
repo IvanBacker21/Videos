@@ -3350,5 +3350,30 @@
   "titulo": "¿Por qué la sidra hace PUM al destaparla? 🍾 #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube: Metricool id 495250915 21:30 (Buffer rechazó: publicación automática a YouTube no disponible en plan gratis); TikTok: Buffer 6b359f77bb0f54f22d95baaa 21:30"
+ },
+ {
+  "fecha": "2026-12-31",
+  "hora": "13:30",
+  "tema": "¿Por qué después de gritar ¡feliz año! amaneces RONCO? (la voz sale de las cuerdas (pliegues) vocales, que vibran y chocan entre sí cientos de veces por segundo; gritar las hace chocar más fuerte, se irritan y se hinchan; hinchadas vibran más lento e irregular y la voz sale ronca (laringitis por uso excesivo); truco: tomar agua y descansar la voz uno o dos días). Fuentes: NIH News in Health (Keep your voice sound), PBS NewsHour (Take care of your voice if you're yelling this weekend), The Conversation (Why might you wake up without a voice?), NIDCD (Hoarseness). NOTA: el guion de la mañana ('año volando') ya se había hecho el 27-dic 18:00 (repetido.py dio ⚠️); se cambió por este tema.",
+  "fuentes": [
+   "https://newsinhealth.nih.gov/issue/Apr2017/feature2",
+   "https://www.pbs.org/newshour/science/care-voice-case-youre-yelling-weekend",
+   "https://theconversation.com/curious-kids-why-might-you-wake-up-without-a-voice-132592",
+   "https://www.nidcd.nih.gov/sites/default/files/Documents/health/voice/NIDCD-Hoarseness.pdf"
+  ],
+  "formato": "¿por qué…? + cuerdas que chocan cientos de veces por segundo + gritar las hincha + vibran lento y chueco + truco + pregunta A o B",
+  "categoria": "cuerpo / garganta",
+  "tendencia": "Año Nuevo esta noche: cuenta regresiva a gritos; el 1 de enero muchos amanecen roncos",
+  "disparadores": [
+   "eres tú",
+   "truco útil",
+   "sorpresa"
+  ],
+  "duracion": 29.7,
+  "mejora": "PM.cuerdasVocales (pieza nueva: cuerdas vocales vistas desde arriba que respiran, vibran rapidísimo, chocan con chispitas al gritar y se hinchan rojas); tarjetas de onda lisa vs chueca; vaso de agua en la mano; irritación en la garganta al decir ¿RONCO?",
+  "archivo": "shorts/2026-12-31-1330-voz-ronca.mp4",
+  "titulo": "¿Por qué amaneces RONCO después de la fiesta? 🗣️ #shorts",
+  "prueba": "normal",
+  "publicacion": "pendiente"
  }
 ]

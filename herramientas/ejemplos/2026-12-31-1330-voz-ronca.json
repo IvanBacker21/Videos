@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-31-1330-voz-ronca",
+ "voz": {"modelo": "em_alex", "lang": "es-419", "speed": 1.0},
+ "escenas": [
+  {"tipo": "gancho", "titulo": "", "frases": ["¿Por qué después de gritar ¡feliz año! amaneces ronco?"]},
+  {"tipo": "cuerdas", "titulo": "", "frases": ["Tu voz sale de dos cuerdas en tu garganta que chocan cientos de veces por segundo."]},
+  {"tipo": "grito", "titulo": "", "frases": ["Al gritar chocan mucho más fuerte, se lastiman y se hinchan."]},
+  {"tipo": "ronca", "titulo": "", "frases": ["Hinchadas vibran más lento y chueco: por eso tu voz sale ronca."]},
+  {"tipo": "truco", "titulo": "", "frases": ["Truco: toma agua y deja descansar tu voz un par de días."]},
+  {"tipo": "remate", "titulo": "", "frases": ["¿Tú gritas la cuenta regresiva o nomás abrazas?"]},
+  {"tipo": "cierre", "titulo": "", "frases": ["¿Tienes algún dato curioso del que te gustaría que habláramos?", "Déjalo en los comentarios y síguenos para más datos."]}
+ ],
+ "resaltar": []
+}
