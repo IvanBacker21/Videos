@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-31-2130-segundo-extra",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "Hace diez años, el treinta y uno de diciembre duró un segundo más."
+   ]
+  },
+  {
+   "tipo": "minuto",
+   "titulo": "",
+   "frases": [
+    "Su último minuto tuvo sesenta y un segundos."
+   ]
+  },
+  {
+   "tipo": "luna",
+   "titulo": "",
+   "frases": [
+    "¿Por qué? La Luna jala los mares y ese roce frena poquito el giro de la Tierra."
+   ]
+  },
+  {
+   "tipo": "atomicos",
+   "titulo": "",
+   "frases": [
+    "Los relojes atómicos no se atrasan, así que a veces esperan a la Tierra con un segundo extra."
+   ]
+  },
+  {
+   "tipo": "fallas",
+   "titulo": "",
+   "frases": [
+    "Y un segundito así ya tumbó páginas como Reddit."
+   ]
+  },
+  {
+   "tipo": "sorpresa",
+   "titulo": "",
+   "frases": [
+    "Lo más loco: ahora la Tierra gira más rápido, y quizá haya que quitar un segundo."
+   ]
+  },
+  {
+   "tipo": "deshielo",
+   "titulo": "",
+   "frases": [
+    "El deshielo de los polos la frena, como patinadora que abre los brazos."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú traes tu reloj adelantado o a la hora exacta?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

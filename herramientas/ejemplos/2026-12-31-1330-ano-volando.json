@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-31-1330-ano-volando",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Sientes que este año se fue volando?"
+   ]
+  },
+  {
+   "tipo": "recuerdos",
+   "titulo": "",
+   "frases": [
+    "Tu cerebro mide el tiempo con recuerdos nuevos: primeras veces y sorpresas."
+   ]
+  },
+  {
+   "tipo": "rutina",
+   "titulo": "",
+   "frases": [
+    "Los días de rutina casi no se guardan y al recordarlos se aplastan."
+   ]
+  },
+  {
+   "tipo": "vacaciones",
+   "titulo": "",
+   "frases": [
+    "Por eso las vacaciones vuelan, pero al recordarlas parecen larguísimas."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Truco: haz cosas nuevas y el próximo año durará más."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tu año se fue volando o se hizo eterno?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

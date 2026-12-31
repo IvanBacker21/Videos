@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-31-1800-aire-ano-nuevo",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué el primero de enero amanece con el aire más sucio?"
+   ]
+  },
+  {
+   "tipo": "cohetes",
+   "titulo": "",
+   "frases": [
+    "Culpa de los cohetes: su humo trae partículas diminutas y metales."
+   ]
+  },
+  {
+   "tipo": "diez-veces",
+   "titulo": "",
+   "frases": [
+    "En la Ciudad de México llegan a subir diez veces en una noche."
+   ]
+  },
+  {
+   "tipo": "atrapado",
+   "titulo": "",
+   "frases": [
+    "Con frío y sin viento, el humo se queda atrapado."
+   ]
+  },
+  {
+   "tipo": "truco",
+   "titulo": "",
+   "frases": [
+    "Esa mañana, mejor no salgas a correr."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿En tu colonia truenan cohetes toda la noche o poquito?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
