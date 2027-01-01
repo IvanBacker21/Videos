@@ -1,0 +1,82 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "foquito-serie",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Por qué si se funde UN foquito se apaga toda la serie? (en las series viejas de focos incandescentes la corriente pasa por los foquitos en serie, uno tras otro; si el filamento de uno se funde, el circuito se abre y se apagan todos; las series modernas combinan tramos en serie conectados en paralelo y cada foco trae un 'shunt' (derivador): un alambrito con recubrimiento aislante que se derrite con el calor cuando el filamento se quema y entonces hace de puente para que siga pasando la corriente; los LED al fallar casi siempre hacen corto y dejan pasar la corriente; los LED gastan cerca de 70 % menos energía). Fuentes: U.S. Department of Energy (How do holiday lights work?), patente US4727449 'Filament bypass circuit' (Google Patents)",
+  "fuentes": [
+   "https://www.energy.gov/node/997476",
+   "https://patents.google.com/patent/US4727449"
+  ],
+  "tendencia": "fin de las fiestas: todos andan con las series de luces (y toca quitarlas y guardarlas después del 6 de enero)",
+  "formato": "¿por qué SIEMPRE…? + circuito en fila + corte + alambrito puente + pregunta A o B",
+  "categoria": "tecnología / casa (electricidad)",
+  "disparadores": [
+   "eres tú",
+   "sorpresa",
+   "¿ves? te dije"
+  ],
+  "guion": "herramientas/ejemplos/2027-01-01-1330-foquito-serie.json",
+  "visual": "Escenario: sala de casa con arbolito de papel (kit de sala navideña).\nEsc. 1 (gancho): el protagonista conecta una serie de foquitos chibi que se encienden; uno hace 'pfff' con humito y TODOS se apagan; cara de frustración.\nEsc. 2: vista 'por dentro' del cable: una bolita de luz (corriente) viaja de foquito en foquito en fila; los foquitos se toman de la mano.\nEsc. 3: un foquito suelta la mano (filamento roto con chispa), la bolita de luz se frena y la fila se oscurece en cadena.\nEsc. 4: lupa sobre un foquito nuevo: alambrito escondido que se enciende y se estira como puente; la bolita pasa por encima y los demás se vuelven a prender. Pieza nueva reutilizable: PM.serieFoquitos (serie de foquitos con estado encendido/apagado por foco y bolita de corriente).\nEsc. 5 (remate): dos letreros 'FOCO POR FOCO' (lupa) / 'SERIE NUEVA' (caja de tienda), pop cada uno, gesto de duda.",
+  "titulo_yt": "¿Por qué UN foquito apaga toda la serie? 💡 #shorts",
+  "descripcion_yt": "¿Tú revisas foquito por foquito o mejor compras otra serie?\nEn las series viejas la corriente pasa por los foquitos en fila: si uno se funde, el camino se corta y se apagan todos. Por eso las nuevas traen un alambrito escondido que hace de puente cuando el foco se quema.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #navidad #seriedeluces #ciencia #shorts",
+  "titulo_tt": "¿Por qué UN foquito apaga toda la serie? 💡",
+  "texto_tt": "El culpable es un circuito en fila 😤 Comenta: ¿tú revisas foquito por foquito o mejor compras otra serie? #datoscuriosos #navidad #ciencia #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "aguanieve",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Por qué a veces cae AGUANIEVE y no nieve? (los copos se forman en la nube; si toda la columna de aire hasta el suelo está bajo cero, los cristales llegan intactos como nieve; si en el camino atraviesan una capa de aire más cálido se derriten en parte, y al suelo llega una mezcla de agua y cristalitos de hielo (aguanieve); si después vuelven a encontrar aire muy frío parte del agua se recongela en bolitas; si se derriten del todo y el suelo está bajo cero es lluvia engelante; la atmósfera se enfría unos 6.5 °C por kilómetro de altura; tendencia: frente frío 16 y tormenta invernal con nieve y aguanieve en el norte de México en Año Nuevo 2027). Fuentes: Meteored (¿Qué está cayendo del cielo? Así se forman las precipitaciones del invierno), N+ (Nieve, aguanieve y granizo: en qué se diferencian), N+ (Frente frío 16 ocasionará caída de nieve y aguanieve)",
+  "fuentes": [
+   "https://www.meteored.cl/noticias/ciencia/que-esta-cayendo-del-cielo-asi-se-forman-las-distintas-precipitaciones-del-invierno.html",
+   "https://www.nmas.com.mx/ciencia-tecnologia/nieve-aguanieve-y-granizo-en-que-se-diferencian-y-como-se-forman/",
+   "https://www.nmas.com.mx/clima/primer-frente-frio-2027-mexico-ocasionara-caida-de-nieve-aguanieve-cuando-entra-numero-16/"
+  ],
+  "tendencia": "frente frío 16 y tercera tormenta invernal: pronóstico de nieve y aguanieve en el norte de México para Año Nuevo 2027",
+  "formato": "¿por qué…? + copos en la nube + todo bajo cero = nieve + capa tibia = se derriten a medias + mezcla + pregunta A o B",
+  "categoria": "clima / invierno",
+  "disparadores": [
+   "lo mexicano",
+   "sorpresa"
+  ],
+  "guion": "herramientas/ejemplos/2027-01-01-1800-aguanieve.json",
+  "visual": "Escenario: corte vertical del cielo de papel, de la nube al suelo (una calle del norte con techos blancos).\nEsc. 1 (gancho): el protagonista con bufanda saca la mano y le cae un copo-gota medio derretido (chapoteo); cara de '¿y esto?'.\nEsc. 2: copos chibi nacen en la nube y bajan por una 'escalera' de capas todas azul hielo con termómetros en '−'; llegan sonrientes al suelo como nieve.\nEsc. 3: aparece en medio una franja naranja de aire calientito; los copos la atraviesan y sudan/se derriten a medias (mitad gota, mitad copo). Pieza nueva reutilizable: PM.capasAire (columna de capas de aire con color y termómetro por capa).\nEsc. 4: al suelo llegan gotitas y cristalitos mezclados; letrero 'AGUANIEVE'; charquito con hielitos.\nEsc. 5 (remate): dos letreros 'SÍ' (copo-gota) / 'NO' (sol), pop cada uno, gesto de duda.",
+  "titulo_yt": "¿Por qué cae AGUANIEVE y no nieve? 🌨️ #shorts",
+  "descripcion_yt": "¿En tu ciudad ya cayó aguanieve alguna vez, sí o no?\nLos copos nacen en la nube: si todo el camino está bajo cero, llega nieve. Pero si en medio hay aire más calientito, se derriten a medias y al suelo llega una mezcla de agua y hielo: aguanieve.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #frentefrio #aguanieve #clima #shorts",
+  "titulo_tt": "¿Por qué cae aguanieve y no nieve? 🌨️",
+  "texto_tt": "Todo depende de una capa de aire calientito 🌡️ Comenta: ¿en tu ciudad ya cayó aguanieve alguna vez, sí o no? #datoscuriosos #frentefrio #clima #ciencia #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "21:30",
+  "slug": "cruda",
+  "estado": "listo",
+  "prueba": "largo-40s",
+  "tema": "¿Por qué la CRUDA se siente tan horrible? (el alcohol inhibe la liberación de la hormona antidiurética (vasopresina), que les pide a los riñones guardar agua: se orina más y amaneces con sed y boca seca, aunque la deshidratación no explica todo; el hígado convierte el alcohol en acetaldehído, compuesto tóxico (náusea, malestar); también hay inflamación y mal sueño; SORPRESA: las bebidas con más congéneres (whisky, brandy, vino tinto, licores oscuros) causan cruda más fuerte que las 'puras' como vodka o ginebra; MITO 1: 'curarla con otra' (la de la misma): solo aplaza los síntomas y suma toxicidad; MITO 2: el café/cafeína no la cura (práctica sin respaldo científico); lo único seguro es el tiempo; puede durar hasta 48 h). Fuentes: Swift y Davidson, Alcohol Health & Research World / NIAAA (Alcohol hangover: mechanisms and mediators, PMC6761819), Smithsonian Magazine (Your complete guide to the science of hangovers), PBS NewsHour (Hung over? Here's what your body is telling you), Monash Lens (The hair of the dog and other hangover cure fallacies)",
+  "fuentes": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6761819",
+   "https://www.smithsonianmag.com/science-nature/your-complete-guide-to-the-science-of-hangovers-180948074/",
+   "https://www.pbs.org/newshour/health/hung-over-heres-what-your-body-is-telling-you",
+   "https://lens.monash.edu/@politics-society/2018/11/07/1363946/the-hair-of-the-dog-and-other-drunken-fallacies"
+  ],
+  "tendencia": "1 de enero: el día de la cruda después de la fiesta de Año Nuevo",
+  "formato": "LARGO: gancho camión + hormona/riñones + boca seca + hígado/acetaldehído + sorpresa a la mitad (bebidas oscuras peor) + mito 1 (otra cerveza) + mito 2 (café) + pregunta A o B. Tono informativo, sin glamorizar el alcohol.",
+  "categoria": "cuerpo / mito",
+  "disparadores": [
+   "eres tú",
+   "lo mexicano",
+   "¿ves? te dije"
+  ],
+  "guion": "herramientas/ejemplos/2027-01-01-2130-cruda.json",
+  "visual": "Acción nueva cada 4–6 s. Escenario: recámara de papel de mañana con cortinas y despertador; luego 'vista por dentro' del cuerpo (kit de órganos chibi). Tono chistoso, sin mostrar a nadie bebiendo: solo botellas/vasos chibi sin marca.\nEsc. 1 (gancho): el protagonista despierta despeinado con ojeras y un camioncito de juguete le pasa por encima dejando huellitas; estrellitas alrededor de la cabeza.\nEsc. 2: riñones chibi con cubeta de agua; una gotita de alcohol le tapa la boca a un mensajerito-hormona; los riñones sueltan la cubeta.\nEsc. 3: el protagonista corre al baño varias veces (puerta que abre y cierra en bucle); luego la boca seca como desierto con cactus.\nEsc. 4: hígado chibi trabajador en una fábrica: entra 'alcohol' y sale una bolita verde gruñona con letrero 'ACETALDEHÍDO' que le da vueltas al estómago.\nEsc. 5 (sorpresa a la mitad): dos vasos chibi, uno oscuro con carita maloso y uno transparente; báscula de 'CRUDA' que se inclina al oscuro. Pieza nueva reutilizable: PM.vasoChibi (vaso con color de líquido configurable y carita).\nEsc. 6 (mito 1): una cerveza chibi con capa de superhéroe llega a 'salvar'; sello rojo 'MITO'; la cruda solo se empuja a un reloj más adelante.\nEsc. 7 (mito 2): taza de café chibi intenta levantar al protagonista y no puede; reloj de arena que baja = 'EL TIEMPO'.\nEsc. 8 (remate): dos letreros 'MENUDO' (plato de caldo) / 'CHILAQUILES' (plato rojo/verde), pop cada uno, gesto de duda.",
+  "titulo_yt": "¿Por qué la CRUDA se siente tan horrible? 🥴 #shorts",
+  "descripcion_yt": "¿Tú eres de menudo o de chilaquiles para la cruda?\nEl alcohol apaga la hormona que le pide a tus riñones guardar agua, y tu hígado lo convierte en acetaldehído, una sustancia tóxica. Sorpresa: las bebidas oscuras dan peor cruda que las transparentes. ¿Curarla con otra cerveza o con café? Mito: lo único seguro es el tiempo.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #añonuevo #cruda #cuerpohumano #ciencia #shorts",
+  "titulo_tt": "¿Por qué la cruda se siente tan horrible? 🥴",
+  "texto_tt": "Y no, otra cerveza no la cura 🙅 Comenta: ¿tú eres de menudo o de chilaquiles para la cruda? #datoscuriosos #añonuevo #cruda #ciencia #aprendeentiktok",
+  "pedido": false
+ }
+]

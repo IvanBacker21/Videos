@@ -1,0 +1,54 @@
+{
+ "id": "2027-01-01-1800-aguanieve",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué a veces cae AGUANIEVE y no nieve?"
+   ]
+  },
+  {
+   "tipo": "bajo-cero",
+   "titulo": "",
+   "frases": [
+    "Los copos nacen en la nube; si todo el camino está bajo cero, llega nieve."
+   ]
+  },
+  {
+   "tipo": "capa-tibia",
+   "titulo": "",
+   "frases": [
+    "Pero si en medio hay aire más calientito, se derriten a medias."
+   ]
+  },
+  {
+   "tipo": "mezcla",
+   "titulo": "",
+   "frases": [
+    "Y al suelo llega una mezcla de agua y hielo: aguanieve."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿En tu ciudad ya cayó aguanieve alguna vez, sí o no?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

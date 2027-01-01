@@ -1,0 +1,54 @@
+{
+ "id": "2027-01-01-1330-foquito-serie",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué si se funde UN foquito se apaga toda la serie?"
+   ]
+  },
+  {
+   "tipo": "fila",
+   "titulo": "",
+   "frases": [
+    "En las series viejas, la corriente pasa por los foquitos en fila."
+   ]
+  },
+  {
+   "tipo": "corte",
+   "titulo": "",
+   "frases": [
+    "Si uno se funde, el camino se corta y se apagan todos."
+   ]
+  },
+  {
+   "tipo": "puente",
+   "titulo": "",
+   "frases": [
+    "Por eso las nuevas traen un alambrito escondido que hace de puente."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú revisas foquito por foquito o mejor compras otra serie?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

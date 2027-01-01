@@ -1,0 +1,75 @@
+{
+ "id": "2027-01-01-2130-cruda",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Por qué la cruda te hace sentir como si te hubiera atropellado un camión?"
+   ]
+  },
+  {
+   "tipo": "hormona",
+   "titulo": "",
+   "frases": [
+    "Primero, el alcohol apaga la hormona que le pide a tus riñones guardar agua."
+   ]
+  },
+  {
+   "tipo": "boca-seca",
+   "titulo": "",
+   "frases": [
+    "Vas al baño una y otra vez, y amaneces con la boca seca."
+   ]
+  },
+  {
+   "tipo": "higado",
+   "titulo": "",
+   "frases": [
+    "Además, tu hígado convierte el alcohol en acetaldehído, una sustancia tóxica que te revuelve el estómago."
+   ]
+  },
+  {
+   "tipo": "oscuras",
+   "titulo": "",
+   "frases": [
+    "Sorpresa: las bebidas oscuras, como el whisky o el vino tinto, dan peor cruda que el vodka."
+   ]
+  },
+  {
+   "tipo": "otra-cerveza",
+   "titulo": "",
+   "frases": [
+    "¿Y curarla con otra cerveza? Mito: solo la aplazas y le sumas más alcohol."
+   ]
+  },
+  {
+   "tipo": "cafe",
+   "titulo": "",
+   "frases": [
+    "El café tampoco la cura. Lo único seguro es el tiempo."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú eres de menudo o de chilaquiles para la cruda?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
