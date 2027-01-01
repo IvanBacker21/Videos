@@ -3400,5 +3400,30 @@
   "titulo": "¿Por qué el 1 de enero el aire está tan SUCIO? 🎆 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool id 496845808 18:00 (Buffer rechazó: publicación automática a YouTube no disponible en plan gratis); TikTok: Buffer 6b36c3a0392b2fb2d35a4034 18:00"
+ },
+ {
+  "fecha": "2026-12-31",
+  "hora": "21:30",
+  "tema": "Hace diez años el 31 de diciembre duró un segundo MÁS (segundo intercalar: el 31-dic-2016 a las 23:59:60 UTC, 17:59:60 en CDMX, ese minuto tuvo 61 segundos y el día 86 401; se han agregado 27 desde 1972; la Tierra se frena sobre todo por las mareas que causa la Luna, y los relojes atómicos son más de un millón de veces más precisos, así que se agrega un segundo para que el tiempo civil no se separe del giro de la Tierra; el segundo intercalar de 2012 causó fallas en Reddit, Linux y Qantas (reservaciones de aerolíneas); SORPRESA: desde hace unos años la Tierra gira un poquito más rápido (núcleo), y quizá haga falta un segundo intercalar NEGATIVO hacia 2029; el deshielo de los polos mueve masa al ecuador y frena el giro, como una patinadora que abre los brazos; en 2022 se decidió cambiar las reglas para los años 2030). Fuentes: timeanddate (leap seconds), PBS NewsHour/AP (negative leap second 2029, Agnew/Nature), NPR (2016 leap second, relojes atómicos, fallas en aerolíneas), Scientific American (should we abandon the leap second)",
+  "fuentes": [
+   "https://timeanddate.com/time/leapseconds.html",
+   "https://pbs.org/newshour/science/timekeepers-may-subtract-a-second-from-clocks-as-soon-as-2029-as-planet-spins-slightly-faster",
+   "https://www.npr.org/sections/thetwo-way/2016/12/29/507422729/with-a-leap-second-2016-promises-to-linger-just-a-little-bit-longer",
+   "https://www.scientificamerican.com/article/leap-seconds-may-be-abandoned-by-the-worlds-timekeepers",
+   "https://www.timeanddate.com/time/negative-leap-second.html"
+  ],
+  "formato": "LARGO: dato sorpresa + minuto de sesenta y un segundos + Luna que frena + relojes atómicos + fallas en Reddit + sorpresa a la mitad (ahora gira más rápido) + deshielo/patinadora + pregunta A o B",
+  "categoria": "Tierra / tiempo (física)",
+  "tendencia": "cuenta regresiva de Año Nuevo; aniversario diez del último segundo intercalar (31-dic-2016)",
+  "disparadores": [
+   "sorpresa",
+   "¿ves? te dije"
+  ],
+  "duracion": 44.0,
+  "mejora": "PM.relojDigital (pieza nueva: reloj digital de cartulina con números LED que brillan y cambian, parpadeo, carita opcional; usado como cuenta regresiva 23:59:60, reloj atómico serio y tablero de vuelos 'RETRASO'); guion alargado a ~37 s de contenido (minuto que marcó :60, roce de mareas, aerolíneas)",
+  "archivo": "shorts/2026-12-31-2130-segundo-extra.mp4",
+  "titulo": "¿El 31 de diciembre duró un segundo MÁS? ⏱️ #shorts",
+  "prueba": "largo-40s",
+  "publicacion": "pendiente"
  }
 ]
