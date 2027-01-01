@@ -29,7 +29,7 @@
  {
   "hora": "18:00",
   "slug": "aguanieve",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "normal",
   "tema": "¿Por qué a veces cae AGUANIEVE y no nieve? (los copos se forman en la nube; si toda la columna de aire hasta el suelo está bajo cero, los cristales llegan intactos como nieve; si en el camino atraviesan una capa de aire más cálido se derriten en parte, y al suelo llega una mezcla de agua y cristalitos de hielo (aguanieve); si después vuelven a encontrar aire muy frío parte del agua se recongela en bolitas; si se derriten del todo y el suelo está bajo cero es lluvia engelante; la atmósfera se enfría unos 6.5 °C por kilómetro de altura; tendencia: frente frío 16 y tormenta invernal con nieve y aguanieve en el norte de México en Año Nuevo 2027). Fuentes: Meteored (¿Qué está cayendo del cielo? Así se forman las precipitaciones del invierno), N+ (Nieve, aguanieve y granizo: en qué se diferencian), N+ (Frente frío 16 ocasionará caída de nieve y aguanieve)",
   "fuentes": [

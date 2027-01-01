@@ -3449,5 +3449,28 @@
   "titulo": "¿Por qué el caldo se hace GELATINA en el refri? 🍲 #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool id 498032765 13:30 (Buffer rechazó: publicación automática a YouTube no disponible en plan gratis); TikTok: Buffer 6b37dfb2bb0f54f22d8b26c1 13:30"
+ },
+ {
+  "fecha": "2027-01-01",
+  "hora": "18:00",
+  "tema": "¿Por qué a veces cae AGUANIEVE y no nieve? (los copos se forman en la nube; si toda la columna de aire hasta el suelo está bajo cero, los cristales llegan intactos como nieve; si en el camino atraviesan una capa de aire más cálido se derriten en parte, y al suelo llega una mezcla de agua y cristalitos de hielo (aguanieve); si después vuelven a encontrar aire muy frío parte del agua se recongela en bolitas; si se derriten del todo y el suelo está bajo cero es lluvia engelante; la atmósfera se enfría unos 6.5 °C por kilómetro de altura; tendencia: frente frío 16 y tormenta invernal con nieve y aguanieve en el norte de México en Año Nuevo 2027). Fuentes: Meteored (¿Qué está cayendo del cielo? Así se forman las precipitaciones del invierno), N+ (Nieve, aguanieve y granizo: en qué se diferencian), N+ (Frente frío 16 ocasionará caída de nieve y aguanieve)",
+  "fuentes": [
+   "https://www.meteored.cl/noticias/ciencia/que-esta-cayendo-del-cielo-asi-se-forman-las-distintas-precipitaciones-del-invierno.html",
+   "https://www.nmas.com.mx/ciencia-tecnologia/nieve-aguanieve-y-granizo-en-que-se-diferencian-y-como-se-forman/",
+   "https://www.nmas.com.mx/clima/primer-frente-frio-2027-mexico-ocasionara-caida-de-nieve-aguanieve-cuando-entra-numero-16/"
+  ],
+  "formato": "¿por qué…? + copos en la nube + todo bajo cero = nieve + capa tibia = se derriten a medias + mezcla + pregunta A o B",
+  "categoria": "clima / invierno",
+  "tendencia": "frente frío 16 y tercera tormenta invernal: pronóstico de nieve y aguanieve en el norte de México para Año Nuevo 2027",
+  "disparadores": [
+   "lo mexicano",
+   "sorpresa"
+  ],
+  "duracion": 25.0,
+  "mejora": "PM.copoChibi (pieza nueva: copo de nieve chibi con carita que se derrite a medias y suda); corte del cielo con capas de aire que pasan de todas frías a una capa tibia naranja; copo medio derretido que cae en la mano en el gancho; mezcla de gotitas y cristalitos; charquito con hielitos",
+  "archivo": "shorts/2027-01-01-1800-aguanieve.mp4",
+  "titulo": "¿Por qué cae AGUANIEVE y no nieve? 🌨️ #shorts",
+  "prueba": "normal",
+  "publicacion": "pendiente"
  }
 ]
