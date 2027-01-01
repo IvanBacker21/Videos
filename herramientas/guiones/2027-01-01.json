@@ -1,28 +1,29 @@
 [
  {
   "hora": "13:30",
-  "slug": "foquito-serie",
-  "estado": "listo",
+  "slug": "caldo-gelatina",
+  "estado": "producido",
   "prueba": "normal",
-  "tema": "¿Por qué si se funde UN foquito se apaga toda la serie? (en las series viejas de focos incandescentes la corriente pasa por los foquitos en serie, uno tras otro; si el filamento de uno se funde, el circuito se abre y se apagan todos; las series modernas combinan tramos en serie conectados en paralelo y cada foco trae un 'shunt' (derivador): un alambrito con recubrimiento aislante que se derrite con el calor cuando el filamento se quema y entonces hace de puente para que siga pasando la corriente; los LED al fallar casi siempre hacen corto y dejan pasar la corriente; los LED gastan cerca de 70 % menos energía). Fuentes: U.S. Department of Energy (How do holiday lights work?), patente US4727449 'Filament bypass circuit' (Google Patents)",
+  "tema": "¿Por qué el caldo de pollo amanece como GELATINA en el refri? (los huesos, la piel, el cartílago y las patitas tienen colágeno; con horas de hervor se convierte en gelatina que queda disuelta en el caldo; al enfriarse, las moléculas de gelatina se enredan en una red que atrapa el agua y el caldo se cuaja; al calentarlo (cerca de la temperatura del cuerpo) se deshace y vuelve a ser líquido; un caldo que cuaja tiene mucha gelatina: salió sustancioso). REEMPLAZA al tema de la mañana 'foquito-serie', que ya se había hecho el 19-dic (repetido.py ⚠️). Fuentes: Harold McGee, On Food and Cooking (Gelatin jellies, vía ckbk), Cook's Illustrated (All About Gelatin), Scientific American (What is Jell-O?)",
   "fuentes": [
-   "https://www.energy.gov/node/997476",
-   "https://patents.google.com/patent/US4727449"
+   "https://app.ckbk.com/reference/food00011c11s001e004",
+   "https://www.cooksillustrated.com/how_tos/all-about-gelatin",
+   "https://www.scientificamerican.com/article/what-is-jell-o-how-does-i/"
   ],
-  "tendencia": "fin de las fiestas: todos andan con las series de luces (y toca quitarlas y guardarlas después del 6 de enero)",
-  "formato": "¿por qué SIEMPRE…? + circuito en fila + corte + alambrito puente + pregunta A o B",
-  "categoria": "tecnología / casa (electricidad)",
+  "tendencia": "1 de enero: recalentado, caldos y pozole en el refri después de la cena de Año Nuevo, con el frente frío 16",
+  "formato": "¿por qué…? + refri con caldo que tiembla + olla con huesos/piel/patitas (colágeno) + lupa: red que atrapa el agua + microondas: vuelve a ser caldo + pregunta A o B",
+  "categoria": "comida / casa (química de la cocina)",
   "disparadores": [
    "eres tú",
    "sorpresa",
-   "¿ves? te dije"
+   "truco útil"
   ],
-  "guion": "herramientas/ejemplos/2027-01-01-1330-foquito-serie.json",
-  "visual": "Escenario: sala de casa con arbolito de papel (kit de sala navideña).\nEsc. 1 (gancho): el protagonista conecta una serie de foquitos chibi que se encienden; uno hace 'pfff' con humito y TODOS se apagan; cara de frustración.\nEsc. 2: vista 'por dentro' del cable: una bolita de luz (corriente) viaja de foquito en foquito en fila; los foquitos se toman de la mano.\nEsc. 3: un foquito suelta la mano (filamento roto con chispa), la bolita de luz se frena y la fila se oscurece en cadena.\nEsc. 4: lupa sobre un foquito nuevo: alambrito escondido que se enciende y se estira como puente; la bolita pasa por encima y los demás se vuelven a prender. Pieza nueva reutilizable: PM.serieFoquitos (serie de foquitos con estado encendido/apagado por foco y bolita de corriente).\nEsc. 5 (remate): dos letreros 'FOCO POR FOCO' (lupa) / 'SERIE NUEVA' (caja de tienda), pop cada uno, gesto de duda.",
-  "titulo_yt": "¿Por qué UN foquito apaga toda la serie? 💡 #shorts",
-  "descripcion_yt": "¿Tú revisas foquito por foquito o mejor compras otra serie?\nEn las series viejas la corriente pasa por los foquitos en fila: si uno se funde, el camino se corta y se apagan todos. Por eso las nuevas traen un alambrito escondido que hace de puente cuando el foco se quema.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #navidad #seriedeluces #ciencia #shorts",
-  "titulo_tt": "¿Por qué UN foquito apaga toda la serie? 💡",
-  "texto_tt": "El culpable es un circuito en fila 😤 Comenta: ¿tú revisas foquito por foquito o mejor compras otra serie? #datoscuriosos #navidad #ciencia #aprendeentiktok",
+  "guion": "herramientas/ejemplos/2027-01-01-1330-caldo-gelatina.json",
+  "visual": "Cocina de papel. 1: refri se abre, tóper de caldo cuajado que tiembla (zoom). 2: olla hirviendo, caen hueso, piel y patita; letreros HUESOS/PIEL/PATITAS, COLÁGENO → GELATINA con hilitos dorados. 3: lupa sobre el caldo: hilitos sueltos se vuelven red y atrapan gotitas (PM.caldoGel vista 'red'), termómetro baja, ¡SE CUAJA!. 4: el tóper entra al microondas, ding, sale líquido con vapor; pulgar arriba y SUSTANCIOSO. 5: letreros CON PATITAS / SIN PATITAS.",
+  "titulo_yt": "¿Por qué el caldo se hace GELATINA en el refri? 🍲 #shorts",
+  "descripcion_yt": "¿Y tú: caldo de pollo con patitas o sin patitas?\nLos huesos, la piel y las patitas del pollo tienen colágeno; con horas de hervor se vuelve gelatina. En el frío esa gelatina forma una red que atrapa el agua y el caldo se cuaja. Al calentarlo vuelve a ser líquido, y si se cuaja es señal de que salió sustancioso.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #caldodepollo #cocina #ciencia #shorts",
+  "titulo_tt": "¿Por qué el caldo se hace gelatina en el refri? 🍲",
+  "texto_tt": "No está echado a perder: es colágeno 🍗 Comenta: ¿tú haces el caldo de pollo con patitas o sin patitas? #datoscuriosos #caldodepollo #cocina #ciencia #aprendeentiktok",
   "pedido": false
  },
  {

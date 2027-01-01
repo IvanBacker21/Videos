@@ -3425,5 +3425,29 @@
   "titulo": "¿El 31 de diciembre duró un segundo MÁS? ⏱️ #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube: Metricool id 497041847 21:30 (Buffer rechazó: publicación automática a YouTube no disponible en plan gratis); TikTok: Buffer 6b36ee7d7dc5efb273f24af0 21:30"
+ },
+ {
+  "fecha": "2027-01-01",
+  "hora": "13:30",
+  "tema": "¿Por qué el caldo de pollo amanece como GELATINA en el refri? (los huesos, la piel, el cartílago y las patitas tienen colágeno; con horas de hervor se convierte en gelatina que queda disuelta en el caldo; al enfriarse, las moléculas de gelatina se enredan en una red que atrapa el agua y el caldo se cuaja; al calentarlo (cerca de la temperatura del cuerpo) se deshace y vuelve a ser líquido; un caldo que cuaja tiene mucha gelatina: salió sustancioso). REEMPLAZA al tema de la mañana 'foquito-serie', que ya se había hecho el 19-dic (repetido.py ⚠️). Fuentes: Harold McGee, On Food and Cooking (Gelatin jellies, vía ckbk), Cook's Illustrated (All About Gelatin), Scientific American (What is Jell-O?)",
+  "fuentes": [
+   "https://app.ckbk.com/reference/food00011c11s001e004",
+   "https://www.cooksillustrated.com/how_tos/all-about-gelatin",
+   "https://www.scientificamerican.com/article/what-is-jell-o-how-does-i/"
+  ],
+  "formato": "¿por qué…? + refri con caldo que tiembla + olla con huesos/piel/patitas (colágeno) + lupa: red que atrapa el agua + microondas: vuelve a ser caldo + pregunta A o B",
+  "categoria": "comida / casa (química de la cocina)",
+  "tendencia": "1 de enero: recalentado, caldos y pozole en el refri después de la cena de Año Nuevo, con el frente frío 16",
+  "disparadores": [
+   "eres tú",
+   "sorpresa",
+   "truco útil"
+  ],
+  "duracion": 28.5,
+  "mejora": "PM.caldoGel (pieza nueva: tóper de caldo con carita que se cuaja y tiembla como gelatina + vista 'red' para lupa: hilitos de gelatina que se vuelven red y atrapan gotitas de agua); zoom al refri en el gancho; ingredientes que caen a la olla; tóper que entra y sale del microondas",
+  "archivo": "shorts/2027-01-01-1330-caldo-gelatina.mp4",
+  "titulo": "¿Por qué el caldo se hace GELATINA en el refri? 🍲 #shorts",
+  "prueba": "normal",
+  "publicacion": "pendiente"
  }
 ]

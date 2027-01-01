@@ -1,5 +1,5 @@
 {
- "id": "2027-01-01-1330-foquito-serie",
+ "id": "2027-01-01-1330-caldo-gelatina",
  "voz": {
   "modelo": "em_alex",
   "lang": "es-419",
@@ -10,35 +10,35 @@
    "tipo": "gancho",
    "titulo": "",
    "frases": [
-    "¿Por qué si se funde UN foquito se apaga toda la serie?"
+    "¿Por qué el caldo de pollo amanece como GELATINA en el refri?"
    ]
   },
   {
-   "tipo": "fila",
+   "tipo": "colageno",
    "titulo": "",
    "frases": [
-    "En las series viejas, la corriente pasa por los foquitos en fila."
+    "Los huesos, la piel y las patitas tienen colágeno, y al hervir horas se vuelve gelatina."
    ]
   },
   {
-   "tipo": "corte",
+   "tipo": "red",
    "titulo": "",
    "frases": [
-    "Si uno se funde, el camino se corta y se apagan todos."
+    "Con el frío, esa gelatina arma una red que atrapa el agua y se cuaja."
    ]
   },
   {
-   "tipo": "puente",
+   "tipo": "calienta",
    "titulo": "",
    "frases": [
-    "Por eso las nuevas traen un alambrito escondido que hace de puente."
+    "Al calentarlo se vuelve caldo otra vez, y si se cuaja, es señal de que salió sustancioso."
    ]
   },
   {
    "tipo": "remate",
    "titulo": "",
    "frases": [
-    "¿Tú revisas foquito por foquito o mejor compras otra serie?"
+    "¿Y tú: caldo de pollo con patitas o sin patitas?"
    ]
   },
   {
