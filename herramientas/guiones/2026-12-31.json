@@ -58,7 +58,7 @@
  {
   "hora": "21:30",
   "slug": "segundo-extra",
-  "estado": "listo",
+  "estado": "producido",
   "prueba": "largo-40s",
   "tema": "Hace diez años el 31 de diciembre duró un segundo MÁS (segundo intercalar: el 31-dic-2016 a las 23:59:60 UTC, 17:59:60 en CDMX, ese minuto tuvo 61 segundos y el día 86 401; se han agregado 27 desde 1972; la Tierra se frena sobre todo por las mareas que causa la Luna, y los relojes atómicos son más de un millón de veces más precisos, así que se agrega un segundo para que el tiempo civil no se separe del giro de la Tierra; el segundo intercalar de 2012 causó fallas en Reddit, Linux y Qantas (reservaciones de aerolíneas); SORPRESA: desde hace unos años la Tierra gira un poquito más rápido (núcleo), y quizá haga falta un segundo intercalar NEGATIVO hacia 2029; el deshielo de los polos mueve masa al ecuador y frena el giro, como una patinadora que abre los brazos; en 2022 se decidió cambiar las reglas para los años 2030). Fuentes: timeanddate (leap seconds), PBS NewsHour/AP (negative leap second 2029, Agnew/Nature), NPR (2016 leap second, relojes atómicos, fallas en aerolíneas), Scientific American (should we abandon the leap second)",
   "fuentes": [
