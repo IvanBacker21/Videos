@@ -3497,5 +3497,29 @@
   "titulo": "¿Por qué la CRUDA se siente tan horrible? 🥴 #shorts",
   "prueba": "largo-40s",
   "publicacion": "YouTube: Metricool id 498609690 21:30 (Buffer rechazó: publicación automática a YouTube no disponible en plan gratis); TikTok: Buffer 6b3840c9392b2fb2d3fbf2eb 21:30"
+ },
+ {
+  "fecha": "2027-01-02",
+  "hora": "13:30",
+  "tema": "¿Por qué se te pone todo NEGRO al levantarte rápido? (al ponerte de pie la gravedad jala cerca de 800 ml —casi un litro— de sangre hacia las piernas y el abdomen; por unos segundos baja la presión y llega menos sangre al cerebro: se nubla la vista y te mareas; los barorreceptores del cuello y del corazón lo detectan y el corazón late más rápido y los vasos se aprietan para subir la presión; truco: levantarse despacio, en dos tiempos; si pasa seguido o hay desmayo, al médico). REEMPLAZA al tema de la mañana 'tronar-dedos', que ya se había hecho el 22-dic 13:30 (repetido.py ⚠️). Fuentes: Better Health Channel (Dizziness and orthostatic hypotension), Manual MSD (Mareos o aturdimiento al ponerse de pie), Mayo Clinic (Hipotensión ortostática)",
+  "fuentes": [
+   "https://betterhealth.vic.gov.au/health/conditionsandtreatments/dizziness-orthostatic-hypotension",
+   "https://www.msdmanuals.com/es/hogar/trastornos-del-corazón-y-los-vasos-sanguíneos/síntomas-de-los-trastornos-cardiovasculares/mareos-o-aturdimiento-al-ponerse-de-pie",
+   "https://www.mayoclinic.org/es/diseases-conditions/orthostatic-hypotension/symptoms-causes/syc-20352548"
+  ],
+  "formato": "¿por qué…? + brinco de la cama y todo negro + cuerpo transparente: la sangre baja a las piernas + cabeza pálida y vista nublada + corazón que acelera + truco + pregunta A o B",
+  "categoria": "cuerpo / circulación",
+  "tendencia": "algo que TODOS han vivido; vacaciones de fin de año: siestas en el sillón, desvelos y levantarse de golpe",
+  "disparadores": [
+   "eres tú",
+   "truco útil",
+   "sorpresa"
+  ],
+  "duracion": 27.5,
+  "mejora": "PM.cuerpoSangre (pieza nueva: cuerpo transparente con la sangre que baja a las piernas, cabeza que palidece y corazón que acelera) + PM.vistaNublada (marco negro de nubecitas que se cierra con estrellitas); brinco de la cama con rayitas de movimiento y espirales de mareo",
+  "archivo": "shorts/2027-01-02-1330-vista-negra.mp4",
+  "titulo": "¿Por qué se te pone todo NEGRO al pararte? 😵 #shorts",
+  "prueba": "normal",
+  "publicacion": "pendiente"
  }
 ]

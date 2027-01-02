@@ -1,30 +1,29 @@
 [
  {
   "hora": "13:30",
-  "slug": "tronar-dedos",
+  "slug": "vista-negra",
   "estado": "listo",
   "prueba": "normal",
-  "tema": "¿Tronarte los dedos da ARTRITIS? (al jalar el dedo baja la presión del líquido sinovial y se abre de golpe una cavidad/burbuja de gas (cavitación; Kawchuk et al. 2015, PLOS ONE, con resonancia magnética en tiempo real): eso es el crac, no el estallido de una burbuja; la burbuja permanece hasta unos veinte minutos, por eso el mismo dedo no vuelve a tronar luego luego; MITO: no hay evidencia de que cause artritis; el doctor Donald Unger se tronó solo los dedos de una mano por más de cincuenta años y ninguna de las dos manos tuvo artritis (Ig Nobel 2009)). Fuentes: Science News (Researchers pull fingers to solve why knuckles crack), NPR (Why knuckles crack, 2015), JSTOR Daily (What happens when you crack your knuckles)",
+  "tema": "¿Por qué se te pone todo NEGRO al levantarte rápido? (al ponerte de pie la gravedad jala cerca de 800 ml —casi un litro— de sangre hacia las piernas y el abdomen; por unos segundos baja la presión y llega menos sangre al cerebro: se nubla la vista y te mareas; los barorreceptores del cuello y del corazón lo detectan y el corazón late más rápido y los vasos se aprietan para subir la presión; truco: levantarse despacio, en dos tiempos; si pasa seguido o hay desmayo, al médico). REEMPLAZA al tema de la mañana 'tronar-dedos', que ya se había hecho el 22-dic 13:30 (repetido.py ⚠️). Fuentes: Better Health Channel (Dizziness and orthostatic hypotension), Manual MSD (Mareos o aturdimiento al ponerse de pie), Mayo Clinic (Hipotensión ortostática)",
   "fuentes": [
-   "https://www.sciencenews.org/article/researchers-pull-fingers-solve-why-knuckles-crack",
-   "https://www.npr.org/sections/health-shots/2015/04/15/399636388/why-knuckles-crack",
-   "https://daily.jstor.org/happens-crack-knuckles",
-   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549"
+   "https://betterhealth.vic.gov.au/health/conditionsandtreatments/dizziness-orthostatic-hypotension",
+   "https://www.msdmanuals.com/es/hogar/trastornos-del-corazón-y-los-vasos-sanguíneos/síntomas-de-los-trastornos-cardiovasculares/mareos-o-aturdimiento-al-ponerse-de-pie",
+   "https://www.mayoclinic.org/es/diseases-conditions/orthostatic-hypotension/symptoms-causes/syc-20352548"
   ],
-  "tendencia": "hábito universal + mito que todos han oído de la abuela ('te va a dar artritis'); regreso a la rutina tras las fiestas",
-  "formato": "mito en el gancho + mecanismo (burbuja) + dato raro (veinte minutos) + prueba (experimento de una sola mano) + pregunta A o B",
-  "categoria": "cuerpo / mito",
+  "tendencia": "algo que TODOS han vivido; vacaciones de fin de año: siestas en el sillón, desvelos y levantarse de golpe",
+  "formato": "¿por qué…? + brinco de la cama y todo negro + cuerpo transparente: la sangre baja a las piernas + cabeza pálida y vista nublada + corazón que acelera + truco + pregunta A o B",
+  "categoria": "cuerpo / circulación",
   "disparadores": [
-   "¿ves? te dije",
    "eres tú",
+   "truco útil",
    "sorpresa"
   ],
-  "guion": "herramientas/ejemplos/2027-01-02-1330-tronar-dedos.json",
-  "visual": "Escenario: sala de papel con sillón; protagonista chibi entrelazando los dedos.\nEsc. 1 (gancho): el protagonista se truena los dedos ('¡CRAC!' en letras de cartulina) y una abuelita chibi aparece con el dedo levantado y globo '¡ARTRITIS!' con signo de interrogación.\nEsc. 2: zoom a un nudillo en corte (dos huesitos con cojín de líquido azul); los huesos se separan y se infla de golpe una burbuja blanca con pop y onda de sonido. Pieza nueva reutilizable: PM.articulacionCorte (dos huesos + líquido, con burbuja animable).\nEsc. 3: el protagonista intenta tronar el mismo dedo y no suena; reloj de arena/cronómetro con '20 min' y la burbuja encogiéndose poco a poco.\nEsc. 4: doctor chibi con bata y calendario que pasa hojas rápido; una mano tronada y otra no; al final rayos X de ambas manos con palomita verde en las dos.\nEsc. 5 (remate): dos letreros 'ME LOS TRUENO' / 'ME DA COSA', pop cada uno, gesto de duda.",
-  "titulo_yt": "¿Tronarte los dedos da ARTRITIS? 🤞 #shorts",
-  "descripcion_yt": "¿Tú te truenas los dedos o te da cosa oírlo?\nEl crac es una burbuja de gas que se abre de golpe en la articulación; por eso tarda hasta veinte minutos en volver a tronar. Y un doctor se tronó una sola mano más de cincuenta años: ninguna tiene artritis.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #cuerpohumano #mitos #ciencia #shorts",
-  "titulo_tt": "¿Tronarte los dedos da artritis? 🤞",
-  "texto_tt": "Lo que suena no son tus huesos 👀 Comenta: ¿tú te truenas los dedos o te da cosa oírlo? #datoscuriosos #mitos #cuerpohumano #ciencia #aprendeentiktok",
+  "guion": "herramientas/ejemplos/2027-01-02-1330-vista-negra.json",
+  "visual": "Recámara de papel. 1: el protagonista sentado en la cama se levanta de un brinco y la vista se cierra en negro con estrellitas (PM.vistaNublada) y espirales de mareo. 2: PM.cuerpoSangre (nuevo): la sangre baja a las piernas con flechas de GRAVEDAD y 'CASI UN LITRO'. 3: cabeza pálida 'MENOS SANGRE', vista nublada y luego '¡PUM PUM!': el corazón acelera y la sangre sube. 4: sentado en la cama con cronómetro: 'TRUCO', '1 · SIÉNTATE', '2 · PÁRATE'. 5: letreros 'DE LA CAMA' / 'DEL SILLÓN'.",
+  "titulo_yt": "¿Por qué se te pone todo NEGRO al pararte? 😵 #shorts",
+  "descripcion_yt": "¿A ti te pasa más al salir de la cama o del sillón?\nAl pararte, la gravedad te baja la presión unos segundos: al cerebro le llega menos riego y se te nubla la vista, hasta que tu corazón acelera. Truco: levántate en dos tiempos. Si te pasa seguido, consulta a tu médico.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #cuerpohumano #ciencia #salud #shorts",
+  "titulo_tt": "¿Por qué se te pone todo negro al pararte? 😵",
+  "texto_tt": "Es culpa de la gravedad 👀 Comenta: ¿a ti te pasa más al salir de la cama o del sillón? #datoscuriosos #cuerpohumano #ciencia #aprendeentiktok",
   "pedido": false
  },
  {

@@ -6417,5 +6417,70 @@ export function kitPM(P, THREE, group) {
     g.cara = (e = 'feliz') => { for (const k in bocas) bocas[k].visible = k === e;
       const a = e === 'malo' ? -.45 : e === 'triste' ? .35 : 0; h.cejas.forEach(c => { c.rotation.z = c.sx * a; c.position.y = e === 'abierta' ? .14 : .12; }); };
     g.cara(o.expr ?? 'feliz'); return g; }
-  return { vasoChibi, copoChibi, caldoGel, relojDigital, particulasHumo, cuerdasVocales, botellaSidra, cartaCeleste, bocina, celulasCiliadas, isla, gorroFiesta, globoGas, celularChat, burbujaMensaje, romano, ojoLlave, cajaSorpresa, racimoUvas, relojPlaza, albumGordo, frasco, calendarioPared, botellaPET, pilaVieja, cajaCarton, cuadradoIlusion, molinillo, cucharaNata, redNata, papelRegalo, boteReciclaje, matitaQuelite, medidorHormona, termometroPoste, piernaCorte, sopladorVidrio, bacalao, superficieMicro, muerdago, pajarito, nudilloCorte, ollaBarro, bacterias, horizonteSoles, controlRemoto, celularCamara, mandarina, gorroSanta, trineo, tierraNoche, hojaAluminio, rodillos, rolloAlu, vasoCongela, cronometro, pavo, zzz, mesaCena, serieFila, focoCorte, chispita, cubetaAgua, polaroid, cortinaTela, remolino, mapaRuta, tejocote, hojaRasga, sonrojo, pinata, tamalera, globo, tierraEje, lentesSol, rejita, luzVibra, pistaHielo, bascula, elefante, escaner, zonasCerebro, tarjeta, billetes, perroSusto, medidorFelicidad, bano, descalzo, toallaCabeza, flujoCalor, vagonMetro, pinoNavidad, estacionEspacial, asteroide, copoCrece, cerebroMitades, corteCapasPiel, calcetin, bolsaAguinaldo, ollaExpres, estomago, copoCristal, raspado, vela, espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
+  // PM.cuerpoSangre(pos, o, padre) (2-ene-2027 13:30, vista negra al pararte): CUERPO CHIBI "TRANSPARENTE" de frente para explicar a dónde
+  //   se va la SANGRE (pies en y = 0, coronilla en y ≈ 2.45; ancho ≈ 1.1). Cabeza de astro con carita (g.head, g.cara(e) 'feliz'|'abierta'|
+  //   'duda'|'triste'), torso y piernas con ventana clara, CORAZÓN rojo en el pecho, tubo rojo que sube del corazón a la cabeza y baja a los
+  //   pies, y "tanques" rojos dentro de las piernas. g.sangre(t, s): s = {piernas 0..1 (qué tan llenas de sangre están las piernas),
+  //   cabeza 0..1 (1 normal, 0 = pálida: le llega poca sangre), flujo (-1 baja rápido … 1 sube rápido: gotitas rojas que viajan por el tubo),
+  //   latido (latidos por segundo del corazón; 0 quieto)}. g.corazonPos = [x, y] local del corazón; g.cabezaPos = [x, y] local de la cabeza.
+  //   Sirve para pararse rápido, desmayos, astronautas (líquidos que suben), estar parado mucho, calor, ejercicio, circulación. o: {s 1, piel, ropa}
+  function cuerpoSangre(pos, o = {}, parent = null) { const g = group(pos, parent), piel = o.piel ?? 0xe8b48c, CL = 0xfff1e6, RO = 0xe8283f, ropa = o.ropa ?? 0x3d6bff;
+    g.scale.setScalar(o.s ?? 1);
+    // piernas (con tanque rojo por dentro que se llena desde abajo)
+    g.tanques = [-1, 1].map(sx => { const p = group([sx * .2, .8, 0], g);
+      pz(capsula(.74, .27, .25), piel, [0, 0, 0], p, { tinta: .018, papel: .06 });
+      det(capsula(.62, .19, .17), CL, [0, -.06, .012], p);
+      const tq = group([0, -.74, .018], p); det(F.rect(.16, .6, .004), RO, [0, .3, 0], tq); det(F.circ(.08), RO, [0, 0, .001], tq); tq.scale.y = .3;
+      pz(F.elipse(.17, .08), 0x2ec4a6, [sx * .02, -.78, .02], p, { tinta: .012, papel: .04 }); return tq; });
+    // brazos cortitos
+    for (const sx of [-1, 1]) { const b = group([sx * .5, 1.42, -.01], g); b.rotation.z = sx * .35; pz(capsula(.5, .16, .14), piel, [0, 0, 0], b, { tinta: .016, papel: .05 }); }
+    // torso con ventana de corte
+    const torso = [[-.42, 1.55], [.42, 1.55], [.48, 1.3], [.44, .82], [-.44, .82], [-.48, 1.3]];
+    pz(blob(torso), piel, [0, 0, .005], g, { tinta: .018, papel: .06 });
+    det(blob(torso.map(([x, y]) => [x * .8, 1.19 + (y - 1.19) * .82])), CL, [0, 0, .018], g);
+    det(F.rect(.86, .07, .004), ropa, [0, .84, .02], g);                                                           // cinturón de color
+    // tubo de sangre: pie izq → corazón → cabeza (se pinta encima de todo lo claro)
+    const ruta = [[-.2, .14], [-.2, .6], [-.12, 1.0], [-.08, 1.2], [0, 1.5], [0, 1.78]];
+    const rutaD = [[.2, .14], [.2, .6], [.12, 1.0], [.08, 1.2], [0, 1.5]];
+    for (const r of [ruta, rutaD]) det(tubo(r, .05, .05), mez(RO, 0xffffff, .45), [0, 0, .03], g);
+    g.corazonPos = [-.1, 1.22]; g.cabezaPos = [0, 1.98];
+    g.cor = group([-.1, 1.22, .05], g); pz(F.corazon(.42), RO, [0, 0, 0], g.cor, { tinta: .012, papel: .03 }); det(F.elipse(.04, .025), 0xffb3bd, [-.06, .04, .016], g.cor, .5);
+    // cabeza (astro con carita) + velo pálido
+    const cab = astro([0, 1.98, .06], .46, piel, { papel: .07 }); g.add(cab); cab.position.set(0, 1.98, .06); g.head = cab.head; g.cara = cab.cara;
+    const pelo = pz(blob([[-.46, .05], [-.4, .32], [-.15, .48], [.2, .47], [.42, .3], [.46, .05], [.3, .22], [0, .28], [-.3, .2]]), 0x3a2416, [0, 0, .07], cab, { tinta: .012, papel: false });
+    const mv = new THREE.MeshBasicMaterial({ color: 0xf4f6ff, transparent: true, opacity: 0, depthWrite: false });
+    const velo = new THREE.Mesh(new THREE.CircleGeometry(.45, 40), mv); velo.position.set(0, 0, .02); cab.add(velo);
+    // gotitas de sangre que viajan
+    const L = []; let tot = 0; for (let i = 1; i < ruta.length; i++) { const d = Math.hypot(ruta[i][0] - ruta[i - 1][0], ruta[i][1] - ruta[i - 1][1]); L.push(d); tot += d; }
+    const en = u => { let d = u * tot; for (let i = 0; i < L.length; i++) { if (d <= L[i]) { const k = d / L[i]; return [ruta[i][0] + (ruta[i + 1][0] - ruta[i][0]) * k, ruta[i][1] + (ruta[i + 1][1] - ruta[i][1]) * k]; } d -= L[i]; } return ruta.at(-1); };
+    const gotas = [0, 1, 2, 3, 4, 5].map(i => { const d = det(F.circ(.055), RO, [0, 0, .04], g); d.f = i / 6; d.sx = i % 2 ? 1 : -1; return d; });
+    let fase = 0, tPrev = null;
+    g.sangre = (t, s = {}) => { const pi = s.piernas ?? .3, ca = s.cabeza ?? 1, fl = s.flujo ?? 0, la = s.latido ?? 1.2;
+      g.tanques.forEach(tq => tq.scale.y = Math.max(.05, pi));
+      mv.opacity = (1 - Math.min(1, Math.max(0, ca))) * .62;
+      const dt = tPrev == null ? 0 : Math.max(0, Math.min(.2, t - tPrev)); tPrev = t; fase += dt * fl * .55;
+      gotas.forEach(d => { const u = (((d.f + fase) % 1) + 1) % 1; const [x, y] = en(u); d.position.set(d.sx > 0 && y < 1.5 ? -x : x, y, .04); d.visible = Math.abs(fl) > .05; d.scale.setScalar(Math.sin(u * Math.PI) * .6 + .5); });
+      const ph = (t * la) % 1, b = la > 0 ? (ph < .12 ? ph / .12 : ph < .3 ? 1 - (ph - .12) / .18 : 0) : 0; g.cor.scale.setScalar(1 + b * .28); };
+    g.sangre(0); return g; }
+  // PM.vistaNublada(o) (2-ene-2027 13:30): VISTA QUE SE NUBLA / SE PONE NEGRA (mareo, pararse rápido, desmayo, sueño, golpe de calor):
+  //   marco de cartulina azul noche con la orilla de nubecitas que se CIERRA desde las orillas hacia el centro dejando un huequito, con
+  //   estrellitas que titilan en lo oscuro. Plano delante del escenario en z = o.z (2.4). g.update(t, k 0..1, cx = 0, cy = 1.15): k 0 = nada
+  //   (hueco más grande que el cuadro), 1 = casi todo negro (hueco chiquito). cx/cy = centro del hueco (sigue a la cámara). o: {color, z, min (.42)}
+  function vistaNublada(o = {}) { const g = group([0, 1.15, o.z ?? 2.4]), col = o.color ?? 0x17142e;
+    const hoyo = k => { const sh = new THREE.Shape(); sh.moveTo(-80, -80); sh.lineTo(80, -80); sh.lineTo(80, 80); sh.lineTo(-80, 80); sh.lineTo(-80, -80);
+      const h = new THREE.Path(), n = 120; for (let i = 0; i <= n; i++) { const a = i / n * Math.PI * 2, r = k * (1 + .07 * Math.sin(a * 9) + .04 * Math.sin(a * 14 + 1.3));
+        i ? h.lineTo(Math.cos(a) * r, Math.sin(a) * r) : h.moveTo(Math.cos(a) * r, Math.sin(a) * r); } sh.holes.push(h); return new THREE.ShapeGeometry(sh, 2); };
+    const esc = group([0, 0, 0], g);
+    const m1 = new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: .55, depthWrite: false }), m2 = new THREE.MeshBasicMaterial({ color: col, depthWrite: false, transparent: true, opacity: 1 });
+    const m3 = new THREE.MeshBasicMaterial({ color: 0xfff6dc, depthWrite: false, transparent: true, opacity: 1 });
+    const a1 = new THREE.Mesh(hoyo(1.18), m1), a2 = new THREE.Mesh(hoyo(1.0), m2), borde = new THREE.Mesh(hoyo(.975), m3);
+    borde.position.z = -.004; a1.position.z = -.002; esc.add(borde, a1, a2);   // orilla de papel clarito + halo semi-transparente + negro
+    const ests = [0, 1, 2, 3, 4, 5, 6, 7].map(i => { const e = group([0, 0, .02], g); const m = new THREE.Mesh(new THREE.ShapeGeometry(F.estrella(5, .09, .04)), new THREE.MeshBasicMaterial({ color: i % 3 ? 0xffd84a : 0xffffff, transparent: true, depthWrite: false }));
+      e.add(m); e.m = m.material; e.a = i / 8 * Math.PI * 2 + .3; e.rr = 1.25 + (i % 3) * .18; return e; });
+    g.update = (t, k = 0, cx = 0, cy = 1.15) => { k = Math.min(1, Math.max(0, k)); g.position.x = cx; g.position.y = cy; g.visible = k > .01;
+      const R = 3.4 + ((o.min ?? .42) - 3.4) * (1 - Math.pow(1 - k, 2)); esc.scale.setScalar(R); esc.rotation.z = Math.sin(t * .8) * .06;
+      ests.forEach((e, i) => { const a = e.a + t * .35; e.position.set(Math.cos(a) * R * e.rr, Math.sin(a) * R * e.rr * 1.1, .02); const tw = .5 + .5 * Math.sin(t * 7 + i * 1.7);
+        e.m.opacity = Math.max(0, (k - .25) / .4) * (.35 + .65 * tw); e.scale.setScalar(.7 + .5 * tw); e.rotation.z = t * 2 + i; }); };
+    g.update(0, 0); return g; }
+  return { cuerpoSangre, vistaNublada, vasoChibi, copoChibi, caldoGel, relojDigital, particulasHumo, cuerdasVocales, botellaSidra, cartaCeleste, bocina, celulasCiliadas, isla, gorroFiesta, globoGas, celularChat, burbujaMensaje, romano, ojoLlave, cajaSorpresa, racimoUvas, relojPlaza, albumGordo, frasco, calendarioPared, botellaPET, pilaVieja, cajaCarton, cuadradoIlusion, molinillo, cucharaNata, redNata, papelRegalo, boteReciclaje, matitaQuelite, medidorHormona, termometroPoste, piernaCorte, sopladorVidrio, bacalao, superficieMicro, muerdago, pajarito, nudilloCorte, ollaBarro, bacterias, horizonteSoles, controlRemoto, celularCamara, mandarina, gorroSanta, trineo, tierraNoche, hojaAluminio, rodillos, rolloAlu, vasoCongela, cronometro, pavo, zzz, mesaCena, serieFila, focoCorte, chispita, cubetaAgua, polaroid, cortinaTela, remolino, mapaRuta, tejocote, hojaRasga, sonrojo, pinata, tamalera, globo, tierraEje, lentesSol, rejita, luzVibra, pistaHielo, bascula, elefante, escaner, zonasCerebro, tarjeta, billetes, perroSusto, medidorFelicidad, bano, descalzo, toallaCabeza, flujoCalor, vagonMetro, pinoNavidad, estacionEspacial, asteroide, copoCrece, cerebroMitades, corteCapasPiel, calcetin, bolsaAguinaldo, ollaExpres, estomago, copoCristal, raspado, vela, espejo, reflejo, espalda, ambulancia, musculo, burbujaAire, hieloNube, aguaOxigenada, espuma, papa, virus, defensa, tapaCielo, velocimetro, termica, venas, pina, rebanadaPina, enzima, cadena, cohete, reno, filtroVista, oidoCorte, teleVieja, heno, panalHielo, bolsaPapitas, papita, nochebuena, curita, comezon, bebe, album, hipocampo, notasOrbita, burbujaCabeza, lentes, fosfenos, cometa, jupiter, establo, sartenCarne, costa, pie, cuerpoCorte, fantasma, archivero, pez, rio, comidaCorte, platoComida, cascoAstronauta, capasAire, saturno, estornudo, nervio, granizo, granizoCapas, ollaCafe, medidorSueno, sillaReceptor, molecula, balanza, ojeras, sandalia, pastor, oveja, desierto, avionCabina, audifonos, torreCel, raizPelo, raton, tijeras, copeteBlanco, anaquel, leche, camion, olaMarea, flechasCalor, nubeCobija, vasoHielos, termometro, hieloCorte, narizCorte, flechaAire, gotaNariz, bufandaNariz, orbitaLunaGiro, ollaTapa, chispasDedo, guantes, guanteSuelto, estelaAvion, tablillaChocolate, serieLuces, balonGiro, curvaBalon, estela, ojoCorte, ojosRojos, botellaRefresco, rayoLuz, sueter, palomita, zumbido, personitas, pluma, gorro, ondasCalor, microondas, modem, confeti, pastel, pocillo, bateria, vasosRayosX, manosFrias, chamarra, aguacate, molcajete, manzana, limon, nocheCalle, luna, fotoNoche, regla, manoPulgar, chicle, panzaRayosX, tortilla, aliento, vapor, taza, cocina, refri, pan, miga, comal, bolsa, carro, camino, mareo, oidoInterno, celular, pilaIones, cuarto, cama, acuesta, ojos, despertador, foco, cerebro, avion, tierra, pielChinita, pelaje, notas, meteoro, arenero, tierrita, olor, tapete, calendario, labios, balsamo, chibi, diorama, pz, det, perroPM, gatoPM, A, ondas, pelota, pregunta, espacio, astro, marca, letrero, comentario, bufanda, copos, lupa, formaRinon, formaVejiga, precio, carrito, caja, vestido };
 }

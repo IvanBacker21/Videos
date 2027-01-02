@@ -1,0 +1,13 @@
+{
+ "id": "2027-01-02-1330-vista-negra",
+ "voz": {"modelo": "em_alex", "lang": "es-419", "speed": 1.0},
+ "escenas": [
+  {"tipo": "gancho", "titulo": "", "frases": ["¿Por qué se te pone todo negro al levantarte rápido?"]},
+  {"tipo": "gravedad", "titulo": "", "frases": ["Al pararte, la gravedad jala casi un litro de sangre hacia tus piernas."]},
+  {"tipo": "cerebro", "titulo": "", "frases": ["Por unos segundos le llega menos sangre al cerebro y se te nubla la vista, hasta que tu corazón acelera."]},
+  {"tipo": "truco", "titulo": "", "frases": ["Truco: párate en dos tiempos; primero siéntate unos segundos."]},
+  {"tipo": "remate", "titulo": "", "frases": ["¿A ti te pasa más al salir de la cama o del sillón?"]},
+  {"tipo": "cierre", "titulo": "", "frases": ["¿Tienes algún dato curioso del que te gustaría que habláramos?", "Déjalo en los comentarios y síguenos para más datos."]}
+ ],
+ "resaltar": []
+}
