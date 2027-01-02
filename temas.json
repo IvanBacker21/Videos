@@ -3472,5 +3472,30 @@
   "titulo": "¿Por qué cae AGUANIEVE y no nieve? 🌨️ #shorts",
   "prueba": "normal",
   "publicacion": "YouTube: Metricool id 498367650 18:00 (Buffer rechazó: publicación automática a YouTube no disponible en plan gratis); TikTok: Buffer 6b38159f392b2fb2d3e93751 18:00"
+ },
+ {
+  "fecha": "2027-01-01",
+  "hora": "21:30",
+  "tema": "¿Por qué la CRUDA se siente tan horrible? (el alcohol inhibe la liberación de la hormona antidiurética (vasopresina), que les pide a los riñones guardar agua: se orina más y amaneces con sed y boca seca, aunque la deshidratación no explica todo; el hígado convierte el alcohol en acetaldehído, compuesto tóxico (náusea, malestar); también hay inflamación y mal sueño; SORPRESA: las bebidas con más congéneres (whisky, brandy, vino tinto, licores oscuros) causan cruda más fuerte que las 'puras' como vodka o ginebra; MITO 1: 'curarla con otra' (la de la misma): solo aplaza los síntomas y suma toxicidad; MITO 2: el café/cafeína no la cura (práctica sin respaldo científico); lo único seguro es el tiempo; puede durar hasta 48 h). Fuentes: Swift y Davidson, Alcohol Health & Research World / NIAAA (Alcohol hangover: mechanisms and mediators, PMC6761819), Smithsonian Magazine (Your complete guide to the science of hangovers), PBS NewsHour (Hung over? Here's what your body is telling you), Monash Lens (The hair of the dog and other hangover cure fallacies)",
+  "fuentes": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6761819",
+   "https://www.smithsonianmag.com/science-nature/your-complete-guide-to-the-science-of-hangovers-180948074/",
+   "https://www.pbs.org/newshour/health/hung-over-heres-what-your-body-is-telling-you",
+   "https://lens.monash.edu/@politics-society/2018/11/07/1363946/the-hair-of-the-dog-and-other-drunken-fallacies"
+  ],
+  "formato": "LARGO: gancho camión + hormona/riñones + boca seca + hígado/acetaldehído + sorpresa a la mitad (bebidas oscuras peor) + mito 1 (otra cerveza) + mito 2 (café) + pregunta A o B. Tono informativo, sin glamorizar el alcohol.",
+  "categoria": "cuerpo / mito",
+  "tendencia": "1 de enero: el día de la cruda después de la fiesta de Año Nuevo",
+  "disparadores": [
+   "eres tú",
+   "lo mexicano",
+   "¿ves? te dije"
+  ],
+  "duracion": 44.4,
+  "mejora": "PM.vasoChibi (pieza nueva: vaso chibi con líquido de color, carita 'malo', espuma y capita de súper héroe); camioncito de juguete que aplasta al protagonista en el gancho; riñones chibi que sueltan la cubeta mientras el medidor de hormona baja; hígado con casco que saca la bolita verde de acetaldehído que le da vueltas al estómago; balanza de la cruda (whisky y vino tinto vs. vodka); sello MITO y mareo que se va al despertador y regresa más grande; reloj de arena para 'el tiempo'",
+  "archivo": "shorts/2027-01-01-2130-cruda.mp4",
+  "titulo": "¿Por qué la CRUDA se siente tan horrible? 🥴 #shorts",
+  "prueba": "largo-40s",
+  "publicacion": "pendiente"
  }
 ]
