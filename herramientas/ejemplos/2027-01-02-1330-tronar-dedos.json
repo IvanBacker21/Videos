@@ -1,0 +1,54 @@
+{
+ "id": "2027-01-02-1330-tronar-dedos",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Tronarte los dedos da artritis?"
+   ]
+  },
+  {
+   "tipo": "burbuja",
+   "titulo": "",
+   "frases": [
+    "Al jalar el dedo, se abre de golpe una burbuja de gas en la articulación: ¡crac!"
+   ]
+  },
+  {
+   "tipo": "espera",
+   "titulo": "",
+   "frases": [
+    "Por eso no vuelve a tronar luego luego: la burbuja tarda hasta veinte minutos."
+   ]
+  },
+  {
+   "tipo": "doctor",
+   "titulo": "",
+   "frases": [
+    "Un doctor se tronó una sola mano más de cincuenta años: ninguna tiene artritis."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú te truenas los dedos o te da cosa oírlo?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

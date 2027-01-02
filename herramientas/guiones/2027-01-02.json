@@ -1,0 +1,85 @@
+[
+ {
+  "hora": "13:30",
+  "slug": "tronar-dedos",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Tronarte los dedos da ARTRITIS? (al jalar el dedo baja la presión del líquido sinovial y se abre de golpe una cavidad/burbuja de gas (cavitación; Kawchuk et al. 2015, PLOS ONE, con resonancia magnética en tiempo real): eso es el crac, no el estallido de una burbuja; la burbuja permanece hasta unos veinte minutos, por eso el mismo dedo no vuelve a tronar luego luego; MITO: no hay evidencia de que cause artritis; el doctor Donald Unger se tronó solo los dedos de una mano por más de cincuenta años y ninguna de las dos manos tuvo artritis (Ig Nobel 2009)). Fuentes: Science News (Researchers pull fingers to solve why knuckles crack), NPR (Why knuckles crack, 2015), JSTOR Daily (What happens when you crack your knuckles)",
+  "fuentes": [
+   "https://www.sciencenews.org/article/researchers-pull-fingers-solve-why-knuckles-crack",
+   "https://www.npr.org/sections/health-shots/2015/04/15/399636388/why-knuckles-crack",
+   "https://daily.jstor.org/happens-crack-knuckles",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549"
+  ],
+  "tendencia": "hábito universal + mito que todos han oído de la abuela ('te va a dar artritis'); regreso a la rutina tras las fiestas",
+  "formato": "mito en el gancho + mecanismo (burbuja) + dato raro (veinte minutos) + prueba (experimento de una sola mano) + pregunta A o B",
+  "categoria": "cuerpo / mito",
+  "disparadores": [
+   "¿ves? te dije",
+   "eres tú",
+   "sorpresa"
+  ],
+  "guion": "herramientas/ejemplos/2027-01-02-1330-tronar-dedos.json",
+  "visual": "Escenario: sala de papel con sillón; protagonista chibi entrelazando los dedos.\nEsc. 1 (gancho): el protagonista se truena los dedos ('¡CRAC!' en letras de cartulina) y una abuelita chibi aparece con el dedo levantado y globo '¡ARTRITIS!' con signo de interrogación.\nEsc. 2: zoom a un nudillo en corte (dos huesitos con cojín de líquido azul); los huesos se separan y se infla de golpe una burbuja blanca con pop y onda de sonido. Pieza nueva reutilizable: PM.articulacionCorte (dos huesos + líquido, con burbuja animable).\nEsc. 3: el protagonista intenta tronar el mismo dedo y no suena; reloj de arena/cronómetro con '20 min' y la burbuja encogiéndose poco a poco.\nEsc. 4: doctor chibi con bata y calendario que pasa hojas rápido; una mano tronada y otra no; al final rayos X de ambas manos con palomita verde en las dos.\nEsc. 5 (remate): dos letreros 'ME LOS TRUENO' / 'ME DA COSA', pop cada uno, gesto de duda.",
+  "titulo_yt": "¿Tronarte los dedos da ARTRITIS? 🤞 #shorts",
+  "descripcion_yt": "¿Tú te truenas los dedos o te da cosa oírlo?\nEl crac es una burbuja de gas que se abre de golpe en la articulación; por eso tarda hasta veinte minutos en volver a tronar. Y un doctor se tronó una sola mano más de cincuenta años: ninguna tiene artritis.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #cuerpohumano #mitos #ciencia #shorts",
+  "titulo_tt": "¿Tronarte los dedos da artritis? 🤞",
+  "texto_tt": "Lo que suena no son tus huesos 👀 Comenta: ¿tú te truenas los dedos o te da cosa oírlo? #datoscuriosos #mitos #cuerpohumano #ciencia #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "18:00",
+  "slug": "astronautas-altos",
+  "estado": "listo",
+  "prueba": "normal",
+  "tema": "¿Por qué los astronautas regresan más ALTOS? (en microgravedad la columna deja de estar comprimida y se alarga: hasta un tres por ciento, unos cinco centímetros en alguien de 1.80 m; seis astronautas de la NASA tras cuatro a siete meses en la Estación Espacial crecieron en promedio unos cinco centímetros; al volver se les quita en unos meses y muchos sufren dolor de espalda; en la Tierra a todos nos pasa en chiquito: en el día la gravedad comprime el cartílago/discos y perdemos cerca de un centímetro, que recuperamos al dormir acostados, así que en la mañana medimos casi un centímetro más). Tendencia: repasos del año 2026 con el regreso de humanos a la Luna (Artemis II). Fuentes: Space.com (Strange but true: astronauts get taller in space), Smithsonian Magazine (Space makes astronauts grow taller), Universidad de Illinois MechSE (How to get taller at any age)",
+  "fuentes": [
+   "https://www.space.com/19116-astronauts-taller-space-spines.html",
+   "https://www.smithsonianmag.com/smart-news/space-makes-astronauts-grow-taller-and-also-backs-180960922/",
+   "https://mechse.illinois.edu/news/blogs/how-get-taller-any-age",
+   "https://scientificamerican.com/article/astronauts-get-taller-in-space"
+  ],
+  "tendencia": "resúmenes de ciencia de 2026 (el regreso a la Luna) + algo que todos viven: medir distinto en la mañana",
+  "formato": "dato sorprendente en el gancho + mecanismo + 'a ti también te pasa' + explicación diaria + pregunta A o B",
+  "categoria": "espacio / cuerpo",
+  "disparadores": [
+   "sorpresa",
+   "eres tú"
+  ],
+  "guion": "herramientas/ejemplos/2027-01-02-1800-astronautas-altos.json",
+  "visual": "Escenario: espacio de cartulina (estrellas) con la Estación Espacial chibi; luego recámara de papel.\nEsc. 1 (gancho): astronauta chibi flotando junto a una regla/metro gigante; al aterrizar aparece marca '+5 cm' con pop.\nEsc. 2: vista de rayos X de la columna como pila de bloquecitos (vértebras) con cojines; sin la flecha de gravedad, los bloques se separan poquito, como acordeón. Pieza nueva reutilizable: PM.columnaBloques (vértebras apiladas con separación animable).\nEsc. 3: protagonista en pijama junto a la marca de estatura en el marco de la puerta: sol en la ventana, la marca sube '+1 cm'.\nEsc. 4: reloj del día: flecha de gravedad pesada aplasta la columna-bloques (se comprime); luego luna y cama, acostado, los bloques se esponjan.\nEsc. 5 (remate): dos letreros 'SÍ, AL ESPACIO' (cohete) / 'NO, ASÍ ESTOY BIEN', pop cada uno, gesto de duda.",
+  "titulo_yt": "¿Por qué los astronautas regresan más ALTOS? 🚀 #shorts",
+  "descripcion_yt": "¿Tú irías al espacio por esos centímetros extra, sí o no?\nSin gravedad, la columna de los astronautas se estira y regresan hasta cinco centímetros más altos (se les quita en unos meses). Y a ti te pasa diario: en la mañana mides casi un centímetro más que en la noche.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #espacio #astronautas #cuerpohumano #ciencia #shorts",
+  "titulo_tt": "Los astronautas regresan más altos 🚀",
+  "texto_tt": "Y tú mides más en la mañana 📏 Comenta: ¿irías al espacio por esos centímetros extra, sí o no? #datoscuriosos #espacio #astronautas #ciencia #aprendeentiktok",
+  "pedido": false
+ },
+ {
+  "hora": "21:30",
+  "slug": "dolor-gym",
+  "estado": "listo",
+  "prueba": "largo-40s",
+  "tema": "¿Por qué te DUELE todo uno o dos días después del gym? (dolor muscular de aparición tardía, DOMS; MITO 1: no es el ácido láctico: se produce lactato y se elimina rápido; un estudio de 1983 no halló ácido láctico significativo unos 45 min después del ejercicio y el dolor apareció dos días después; causa real: microdesgarres en fibras musculares y tejido conectivo por ejercicio inusual o intenso, y la reparación con inflamación estimula los nervios; aparece a las 24–72 h, pico hacia el día dos; SORPRESA: las contracciones excéntricas (el músculo frena mientras se alarga: bajar escaleras, correr cuesta abajo, bajar la pesa) causan más daño y más dolor; MITO 2: estirar antes o después casi no reduce el dolor (revisión Cochrane: diferencias de 0.5–4 puntos sobre 100, sin importancia clínica); truco: efecto de la serie repetida: la siguiente vez que repites el ejercicio duele mucho menos (protección hasta semanas; no dejar pasar más de unas dos semanas según The Conversation); aviso: dolor muy fuerte, que dura muchos días u orina oscura = ir al médico). Tendencia: enero, propósitos de Año Nuevo y gimnasios llenos. Fuentes: The Conversation/La Tercera (no tiene nada que ver con el ácido láctico), Muy Interesante (ciencia de las agujetas), Cochrane (Stretching to prevent or reduce muscle soreness, CD004577), PMC3967433 (repeated bout effect, eccentric exercise)",
+  "fuentes": [
+   "https://www.latercera.com/que-pasa/noticia/por-que-me-duelen-los-musculos-despues-del-ejercicio-pista-no-tiene-nada-que-ver-con-el-acido-lactico/B2PWSYSXUJA7TOV653C5WIJW7M/",
+   "https://muyinteresante.okdiario.com/curiosidades/agujetas-ciencia-dolor-deporte.html",
+   "https://www.cochrane.org/evidence/CD004577_stretching-prevent-or-reduce-muscle-soreness-after-exercise",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3967433"
+  ],
+  "tendencia": "2 de enero: arrancan los propósitos de Año Nuevo y los gimnasios se llenan",
+  "formato": "LARGO: gancho de situación (no puedes bajar escaleras) + mito 1 (ácido láctico) + causa real + por qué tarda + sorpresa a la mitad (duele más bajar) + mito 2 (estirar) + truco/buena noticia (la próxima vez duele menos) + pregunta A o B. En México decir 'adolorido', NO 'agujetas' (aquí agujetas = cordones).",
+  "categoria": "cuerpo / ejercicio (mito)",
+  "disparadores": [
+   "eres tú",
+   "¿ves? te dije",
+   "truco útil"
+  ],
+  "guion": "herramientas/ejemplos/2027-01-02-2130-dolor-gym.json",
+  "visual": "Acción nueva cada 4–6 s. Escenario: gimnasio de cartulina (pesas, caminadora) y escaleras de la casa; luego 'vista por dentro' del músculo.\nEsc. 1 (gancho): protagonista con playera de 'PROPÓSITO 2027' frente a una escalera; baja un escalón temblando como robot, gotitas de sudor y '¡AY!'.\nEsc. 2 (mito 1): frasco chibi 'ÁCIDO LÁCTICO' culpable; reloj que avanza y el frasco se desvanece; sello rojo 'MITO'.\nEsc. 3: zoom al músculo como cuerdas rojas con rayitas rotas (microdesgarres); albañilitos chibi con cascos llegan a repararlas, zona roja inflamada que late. Pieza nueva reutilizable: PM.musculoFibras (haz de fibras con roturas y parches animables).\nEsc. 4: calendario que pasa 'HOY → MAÑANA → PASADO' y un medidor de dolor que sube con retraso.\nEsc. 5 (sorpresa a la mitad): pantalla dividida subir vs bajar escaleras; en bajar, el músculo se estira como liga frenando y salen chispitas rojas; letrero 'BAJAR DUELE MÁS'.\nEsc. 6 (mito 2): protagonista estirándose; medidor de dolor casi no se mueve; encogimiento de hombros.\nEsc. 7 (buena noticia): segunda visita al gym, el músculo con escudito brillante; medidor de dolor bajito y carita feliz.\nEsc. 8 (remate): dos letreros 'VOY ADOLORIDO' (pesa) / 'ESPERO A QUE SE QUITE' (sillón), pop cada uno, gesto de duda.",
+  "titulo_yt": "¿Por qué te DUELE todo un día después del gym? 💪 #shorts",
+  "descripcion_yt": "¿Tú vas al gym adolorido o esperas a que se te quite?\nMito: no es ácido láctico (en menos de una hora ya casi no queda). Son microdesgarres en el músculo que el cuerpo repara con inflamación, por eso duele al día siguiente. Sorpresa: duele más bajar que subir, y estirar casi no lo previene. La buena noticia: la próxima vez duele mucho menos.\n💬 ¿Tienes algún dato curioso del que te gustaría que habláramos? Déjalo en los comentarios.\n#datoscuriosos #gym #propositos #ejercicio #ciencia #shorts",
+  "titulo_tt": "¿Por qué te duele todo después del gym? 💪",
+  "texto_tt": "Y no, no es el ácido láctico 🙅 Comenta: ¿tú vas al gym adolorido o esperas a que se te quite? #datoscuriosos #gym #propositos #ciencia #aprendeentiktok",
+  "pedido": false
+ }
+]

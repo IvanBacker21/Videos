@@ -1,0 +1,54 @@
+{
+ "id": "2027-01-02-1800-astronautas-altos",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "Los astronautas regresan del espacio hasta cinco centímetros más altos."
+   ]
+  },
+  {
+   "tipo": "columna",
+   "titulo": "",
+   "frases": [
+    "Sin gravedad, nada aplasta su columna y las vértebras se separan."
+   ]
+  },
+  {
+   "tipo": "manana",
+   "titulo": "",
+   "frases": [
+    "Y a ti te pasa diario: en la mañana mides casi un centímetro más."
+   ]
+  },
+  {
+   "tipo": "cojines",
+   "titulo": "",
+   "frases": [
+    "De día la gravedad aprieta tu columna, y al dormir acostado se recupera."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú irías al espacio por esos centímetros extra, sí o no?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}

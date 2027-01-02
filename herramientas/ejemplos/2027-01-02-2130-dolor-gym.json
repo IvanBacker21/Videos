@@ -1,0 +1,75 @@
+{
+ "id": "2027-01-02-2130-dolor-gym",
+ "voz": {
+  "modelo": "em_alex",
+  "lang": "es-419",
+  "speed": 1.0
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "titulo": "",
+   "frases": [
+    "¿Fuiste al gym por tu propósito y hoy no puedes ni bajar las escaleras?"
+   ]
+  },
+  {
+   "tipo": "mito-lactico",
+   "titulo": "",
+   "frases": [
+    "Te dijeron que es ácido láctico. Mito: en menos de una hora ya casi no queda."
+   ]
+  },
+  {
+   "tipo": "microdesgarres",
+   "titulo": "",
+   "frases": [
+    "Lo que duele son microdesgarres en tus músculos, que el cuerpo repara con inflamación."
+   ]
+  },
+  {
+   "tipo": "tarde",
+   "titulo": "",
+   "frases": [
+    "Por eso el dolor llega al día siguiente, o hasta al otro."
+   ]
+  },
+  {
+   "tipo": "bajar",
+   "titulo": "",
+   "frases": [
+    "Sorpresa: duele más bajar que subir, porque al bajar el músculo frena mientras se estira."
+   ]
+  },
+  {
+   "tipo": "estirar",
+   "titulo": "",
+   "frases": [
+    "¿Y estirar lo previene? Casi nada: la diferencia ni se nota."
+   ]
+  },
+  {
+   "tipo": "repetir",
+   "titulo": "",
+   "frases": [
+    "La buena noticia: si repites el ejercicio, la próxima vez duele mucho menos."
+   ]
+  },
+  {
+   "tipo": "remate",
+   "titulo": "",
+   "frases": [
+    "¿Tú vas al gym adolorido o esperas a que se te quite?"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "",
+   "frases": [
+    "¿Tienes algún dato curioso del que te gustaría que habláramos?",
+    "Déjalo en los comentarios y síguenos para más datos."
+   ]
+  }
+ ],
+ "resaltar": []
+}
